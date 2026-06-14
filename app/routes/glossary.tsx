@@ -1,6 +1,7 @@
 import type { Route } from "./+types/glossary";
 import { GLOSSARY } from "../lib/content";
 import { PageHeader } from "../components/ui";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -14,6 +15,7 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export default function Glossary(_: Route.ComponentProps) {
+	const { t } = useT();
 	// JSON-LD DefinedTermSet so AI assistants can cite individual definitions.
 	const jsonLd = {
 		"@context": "https://schema.org",
@@ -27,23 +29,20 @@ export default function Glossary(_: Route.ComponentProps) {
 	};
 	return (
 		<div>
-			<PageHeader
-				title="Glossary"
-				lede="A learning center for embodied intelligence. Clear, citable definitions of the field's core terms."
-			/>
+			<PageHeader title={t("gl.title")} lede={t("gl.lede")} />
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
 			/>
 			<dl className="space-y-6">
-				{GLOSSARY.map((t) => (
-					<div key={t.slug} id={t.slug} className="border-b border-border pb-6 last:border-0">
-						<dt className="font-serif text-xl text-ink">{t.term}</dt>
-						<dd className="mt-1 max-w-2xl text-muted">{t.definition}</dd>
-						{t.related?.length ? (
+				{GLOSSARY.map((term) => (
+					<div key={term.slug} id={term.slug} className="border-b border-border pb-6 last:border-0">
+						<dt className="font-serif text-xl text-ink">{term.term}</dt>
+						<dd className="mt-1 max-w-2xl text-muted">{term.definition}</dd>
+						{term.related?.length ? (
 							<dd className="mt-2 text-sm text-faint">
-								See also:{" "}
-								{t.related.map((r, i) => (
+								{t("common.seeAlso")}{" "}
+								{term.related.map((r, i) => (
 									<span key={r}>
 										{i > 0 ? ", " : ""}
 										<a href={`#${r}`} className="text-clay hover:underline">

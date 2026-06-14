@@ -5,6 +5,7 @@ import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui
 import { SimVsRealScatter } from "../components/charts";
 import { ReportIssue } from "../components/ReportIssue";
 import { fmtPct, fmtNum } from "../lib/utils";
+import { useT, type I18nKey } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -18,10 +19,10 @@ export function meta(_: Route.MetaArgs) {
 }
 
 const VIEWS = [
-	{ key: "real", label: "Real-world" },
-	{ key: "sim", label: "Simulation" },
-	{ key: "aggregate", label: "Aggregate" },
-] as const;
+	{ key: "real", label: "lb.view.real" },
+	{ key: "sim", label: "lb.view.sim" },
+	{ key: "aggregate", label: "lb.view.aggregate" },
+] as const satisfies ReadonlyArray<{ key: string; label: I18nKey }>;
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const url = new URL(request.url);
@@ -44,12 +45,13 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 
 export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 	const { view, rows, scatter } = loaderData;
+	const { t } = useT();
 	return (
 		<div>
 			<PageHeader
-				title="Leaderboards"
-				lede="Real-world and simulation robot-policy results in one neutral place. Scores across benchmarks are not the same yardstick — we show the per-benchmark truth plus a clearly-labeled aggregate."
-				flag={<Badge tone="warn">honesty layer</Badge>}
+				title={t("lb.title")}
+				lede={t("lb.lede")}
+				flag={<Badge tone="warn">{t("lb.honesty")}</Badge>}
 			/>
 
 			<div className="mb-6 flex gap-1 rounded-lg border border-border bg-surface p-1 text-sm w-fit">
@@ -57,40 +59,34 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 					<NavLink
 						key={v.key}
 						to={`/leaderboards?view=${v.key}`}
+						prefetch="intent"
 						className={
 							v.key === view
-								? "rounded-md bg-clay-bg px-3 py-1.5 text-clay-deep"
+								? "rounded-md bg-clay-bg px-3 py-1.5 font-medium text-clay-deep"
 								: "rounded-md px-3 py-1.5 text-muted hover:text-ink"
 						}
 					>
-						{v.label}
+						{t(v.label)}
 					</NavLink>
 				))}
 			</div>
 
 			{view === "aggregate" ? (
 				<div className="mb-6 rounded-lg border border-[color:var(--color-warn)]/30 bg-[#f7efda]/50 px-4 py-3 text-sm text-warn">
-					⚠ Aggregate view mixes benchmarks with different protocols and
-					reward shaping. Use it for a rough cross-section, not a single true
-					ranking. Known shortcut-solvability issues (e.g. LIBERO) are noted per row.
+					{t("lb.aggregateWarning")}
 				</div>
 			) : null}
 
 			{rows.length ? (
 				<LeaderboardTable rows={rows} />
 			) : (
-				<EmptyState>
-					This leaderboard seeds from the hand-initialized mirror on first ingest.
-				</EmptyState>
+				<EmptyState>{t("lb.empty")}</EmptyState>
 			)}
 
 			{scatter.length > 0 && (
 				<section className="mt-12">
-					<h2 className="mb-1 text-xl">Simulation vs. real-world</h2>
-					<p className="mb-4 max-w-2xl text-sm text-muted">
-						Models often score high in sim and drop in the real world. Points far
-						below the diagonal reveal the sim-to-real gap.
-					</p>
+					<h2 className="mb-1 text-xl">{t("lb.scatter.title")}</h2>
+					<p className="mb-4 max-w-2xl text-sm text-muted">{t("lb.scatter.lede")}</p>
 					<Card>
 						<SimVsRealScatter data={scatter} />
 					</Card>
@@ -101,16 +97,17 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 }
 
 function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
+	const { t } = useT();
 	return (
 		<div className="overflow-x-auto rounded-lg border border-border bg-surface">
 			<table className="w-full text-sm">
 				<thead>
 					<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
-						<th className="px-4 py-3 font-medium">Model</th>
-						<th className="px-4 py-3 font-medium">Benchmark</th>
-						<th className="px-4 py-3 font-medium text-right">Success</th>
-						<th className="px-4 py-3 font-medium text-right">Score</th>
-						<th className="px-4 py-3 font-medium">Source</th>
+						<th className="px-4 py-3 font-medium">{t("lb.col.model")}</th>
+						<th className="px-4 py-3 font-medium">{t("lb.col.benchmark")}</th>
+						<th className="px-4 py-3 font-medium text-right">{t("lb.col.success")}</th>
+						<th className="px-4 py-3 font-medium text-right">{t("lb.col.score")}</th>
+						<th className="px-4 py-3 font-medium">{t("lb.col.source")}</th>
 					</tr>
 				</thead>
 				<tbody>

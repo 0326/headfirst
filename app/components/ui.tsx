@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { cn } from "../lib/utils";
 import { relTime } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 /** Hero stat used on the dashboard. */
 export function Stat({ label, value }: { label: string; value: ReactNode }) {
@@ -50,12 +51,13 @@ export function SourceTag({
 	at?: string | null;
 	verified?: boolean;
 }) {
+	const { t } = useT();
 	const inner = (
 		<span className="inline-flex items-center gap-1.5 text-xs text-faint">
 			<span className="h-1.5 w-1.5 rounded-full" style={{ background: verified ? "var(--color-good)" : "var(--color-warn)" }} />
 			{source}
 			{at ? <span className="text-faint">· {relTime(at)}</span> : null}
-			{!verified ? <span className="text-warn">· unverified</span> : null}
+			{!verified ? <span className="text-warn">· {t("common.unverified")}</span> : null}
 		</span>
 	);
 	return url ? (

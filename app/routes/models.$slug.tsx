@@ -3,6 +3,7 @@ import type { Route } from "./+types/models.$slug";
 import { getModel, listLeaderboardForModel } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
 import { fmtPct, fmtNum, safeQuery } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 export function meta({ data: d }: Route.MetaArgs) {
 	const name = d?.model?.name ?? "Model";
@@ -25,19 +26,20 @@ export async function loader({ params, context }: Route.LoaderArgs) {
 
 export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 	const { model, rows } = loaderData;
+	const { t } = useT();
 	return (
 		<div>
 			<PageHeader
 				title={model.name}
 				lede={[model.org, model.family].filter(Boolean).join(" · ") || undefined}
 			/>
-			<Link to="/models" className="mb-6 inline-block text-sm text-clay hover:underline">
-				← All models
+			<Link to="/models" prefetch="intent" className="mb-6 inline-block text-sm text-clay hover:underline">
+				{t("md.allModels")}
 			</Link>
 
 			{Object.keys(model.specs).length > 0 && (
 				<Card className="mb-8">
-					<h2 className="mb-3 text-lg">Specs</h2>
+					<h2 className="mb-3 text-lg">{t("md.specs")}</h2>
 					<dl className="grid grid-cols-2 gap-x-6 gap-y-1 text-sm sm:grid-cols-3">
 						{Object.entries(model.specs).map(([k, v]) => (
 							<div key={k} className="flex justify-between gap-2 border-b border-border py-1">
@@ -49,16 +51,16 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 				</Card>
 			)}
 
-			<h2 className="mb-4 text-xl">Benchmark results</h2>
+			<h2 className="mb-4 text-xl">{t("md.results")}</h2>
 			{rows.length ? (
 				<div className="overflow-x-auto rounded-lg border border-border bg-surface">
 					<table className="w-full text-sm">
 						<thead>
 							<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
-								<th className="px-4 py-3 font-medium">Benchmark</th>
-								<th className="px-4 py-3 font-medium text-right">Success</th>
-								<th className="px-4 py-3 font-medium text-right">Score</th>
-								<th className="px-4 py-3 font-medium">Source</th>
+								<th className="px-4 py-3 font-medium">{t("lb.col.benchmark")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("lb.col.success")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("lb.col.score")}</th>
+								<th className="px-4 py-3 font-medium">{t("lb.col.source")}</th>
 							</tr>
 						</thead>
 						<tbody>
@@ -86,7 +88,7 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 					</table>
 				</div>
 			) : (
-				<EmptyState>No benchmark results indexed for this model yet.</EmptyState>
+				<EmptyState>{t("md.noResults")}</EmptyState>
 			)}
 
 			{model.paperArxivId ? (
@@ -96,7 +98,7 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 					target="_blank"
 					rel="noreferrer"
 				>
-					Paper →
+					{t("common.paper")}
 				</a>
 			) : null}
 		</div>
