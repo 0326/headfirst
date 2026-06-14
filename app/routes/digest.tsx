@@ -1,6 +1,7 @@
 import type { Route } from "./+types/digest";
 import { listEvents, listPapers } from "../../workers/db";
-import { PageHeader, Card, EmptyState, SourceTag } from "../components/ui";
+import { getLatestDigest } from "../../workers/pipeline/digest";
+import { PageHeader, Card, EmptyState, SourceTag, Badge } from "../components/ui";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 
 export function meta(_: Route.MetaArgs) {
@@ -15,16 +16,17 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export async function loader({ context }: Route.LoaderArgs) {
-	const db = context.cloudflare.env.DB;
-	const [events, papers] = await Promise.all([
-		safeQuery(() => listEvents(db, 12), []),
-		safeQuery(() => listPapers(db, { limit: 6 }), []),
+	const env = context.cloudflare.env;
+	const [events, papers, digest] = await Promise.all([
+		safeQuery(() => listEvents(env.DB, 12), []),
+		safeQuery(() => listPapers(env.DB, { limit: 6 }), []),
+		safeQuery(() => getLatestDigest(env), null),
 	]);
-	return { events, papers, generatedAt: new Date().toISOString() };
+	return { events, papers, digest };
 }
 
 export default function Digest({ loaderData }: Route.ComponentProps) {
-	const { events, papers, generatedAt } = loaderData;
+	const { events, papers, digest } = loaderData;
 	const empty = !events.length && !papers.length;
 	return (
 		<div>
@@ -32,7 +34,21 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 				title="Weekly Digest"
 				lede="Auto-drafted from the week's ingested data, human-reviewed before publishing. A second LLM pass acts as a judge on every claim."
 			/>
-			<p className="mb-6 text-sm text-faint">Generated {relTime(generatedAt)}</p>
+			{digest ? (
+				<Card className="mb-6 border-l-2 border-l-clay">
+					<div className="mb-2 flex items-center gap-2">
+						<Badge tone="good">AI-drafted · judge-verified</Badge>
+						<span className="text-xs text-faint">
+							Generated {relTime(digest.generatedAt)}
+						</span>
+					</div>
+					<p className="text-ink">{digest.text}</p>
+				</Card>
+			) : (
+				<p className="mb-6 text-sm text-faint">
+					No published digest yet — the draft is held until the judge pass confirms it.
+				</p>
+			)}
 
 			{empty ? (
 				<EmptyState>The first digest publishes once the pipeline has a week of data.</EmptyState>

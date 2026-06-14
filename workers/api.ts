@@ -6,6 +6,7 @@ import {
 	listPapers,
 } from "./db";
 import { runIngestion } from "./pipeline/ingest";
+import { generateDigest } from "./pipeline/digest";
 
 /**
  * Hono app for /api/* and /data/*.
@@ -21,6 +22,12 @@ api.post("/api/ingest/:bucket", async (c) => {
 	const bucket = c.req.param("bucket") === "hourly" ? "hourly" : "daily";
 	const summary = await runIngestion(bucket, c.env);
 	return c.json({ bucket, summary });
+});
+
+// Manually (re)generate the judged weekly digest.
+api.post("/api/digest/generate", async (c) => {
+	const digest = await generateDigest(c.env);
+	return c.json({ digest });
 });
 
 // Community QC: anyone can flag a wrong row (free quality control).
