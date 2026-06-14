@@ -44,6 +44,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<Links />
 			</head>
 			<body className="min-h-screen">
+				<script
+					type="application/ld+json"
+					dangerouslySetInnerHTML={{
+						__html: JSON.stringify({
+							"@context": "https://schema.org",
+							"@type": "WebSite",
+							name: "headfirst.tech",
+							description:
+								"A neutral, AI-maintained scoreboard and atlas for embodied intelligence.",
+							url: "https://headfirst.tech",
+							publisher: { "@type": "Organization", name: "headfirst.tech" },
+						}),
+					}}
+				/>
 				<SiteHeader />
 				<main className="mx-auto w-full max-w-6xl px-5 py-10">{children}</main>
 				<SiteFooter />

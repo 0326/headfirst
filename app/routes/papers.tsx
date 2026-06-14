@@ -1,6 +1,7 @@
 import type { Route } from "./+types/papers";
 import { listPapers } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
+import { JsonLd } from "../components/JsonLd";
 import { fmtDate, safeQuery } from "../lib/utils";
 
 export function meta(_: Route.MetaArgs) {
@@ -24,8 +25,25 @@ export async function loader({ context }: Route.LoaderArgs) {
 
 export default function Papers({ loaderData }: Route.ComponentProps) {
 	const { papers } = loaderData;
+	const jsonLd = {
+		"@context": "https://schema.org",
+		"@type": "ItemList",
+		name: "Embodied-AI papers",
+		itemListElement: papers.slice(0, 50).map((p, i) => ({
+			"@type": "ListItem",
+			position: i + 1,
+			item: {
+				"@type": "ScholarlyArticle",
+				name: p.title,
+				url: `https://arxiv.org/abs/${p.arxivId}`,
+				datePublished: p.publishedAt,
+				abstract: p.summaryTwoSentence ?? undefined,
+			},
+		})),
+	};
 	return (
 		<div>
+			<JsonLd data={jsonLd} />
 			<PageHeader
 				title="Papers"
 				lede="The VLA & embodied-AI literature, auto-classified. Each paper gets a two-sentence summary and is tagged by benchmark, embodiment and task — filter to find the ones that touch a given benchmark."
