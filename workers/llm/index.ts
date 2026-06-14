@@ -1,0 +1,97 @@
+import type { z } from "zod";
+
+/**
+ * LLM provider abstraction. Phase 2 ships the Workers AI provider (binding `AI`,
+ * no external key). The Claude API is the documented upgrade path: implement
+ * `AnthropicProvider` and select it via env.LLM_PROVIDER — callers never depend
+ * on a concrete provider.
+ */
+export interface LLMProvider {
+	complete(opts: { system: string; user: string }): Promise<string>;
+}
+
+class WorkersAiProvider implements LLMProvider {
+	constructor(
+		private ai: Ai,
+		private model: string,
+	) {}
+
+	async complete({ system, user }: { system: string; user: string }) {
+		const res = (await this.ai.run(this.model as keyof AiModels, {
+			messages: [
+				{ role: "system", content: system },
+				{ role: "user", content: user },
+			],
+		})) as { response?: string };
+		return res.response ?? "";
+	}
+}
+
+export function getProvider(env: Env): LLMProvider {
+	// Only workers-ai today; the switch is the extension point for Claude API.
+	switch (env.LLM_PROVIDER) {
+		case "workers-ai":
+		default:
+			return new WorkersAiProvider(
+				env.AI,
+				env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct",
+			);
+	}
+}
+
+/**
+ * Generate a structured object from the LLM and validate it against a Zod
+ * schema. Extracts the first JSON object/array from the response and retries
+ * once on parse/validation failure. Returns null if it still fails — callers
+ * MUST treat null as "could not enrich" and keep the record unenriched rather
+ * than fabricating data (guardrail).
+ */
+export async function generateStructured<T>(
+	env: Env,
+	opts: { system: string; user: string; schema: z.ZodType<T> },
+): Promise<T | null> {
+	const provider = getProvider(env);
+	const sys = `${opts.system}\n\nRespond with ONLY valid minified JSON. No prose, no markdown fences.`;
+	for (let attempt = 0; attempt < 2; attempt++) {
+		let raw = "";
+		try {
+			raw = await provider.complete({ system: sys, user: opts.user });
+			const json = extractJson(raw);
+			if (!json) continue;
+			const parsed = opts.schema.safeParse(JSON.parse(json));
+			if (parsed.success) return parsed.data;
+		} catch (err) {
+			console.warn(`generateStructured attempt ${attempt} failed`, err);
+		}
+	}
+	return null;
+}
+
+/** Pull the first balanced JSON object or array out of an LLM response. */
+export function extractJson(text: string): string | null {
+	const fenced = text.match(/```(?:json)?\s*([\s\S]*?)```/);
+	const body = fenced ? fenced[1] : text;
+	const start = body.search(/[[{]/);
+	if (start === -1) return null;
+	const open = body[start];
+	const close = open === "{" ? "}" : "]";
+	let depth = 0;
+	let inStr = false;
+	let esc = false;
+	for (let i = start; i < body.length; i++) {
+		const ch = body[i];
+		if (inStr) {
+			if (esc) esc = false;
+			else if (ch === "\\") esc = true;
+			else if (ch === '"') inStr = false;
+			continue;
+		}
+		if (ch === '"') inStr = true;
+		else if (ch === open) depth++;
+		else if (ch === close) {
+			depth--;
+			if (depth === 0) return body.slice(start, i + 1);
+		}
+	}
+	return null;
+}

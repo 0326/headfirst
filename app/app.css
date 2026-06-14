@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/*
+ * headfirst.tech design tokens — Anthropic/Claude visual language.
+ * Warm ivory canvas, clay/coral accent, editorial serif headings, sans body,
+ * tabular monospace numerics for leaderboard alignment. Neutral, restrained,
+ * document-like — fitting a "neutral scoreboard" brand.
+ */
+@theme {
+	--color-canvas: #faf9f5;
+	--color-surface: #ffffff;
+	--color-surface-soft: #f4f2ea;
+	--color-border: #e7e3d8;
+	--color-border-strong: #d8d3c5;
+	--color-ink: #1f1e1b;
+	--color-muted: #6b675e;
+	--color-faint: #9a958a;
+	--color-clay: #cc785c;
+	--color-clay-deep: #b3553a;
+	--color-clay-bg: #f6ece6;
+	--color-sim: #5f7fa6;
+	--color-real: #b5663f;
+	--color-good: #5c7d59;
+	--color-warn: #b08a3e;
+
+	--font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-serif: "Tiempos Text", Georgia, "Times New Roman", serif;
+	--font-mono: ui-monospace, "SF Mono", "Menlo", monospace;
+}
+
+html,
+body {
+	background-color: var(--color-canvas);
+	color: var(--color-ink);
+	font-family: var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+	font-family: var(--font-serif);
+	font-weight: 500;
+	letter-spacing: -0.01em;
+}
+
+/* Numeric cells line up in leaderboards & dataset tables. */
+.tnum {
+	font-family: var(--font-mono);
+	font-variant-numeric: tabular-nums;
+}
+
+a {
+	color: inherit;
+}
