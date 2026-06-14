@@ -49,6 +49,17 @@ export async function listModels(db: D1Database): Promise<Model[]> {
 	return results.map(rowToModel);
 }
 
+export async function getModel(
+	db: D1Database,
+	slug: string,
+): Promise<Model | null> {
+	const row = await db
+		.prepare("SELECT * FROM models WHERE slug = ?")
+		.bind(slug)
+		.first();
+	return row ? rowToModel(row as Record<string, unknown>) : null;
+}
+
 export async function listEvents(
 	db: D1Database,
 	limit = 20,
@@ -115,6 +126,14 @@ export async function listLeaderboard(
 			verified: Boolean(r.prov_verified),
 		},
 	}));
+}
+
+export async function listLeaderboardForModel(
+	db: D1Database,
+	modelSlug: string,
+): Promise<LeaderboardRow[]> {
+	const all = await listLeaderboard(db, {});
+	return all.filter((r) => r.modelSlug === modelSlug);
 }
 
 export async function countAll(db: D1Database): Promise<{
