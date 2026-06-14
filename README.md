@@ -11,10 +11,10 @@ pipeline, and the queue consumer.
 ## Architecture
 
 ```
- data sources ──cron──► ingest (scrape → R2 snapshot → queue)
+ data sources ──cron──► ingest (scrape → R2 snapshot → process)
  HF · arXiv · GitHub          │
  RoboArena · RoboChallenge    ▼
- AllenAI                  queue consumer → LLM enrich + guardrails → D1
+ AllenAI              process: validate → LLM enrich + guardrails → D1
                                                    │
    React Router SSR loaders ◄── D1 ── Hono /api + /data (CC-BY dumps)
    (islands: charts, report-issue)
@@ -24,9 +24,11 @@ pipeline, and the queue consumer.
   entries, provenance, events, issue reports).
 - **R2** — raw provenance snapshots + open-data dumps.
 - **KV** — scrape cursors, cache, the judged weekly digest.
-- **Queues** — decouple scrape → enrich → write.
 - **Workers AI** — paper classification, digest drafting, judge QC (swappable;
   Claude API is the upgrade path).
+
+Ingestion runs inline in the cron handler (no message queue) so the project
+deploys on the Workers **free** plan.
 
 Every extracted number carries a source URL + verbatim excerpt; numbers absent
 from their excerpt are flagged **unverified** rather than published as fact, and
@@ -59,11 +61,13 @@ First provision the resources and put their real ids in `wrangler.json`:
 npx wrangler d1 create headfirst
 npx wrangler kv namespace create CACHE
 npx wrangler r2 bucket create headfirst-snapshots
-npx wrangler queues create headfirst-ingest
-npx wrangler queues create headfirst-ingest-dlq
 npx wrangler d1 migrations apply headfirst --remote
 npm run deploy
 ```
+
+Paste the printed `database_id` (D1) and `id` (KV) into `wrangler.json` before
+deploying — the committed values are placeholders. All four bindings (D1, KV,
+R2, Workers AI) are available on the free plan.
 
 ## Open data
 

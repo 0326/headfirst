@@ -11,7 +11,8 @@ a data source, a page, or an LLM step.
   is server-rendered for GEO. Interactive bits (charts) are hydration islands.
 - **API:** Hono, mounted in `workers/app.ts` for `/api/*` and `/data/*`.
 - **Storage:** D1 (structured records), KV (cache/cursors), R2 (raw provenance
-  snapshots + open-data dumps), Queues (decouple scrape → enrich → write).
+  snapshots + open-data dumps). Ingestion is inline (cron → enrich → write), no
+  message queue — keeps the project deployable on the Workers free plan.
 - **LLM:** Workers AI (binding `AI`) via `workers/llm/`. Provider is swappable;
   Claude API is the upgrade path — do not hardcode a provider in callers.
 - **Validation:** Zod. All data contracts live in `shared/schema.ts`.
@@ -29,7 +30,7 @@ workers/
   api.ts             Hono routes (/api, /data)
   db/index.ts        typed D1 query + upsert layer
   sources/*.ts       one modular SourceAdapter per data source
-  pipeline/          ingest (scrape→R2→queue), queue consumer, enrich, judge
+  pipeline/          ingest (scrape→R2→process), process (validate+enrich+write), enrich, digest
   llm/               provider abstraction + prompts
 shared/schema.ts     Zod schemas + types (isomorphic; client + worker)
 migrations/          D1 SQL
@@ -42,8 +43,8 @@ scripts/seed.sql     hand-initialized mirror data for local dev
    (`key`, `cadence`, `fetchRaw`, `normalize`). `normalize` must return
    `IngestRecord[]` validated by the Zod schema.
 2. Register it in `workers/sources/index.ts`.
-3. That's it — the pipeline archives raw to R2 (provenance), enqueues, enriches
-   and upserts automatically. One source failing degrades gracefully.
+3. That's it — the pipeline archives raw to R2 (provenance), then enriches and
+   upserts each record inline. One source failing degrades gracefully.
 
 ## How to add a page
 

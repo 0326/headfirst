@@ -1,8 +1,6 @@
 import { createRequestHandler } from "react-router";
 import { api } from "./api";
 import { handleScheduled } from "./pipeline/scheduled";
-import { handleQueueBatch } from "./pipeline/queue";
-import type { IngestRecord } from "../shared/schema";
 
 // Make the Cloudflare env available to every React Router loader/action via
 // `context.cloudflare.env`.
@@ -33,12 +31,8 @@ export default {
 	},
 
 	// Cron Triggers drive the scraping cadence (hourly + daily batches).
+	// Records are enriched + persisted inline (no queue → free-plan deployable).
 	async scheduled(event, env, ctx) {
 		ctx.waitUntil(handleScheduled(event, env));
-	},
-
-	// Queue consumer decouples scrape -> LLM enrich -> D1 write.
-	async queue(batch, env) {
-		await handleQueueBatch(batch as MessageBatch<IngestRecord>, env);
 	},
 } satisfies ExportedHandler<Env>;

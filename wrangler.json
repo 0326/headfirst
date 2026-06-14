@@ -37,23 +37,6 @@
 			"bucket_name": "headfirst-snapshots"
 		}
 	],
-	"queues": {
-		"producers": [
-			{
-				"binding": "INGEST_QUEUE",
-				"queue": "headfirst-ingest"
-			}
-		],
-		"consumers": [
-			{
-				"queue": "headfirst-ingest",
-				"max_batch_size": 25,
-				"max_batch_timeout": 30,
-				"max_retries": 3,
-				"dead_letter_queue": "headfirst-ingest-dlq"
-			}
-		]
-	},
 	"vars": {
 		"LLM_PROVIDER": "workers-ai",
 		"WORKERS_AI_MODEL": "@cf/meta/llama-3.1-8b-instruct"

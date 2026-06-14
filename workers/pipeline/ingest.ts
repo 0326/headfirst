@@ -1,11 +1,12 @@
 import { adaptersForBucket } from "../sources";
 import type { RawDoc } from "../sources";
+import { processRecord } from "./process";
 
 /**
  * Orchestrates a scrape cadence: for each adapter in the bucket, fetch raw docs,
- * archive each to R2 (provenance), normalize to IngestRecords, and enqueue them
- * for the consumer to enrich + persist. Adapters that throw degrade gracefully
- * (one failing source never blocks the others).
+ * archive each to R2 (provenance), normalize to IngestRecords, then enrich +
+ * persist each record inline. Adapters that throw degrade gracefully (one
+ * failing source never blocks the others).
  */
 export async function runIngestion(
 	bucket: "hourly" | "daily",
@@ -33,8 +34,7 @@ export async function runIngestion(
 						: {}),
 				}));
 				for (const record of records) {
-					await env.INGEST_QUEUE.send(record);
-					count++;
+					if (await processRecord(record, env)) count++;
 				}
 			}
 			await env.CACHE.put(
