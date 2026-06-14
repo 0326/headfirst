@@ -1,7 +1,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "headfirst",
-	"main": "./src/worker/index.ts",
+	"main": "./workers/app.ts",
 	"compatibility_date": "2025-10-08",
 	"compatibility_flags": ["nodejs_compat"],
 	"observability": {
@@ -9,7 +9,53 @@
 	},
 	"upload_source_maps": true,
 	"assets": {
-		"directory": "./dist/client",
-		"not_found_handling": "single-page-application"
+		"directory": "./build/client"
+	},
+	"triggers": {
+		"crons": ["0 * * * *", "0 6 * * *"]
+	},
+	"ai": {
+		"binding": "AI"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "headfirst",
+			"database_id": "00000000-0000-0000-0000-000000000000",
+			"migrations_dir": "migrations"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "CACHE",
+			"id": "00000000000000000000000000000000"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "SNAPSHOTS",
+			"bucket_name": "headfirst-snapshots"
+		}
+	],
+	"queues": {
+		"producers": [
+			{
+				"binding": "INGEST_QUEUE",
+				"queue": "headfirst-ingest"
+			}
+		],
+		"consumers": [
+			{
+				"queue": "headfirst-ingest",
+				"max_batch_size": 25,
+				"max_batch_timeout": 30,
+				"max_retries": 3,
+				"dead_letter_queue": "headfirst-ingest-dlq"
+			}
+		]
+	},
+	"vars": {
+		"LLM_PROVIDER": "workers-ai",
+		"WORKERS_AI_MODEL": "@cf/meta/llama-3.1-8b-instruct"
 	}
 }
