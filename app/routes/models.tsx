@@ -3,6 +3,7 @@ import type { Route } from "./+types/models";
 import { listModels } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
 import { fmtDate, safeQuery } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -22,12 +23,10 @@ export async function loader({ context }: Route.LoaderArgs) {
 
 export default function Models({ loaderData }: Route.ComponentProps) {
 	const { models } = loaderData;
+	const { t } = useT();
 	return (
 		<div>
-			<PageHeader
-				title="Models"
-				lede="VLA models and robot policies, indexed with org, family, specs and links to their papers and benchmark results."
-			/>
+			<PageHeader title={t("md.title")} lede={t("md.lede")} />
 			{models.length ? (
 				<div className="grid gap-4 sm:grid-cols-2">
 					{models.map((m) => (
@@ -63,14 +62,14 @@ export default function Models({ loaderData }: Route.ComponentProps) {
 									target="_blank"
 									rel="noreferrer"
 								>
-									Paper →
+									{t("common.paper")}
 								</a>
 							) : null}
 						</Card>
 					))}
 				</div>
 			) : (
-				<EmptyState>Model index seeds from the policy registry.</EmptyState>
+				<EmptyState>{t("md.empty")}</EmptyState>
 			)}
 		</div>
 	);

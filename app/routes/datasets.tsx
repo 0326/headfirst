@@ -4,6 +4,7 @@ import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
 import { GrowthChart } from "../components/charts";
 import { JsonLd } from "../components/JsonLd";
 import { fmtNum, fmtDate, safeQuery } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -52,17 +53,15 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 			},
 		})),
 	};
+	const { t } = useT();
 	return (
 		<div>
 			<JsonLd data={jsonLd} />
-			<PageHeader
-				title="Datasets"
-				lede="The robotics dataset landscape, indexed and visualized. Filter by robot type; sorted by downloads. Metadata pulled from the Hugging Face Hub API."
-			/>
+			<PageHeader title={t("ds.title")} lede={t("ds.lede")} />
 
 			{growth.length > 1 && (
 				<Card className="mb-8">
-					<h2 className="mb-3 text-lg">Dataset additions over time</h2>
+					<h2 className="mb-3 text-lg">{t("ds.growth")}</h2>
 					<GrowthChart data={growth} />
 				</Card>
 			)}
@@ -76,7 +75,7 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 							: "rounded-full border border-border bg-clay-bg px-3 py-1 text-xs text-clay-deep"
 					}
 				>
-					All
+					{t("common.all")}
 				</a>
 				{facets.map((f) => (
 					<a
@@ -98,12 +97,12 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 					<table className="w-full text-sm">
 						<thead>
 							<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
-								<th className="px-4 py-3 font-medium">Dataset</th>
-								<th className="px-4 py-3 font-medium">Robot</th>
-								<th className="px-4 py-3 font-medium text-right">Episodes</th>
-								<th className="px-4 py-3 font-medium text-right">FPS</th>
-								<th className="px-4 py-3 font-medium text-right">Downloads</th>
-								<th className="px-4 py-3 font-medium">License</th>
+								<th className="px-4 py-3 font-medium">{t("ds.col.dataset")}</th>
+								<th className="px-4 py-3 font-medium">{t("ds.col.robot")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("ds.col.episodes")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("ds.col.fps")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("ds.col.downloads")}</th>
+								<th className="px-4 py-3 font-medium">{t("ds.col.license")}</th>
 							</tr>
 						</thead>
 						<tbody>
@@ -133,11 +132,14 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 					</table>
 				</div>
 			) : (
-				<EmptyState>Dataset index populates from the Hugging Face Hub API.</EmptyState>
+				<EmptyState>{t("ds.empty")}</EmptyState>
 			)}
 
 			<p className="mt-4 text-xs text-faint">
-				Showing {fmtNum(datasets.length)} datasets · updated {fmtDate(datasets[0]?.updatedAt)}
+				{t("ds.showing", {
+					n: fmtNum(datasets.length),
+					d: fmtDate(datasets[0]?.updatedAt),
+				})}
 			</p>
 		</div>
 	);

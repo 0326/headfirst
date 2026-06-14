@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useT } from "../lib/i18n";
 
 /**
  * Community QC island — lets any reader flag a wrong row. Posts to
@@ -11,6 +12,7 @@ export function ReportIssue({
 	entityType: string;
 	entityRef: string;
 }) {
+	const { t } = useT();
 	const [open, setOpen] = useState(false);
 	const [message, setMessage] = useState("");
 	const [state, setState] = useState<"idle" | "sending" | "done" | "error">(
@@ -34,7 +36,7 @@ export function ReportIssue({
 	}
 
 	if (state === "done") {
-		return <span className="text-xs text-good">Thanks — reported.</span>;
+		return <span className="text-xs text-good">{t("common.reported")}</span>;
 	}
 
 	if (!open) {
@@ -43,7 +45,7 @@ export function ReportIssue({
 				onClick={() => setOpen(true)}
 				className="text-xs text-faint underline-offset-2 hover:text-clay hover:underline"
 			>
-				Report an issue
+				{t("common.reportIssue")}
 			</button>
 		);
 	}
@@ -53,7 +55,7 @@ export function ReportIssue({
 			<input
 				value={message}
 				onChange={(e) => setMessage(e.target.value)}
-				placeholder="What's wrong with this row?"
+				placeholder={t("common.reportPlaceholder")}
 				className="w-56 rounded border border-border bg-surface px-2 py-1 text-xs"
 			/>
 			<button
@@ -61,10 +63,10 @@ export function ReportIssue({
 				disabled={state === "sending"}
 				className="rounded bg-clay px-2 py-1 text-xs text-white disabled:opacity-50"
 			>
-				{state === "sending" ? "…" : "Send"}
+				{state === "sending" ? "…" : t("common.send")}
 			</button>
 			{state === "error" ? (
-				<span className="text-xs text-warn">Failed — retry</span>
+				<span className="text-xs text-warn">{t("common.failed")}</span>
 			) : null}
 		</form>
 	);

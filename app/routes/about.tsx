@@ -1,5 +1,6 @@
 import type { Route } from "./+types/about";
 import { PageHeader } from "../components/ui";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -13,44 +14,27 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export default function About(_: Route.ComponentProps) {
+	const { t } = useT();
 	return (
 		<div className="prose-neutral max-w-2xl">
-			<PageHeader
-				title="About & Method"
-				lede="A neutral, automatically-updated scoreboard and atlas for embodied intelligence."
-			/>
+			<PageHeader title={t("ab.title")} lede={t("ab.lede")} />
 			<div className="space-y-6 text-muted">
 				<section>
-					<h2 className="mb-2 text-xl text-ink">Neutrality</h2>
-					<p>
-						headfirst.tech is cross-vendor and has no commercial bias. It unifies
-						what is otherwise siloed across vendor and lab leaderboards —
-						RoboArena, RoboChallenge, the AllenAI VLA harness, LIBERO, SimplerEnv,
-						CALVIN, ManiSkill — plus a live dataset, model and paper index.
-					</p>
+					<h2 className="mb-2 text-xl text-ink">{t("ab.neutrality.h")}</h2>
+					<p>{t("ab.neutrality.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">Provenance & guardrails</h2>
-					<p>
-						Every extracted number carries a source URL and a verbatim excerpt.
-						Numeric values are cross-checked by schema validation; low-confidence
-						rows are flagged <em>unverified</em> rather than published as fact. A
-						second LLM pass acts as a judge before any summary or digest ships.
-						Each data point shows a "last updated" date and a source.
-					</p>
+					<h2 className="mb-2 text-xl text-ink">{t("ab.provenance.h")}</h2>
+					<p>{t("ab.provenance.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">Comparability</h2>
-					<p>
-						Scores across benchmarks are <strong>not</strong> the same yardstick.
-						We show the per-benchmark truth plus a clearly-labeled aggregate, and
-						surface known shortcut-solvability and protocol-mismatch issues.
-					</p>
+					<h2 className="mb-2 text-xl text-ink">{t("ab.comparability.h")}</h2>
+					<p>{t("ab.comparability.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">Open data</h2>
+					<h2 className="mb-2 text-xl text-ink">{t("ab.openData.h")}</h2>
 					<p>
-						Normalized data is published as CC-BY JSON dumps:{" "}
+						{t("ab.openData.p")}{" "}
 						<a className="text-clay hover:underline" href="/data/datasets.json">
 							datasets
 						</a>
@@ -70,15 +54,8 @@ export default function About(_: Route.ComponentProps) {
 					</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">Report an issue</h2>
-					<p>
-						Spotted a wrong row? POST to{" "}
-						<code className="rounded bg-surface-soft px-1.5 py-0.5 text-sm">
-							/api/report-issue
-						</code>{" "}
-						with <code>entityType</code>, <code>entityRef</code> and a{" "}
-						<code>message</code>. Community corrections are how the data stays honest.
-					</p>
+					<h2 className="mb-2 text-xl text-ink">{t("ab.report.h")}</h2>
+					<p>{t("ab.report.p")}</p>
 				</section>
 			</div>
 		</div>
