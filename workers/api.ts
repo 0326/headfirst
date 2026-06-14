@@ -1,0 +1,76 @@
+import { Hono } from "hono";
+import {
+	listDatasets,
+	listLeaderboard,
+	listModels,
+	listPapers,
+} from "./db";
+import { runIngestion } from "./pipeline/ingest";
+
+/**
+ * Hono app for /api/* and /data/*.
+ * /data/* serves the open-data dumps (CC-BY) — both an openness commitment and a
+ * GEO surface (structured, dated, sourced facts AI assistants can cite).
+ */
+export const api = new Hono<{ Bindings: Env }>();
+
+api.get("/api/health", (c) => c.json({ ok: true, service: "headfirst.tech" }));
+
+// Manual ingestion trigger (admin/debug) — same path the cron uses.
+api.post("/api/ingest/:bucket", async (c) => {
+	const bucket = c.req.param("bucket") === "hourly" ? "hourly" : "daily";
+	const summary = await runIngestion(bucket, c.env);
+	return c.json({ bucket, summary });
+});
+
+// Community QC: anyone can flag a wrong row (free quality control).
+api.post("/api/report-issue", async (c) => {
+	const body = await c.req.json<{
+		entityType: string;
+		entityRef: string;
+		message: string;
+		reporter?: string;
+	}>();
+	if (!body?.entityType || !body?.entityRef || !body?.message) {
+		return c.json({ error: "entityType, entityRef, message required" }, 400);
+	}
+	await c.env.DB.prepare(
+		`INSERT INTO issue_reports (entity_type, entity_ref, message, reporter, created_at)
+		 VALUES (?,?,?,?,?)`,
+	)
+		.bind(
+			body.entityType,
+			body.entityRef,
+			body.message,
+			body.reporter ?? null,
+			new Date().toISOString(),
+		)
+		.run();
+	return c.json({ ok: true });
+});
+
+// ---- /data: open-data dumps ----
+
+const CC_BY = { "X-License": "CC-BY-4.0", "Cache-Control": "public, max-age=3600" };
+
+api.get("/data/datasets.json", async (c) => {
+	const rows = await listDatasets(c.env.DB, { limit: 500 });
+	return c.json({ license: "CC-BY-4.0", count: rows.length, datasets: rows }, 200, CC_BY);
+});
+
+api.get("/data/papers.json", async (c) => {
+	const rows = await listPapers(c.env.DB, { limit: 200 });
+	return c.json({ license: "CC-BY-4.0", count: rows.length, papers: rows }, 200, CC_BY);
+});
+
+api.get("/data/models.json", async (c) => {
+	const rows = await listModels(c.env.DB);
+	return c.json({ license: "CC-BY-4.0", count: rows.length, models: rows }, 200, CC_BY);
+});
+
+api.get("/data/leaderboard.json", async (c) => {
+	const rows = await listLeaderboard(c.env.DB);
+	return c.json({ license: "CC-BY-4.0", count: rows.length, entries: rows }, 200, CC_BY);
+});
+
+export default api;
