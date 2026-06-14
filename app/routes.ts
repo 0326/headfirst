@@ -5,6 +5,7 @@ export default [
 	route("leaderboards", "routes/leaderboards.tsx"),
 	route("datasets", "routes/datasets.tsx"),
 	route("models", "routes/models.tsx"),
+	route("models/:slug", "routes/models.$slug.tsx"),
 	route("papers", "routes/papers.tsx"),
 	route("simulators", "routes/simulators.tsx"),
 	route("glossary", "routes/glossary.tsx"),

@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import type { Route } from "./+types/models";
 import { listModels } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
@@ -33,7 +34,11 @@ export default function Models({ loaderData }: Route.ComponentProps) {
 						<Card key={m.slug}>
 							<div className="flex items-start justify-between gap-3">
 								<div>
-									<h2 className="text-lg text-ink">{m.name}</h2>
+									<h2 className="text-lg text-ink">
+										<Link to={`/models/${m.slug}`} className="hover:text-clay">
+											{m.name}
+										</Link>
+									</h2>
 									<div className="mt-1 flex flex-wrap gap-1.5">
 										{m.org ? <Badge>{m.org}</Badge> : null}
 										{m.family ? <Badge tone="sim">{m.family}</Badge> : null}

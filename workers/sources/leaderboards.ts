@@ -82,4 +82,11 @@ function slug(s: string): string {
 		.replace(/^-|-$/g, "");
 }
 
-export const leaderboardAdapters: SourceAdapter[] = [allenaiAdapter];
+import { robochallengeAdapter } from "./robochallenge";
+import { roboarenaAdapter } from "./roboarena";
+
+export const leaderboardAdapters: SourceAdapter[] = [
+	allenaiAdapter,
+	robochallengeAdapter,
+	roboarenaAdapter,
+];

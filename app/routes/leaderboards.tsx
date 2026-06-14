@@ -1,8 +1,9 @@
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 import type { Route } from "./+types/leaderboards";
 import { listLeaderboard, type LeaderboardRow } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
 import { SimVsRealScatter } from "../components/charts";
+import { ReportIssue } from "../components/ReportIssue";
 import { fmtPct, fmtNum } from "../lib/utils";
 
 export function meta(_: Route.MetaArgs) {
@@ -118,7 +119,11 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 							key={`${r.benchmarkKey}-${r.modelSlug}-${r.metric}`}
 							className="border-b border-border last:border-0"
 						>
-							<td className="px-4 py-3 font-medium text-ink">{r.modelName}</td>
+							<td className="px-4 py-3 font-medium text-ink">
+								<Link to={`/models/${r.modelSlug}`} className="hover:text-clay">
+									{r.modelName}
+								</Link>
+							</td>
 							<td className="px-4 py-3">
 								<div className="flex items-center gap-2">
 									<Badge tone={r.benchmarkKind === "real" ? "real" : "sim"}>
@@ -137,12 +142,18 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 								{fmtNum(r.score)}
 							</td>
 							<td className="px-4 py-3">
-								<SourceTag
-									source={r.provenance.sourceKey}
-									url={r.provenance.url}
-									at={r.evaluatedAt}
-									verified={r.provenance.verified}
-								/>
+								<div className="flex flex-col gap-1">
+									<SourceTag
+										source={r.provenance.sourceKey}
+										url={r.provenance.url}
+										at={r.evaluatedAt}
+										verified={r.provenance.verified}
+									/>
+									<ReportIssue
+										entityType="leaderboard_entry"
+										entityRef={`${r.benchmarkKey}:${r.modelSlug}`}
+									/>
+								</div>
 							</td>
 						</tr>
 					))}
