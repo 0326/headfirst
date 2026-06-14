@@ -1,6 +1,7 @@
 import type { Route } from "./+types/simulators";
 import { SIMULATORS } from "../lib/content";
 import { PageHeader, Badge, Card } from "../components/ui";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -14,12 +15,10 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export default function Simulators(_: Route.ComponentProps) {
+	const { t } = useT();
 	return (
 		<div>
-			<PageHeader
-				title="Simulators"
-				lede="A neutral gallery of robot-learning simulators. Speed claims are reported as claims — verify against your own setup."
-			/>
+			<PageHeader title={t("sim.title")} lede={t("sim.lede")} />
 			<div className="grid gap-4 sm:grid-cols-2">
 				{SIMULATORS.map((s) => (
 					<Card key={s.name}>
@@ -44,7 +43,7 @@ export default function Simulators(_: Route.ComponentProps) {
 							target="_blank"
 							rel="noreferrer"
 						>
-							Project →
+							{t("common.project")}
 						</a>
 					</Card>
 				))}

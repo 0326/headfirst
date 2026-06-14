@@ -3,6 +3,7 @@ import { listPapers } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
 import { JsonLd } from "../components/JsonLd";
 import { fmtDate, safeQuery } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -41,13 +42,11 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 			},
 		})),
 	};
+	const { t } = useT();
 	return (
 		<div>
 			<JsonLd data={jsonLd} />
-			<PageHeader
-				title="Papers"
-				lede="The VLA & embodied-AI literature, auto-classified. Each paper gets a two-sentence summary and is tagged by benchmark, embodiment and task — filter to find the ones that touch a given benchmark."
-			/>
+			<PageHeader title={t("pp.title")} lede={t("pp.lede")} />
 			{papers.length ? (
 				<div className="space-y-3">
 					{papers.map((p) => (
@@ -68,7 +67,7 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 										{p.tasks.slice(0, 4).map((t) => (
 											<Badge key={t}>{t}</Badge>
 										))}
-										{!p.classifiedAt ? <Badge tone="warn">unclassified</Badge> : null}
+										{!p.classifiedAt ? <Badge tone="warn">{t("pp.unclassified")}</Badge> : null}
 									</div>
 								</div>
 								<span className="shrink-0 text-xs text-faint">{fmtDate(p.publishedAt)}</span>
@@ -84,7 +83,7 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 					))}
 				</div>
 			) : (
-				<EmptyState>Paper stream populates from arXiv cs.RO daily.</EmptyState>
+				<EmptyState>{t("pp.empty")}</EmptyState>
 			)}
 		</div>
 	);

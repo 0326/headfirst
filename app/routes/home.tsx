@@ -2,6 +2,7 @@ import type { Route } from "./+types/home";
 import { countAll, listEvents, listLeaderboard, listPapers } from "../../workers/db";
 import { Stat, Card, Badge, SourceTag, EmptyState } from "../components/ui";
 import { fmtPct, fmtDate, relTime } from "../lib/utils";
+import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -33,35 +34,32 @@ export async function loader({ context }: Route.LoaderArgs) {
 
 export default function Home({ loaderData }: Route.ComponentProps) {
 	const { counts, events, papers, sota } = loaderData;
+	const { t } = useT();
 	return (
 		<div>
 			<section className="mb-10">
 				<h1 className="max-w-3xl text-4xl leading-tight text-ink">
-					The live state of embodied intelligence.
+					{t("home.title")}
 				</h1>
-				<p className="mt-3 max-w-2xl text-lg text-muted">
-					A neutral, automatically-updated scoreboard + atlas: cross-benchmark
-					robot-policy leaderboards, a live dataset index, and a classified
-					paper stream. Every number carries a source and a date.
-				</p>
+				<p className="mt-3 max-w-2xl text-lg text-muted">{t("home.lede")}</p>
 				<p className="mt-2 text-sm text-faint">
-					Last updated {relTime(counts.lastUpdated)} ·{" "}
+					{t("common.lastUpdated")} {relTime(counts.lastUpdated)} ·{" "}
 					<a className="text-clay hover:underline" href="/data/datasets.json">
-						open data
+						{t("common.openData")}
 					</a>
 				</p>
 			</section>
 
 			<section className="mb-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
-				<Stat label="Datasets tracked" value={counts.datasets.toLocaleString()} />
-				<Stat label="Models indexed" value={counts.models.toLocaleString()} />
-				<Stat label="Papers" value={counts.papers.toLocaleString()} />
-				<Stat label="Benchmarks" value={counts.benchmarks.toLocaleString()} />
+				<Stat label={t("home.stat.datasets")} value={counts.datasets.toLocaleString()} />
+				<Stat label={t("home.stat.models")} value={counts.models.toLocaleString()} />
+				<Stat label={t("home.stat.papers")} value={counts.papers.toLocaleString()} />
+				<Stat label={t("home.stat.benchmarks")} value={counts.benchmarks.toLocaleString()} />
 			</section>
 
 			<div className="grid gap-8 lg:grid-cols-2">
 				<section>
-					<h2 className="mb-4 text-xl">Real-world SOTA</h2>
+					<h2 className="mb-4 text-xl">{t("home.sota")}</h2>
 					{sota.length ? (
 						<Card className="p-0">
 							<table className="w-full text-sm">
@@ -84,12 +82,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							</table>
 						</Card>
 					) : (
-						<EmptyState>Leaderboard mirror seeds on first ingest.</EmptyState>
+						<EmptyState>{t("home.empty.sota")}</EmptyState>
 					)}
 				</section>
 
 				<section>
-					<h2 className="mb-4 text-xl">Latest activity</h2>
+					<h2 className="mb-4 text-xl">{t("home.activity")}</h2>
 					{events.length ? (
 						<ul className="space-y-2">
 							{events.map((ev, i) => (
@@ -102,13 +100,13 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							))}
 						</ul>
 					) : (
-						<EmptyState>Activity feed populates from GitHub & news sources.</EmptyState>
+						<EmptyState>{t("home.empty.activity")}</EmptyState>
 					)}
 				</section>
 			</div>
 
 			<section className="mt-12">
-				<h2 className="mb-4 text-xl">Recent papers</h2>
+				<h2 className="mb-4 text-xl">{t("home.recentPapers")}</h2>
 				{papers.length ? (
 					<div className="space-y-3">
 						{papers.map((p) => (
@@ -143,7 +141,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						))}
 					</div>
 				) : (
-					<EmptyState>Paper stream populates from arXiv cs.RO.</EmptyState>
+					<EmptyState>{t("home.empty.papers")}</EmptyState>
 				)}
 			</section>
 		</div>
