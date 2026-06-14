@@ -41,13 +41,9 @@
 	"r2_buckets": [
 		{
 			"binding": "SNAPSHOTS",
-			"bucket_name": "headfirst-snapshots"
-		},
-		{
 			"bucket_name": "headfirst-snapshots",
-			"binding": "headfirst_snapshots",
 			"remote": true
-		}
+		},
 	],
 	"vars": {
 		"LLM_PROVIDER": "workers-ai",
