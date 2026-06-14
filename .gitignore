@@ -202,3 +202,4 @@ dist
 /build/
 /.react-router/
 /.wrangler/
+/mirror/

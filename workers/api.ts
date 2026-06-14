@@ -60,6 +60,20 @@ api.post("/api/report-issue", async (c) => {
 
 const CC_BY = { "X-License": "CC-BY-4.0", "Cache-Control": "public, max-age=3600" };
 
+// Discoverable index of the open-data dumps (for humans, agents and the HF mirror).
+api.get("/data/index.json", (c) => {
+	const base = new URL(c.req.url).origin;
+	return c.json({
+		license: "CC-BY-4.0",
+		dumps: [
+			{ name: "datasets", url: `${base}/data/datasets.json` },
+			{ name: "models", url: `${base}/data/models.json` },
+			{ name: "papers", url: `${base}/data/papers.json` },
+			{ name: "leaderboard", url: `${base}/data/leaderboard.json` },
+		],
+	});
+});
+
 api.get("/data/datasets.json", async (c) => {
 	const rows = await listDatasets(c.env.DB, { limit: 500 });
 	return c.json({ license: "CC-BY-4.0", count: rows.length, datasets: rows }, 200, CC_BY);

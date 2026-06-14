@@ -2,6 +2,7 @@ import type { Route } from "./+types/datasets";
 import { listDatasets } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
 import { GrowthChart } from "../components/charts";
+import { JsonLd } from "../components/JsonLd";
 import { fmtNum, fmtDate, safeQuery } from "../lib/utils";
 
 export function meta(_: Route.MetaArgs) {
@@ -35,8 +36,25 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 
 export default function Datasets({ loaderData }: Route.ComponentProps) {
 	const { datasets, facets, growth, robotType } = loaderData;
+	const jsonLd = {
+		"@context": "https://schema.org",
+		"@type": "ItemList",
+		name: "Robotics datasets index",
+		itemListElement: datasets.slice(0, 50).map((d, i) => ({
+			"@type": "ListItem",
+			position: i + 1,
+			item: {
+				"@type": "Dataset",
+				name: d.name,
+				url: `https://huggingface.co/datasets/${d.hubId}`,
+				license: d.license ?? undefined,
+				dateModified: d.updatedAt,
+			},
+		})),
+	};
 	return (
 		<div>
+			<JsonLd data={jsonLd} />
 			<PageHeader
 				title="Datasets"
 				lede="The robotics dataset landscape, indexed and visualized. Filter by robot type; sorted by downloads. Metadata pulled from the Hugging Face Hub API."
