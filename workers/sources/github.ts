@@ -19,6 +19,7 @@ export const githubAdapter: SourceAdapter = {
 
 	async fetchRaw(): Promise<RawDoc[]> {
 		const docs: RawDoc[] = [];
+		const failed: string[] = [];
 		for (const repo of REPOS) {
 			const url = `https://api.github.com/repos/${repo}`;
 			const res = await fetch(url, {
@@ -27,9 +28,14 @@ export const githubAdapter: SourceAdapter = {
 					Accept: "application/vnd.github+json",
 				},
 			});
-			if (!res.ok) continue; // degrade gracefully per repo
+			if (!res.ok) {
+				failed.push(`${repo}: HTTP ${res.status}`);
+				continue;
+			}
 			docs.push({ url, body: await res.text(), fetchedAt: new Date().toISOString() });
 		}
+		if (!docs.length && failed.length) throw new Error(`GitHub repos: ${failed.join(", ")}`);
+		if (failed.length) console.warn("Partial GitHub repository fetch", failed);
 		return docs;
 	},
 

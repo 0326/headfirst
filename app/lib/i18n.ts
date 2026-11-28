@@ -43,6 +43,7 @@ const dict = {
 	"common.reported": { en: "Thanks — reported.", zh: "已收到，谢谢。" },
 	"common.failed": { en: "Failed — retry", zh: "失败，请重试" },
 	"common.all": { en: "All", zh: "全部" },
+	"common.filter": { en: "Filter", zh: "筛选" },
 	"common.paper": { en: "Paper →", zh: "论文 →" },
 	"common.project": { en: "Project →", zh: "项目 →" },
 	"common.seeAlso": { en: "See also:", zh: "另见：" },
@@ -92,6 +93,7 @@ const dict = {
 	},
 	"lb.col.model": { en: "Model", zh: "模型" },
 	"lb.col.benchmark": { en: "Benchmark", zh: "基准" },
+	"lb.col.rank": { en: "Source rank", zh: "来源排名" },
 	"lb.col.success": { en: "Success", zh: "成功率" },
 	"lb.col.score": { en: "Score", zh: "分数" },
 	"lb.col.source": { en: "Source", zh: "来源" },
@@ -101,8 +103,8 @@ const dict = {
 		zh: "模型常在仿真中得分很高，到真实世界却下滑。远低于对角线的点揭示了仿真到真实的鸿沟。",
 	},
 	"lb.empty": {
-		en: "This leaderboard seeds from the hand-initialized mirror on first ingest.",
-		zh: "该榜单将在首次抓取时由手工初始化镜像填充。",
+		en: "No results for the selected benchmarks.",
+		zh: "所选基准暂无结果。",
 	},
 
 	// datasets
@@ -116,6 +118,10 @@ const dict = {
 	"ds.col.robot": { en: "Robot", zh: "机器人" },
 	"ds.col.episodes": { en: "Episodes", zh: "回合数" },
 	"ds.col.fps": { en: "FPS", zh: "帧率" },
+	"ds.col.cameras": { en: "Cameras", zh: "相机" },
+	"ds.minFps": { en: "Minimum FPS", zh: "最低帧率" },
+	"ds.minCameras": { en: "Minimum cameras", zh: "最少相机数" },
+	"ds.metadata": { en: "LeRobot metadata", zh: "LeRobot 元数据" },
 	"ds.col.downloads": { en: "Downloads", zh: "下载量" },
 	"ds.col.license": { en: "License", zh: "许可证" },
 	"ds.showing": { en: "Showing {n} datasets · updated {d}", zh: "共 {n} 个数据集 · 更新于 {d}" },
@@ -131,6 +137,7 @@ const dict = {
 		zh: "VLA 与具身智能文献，自动分类。每篇论文配有两句话摘要，并按基准、本体与任务打标——可筛选出涉及某一基准的论文。",
 	},
 	"pp.unclassified": { en: "unclassified", zh: "未分类" },
+	"pp.embodiment": { en: "Embodiment", zh: "本体" },
 	"pp.empty": {
 		en: "Paper stream populates from arXiv cs.RO daily.",
 		zh: "论文流每日来自 arXiv cs.RO。",
@@ -171,14 +178,17 @@ const dict = {
 	// digest
 	"dg.title": { en: "Weekly Digest", zh: "每周摘要" },
 	"dg.lede": {
-		en: "Auto-drafted from the week's ingested data, human-reviewed before publishing. A second LLM pass acts as a judge on every claim.",
-		zh: "由本周抓取的数据自动起草，发布前经人工审核。第二轮 LLM 作为裁判核查每条主张。",
+		en: "Recent papers and activity from the index. AI drafts are checked against their sources before publication.",
+		zh: "汇总索引中的近期论文和动态。AI 草稿经来源核验后发布。",
 	},
 	"dg.badge": { en: "AI-drafted · judge-verified", zh: "AI 起草 · 裁判核验" },
+	"dg.sources": { en: "Source roundup", zh: "来源速览" },
+	"dg.archive": { en: "Previous editions", zh: "往期摘要" },
+	"dg.rss": { en: "Subscribe via RSS", zh: "通过 RSS 订阅" },
 	"dg.generated": { en: "Generated", zh: "生成于" },
 	"dg.none": {
-		en: "No published digest yet — the draft is held until the judge pass confirms it.",
-		zh: "暂无已发布摘要——草稿会在裁判核验通过后才发布。",
+		en: "No published digest yet.",
+		zh: "暂无已发布摘要。",
 	},
 	"dg.notablePapers": { en: "Notable papers", zh: "值得关注的论文" },
 	"dg.momentum": { en: "Momentum & releases", zh: "动态与发布" },

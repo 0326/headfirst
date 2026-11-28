@@ -1,7 +1,13 @@
-import { describe, expect, it } from "vitest";
-import { extractJson } from "./index";
+import { describe, expect, it, vi } from "vitest";
+import { extractJson, getProvider } from "./index";
 import { numberAppearsInExcerpt } from "./prompts";
 import type { LeaderboardEntry } from "../../shared/schema";
+
+it("reads an OpenAI-compatible Workers AI response", async () => {
+	const run = vi.fn(async () => ({ choices: [{ message: { content: "Actual assistant text" } }] }));
+	const provider = getProvider({ AI: { run }, LLM_PROVIDER: "workers-ai" } as unknown as Env);
+	await expect(provider.complete({ system: "test", user: "test" })).resolves.toBe("Actual assistant text");
+});
 
 describe("extractJson", () => {
 	it("extracts a bare JSON object", () => {

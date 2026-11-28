@@ -13,10 +13,9 @@ export async function handleScheduled(
 	env: Env,
 ): Promise<void> {
 	const bucket = event.cron === "0 * * * *" ? "hourly" : "daily";
-	await runIngestion(bucket, env);
+	const summary = await runIngestion(bucket, env);
+	console.info({ event: "ingestion.completed", bucket, summary });
 	if (bucket === "daily") {
-		// Enrichment runs async via the queue; the digest reads whatever is
-		// currently in D1, so a slightly-stale draft is acceptable here.
 		await generateDigest(env).catch((err) =>
 			console.error("digest generation failed", err),
 		);

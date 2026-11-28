@@ -86,24 +86,32 @@ export interface LeaderboardRow extends LeaderboardEntry {
 
 export async function listLeaderboard(
 	db: D1Database,
-	opts: { kind?: "real" | "sim" } = {},
+	opts: { kind?: "real" | "sim"; modelSlug?: string } = {},
 ): Promise<LeaderboardRow[]> {
 	const base = `
 		SELECT le.*, b.kind AS benchmark_kind, b.name AS benchmark_name,
 		       b.comparability_notes AS comparability_notes,
 		       m.name AS model_name,
-		       p.url AS prov_url, p.verbatim_excerpt AS prov_excerpt,
+		       p.url AS prov_url, p.verbatim_excerpt AS prov_excerpt, p.snapshot_key AS prov_snapshot,
 		       p.fetched_at AS prov_fetched, p.confidence AS prov_confidence,
 		       p.source_key AS prov_source, p.verified AS prov_verified
 		FROM leaderboard_entries le
 		JOIN benchmarks b ON b.key = le.benchmark_key
 		LEFT JOIN models m ON m.slug = le.model_slug
 		JOIN provenance p ON p.id = le.provenance_id`;
-	const stmt = opts.kind
-		? db
-				.prepare(`${base} WHERE b.kind = ? ORDER BY le.success_rate DESC`)
-				.bind(opts.kind)
-		: db.prepare(`${base} ORDER BY b.kind, le.success_rate DESC`);
+	const where: string[] = [];
+	const values: string[] = [];
+	if (opts.kind) {
+		where.push("b.kind = ?");
+		values.push(opts.kind);
+	}
+	if (opts.modelSlug) {
+		where.push("le.model_slug = ?");
+		values.push(opts.modelSlug);
+	}
+	const stmt = db.prepare(`${base}${where.length ? ` WHERE ${where.join(" AND ")}` : ""}
+		ORDER BY b.kind, b.key, le.rank IS NULL, le.rank, COALESCE(le.success_rate, le.score) DESC, le.model_slug`)
+		.bind(...values);
 	const { results } = await stmt.all();
 	return results.map((r) => ({
 		benchmarkKey: r.benchmark_key as string,
@@ -120,6 +128,7 @@ export async function listLeaderboard(
 		provenance: {
 			sourceKey: r.prov_source as string,
 			url: r.prov_url as string,
+			snapshotKey: (r.prov_snapshot as string | null) ?? undefined,
 			fetchedAt: r.prov_fetched as string,
 			verbatimExcerpt: r.prov_excerpt as string,
 			confidence: r.prov_confidence as number,
@@ -132,8 +141,7 @@ export async function listLeaderboardForModel(
 	db: D1Database,
 	modelSlug: string,
 ): Promise<LeaderboardRow[]> {
-	const all = await listLeaderboard(db, {});
-	return all.filter((r) => r.modelSlug === modelSlug);
+	return listLeaderboard(db, { modelSlug });
 }
 
 export async function countAll(db: D1Database): Promise<{
@@ -161,15 +169,18 @@ export async function countAll(db: D1Database): Promise<{
 
 // ---- upserts (used by the ingestion pipeline) ----
 
-export async function upsertDataset(db: D1Database, d: Dataset): Promise<void> {
-	await db
+export function prepareDatasetUpsert(db: D1Database, d: Dataset): D1PreparedStatement {
+	return db
 		.prepare(
-			`INSERT INTO datasets (hub_id, name, robot_type, fps, cameras, episodes, downloads, license, source_key, updated_at, preview_key)
-			 VALUES (?,?,?,?,?,?,?,?,?,?,?)
+			`INSERT INTO datasets (hub_id, name, robot_type, fps, cameras, episodes, downloads, license, source_key, updated_at, preview_key, metadata_json)
+			 VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
 			 ON CONFLICT(hub_id) DO UPDATE SET
-			   name=excluded.name, robot_type=excluded.robot_type, fps=excluded.fps,
-			   cameras=excluded.cameras, episodes=excluded.episodes, downloads=excluded.downloads,
-			   license=excluded.license, updated_at=excluded.updated_at, preview_key=excluded.preview_key`,
+			   name=excluded.name, robot_type=COALESCE(excluded.robot_type, datasets.robot_type),
+			   fps=COALESCE(excluded.fps, datasets.fps), cameras=COALESCE(excluded.cameras, datasets.cameras),
+			   episodes=COALESCE(excluded.episodes, datasets.episodes), downloads=excluded.downloads,
+			   license=COALESCE(excluded.license, datasets.license), updated_at=excluded.updated_at,
+			   preview_key=COALESCE(excluded.preview_key, datasets.preview_key),
+			   metadata_json=COALESCE(excluded.metadata_json, datasets.metadata_json)`,
 		)
 		.bind(
 			d.hubId,
@@ -183,12 +194,12 @@ export async function upsertDataset(db: D1Database, d: Dataset): Promise<void> {
 			d.sourceKey,
 			d.updatedAt,
 			d.previewKey,
-		)
-		.run();
+			d.metadata ? JSON.stringify(d.metadata) : null,
+		);
 }
 
-export async function upsertPaper(db: D1Database, p: Paper): Promise<void> {
-	await db
+export function preparePaperUpsert(db: D1Database, p: Paper): D1PreparedStatement {
+	return db
 		.prepare(
 			`INSERT INTO papers (arxiv_id, title, abstract, summary_two_sentence, embodiment, tasks_json, benchmarks_json, published_at, classified_at)
 			 VALUES (?,?,?,?,?,?,?,?,?)
@@ -196,7 +207,9 @@ export async function upsertPaper(db: D1Database, p: Paper): Promise<void> {
 			   title=excluded.title, abstract=excluded.abstract,
 			   summary_two_sentence=excluded.summary_two_sentence, embodiment=excluded.embodiment,
 			   tasks_json=excluded.tasks_json, benchmarks_json=excluded.benchmarks_json,
-			   classified_at=excluded.classified_at`,
+			   classified_at=excluded.classified_at
+			 WHERE excluded.classified_at IS NOT NULL OR papers.classified_at IS NULL
+			    OR papers.title != excluded.title OR papers.abstract != excluded.abstract`,
 		)
 		.bind(
 			p.arxivId,
@@ -208,12 +221,11 @@ export async function upsertPaper(db: D1Database, p: Paper): Promise<void> {
 			JSON.stringify(p.benchmarks),
 			p.publishedAt,
 			p.classifiedAt,
-		)
-		.run();
+		);
 }
 
-export async function upsertModel(db: D1Database, m: Model): Promise<void> {
-	await db
+export function prepareModelUpsert(db: D1Database, m: Model): D1PreparedStatement {
+	return db
 		.prepare(
 			`INSERT INTO models (slug, name, family, org, paper_arxiv_id, specs_json, updated_at)
 			 VALUES (?,?,?,?,?,?,?)
@@ -230,15 +242,14 @@ export async function upsertModel(db: D1Database, m: Model): Promise<void> {
 			m.paperArxivId,
 			JSON.stringify(m.specs),
 			m.updatedAt,
-		)
-		.run();
+		);
 }
 
-export async function insertProvenance(
+function prepareProvenanceInsert(
 	db: D1Database,
 	p: Provenance,
-): Promise<number> {
-	const res = await db
+): D1PreparedStatement {
+	return db
 		.prepare(
 			`INSERT INTO provenance (source_key, url, snapshot_key, fetched_at, verbatim_excerpt, confidence, verified)
 			 VALUES (?,?,?,?,?,?,?)`,
@@ -251,20 +262,17 @@ export async function insertProvenance(
 			p.verbatimExcerpt,
 			p.confidence,
 			p.verified ? 1 : 0,
-		)
-		.run();
-	return res.meta.last_row_id as number;
+		);
 }
 
-export async function upsertLeaderboardEntry(
+export function prepareLeaderboardUpsert(
 	db: D1Database,
 	e: LeaderboardEntry,
-): Promise<void> {
-	const provId = await insertProvenance(db, e.provenance);
-	await db
+): D1PreparedStatement[] {
+	const entry = db
 		.prepare(
 			`INSERT INTO leaderboard_entries (benchmark_key, model_slug, metric, score, success_rate, rank, evaluated_at, provenance_id, verified, comparability_flag)
-			 VALUES (?,?,?,?,?,?,?,?,?,?)
+			 VALUES (?,?,?,?,?,?,?,last_insert_rowid(),?,?)
 			 ON CONFLICT(benchmark_key, model_slug, metric) DO UPDATE SET
 			   score=excluded.score, success_rate=excluded.success_rate, rank=excluded.rank,
 			   evaluated_at=excluded.evaluated_at, provenance_id=excluded.provenance_id,
@@ -278,11 +286,10 @@ export async function upsertLeaderboardEntry(
 			e.successRate,
 			e.rank,
 			e.evaluatedAt,
-			provId,
 			e.provenance.verified ? 1 : 0,
 			e.comparabilityFlag,
-		)
-		.run();
+		);
+	return [prepareProvenanceInsert(db, e.provenance), entry];
 }
 
 export async function upsertBenchmark(
@@ -298,13 +305,14 @@ export async function upsertBenchmark(
 		.run();
 }
 
-export async function insertEvent(db: D1Database, e: EventItem): Promise<void> {
-	await db
+export function prepareEventInsert(db: D1Database, e: EventItem): D1PreparedStatement {
+	return db
 		.prepare(
-			`INSERT INTO events (kind, title, body, source_key, url, occurred_at) VALUES (?,?,?,?,?,?)`,
+			`INSERT INTO events (kind, title, body, source_key, url, occurred_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS (
+				SELECT 1 FROM events WHERE kind = ? AND source_key = ? AND url IS ? AND occurred_at = ? AND title = ?
+			)`,
 		)
-		.bind(e.kind, e.title, e.body, e.sourceKey, e.url, e.occurredAt)
-		.run();
+		.bind(e.kind, e.title, e.body, e.sourceKey, e.url, e.occurredAt, e.kind, e.sourceKey, e.url, e.occurredAt, e.title);
 }
 
 // ---- row mappers ----
@@ -322,6 +330,7 @@ function rowToDataset(r: Record<string, unknown>): Dataset {
 		sourceKey: r.source_key as string,
 		updatedAt: r.updated_at as string,
 		previewKey: (r.preview_key as string) ?? null,
+		metadata: r.metadata_json ? (JSON.parse(r.metadata_json as string) as Dataset["metadata"]) : undefined,
 	};
 }
 

@@ -10,6 +10,7 @@ export default [
 	route("simulators", "routes/simulators.tsx"),
 	route("glossary", "routes/glossary.tsx"),
 	route("digest", "routes/digest.tsx"),
+	route("digest.rss", "routes/digest[.]rss.tsx"),
 	route("about", "routes/about.tsx"),
 	route("sitemap.xml", "routes/sitemap[.]xml.tsx"),
 	route("robots.txt", "routes/robots[.]txt.tsx"),

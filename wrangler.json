@@ -47,6 +47,6 @@
 	],
 	"vars": {
 		"LLM_PROVIDER": "workers-ai",
-		"WORKERS_AI_MODEL": "@cf/meta/llama-3.1-8b-instruct"
+		"WORKERS_AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 	}
 }

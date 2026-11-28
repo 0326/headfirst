@@ -4,9 +4,8 @@ A neutral, AI-maintained **scoreboard + atlas for embodied intelligence**:
 cross-benchmark robot-policy leaderboards, a live dataset index, a classified
 arXiv paper stream, and a weekly digest — every fact carries a source and a date.
 
-Built on **React Router v7 (SSR) + Hono + Cloudflare Workers**. One Worker does
-it all: server-rendered pages (for GEO), the API, the cron-driven scraping
-pipeline, and the queue consumer.
+Built on **React Router v7 (SSR) + Hono + Cloudflare Workers**. One Worker renders
+the site, serves the API, and runs the scheduled ingestion pipeline.
 
 ## Architecture
 
@@ -73,6 +72,10 @@ Manual requests to `POST /api/ingest/:bucket` and `POST /api/digest/generate`
 require an `Authorization: Bearer <token>` header. For local testing, set a
 separate token in the Git-ignored `.dev.vars` file.
 
+Add `?source=<adapter-key>` to a manual ingestion request to rerun one source.
+The response records the source status, counts, and any failed stage. Scheduled
+runs emit the same summary in Workers Logs as `ingestion.completed`.
+
 Use `scripts/seed.sql` for local development. It deletes existing rows before
 loading sample records.
 
@@ -91,4 +94,4 @@ BASE_URL=https://headfirst.tech npm run export:mirror   # -> ./mirror/
 
 `/` dashboard · `/leaderboards` (real / sim / aggregate + sim-vs-real scatter) ·
 `/datasets` · `/models` (+ `/models/:slug`) · `/papers` · `/simulators` ·
-`/glossary` · `/digest` · `/about` · `/sitemap.xml` · `/robots.txt`.
+`/glossary` · `/digest` · `/digest.rss` · `/about` · `/sitemap.xml` · `/robots.txt`.

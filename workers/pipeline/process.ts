@@ -1,10 +1,10 @@
 import { IngestRecord } from "../../shared/schema";
 import {
-	upsertDataset,
-	upsertModel,
-	upsertPaper,
-	upsertLeaderboardEntry,
-	insertEvent,
+	prepareDatasetUpsert,
+	prepareModelUpsert,
+	preparePaperUpsert,
+	prepareLeaderboardUpsert,
+	prepareEventInsert,
 } from "../db";
 import { enrichRecord } from "./enrich";
 
@@ -12,34 +12,32 @@ import { enrichRecord } from "./enrich";
  * Process a single normalized record: validate against the Zod schema (drop
  * malformed), run LLM enrichment + provenance guardrails, then upsert into D1.
  *
- * Called inline by the ingestion run (no message queue — keeps the project
- * deployable on the Workers free plan). Returns true if the record was written.
+ * Returns statements to be committed together by the ingestion pipeline.
  */
-export async function processRecord(
+export async function prepareRecord(
 	raw: unknown,
 	env: Env,
-): Promise<boolean> {
+): Promise<D1PreparedStatement[] | null> {
 	const parsed = IngestRecord.safeParse(raw);
 	if (!parsed.success) {
 		console.warn("dropping malformed ingest record", parsed.error.message);
-		return false;
+		return null;
 	}
 	const record = await enrichRecord(parsed.data, env);
-	await writeRecord(record, env.DB);
-	return true;
+	return prepareStatements(record, env.DB);
 }
 
-async function writeRecord(record: IngestRecord, db: D1Database): Promise<void> {
+function prepareStatements(record: IngestRecord, db: D1Database): D1PreparedStatement[] {
 	switch (record.type) {
 		case "dataset":
-			return upsertDataset(db, record.data);
+			return [prepareDatasetUpsert(db, record.data)];
 		case "paper":
-			return upsertPaper(db, record.data);
+			return [preparePaperUpsert(db, record.data)];
 		case "model":
-			return upsertModel(db, record.data);
+			return [prepareModelUpsert(db, record.data)];
 		case "leaderboard":
-			return upsertLeaderboardEntry(db, record.data);
+			return prepareLeaderboardUpsert(db, record.data);
 		case "event":
-			return insertEvent(db, record.data);
+			return [prepareEventInsert(db, record.data)];
 	}
 }

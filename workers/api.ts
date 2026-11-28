@@ -1,6 +1,8 @@
 import { Hono } from "hono";
 import type { MiddlewareHandler } from "hono";
+import { bodyLimit } from "hono/body-limit";
 import { createHash, timingSafeEqual } from "node:crypto";
+import { z } from "zod";
 import {
 	listDatasets,
 	listLeaderboard,
@@ -40,8 +42,11 @@ api.get("/api/health", (c) => c.json({ ok: true, service: "headfirst.tech" }));
 
 // Manual ingestion trigger (admin/debug) — same path the cron uses.
 api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
-	const bucket = c.req.param("bucket") === "hourly" ? "hourly" : "daily";
-	const summary = await runIngestion(bucket, c.env);
+	const bucket = c.req.param("bucket");
+	if (bucket !== "hourly" && bucket !== "daily") return c.json({ error: "Unknown ingestion bucket" }, 400);
+	const source = c.req.query("source");
+	const summary = await runIngestion(bucket, c.env, source);
+	if (source && !summary.length) return c.json({ error: "Unknown source for this bucket" }, 404);
 	return c.json({ bucket, summary });
 });
 
@@ -52,16 +57,22 @@ api.post("/api/digest/generate", requireAdmin, async (c) => {
 });
 
 // Community QC: anyone can flag a wrong row (free quality control).
-api.post("/api/report-issue", async (c) => {
-	const body = await c.req.json<{
-		entityType: string;
-		entityRef: string;
-		message: string;
-		reporter?: string;
-	}>();
-	if (!body?.entityType || !body?.entityRef || !body?.message) {
-		return c.json({ error: "entityType, entityRef, message required" }, 400);
+const issueReport = z.object({
+	entityType: z.string().trim().min(1).max(60),
+	entityRef: z.string().trim().min(1).max(300),
+	message: z.string().trim().min(1).max(2000),
+	reporter: z.string().trim().max(200).nullish(),
+});
+
+api.post("/api/report-issue", bodyLimit({
+	maxSize: 12_000,
+	onError: (c) => c.json({ error: "Issue report is too large" }, 413),
+}), async (c) => {
+	const parsed = issueReport.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) {
+		return c.json({ error: "Valid entityType, entityRef, and message required" }, 400);
 	}
+	const body = parsed.data;
 	await c.env.DB.prepare(
 		`INSERT INTO issue_reports (entity_type, entity_ref, message, reporter, created_at)
 		 VALUES (?,?,?,?,?)`,

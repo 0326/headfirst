@@ -22,8 +22,14 @@ class WorkersAiProvider implements LLMProvider {
 				{ role: "system", content: system },
 				{ role: "user", content: user },
 			],
-		})) as { response?: string };
-		return res.response ?? "";
+			max_tokens: 420,
+		})) as {
+			response?: string | Record<string, unknown>;
+			choices?: { message?: { content?: string | null } }[];
+		};
+		if (typeof res.response === "string") return res.response;
+		if (res.response) return JSON.stringify(res.response);
+		return res.choices?.[0]?.message?.content ?? "";
 	}
 }
 
@@ -34,7 +40,7 @@ export function getProvider(env: Env): LLMProvider {
 		default:
 			return new WorkersAiProvider(
 				env.AI,
-				env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct",
+				env.WORKERS_AI_MODEL || "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
 			);
 	}
 }

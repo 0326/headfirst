@@ -1,73 +1,72 @@
-import type { SourceAdapter, RawDoc } from "./index";
-import type { IngestRecord, LeaderboardEntry } from "../../shared/schema";
+import { z } from "zod";
+import type { SourceAdapter } from "./index";
+import type { Benchmark, IngestRecord } from "../../shared/schema";
+import { readScores, sourceSlug } from "./scores";
 
-/**
- * RoboChallenge (Dexmal + Hugging Face) — real-robot Table30 suite.
- * Defensive adapter: fetches the public results endpoint and parses JSON if the
- * shape is recognized, otherwise returns [] so the hand-initialized mirror
- * (scripts/seed.sql) stands. Confirm the endpoint before relying on live data.
- */
-const RESULTS_URL = "https://robochallenge.ai/api/leaderboard";
+const PUBLIC_BOARD = "https://robochallenge.ai/challenges";
+const boardSource: { url: string; benchmark: Benchmark }[] = [
+	{
+		url: "https://robochallenge.ai/api/v2/leaderboard/leaderboard_table30_v2.json",
+		benchmark: { key: "robochallenge-table30-v2", name: "RoboChallenge Table30 V2", kind: "real", comparabilityNotes: "Table30 V2 uses an updated set of tasks, robots and scoring protocol." },
+	},
+	{
+		url: "https://robochallenge.ai/api/v1/leaderboard/leaderboard_all.json",
+		benchmark: { key: "robochallenge", name: "RoboChallenge Table30", kind: "real", comparabilityNotes: "Original Table30 protocol. V2 uses a different set of tasks and scoring." },
+	},
+];
+const rowSchema = z.array(z.object({
+	display_name: z.string().min(1),
+	user_name: z.string().min(1),
+	score: z.number().finite(),
+	success_ratio: z.number().min(0).max(100),
+	model_type: z.string().nullish(),
+	last_running_end_time: z.string().nullish(),
+}));
 
 export const robochallengeAdapter: SourceAdapter = {
 	key: "robochallenge",
 	cadence: "daily",
+	benchmarks: boardSource.map((source) => source.benchmark),
 
-	async fetchRaw(): Promise<RawDoc[]> {
-		try {
-			const res = await fetch(RESULTS_URL, {
-				headers: { "User-Agent": "headfirst.tech/1.0" },
-			});
-			if (!res.ok) return [];
-			return [{ url: RESULTS_URL, body: await res.text(), fetchedAt: new Date().toISOString() }];
-		} catch {
-			return [];
-		}
+	async fetchRaw() {
+		return Promise.all(boardSource.map(async ({ url }) => {
+			const res = await fetch(url, { signal: AbortSignal.timeout(12_000) });
+			if (!res.ok) throw new Error(`RoboChallenge leaderboard HTTP ${res.status}: ${new URL(url).pathname}`);
+			return { url, body: await res.text(), fetchedAt: new Date().toISOString() };
+		}));
 	},
 
-	normalize(raw: RawDoc): IngestRecord[] {
-		let rows: RoboChallengeRow[];
-		try {
-			const parsed = JSON.parse(raw.body);
-			rows = Array.isArray(parsed) ? parsed : (parsed.entries ?? []);
-		} catch {
-			return [];
-		}
-		return rows
-			.filter((r) => r.model && (r.success_rate != null || r.score != null))
-			.map((r): IngestRecord => {
-				const entry: LeaderboardEntry = {
-					benchmarkKey: "robochallenge",
-					modelSlug: slug(r.model),
-					metric: "success_rate",
-					score: r.score ?? null,
-					successRate: r.success_rate ?? null,
-					rank: r.rank ?? null,
-					evaluatedAt: r.date ?? raw.fetchedAt,
-					comparabilityFlag:
-						"Real-robot Table30; not comparable to simulation scores.",
+	normalize(raw): IngestRecord[] {
+		const source = boardSource.find(({ url }) => raw.url === url);
+		if (!source) throw new Error("Unrecognized RoboChallenge protocol");
+		const { document, scoreToken } = readScores(raw.body, ["score"]);
+		const original = document as object[];
+		const results = rowSchema.parse(document)
+			.map((row, index) => ({ row, index, rate: row.success_ratio <= 1 ? row.success_ratio * 100 : row.success_ratio }))
+			.sort((a, b) => b.rate - a.rate || b.row.score - a.row.score);
+		return results.slice(0, 100).flatMap(({ row, index, rate }, rank): IngestRecord[] => {
+			const slug = `robochallenge-${sourceSlug(row.user_name)}-${sourceSlug(row.display_name)}`;
+			// The official API omits the evaluation date for older Table30 entries.
+			const evaluatedAt = row.last_running_end_time?.slice(0, 10) || raw.fetchedAt;
+			return [{
+				type: "model",
+				data: {
+					slug, name: row.display_name, org: row.user_name, family: row.model_type ?? null,
+					paperArxivId: null, specs: {}, updatedAt: evaluatedAt,
+				},
+			}, {
+				type: "leaderboard",
+				data: {
+					benchmarkKey: source.benchmark.key, modelSlug: slug, metric: "success_rate",
+					score: row.score, successRate: Math.round(rate * 100) / 100,
+					rank: rank + 1, evaluatedAt,
+					comparabilityFlag: source.benchmark.comparabilityNotes,
 					provenance: {
-						sourceKey: "robochallenge",
-						url: raw.url,
-						fetchedAt: raw.fetchedAt,
-						verbatimExcerpt: `${r.model}: ${r.success_rate ?? r.score}`,
-						confidence: 0.9,
-						verified: true,
+						sourceKey: "robochallenge", url: PUBLIC_BOARD, fetchedAt: raw.fetchedAt,
+						verbatimExcerpt: scoreToken(original[index], "score"), confidence: 1, verified: true,
 					},
-				};
-				return { type: "leaderboard", data: entry };
-			});
+				},
+			}];
+		});
 	},
 };
-
-interface RoboChallengeRow {
-	model: string;
-	success_rate?: number;
-	score?: number;
-	rank?: number;
-	date?: string;
-}
-
-function slug(s: string): string {
-	return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}

@@ -16,16 +16,25 @@ export function meta(_: Route.MetaArgs) {
 	];
 }
 
-export async function loader({ context }: Route.LoaderArgs) {
+export async function loader({ request, context }: Route.LoaderArgs) {
+	const params = new URL(request.url).searchParams;
+	const benchmark = params.get("benchmark") ?? "";
+	const embodiment = params.get("embodiment") ?? "";
 	const papers = await safeQuery(
 		() => listPapers(context.cloudflare.env.DB, { limit: 100 }),
 		[],
 	);
-	return { papers };
+	const benchmarks = [...new Set(papers.flatMap((paper) => paper.benchmarks))].sort();
+	const embodiments = [...new Set(papers.flatMap((paper) => paper.embodiment ? [paper.embodiment] : []))].sort();
+	return {
+		papers: papers.filter((paper) => (!benchmark || paper.benchmarks.includes(benchmark)) &&
+			(!embodiment || paper.embodiment === embodiment)),
+		benchmark, embodiment, benchmarks, embodiments,
+	};
 }
 
 export default function Papers({ loaderData }: Route.ComponentProps) {
-	const { papers } = loaderData;
+	const { papers, benchmark, embodiment, benchmarks, embodiments } = loaderData;
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "ItemList",
@@ -47,6 +56,23 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 		<div>
 			<JsonLd data={jsonLd} />
 			<PageHeader title={t("pp.title")} lede={t("pp.lede")} />
+			{(benchmarks.length > 0 || embodiments.length > 0) && (
+				<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
+					<label className="text-sm text-muted">{t("lb.col.benchmark")}
+						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="benchmark" defaultValue={benchmark}>
+							<option value="">{t("common.all")}</option>
+							{benchmarks.map((key) => <option key={key}>{key}</option>)}
+						</select>
+					</label>
+					<label className="text-sm text-muted">{t("pp.embodiment")}
+						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="embodiment" defaultValue={embodiment}>
+							<option value="">{t("common.all")}</option>
+							{embodiments.map((key) => <option key={key}>{key}</option>)}
+						</select>
+					</label>
+					<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
+				</form>
+			)}
 			{papers.length ? (
 				<div className="space-y-3">
 					{papers.map((p) => (
