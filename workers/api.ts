@@ -4,13 +4,18 @@ import { bodyLimit } from "hono/body-limit";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import {
+	countAll,
+	countOpenIssueReports,
 	listDatasets,
+	listIssueReports,
 	listLeaderboard,
 	listModels,
 	listPapers,
+	setIssueReportResolved,
 } from "./db";
 import { runIngestion } from "./pipeline/ingest";
-import { generateDigest } from "./pipeline/digest";
+import { generateDigest, getLatestDigest } from "./pipeline/digest";
+import { ADAPTERS } from "./sources";
 
 /**
  * Hono app for /api/* and /data/*.
@@ -54,6 +59,61 @@ api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
 api.post("/api/digest/generate", requireAdmin, async (c) => {
 	const digest = await generateDigest(c.env);
 	return c.json({ digest });
+});
+
+const issueStatusSchema = z.enum(["open", "resolved", "all"]);
+const issueResolutionSchema = z.object({ resolved: z.boolean() });
+
+api.get("/api/admin/issues", requireAdmin, async (c) => {
+	const parsedStatus = issueStatusSchema.safeParse(c.req.query("status") ?? "open");
+	if (!parsedStatus.success) {
+		return c.json({ error: "Invalid status filter" }, 400);
+	}
+	const rawLimit = c.req.query("limit");
+	const parsedLimit = rawLimit == null ? 50 : Number(rawLimit);
+	if (!Number.isFinite(parsedLimit) || parsedLimit < 1) {
+		return c.json({ error: "Invalid limit" }, 400);
+	}
+	const issues = await listIssueReports(c.env.DB, {
+		status: parsedStatus.data,
+		limit: Math.min(Math.trunc(parsedLimit), 200),
+	});
+	return c.json({ count: issues.length, issues });
+});
+
+api.patch("/api/admin/issues/:id", requireAdmin, async (c) => {
+	const rawId = c.req.param("id");
+	if (!/^\d+$/.test(rawId)) {
+		return c.json({ error: "Invalid issue id" }, 400);
+	}
+	const id = Number(rawId);
+	if (!Number.isSafeInteger(id) || id < 1) {
+		return c.json({ error: "Invalid issue id" }, 400);
+	}
+	const parsedBody = issueResolutionSchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsedBody.success) {
+		return c.json({ error: "Boolean resolved field required" }, 400);
+	}
+	const issue = await setIssueReportResolved(c.env.DB, id, parsedBody.data.resolved);
+	if (!issue) {
+		return c.json({ error: "Issue not found" }, 404);
+	}
+	return c.json({ ok: true, issue });
+});
+
+api.get("/api/admin/status", requireAdmin, async (c) => {
+	const [counts, openIssues, latestDigest, lastRuns] = await Promise.all([
+		countAll(c.env.DB),
+		countOpenIssueReports(c.env.DB),
+		getLatestDigest(c.env),
+		Promise.all(ADAPTERS.map((adapter) => c.env.CACHE.get(`source:lastrun:${adapter.key}`))),
+	]);
+	const sources = ADAPTERS.map((adapter, index) => ({
+		key: adapter.key,
+		cadence: adapter.cadence,
+		lastRunAt: lastRuns[index] ?? null,
+	}));
+	return c.json({ counts, openIssues, latestDigest, sources });
 });
 
 // Community QC: anyone can flag a wrong row (free quality control).

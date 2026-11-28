@@ -1,7 +1,8 @@
 import { z } from "zod";
 import type { SourceAdapter } from "./index";
 import type { Benchmark, IngestRecord } from "../../shared/schema";
-import { readScores, sourceSlug } from "./scores";
+import { resolveCanonicalModel } from "./models";
+import { readScores } from "./scores";
 
 const PUBLIC_BOARD = "https://robochallenge.ai/challenges";
 const boardSource: { url: string; benchmark: Benchmark }[] = [
@@ -45,19 +46,25 @@ export const robochallengeAdapter: SourceAdapter = {
 			.map((row, index) => ({ row, index, rate: row.success_ratio <= 1 ? row.success_ratio * 100 : row.success_ratio }))
 			.sort((a, b) => b.rate - a.rate || b.row.score - a.row.score);
 		return results.slice(0, 100).flatMap(({ row, index, rate }, rank): IngestRecord[] => {
-			const slug = `robochallenge-${sourceSlug(row.user_name)}-${sourceSlug(row.display_name)}`;
+			const resolved = resolveCanonicalModel({
+				source: "robochallenge",
+				rawId: `${row.user_name}/${row.display_name}`,
+				displayName: row.display_name,
+				org: row.user_name,
+				family: row.model_type ?? null,
+			});
 			// The official API omits the evaluation date for older Table30 entries.
 			const evaluatedAt = row.last_running_end_time?.slice(0, 10) || raw.fetchedAt;
 			return [{
 				type: "model",
 				data: {
-					slug, name: row.display_name, org: row.user_name, family: row.model_type ?? null,
-					paperArxivId: null, specs: {}, updatedAt: evaluatedAt,
+					slug: resolved.slug, name: resolved.name, org: resolved.org, family: resolved.family,
+					paperArxivId: resolved.paperArxivId, specs: {}, updatedAt: evaluatedAt,
 				},
 			}, {
 				type: "leaderboard",
 				data: {
-					benchmarkKey: source.benchmark.key, modelSlug: slug, metric: "success_rate",
+					benchmarkKey: source.benchmark.key, modelSlug: resolved.slug, metric: "success_rate",
 					score: row.score, successRate: Math.round(rate * 100) / 100,
 					rank: rank + 1, evaluatedAt,
 					comparabilityFlag: source.benchmark.comparabilityNotes,

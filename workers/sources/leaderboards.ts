@@ -3,6 +3,7 @@ import type { SourceAdapter } from "./index";
 import type { Benchmark, IngestRecord } from "../../shared/schema";
 import { robochallengeAdapter } from "./robochallenge";
 import { roboarenaAdapter } from "./roboarena";
+import { resolveCanonicalModel } from "./models";
 import { readScores } from "./scores";
 
 // GitHub serves the content of this Git LFS file from media.githubusercontent.com.
@@ -81,19 +82,25 @@ export const allenaiAdapter: SourceAdapter = {
 				if (row.benchmark !== upstream) continue;
 				const value = suite ? row.suite_scores?.[suite] : row.overall_score;
 				if (value == null || value < 0 || value > (metric === "avg_len" ? 5 : 100)) continue;
-				const modelSlug = `allenai-${row.model.toLowerCase()}`;
+				const paperId = row.model_paper?.match(/^https?:\/\/arxiv\.org\/abs\/([^?#]+)$/)?.[1];
+				const resolved = resolveCanonicalModel({
+					source: "allenai",
+					rawId: row.model,
+					displayName: row.display_name,
+					paperArxivId: paperId ?? null,
+				});
+				const modelSlug = resolved.slug;
 				if (selected.has(modelSlug)) continue;
 				const excerpt = suite && original.suite_scores
 					? scoreToken(original.suite_scores, suite)
 					: scoreToken(original, "overall_score");
 				selected.add(modelSlug);
 				if (!models.has(modelSlug)) {
-					const paperId = row.model_paper?.match(/^https?:\/\/arxiv\.org\/abs\/([^?#]+)$/)?.[1];
 					models.set(modelSlug, {
 						type: "model",
 						data: {
-							slug: modelSlug, name: row.display_name, family: null, org: null,
-							paperArxivId: paperId ?? null, specs: { source: ALLENAI_BOARD }, updatedAt: row.date_added,
+							slug: modelSlug, name: resolved.name, family: resolved.family, org: resolved.org,
+							paperArxivId: resolved.paperArxivId, specs: { source: ALLENAI_BOARD }, updatedAt: row.date_added,
 						},
 					});
 				}

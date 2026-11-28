@@ -5,6 +5,7 @@ import { IngestRecord } from "../../shared/schema";
 import { allenaiAdapter } from "./leaderboards";
 import { roboarenaAdapter } from "./roboarena";
 import { robochallengeAdapter } from "./robochallenge";
+import { newsRssAdapter } from "./rss";
 
 afterEach(() => {
 	vi.unstubAllGlobals();
@@ -171,5 +172,142 @@ describe("hf adapter normalize", () => {
 			expect(records[0].data.downloads).toBe(88000);
 		}
 		expect(IngestRecord.safeParse(records[0]).success).toBe(true);
+	});
+});
+
+describe("canonical model resolution", () => {
+	const raw = (body: string, url = "https://example.com/results") => ({
+		url,
+		body,
+		fetchedAt: "2026-11-28T00:00:00Z",
+	});
+
+	it("canonicalizes known policies across AllenAI, RoboChallenge, and RoboArena", () => {
+		const allenai = allenaiAdapter.normalize(raw(JSON.stringify({
+			last_updated: "2026-11-01",
+			results: [
+				{ model: "pi0_5", display_name: "π0.5", benchmark: "libero", overall_score: 91.2, date_added: "2026-11-01" },
+				{ model: "unlisted_bot", display_name: "Unlisted Bot", benchmark: "libero", overall_score: 70.0, date_added: "2026-11-01" },
+			],
+		})));
+		expect(allenai[0]).toMatchObject({
+			type: "model",
+			data: { slug: "pi05", name: "π0.5", org: "Physical Intelligence", paperArxivId: "2504.16054" },
+		});
+		expect(allenai[1]).toMatchObject({
+			type: "model",
+			data: { slug: "allenai-unlisted_bot", name: "Unlisted Bot" },
+		});
+
+		const robochallenge = robochallengeAdapter.normalize({
+			...raw(JSON.stringify([
+				{ display_name: "pi0.5", user_name: "rc_baseline", score: 61.84, success_ratio: 0.4267 },
+				{ display_name: "Spirit v1.5", user_name: "Spirit AI", score: 66.09, success_ratio: 0.5033 },
+				{ display_name: "Custom Bot", user_name: "Some Org", score: 40.0, success_ratio: 0.25 },
+			])),
+			url: "https://robochallenge.ai/api/v1/leaderboard/leaderboard_all.json",
+		});
+		const rcSlugs = robochallenge.filter((r) => r.type === "model").map((r) => r.data.slug);
+		expect(rcSlugs).toEqual(["spirit-v15", "pi05", "robochallenge-some-org-custom-bot"]);
+	});
+
+	it("applies RoboArena displayNames before canonicalization without conflating balsomsoc", () => {
+		const records = roboarenaAdapter.normalize(raw(JSON.stringify({
+			last_updated: "2026-11-01",
+			board: [
+				{ policy: "j2-vla", score: 1210, num_evals: 40 },
+				{ policy: "dreaming_zebra", score: 1180, num_evals: 35 },
+				{ policy: "yckmtchl", score: 1150, num_evals: 30 },
+				{ policy: "cosmos3-nano-policy", score: 1120, num_evals: 25 },
+				{ policy: "mystery-policy", score: 1090, num_evals: 20 },
+			],
+		})));
+		const models = records.filter((r) => r.type === "model").map((r) => ({ slug: r.data.slug, name: r.data.name }));
+		expect(models).toEqual([
+			{ slug: "spirit-v16", name: "Spirit v1.6" },
+			{ slug: "dreamzero", name: "DreamZero" },
+			{ slug: "cosmos3-nano-policy", name: "Cosmos3-Nano-Policy" },
+			{ slug: "roboarena-balsomsoc", name: "balsomsoc" },
+			{ slug: "roboarena-mystery-policy", name: "mystery-policy" },
+		]);
+	});
+});
+
+describe("newsRssAdapter", () => {
+	it("parses RSS 2.0 news, filters non-robotics items, and classifies funding/release/news", () => {
+		const rss = `<?xml version="1.0" encoding="UTF-8"?>
+		<rss version="2.0"><channel>
+			<item>
+				<title>Startup raises $50 million Series A for humanoid robot policies</title>
+				<link>https://example.com/funding</link>
+				<pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+				<description><![CDATA[<p>Embodied AI team scales <b>manipulation</b>.</p>]]></description>
+			</item>
+			<item>
+				<title>Unrelated cloud database update</title>
+				<link>https://example.com/db</link>
+				<pubDate>Tue, 24 Nov 2026 10:00:00 GMT</pubDate>
+				<description>SQL improvements.</description>
+			</item>
+			<item>
+				<title>Open-source LeRobot v2.1 policy checkpoint</title>
+				<link>https://example.com/release</link>
+				<pubDate>Mon, 23 Nov 2026 09:00:00 GMT</pubDate>
+				<description>New VLA checkpoint for manipulation.</description>
+			</item>
+			<item>
+				<title>Dexterous manipulation benchmarks in 2026</title>
+				<link>https://example.com/news</link>
+				<pubDate>Sun, 22 Nov 2026 09:00:00 GMT</pubDate>
+				<description>Survey of real-robot evals.</description>
+			</item>
+		</channel></rss>`;
+
+		const records = newsRssAdapter.normalize({
+			url: "https://www.therobotreport.com/feed/",
+			body: rss,
+			fetchedAt: "2026-11-28T00:00:00Z",
+		});
+		expect(records).toHaveLength(3);
+		expect(records.map((r) => r.type === "event" && r.data.kind)).toEqual(["funding", "release", "news"]);
+		if (records[0].type === "event") {
+			expect(records[0].data.body).toBe("Embodied AI team scales manipulation.");
+		}
+		expect(records.every((r) => IngestRecord.safeParse(r).success)).toBe(true);
+	});
+
+	it("parses GitHub Atom releases and preserves partial fetch resilience", async () => {
+		const atom = `<?xml version="1.0" encoding="UTF-8"?>
+		<feed xmlns="http://www.w3.org/2005/Atom">
+			<entry>
+				<title>v0.4.0</title>
+				<link rel="alternate" href="/huggingface/lerobot/releases/tag/v0.4.0"/>
+				<updated>2026-11-25T10:00:00Z</updated>
+				<content type="html">&lt;p&gt;Added SmolVLA support.&lt;/p&gt;</content>
+			</entry>
+		</feed>`;
+		const releaseRecords = newsRssAdapter.normalize({
+			url: "https://github.com/huggingface/lerobot/releases.atom",
+			body: atom,
+			fetchedAt: "2026-11-28T00:00:00Z",
+		});
+		expect(releaseRecords).toHaveLength(1);
+		expect(releaseRecords[0]).toMatchObject({
+			type: "event",
+			data: {
+				kind: "release",
+				title: "huggingface/lerobot v0.4.0",
+				url: "https://github.com/huggingface/lerobot/releases/tag/v0.4.0",
+			},
+		});
+
+		vi.spyOn(console, "warn").mockImplementation(() => {});
+		vi.stubGlobal("fetch", vi.fn(async (url: string) => {
+			if (url.includes("lerobot")) return new Response(atom, { status: 200 });
+			return new Response(null, { status: 500 });
+		}));
+		const docs = await newsRssAdapter.fetchRaw({} as Env);
+		expect(docs).toHaveLength(1);
+		expect(docs[0].url).toContain("lerobot");
 	});
 });

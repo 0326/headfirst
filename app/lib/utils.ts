@@ -1,8 +1,23 @@
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import type { EventItem } from "../../shared/schema";
 
 export function cn(...inputs: ClassValue[]): string {
 	return twMerge(clsx(inputs));
+}
+
+export function eventBadgeTone(kind: EventItem["kind"]): "good" | "real" | "sim" | "neutral" {
+	switch (kind) {
+		case "release":
+			return "good";
+		case "funding":
+			return "real";
+		case "news":
+			return "sim";
+		case "star":
+		default:
+			return "neutral";
+	}
 }
 
 export function fmtNum(n: number | null | undefined): string {

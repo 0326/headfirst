@@ -17,16 +17,22 @@ export const githubAdapter: SourceAdapter = {
 	key: "github-repos",
 	cadence: "hourly",
 
-	async fetchRaw(): Promise<RawDoc[]> {
+	async fetchRaw(env): Promise<RawDoc[]> {
 		const docs: RawDoc[] = [];
 		const failed: string[] = [];
+		const token = (env as Env & { GITHUB_TOKEN?: string }).GITHUB_TOKEN?.trim();
+		const headers: Record<string, string> = {
+			"User-Agent": "headfirst.tech/1.0",
+			Accept: "application/vnd.github+json",
+		};
+		if (token) {
+			headers.Authorization = `Bearer ${token}`;
+		}
 		for (const repo of REPOS) {
 			const url = `https://api.github.com/repos/${repo}`;
 			const res = await fetch(url, {
-				headers: {
-					"User-Agent": "headfirst.tech/1.0",
-					Accept: "application/vnd.github+json",
-				},
+				headers,
+				signal: AbortSignal.timeout(10_000),
 			});
 			if (!res.ok) {
 				failed.push(`${repo}: HTTP ${res.status}`);

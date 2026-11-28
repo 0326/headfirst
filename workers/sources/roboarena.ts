@@ -1,7 +1,8 @@
 import { z } from "zod";
 import type { SourceAdapter } from "./index";
 import type { Benchmark, IngestRecord } from "../../shared/schema";
-import { readScores, sourceSlug } from "./scores";
+import { resolveCanonicalModel } from "./models";
+import { readScores } from "./scores";
 
 const RESULTS_URL = "https://roboarena-api-domain-name.online/api/leaderboard";
 const PUBLIC_BOARD = "https://robo-arena.github.io/leaderboard";
@@ -45,12 +46,18 @@ export const roboarenaAdapter: SourceAdapter = {
 		const updatedAt = results.last_updated && Number.isFinite(Date.parse(results.last_updated))
 			? results.last_updated : raw.fetchedAt;
 		return results.board.slice(0, 25).flatMap((row, index): IngestRecord[] => {
-			const slug = `roboarena-${sourceSlug(row.policy)}`;
+			const mappedName = displayNames[row.policy] ?? row.policy;
+			const resolved = resolveCanonicalModel({
+				source: "roboarena",
+				rawId: mappedName,
+				displayName: mappedName,
+			});
+			const slug = resolved.slug;
 			return [{
 				type: "model",
 				data: {
-					slug, name: displayNames[row.policy] ?? row.policy,
-					org: null, family: null, paperArxivId: null, updatedAt,
+					slug, name: resolved.name,
+					org: resolved.org, family: resolved.family, paperArxivId: resolved.paperArxivId, updatedAt,
 					specs: { policy: row.policy, evaluations: row.num_evals ?? null },
 				},
 			}, {

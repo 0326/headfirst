@@ -1,7 +1,7 @@
 import type { Route } from "./+types/digest";
 import { listEvents, listPapers } from "../../workers/db";
 import { getLatestDigest, listDigestEditions } from "../../workers/pipeline/digest";
-import { PageHeader, Card, EmptyState, SourceTag, Badge } from "../components/ui";
+import { PageHeader, Card, EmptyState, SourceTag, Badge, EventTitle } from "../components/ui";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
@@ -93,7 +93,7 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 							<ul className="space-y-2">
 								{events.map((ev, i) => (
 									<li key={i} className="flex items-baseline justify-between gap-3 border-b border-border pb-2 text-sm last:border-0">
-										<span className="text-ink">{ev.title}</span>
+										<EventTitle event={ev} />
 										<span className="shrink-0 text-xs text-faint">{fmtDate(ev.occurredAt)}</span>
 									</li>
 								))}

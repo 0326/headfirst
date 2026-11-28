@@ -4,7 +4,15 @@ import { generateDigest } from "./pipeline/digest";
 import { runIngestion } from "./pipeline/ingest";
 
 vi.mock("./pipeline/ingest", () => ({ runIngestion: vi.fn(async () => []) }));
-vi.mock("./pipeline/digest", () => ({ generateDigest: vi.fn(async () => null) }));
+vi.mock("./pipeline/digest", () => ({
+	generateDigest: vi.fn(async () => null),
+	getLatestDigest: vi.fn(async () => ({
+		text: "Latest summary",
+		generatedAt: "2026-11-28T06:00:00Z",
+		judged: true,
+		week: "2026-11-23",
+	})),
+}));
 
 afterEach(() => {
 	vi.clearAllMocks();
@@ -65,5 +73,165 @@ describe("/data", () => {
 		expect(response.status).toBe(200);
 		expect(response.headers.get("Cache-Control")).toBe("public, max-age=3600");
 		expect(await response.json()).toEqual({ license: "CC-BY-4.0", count: 0, datasets: [] });
+	});
+});
+
+describe("admin endpoints", () => {
+	const authHeaders = { Authorization: "Bearer secret-token" };
+
+	it("requires admin bearer token for /api/admin/* routes", async () => {
+		for (const [method, path] of [
+			["GET", "/api/admin/issues"],
+			["PATCH", "/api/admin/issues/1"],
+			["GET", "/api/admin/status"],
+		] as const) {
+			const res = await api.request(path, { method }, { ADMIN_TOKEN: "secret-token" });
+			expect(res.status).toBe(401);
+		}
+	});
+
+	it("validates query filters and lists issue reports on GET /api/admin/issues", async () => {
+		const badStatus = await api.request("/api/admin/issues?status=bogus", { headers: authHeaders }, {
+			ADMIN_TOKEN: "secret-token",
+		});
+		expect(badStatus.status).toBe(400);
+
+		const badLimit = await api.request("/api/admin/issues?limit=abc", { headers: authHeaders }, {
+			ADMIN_TOKEN: "secret-token",
+		});
+		expect(badLimit.status).toBe(400);
+
+		const all = vi.fn(async () => ({
+			results: [{
+				id: 3,
+				entity_type: "leaderboard_entry",
+				entity_ref: "libero:pi0",
+				message: "Score typo",
+				reporter: null,
+				created_at: "2026-11-28T00:00:00Z",
+				resolved: 0,
+			}],
+		}));
+		const env = { ADMIN_TOKEN: "secret-token", DB: { prepare: () => ({ bind: () => ({ all }) }) } };
+		const res = await api.request("/api/admin/issues?status=open&limit=10", { headers: authHeaders }, env);
+		expect(res.status).toBe(200);
+		expect(await res.json()).toEqual({
+			count: 1,
+			issues: [{
+				id: 3,
+				entityType: "leaderboard_entry",
+				entityRef: "libero:pi0",
+				message: "Score typo",
+				reporter: null,
+				createdAt: "2026-11-28T00:00:00Z",
+				resolved: false,
+			}],
+		});
+	});
+
+	it("validates id/body and toggles resolved state on PATCH /api/admin/issues/:id", async () => {
+		const badId = await api.request("/api/admin/issues/abc", {
+			method: "PATCH",
+			headers: { ...authHeaders, "Content-Type": "application/json" },
+			body: JSON.stringify({ resolved: true }),
+		}, { ADMIN_TOKEN: "secret-token" });
+		expect(badId.status).toBe(400);
+
+		const badBody = await api.request("/api/admin/issues/1", {
+			method: "PATCH",
+			headers: { ...authHeaders, "Content-Type": "application/json" },
+			body: JSON.stringify({ resolved: "yes" }),
+		}, { ADMIN_TOKEN: "secret-token" });
+		expect(badBody.status).toBe(400);
+
+		const missingEnv = {
+			ADMIN_TOKEN: "secret-token",
+			DB: { prepare: () => ({ bind: () => ({ first: async () => null }) }) },
+		};
+		const missing = await api.request("/api/admin/issues/99", {
+			method: "PATCH",
+			headers: { ...authHeaders, "Content-Type": "application/json" },
+			body: JSON.stringify({ resolved: true }),
+		}, missingEnv);
+		expect(missing.status).toBe(404);
+
+		const foundEnv = {
+			ADMIN_TOKEN: "secret-token",
+			DB: {
+				prepare: () => ({
+					bind: () => ({
+						first: async () => ({
+							id: 5,
+							entity_type: "leaderboard_entry",
+							entity_ref: "libero:pi0",
+							message: "Fixed",
+							reporter: "alice",
+							created_at: "2026-11-28T00:00:00Z",
+							resolved: 1,
+						}),
+					}),
+				}),
+			},
+		};
+		const ok = await api.request("/api/admin/issues/5", {
+			method: "PATCH",
+			headers: { ...authHeaders, "Content-Type": "application/json" },
+			body: JSON.stringify({ resolved: true }),
+		}, foundEnv);
+		expect(ok.status).toBe(200);
+		expect(await ok.json()).toEqual({
+			ok: true,
+			issue: {
+				id: 5,
+				entityType: "leaderboard_entry",
+				entityRef: "libero:pi0",
+				message: "Fixed",
+				reporter: "alice",
+				createdAt: "2026-11-28T00:00:00Z",
+				resolved: true,
+			},
+		});
+	});
+
+	it("returns DB counts, openIssues, latestDigest, and source lastRunAt on GET /api/admin/status", async () => {
+		const env = {
+			ADMIN_TOKEN: "secret-token",
+			DB: {
+				batch: async () => [
+					{ results: [{ n: 12 }] },
+					{ results: [{ n: 8 }] },
+					{ results: [{ n: 5 }] },
+					{ results: [{ n: 6 }] },
+					{ results: [{ t: "2026-11-28T06:00:00Z" }] },
+				],
+				prepare: () => ({ first: async () => ({ n: 2 }) }),
+			},
+			CACHE: {
+				get: vi.fn(async (key: string) =>
+					key === "source:lastrun:robotics-rss" ? "2026-11-28T06:05:00Z" : null),
+			},
+		};
+		const res = await api.request("/api/admin/status", { headers: authHeaders }, env);
+		expect(res.status).toBe(200);
+		const json = (await res.json()) as {
+			counts: Record<string, unknown>;
+			openIssues: number;
+			latestDigest: { week?: string } | null;
+			sources: Array<{ key: string; cadence: string; lastRunAt: string | null }>;
+		};
+		expect(json.counts).toEqual({
+			datasets: 12,
+			models: 8,
+			papers: 5,
+			benchmarks: 6,
+			lastUpdated: "2026-11-28T06:00:00Z",
+		});
+		expect(json.openIssues).toBe(2);
+		expect(json.latestDigest?.week).toBe("2026-11-23");
+		expect(json.sources).toContainEqual({
+			key: "robotics-rss",
+			cadence: "daily",
+			lastRunAt: "2026-11-28T06:05:00Z",
+		});
 	});
 });

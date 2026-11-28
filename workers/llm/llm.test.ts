@@ -1,12 +1,55 @@
-import { describe, expect, it, vi } from "vitest";
-import { extractJson, getProvider } from "./index";
-import { numberAppearsInExcerpt } from "./prompts";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { extractJson, getProvider, type LlmEnv } from "./index";
+import { extractPaperResults, numberAppearsInExcerpt } from "./prompts";
 import type { LeaderboardEntry } from "../../shared/schema";
+
+afterEach(() => {
+	vi.unstubAllGlobals();
+	vi.restoreAllMocks();
+});
 
 it("reads an OpenAI-compatible Workers AI response", async () => {
 	const run = vi.fn(async () => ({ choices: [{ message: { content: "Actual assistant text" } }] }));
 	const provider = getProvider({ AI: { run }, LLM_PROVIDER: "workers-ai" } as unknown as Env);
 	await expect(provider.complete({ system: "test", user: "test" })).resolves.toBe("Actual assistant text");
+});
+
+describe("AnthropicProvider", () => {
+	it("calls the Anthropic Messages API when configured", async () => {
+		const fetchMock = vi.fn(async () => new Response(JSON.stringify({
+			content: [{ type: "text", text: '{"ok":true}' }],
+		}), { status: 200 }));
+		vi.stubGlobal("fetch", fetchMock);
+		const provider = getProvider({
+			LLM_PROVIDER: "anthropic",
+			ANTHROPIC_API_KEY: "sk-ant-test",
+			ANTHROPIC_MODEL: "claude-sonnet-4-20250514",
+		} as unknown as LlmEnv);
+		await expect(provider.complete({ system: "sys", user: "usr" })).resolves.toBe('{"ok":true}');
+		expect(fetchMock).toHaveBeenCalledWith(
+			"https://api.anthropic.com/v1/messages",
+			expect.objectContaining({
+				method: "POST",
+				headers: expect.objectContaining({
+					"x-api-key": "sk-ant-test",
+					"anthropic-version": "2023-06-01",
+				}),
+			}),
+		);
+	});
+
+	it("throws when ANTHROPIC_API_KEY is missing", () => {
+		expect(() => getProvider({ LLM_PROVIDER: "anthropic" } as unknown as LlmEnv)).toThrow("ANTHROPIC_API_KEY");
+	});
+
+	it("throws on non-OK Anthropic HTTP responses", async () => {
+		vi.stubGlobal("fetch", vi.fn(async () => new Response("error", { status: 502 })));
+		const provider = getProvider({
+			LLM_PROVIDER: "anthropic",
+			ANTHROPIC_API_KEY: "sk-ant-test",
+		} as unknown as LlmEnv);
+		await expect(provider.complete({ system: "sys", user: "usr" })).rejects.toThrow("Anthropic API HTTP 502");
+	});
 });
 
 describe("extractJson", () => {
@@ -67,5 +110,76 @@ describe("numberAppearsInExcerpt guardrail", () => {
 		expect(numberAppearsInExcerpt(entry({ successRate: null, score: null }))).toBe(
 			true,
 		);
+	});
+});
+
+describe("extractPaperResults", () => {
+	const paper = {
+		arxivId: "2504.16054",
+		title: "π0.5: a Vision-Language-Action Model",
+		abstract: "Evaluated on LIBERO, π0.5 achieves 88.4% success rate across all four suites.",
+		publishedAt: "2026-11-20T00:00:00Z",
+	};
+
+	it("accepts grounded results as unverified canonical entries and drops ungrounded rows", async () => {
+		const run = vi.fn(async () => ({
+			response: JSON.stringify({
+				rows: [
+					{
+						modelSlug: "pi0.5",
+						benchmarkKey: "libero",
+						metric: "success_rate",
+						score: null,
+						successRate: 88.4,
+						verbatimExcerpt: "π0.5 achieves 88.4% success rate",
+						confidence: 0.95,
+					},
+					{
+						modelSlug: "pi0.5",
+						benchmarkKey: "libero",
+						metric: "success_rate",
+						score: null,
+						successRate: 99.1,
+						verbatimExcerpt: "not actually in the abstract 99.1%",
+						confidence: 0.9,
+					},
+					{
+						modelSlug: "pi0.5",
+						benchmarkKey: "libero",
+						metric: "success_rate",
+						score: null,
+						successRate: 77.7,
+						verbatimExcerpt: "Evaluated on LIBERO",
+						confidence: 0.9,
+					},
+					{
+						modelSlug: "pi0.5",
+						benchmarkKey: "invented-bench",
+						metric: "success_rate",
+						score: null,
+						successRate: 88.4,
+						verbatimExcerpt: "π0.5 achieves 88.4% success rate",
+						confidence: 0.9,
+					},
+				],
+			}),
+		}));
+		const results = await extractPaperResults(
+			{ AI: { run }, LLM_PROVIDER: "workers-ai" } as unknown as LlmEnv,
+			paper,
+		);
+		expect(results).toHaveLength(1);
+		expect(results[0].benchmark.key).toBe("libero");
+		expect(results[0].model.slug).toBe("pi05");
+		expect(results[0].entry).toMatchObject({
+			benchmarkKey: "libero",
+			modelSlug: "pi05",
+			successRate: 88.4,
+			provenance: {
+				sourceKey: "arxiv-vla",
+				verified: false,
+				confidence: 0.7,
+			},
+		});
 	});
 });

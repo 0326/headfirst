@@ -1,7 +1,8 @@
+import { Link } from "react-router";
 import type { Route } from "./+types/home";
-import { countAll, listEvents, listLeaderboard, listPapers } from "../../workers/db";
-import { Stat, Card, Badge, SourceTag, EmptyState } from "../components/ui";
-import { fmtPct, fmtDate, relTime } from "../lib/utils";
+import { countAll, listEvents, listLeaderboard, listPapers, type LeaderboardRow } from "../../workers/db";
+import { Stat, Card, Badge, SourceTag, EmptyState, EventTitle } from "../components/ui";
+import { fmtPct, fmtNum, fmtDate, relTime } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
@@ -29,7 +30,28 @@ export async function loader({ context }: Route.LoaderArgs) {
 		safe(() => listPapers(db, { limit: 5 }), []),
 		safe(() => listLeaderboard(db, { kind: "real" }), []),
 	]);
-	return { counts, events, papers, sota: leaderboard.slice(0, 5) };
+	return { counts, events, papers, sota: pickBalancedSota(leaderboard, 5) };
+}
+
+function pickBalancedSota(rows: LeaderboardRow[], limit: number): LeaderboardRow[] {
+	const groups = new Map<string, LeaderboardRow[]>();
+	for (const row of rows) {
+		const list = groups.get(row.benchmarkKey) ?? [];
+		list.push(row);
+		groups.set(row.benchmarkKey, list);
+	}
+	const queues = [...groups.values()];
+	const picked: LeaderboardRow[] = [];
+	while (picked.length < limit && queues.some((q) => q.length > 0)) {
+		for (const q of queues) {
+			const next = q.shift();
+			if (next) {
+				picked.push(next);
+				if (picked.length === limit) break;
+			}
+		}
+	}
+	return picked;
 }
 
 export default function Home({ loaderData }: Route.ComponentProps) {
@@ -66,15 +88,21 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 								<tbody>
 									{sota.map((e) => (
 										<tr
-											key={`${e.benchmarkKey}-${e.modelSlug}`}
+											key={`${e.benchmarkKey}-${e.modelSlug}-${e.metric}`}
 											className="border-b border-border last:border-0"
 										>
 											<td className="px-4 py-3">
-												<div className="font-medium text-ink">{e.modelName}</div>
+												<Link to={`/models/${e.modelSlug}`} className="font-medium text-ink hover:text-clay">
+													{e.modelName}
+												</Link>
 												<div className="text-xs text-faint">{e.benchmarkName}</div>
 											</td>
 											<td className="tnum px-4 py-3 text-right text-ink">
-												{fmtPct(e.successRate)}
+												{e.successRate != null
+													? fmtPct(e.successRate)
+													: e.score != null
+														? `${fmtNum(e.score)}${e.metric === "elo" ? " Elo" : ""}`
+														: "—"}
 											</td>
 										</tr>
 									))}
@@ -92,7 +120,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						<ul className="space-y-2">
 							{events.map((ev, i) => (
 								<li key={i} className="flex items-start justify-between gap-3">
-									<span className="text-sm text-ink">{ev.title}</span>
+									<EventTitle event={ev} />
 									<span className="shrink-0 text-xs text-faint">
 										{relTime(ev.occurredAt)}
 									</span>

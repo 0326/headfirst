@@ -13,8 +13,7 @@ a data source, a page, or an LLM step.
 - **Storage:** D1 (structured records), KV (cache/cursors), R2 (raw provenance
   snapshots + open-data dumps). Ingestion is inline (cron → enrich → write), no
   message queue — keeps the project deployable on the Workers free plan.
-- **LLM:** Workers AI (binding `AI`) via `workers/llm/`. Provider is swappable;
-  Claude API is the upgrade path — do not hardcode a provider in callers.
+- **LLM:** Workers AI (binding `AI`) or Anthropic Claude API (`LLM_PROVIDER=anthropic` + `ANTHROPIC_API_KEY`) via `workers/llm/` — callers never depend on a concrete provider.
 - **Validation:** Zod. All data contracts live in `shared/schema.ts`.
 
 ## Layout
@@ -29,7 +28,9 @@ workers/
   app.ts             entry: fetch (Hono | RR) + scheduled + queue
   api.ts             Hono routes (/api, /data)
   db/index.ts        typed D1 query + upsert layer
-  sources/*.ts       one modular SourceAdapter per data source
+  sources/
+    *.ts             one modular SourceAdapter per data source
+    models.ts        canonical cross-benchmark model alias registry
   pipeline/          ingest (scrape→R2→process), process (validate+enrich+write), enrich, digest
   llm/               provider abstraction + prompts
 shared/schema.ts     Zod schemas + types (isomorphic; client + worker)

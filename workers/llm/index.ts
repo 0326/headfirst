@@ -1,14 +1,20 @@
 import type { z } from "zod";
 
 /**
- * LLM provider abstraction. Phase 2 ships the Workers AI provider (binding `AI`,
- * no external key). The Claude API is the documented upgrade path: implement
- * `AnthropicProvider` and select it via env.LLM_PROVIDER — callers never depend
- * on a concrete provider.
+ * LLM provider abstraction. Supports Workers AI (binding `AI`) and Anthropic
+ * Claude Messages API (`LLM_PROVIDER=anthropic` + `ANTHROPIC_API_KEY`).
+ * Callers never depend on a concrete provider.
  */
 export interface LLMProvider {
 	complete(opts: { system: string; user: string }): Promise<string>;
 }
+
+export type LlmEnv = Omit<Env, "LLM_PROVIDER" | "WORKERS_AI_MODEL"> & {
+	LLM_PROVIDER?: string;
+	WORKERS_AI_MODEL?: string;
+	ANTHROPIC_API_KEY?: string;
+	ANTHROPIC_MODEL?: string;
+};
 
 class WorkersAiProvider implements LLMProvider {
 	constructor(
@@ -33,9 +39,55 @@ class WorkersAiProvider implements LLMProvider {
 	}
 }
 
-export function getProvider(env: Env): LLMProvider {
-	// Only workers-ai today; the switch is the extension point for Claude API.
+class AnthropicProvider implements LLMProvider {
+	constructor(
+		private apiKey: string,
+		private model: string,
+	) {}
+
+	async complete({ system, user }: { system: string; user: string }) {
+		const res = await fetch("https://api.anthropic.com/v1/messages", {
+			method: "POST",
+			headers: {
+				"x-api-key": this.apiKey,
+				"anthropic-version": "2023-06-01",
+				"content-type": "application/json",
+			},
+			body: JSON.stringify({
+				model: this.model,
+				max_tokens: 512,
+				system,
+				messages: [{ role: "user", content: user }],
+			}),
+			signal: AbortSignal.timeout(20_000),
+		});
+		if (!res.ok) {
+			throw new Error(`Anthropic API HTTP ${res.status}`);
+		}
+		const data = (await res.json()) as {
+			content?: Array<{ type?: string; text?: string }>;
+		};
+		return (
+			data.content
+				?.filter((block) => block.type === "text" && typeof block.text === "string")
+				.map((block) => block.text!)
+				.join("") ?? ""
+		);
+	}
+}
+
+export function getProvider(env: LlmEnv): LLMProvider {
 	switch (env.LLM_PROVIDER) {
+		case "anthropic": {
+			const apiKey = env.ANTHROPIC_API_KEY?.trim();
+			if (!apiKey) {
+				throw new Error("ANTHROPIC_API_KEY is required when LLM_PROVIDER=anthropic");
+			}
+			return new AnthropicProvider(
+				apiKey,
+				env.ANTHROPIC_MODEL || "claude-sonnet-4-20250514",
+			);
+		}
 		case "workers-ai":
 		default:
 			return new WorkersAiProvider(
@@ -53,7 +105,7 @@ export function getProvider(env: Env): LLMProvider {
  * than fabricating data (guardrail).
  */
 export async function generateStructured<T>(
-	env: Env,
+	env: LlmEnv,
 	opts: { system: string; user: string; schema: z.ZodType<T> },
 ): Promise<T | null> {
 	const provider = getProvider(env);

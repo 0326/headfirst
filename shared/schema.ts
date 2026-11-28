@@ -116,6 +116,17 @@ export const EventItem = z.object({
 });
 export type EventItem = z.infer<typeof EventItem>;
 
+export const IssueReport = z.object({
+	id: z.number().int(),
+	entityType: z.string(),
+	entityRef: z.string(),
+	message: z.string(),
+	reporter: z.string().nullable(),
+	createdAt: z.string(),
+	resolved: z.boolean(),
+});
+export type IssueReport = z.infer<typeof IssueReport>;
+
 /** A normalized record emitted by a source adapter, enqueued for enrichment. */
 export const IngestRecord = z.discriminatedUnion("type", [
 	z.object({ type: z.literal("dataset"), data: Dataset }),

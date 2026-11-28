@@ -1,6 +1,7 @@
 import type {
 	Dataset,
 	EventItem,
+	IssueReport,
 	LeaderboardEntry,
 	Model,
 	Paper,
@@ -167,6 +168,44 @@ export async function countAll(db: D1Database): Promise<{
 	};
 }
 
+export async function countOpenIssueReports(db: D1Database): Promise<number> {
+	const row = await db
+		.prepare("SELECT COUNT(*) AS n FROM issue_reports WHERE resolved = 0")
+		.first();
+	return (row?.n as number) ?? 0;
+}
+
+export async function listIssueReports(
+	db: D1Database,
+	opts: { status?: "open" | "resolved" | "all"; limit?: number } = {},
+): Promise<IssueReport[]> {
+	const status = opts.status ?? "open";
+	const limit = Math.min(Math.max(opts.limit ?? 50, 1), 200);
+	const where =
+		status === "open"
+			? "WHERE resolved = 0"
+			: status === "resolved"
+				? "WHERE resolved = 1"
+				: "";
+	const { results } = await db
+		.prepare(`SELECT * FROM issue_reports ${where} ORDER BY created_at DESC, id DESC LIMIT ?`)
+		.bind(limit)
+		.all();
+	return results.map(rowToIssueReport);
+}
+
+export async function setIssueReportResolved(
+	db: D1Database,
+	id: number,
+	resolved: boolean,
+): Promise<IssueReport | null> {
+	const row = await db
+		.prepare("UPDATE issue_reports SET resolved = ? WHERE id = ? RETURNING *")
+		.bind(resolved ? 1 : 0, id)
+		.first();
+	return row ? rowToIssueReport(row as Record<string, unknown>) : null;
+}
+
 // ---- upserts (used by the ingestion pipeline) ----
 
 export function prepareDatasetUpsert(db: D1Database, d: Dataset): D1PreparedStatement {
@@ -230,9 +269,16 @@ export function prepareModelUpsert(db: D1Database, m: Model): D1PreparedStatemen
 			`INSERT INTO models (slug, name, family, org, paper_arxiv_id, specs_json, updated_at)
 			 VALUES (?,?,?,?,?,?,?)
 			 ON CONFLICT(slug) DO UPDATE SET
-			   name=excluded.name, family=excluded.family, org=excluded.org,
-			   paper_arxiv_id=excluded.paper_arxiv_id, specs_json=excluded.specs_json,
-			   updated_at=excluded.updated_at`,
+			   name=excluded.name,
+			   family=COALESCE(excluded.family, models.family),
+			   org=COALESCE(excluded.org, models.org),
+			   paper_arxiv_id=COALESCE(excluded.paper_arxiv_id, models.paper_arxiv_id),
+			   specs_json=CASE
+			     WHEN json_valid(models.specs_json) AND json_valid(excluded.specs_json)
+			       THEN json_patch(models.specs_json, excluded.specs_json)
+			     ELSE excluded.specs_json
+			   END,
+			   updated_at=MAX(models.updated_at, excluded.updated_at)`,
 		)
 		.bind(
 			m.slug,
@@ -276,7 +322,8 @@ export function prepareLeaderboardUpsert(
 			 ON CONFLICT(benchmark_key, model_slug, metric) DO UPDATE SET
 			   score=excluded.score, success_rate=excluded.success_rate, rank=excluded.rank,
 			   evaluated_at=excluded.evaluated_at, provenance_id=excluded.provenance_id,
-			   verified=excluded.verified, comparability_flag=excluded.comparability_flag`,
+			   verified=excluded.verified, comparability_flag=excluded.comparability_flag
+			 WHERE excluded.verified >= leaderboard_entries.verified`,
 		)
 		.bind(
 			e.benchmarkKey,
@@ -292,17 +339,23 @@ export function prepareLeaderboardUpsert(
 	return [prepareProvenanceInsert(db, e.provenance), entry];
 }
 
-export async function upsertBenchmark(
+export function prepareBenchmarkUpsert(
 	db: D1Database,
 	b: { key: string; name: string; kind: string; comparabilityNotes: string | null },
-): Promise<void> {
-	await db
+): D1PreparedStatement {
+	return db
 		.prepare(
 			`INSERT INTO benchmarks (key, name, kind, comparability_notes) VALUES (?,?,?,?)
 			 ON CONFLICT(key) DO UPDATE SET name=excluded.name, kind=excluded.kind, comparability_notes=excluded.comparability_notes`,
 		)
-		.bind(b.key, b.name, b.kind, b.comparabilityNotes)
-		.run();
+		.bind(b.key, b.name, b.kind, b.comparabilityNotes);
+}
+
+export async function upsertBenchmark(
+	db: D1Database,
+	b: { key: string; name: string; kind: string; comparabilityNotes: string | null },
+): Promise<void> {
+	await prepareBenchmarkUpsert(db, b).run();
 }
 
 export function prepareEventInsert(db: D1Database, e: EventItem): D1PreparedStatement {
@@ -357,5 +410,17 @@ function rowToModel(r: Record<string, unknown>): Model {
 		paperArxivId: (r.paper_arxiv_id as string) ?? null,
 		specs: JSON.parse((r.specs_json as string) ?? "{}"),
 		updatedAt: r.updated_at as string,
+	};
+}
+
+function rowToIssueReport(r: Record<string, unknown>): IssueReport {
+	return {
+		id: r.id as number,
+		entityType: r.entity_type as string,
+		entityRef: r.entity_ref as string,
+		message: r.message as string,
+		reporter: (r.reporter as string) ?? null,
+		createdAt: r.created_at as string,
+		resolved: Boolean(r.resolved),
 	};
 }

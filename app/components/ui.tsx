@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import { cn } from "../lib/utils";
-import { relTime } from "../lib/utils";
+import type { EventItem } from "../../shared/schema";
+import { cn, eventBadgeTone, relTime } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
 /** Hero stat used on the dashboard. */
@@ -108,5 +108,29 @@ export function EmptyState({ children }: { children: ReactNode }) {
 		<div className="rounded-lg border border-dashed border-border-strong bg-surface-soft px-6 py-10 text-center text-muted">
 			{children}
 		</div>
+	);
+}
+
+export function EventTitle({
+	event,
+}: {
+	event: Pick<EventItem, "kind" | "title" | "url">;
+}) {
+	return (
+		<span className="flex min-w-0 items-baseline gap-2 text-sm text-ink">
+			<Badge tone={eventBadgeTone(event.kind)}>{event.kind}</Badge>
+			{event.url ? (
+				<a
+					href={event.url}
+					target="_blank"
+					rel="noreferrer"
+					className="hover:text-clay"
+				>
+					{event.title}
+				</a>
+			) : (
+				<span>{event.title}</span>
+			)}
+		</span>
 	);
 }

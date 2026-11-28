@@ -63,10 +63,35 @@ export function GrowthChart({
 	);
 }
 
+interface ScatterPoint {
+	model: string;
+	sim: number;
+	real: number;
+}
+
+interface ScatterTooltipProps {
+	active?: boolean;
+	payload?: ReadonlyArray<{ payload?: ScatterPoint }>;
+}
+
+function ScatterTooltip({ active, payload }: ScatterTooltipProps) {
+	const point = active ? payload?.[0]?.payload : undefined;
+	if (!point) return null;
+	const gap = point.real - point.sim;
+	return (
+		<div className="rounded-lg border border-border bg-surface px-3 py-2 text-xs shadow-sm">
+			<div className="font-medium text-ink">{point.model}</div>
+			<div className="tnum text-muted">Simulation: {point.sim.toFixed(1)}%</div>
+			<div className="tnum text-muted">Real-world: {point.real.toFixed(1)}%</div>
+			<div className="tnum text-faint">Gap: {gap >= 0 ? "+" : ""}{gap.toFixed(1)} pp</div>
+		</div>
+	);
+}
+
 export function SimVsRealScatter({
 	data,
 }: {
-	data: { model: string; sim: number; real: number }[];
+	data: ScatterPoint[];
 }) {
 	const mounted = useMounted();
 	if (!mounted) return <ChartSkeleton />;
@@ -96,7 +121,7 @@ export function SimVsRealScatter({
 				<ZAxis range={[80, 80]} />
 				<Tooltip
 					cursor={{ strokeDasharray: "3 3" }}
-					contentStyle={{ borderRadius: 8, border: "1px solid #e7e3d8", fontSize: 12 }}
+					content={<ScatterTooltip />}
 				/>
 				<Scatter data={data} fill="#cc785c" />
 			</ScatterChart>

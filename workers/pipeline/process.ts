@@ -1,11 +1,13 @@
 import { IngestRecord } from "../../shared/schema";
 import {
+	prepareBenchmarkUpsert,
 	prepareDatasetUpsert,
 	prepareModelUpsert,
 	preparePaperUpsert,
 	prepareLeaderboardUpsert,
 	prepareEventInsert,
 } from "../db";
+import { extractPaperResults } from "../llm/prompts";
 import { enrichRecord } from "./enrich";
 
 /**
@@ -23,8 +25,31 @@ export async function prepareRecord(
 		console.warn("dropping malformed ingest record", parsed.error.message);
 		return null;
 	}
+	const wasUnclassified = parsed.data.type === "paper" && !parsed.data.data.classifiedAt;
 	const record = await enrichRecord(parsed.data, env);
-	return prepareStatements(record, env.DB);
+	const statements = prepareStatements(record, env.DB);
+
+	if (
+		wasUnclassified &&
+		record.type === "paper" &&
+		record.data.classifiedAt &&
+		record.data.benchmarks.length > 0
+	) {
+		try {
+			const extracted = await extractPaperResults(env, record.data);
+			for (const item of extracted) {
+				statements.push(
+					prepareBenchmarkUpsert(env.DB, item.benchmark),
+					prepareModelUpsert(env.DB, item.model),
+					...prepareLeaderboardUpsert(env.DB, item.entry),
+				);
+			}
+		} catch (err) {
+			console.warn("paper result extraction failed", record.data.arxivId, err);
+		}
+	}
+
+	return statements;
 }
 
 function prepareStatements(record: IngestRecord, db: D1Database): D1PreparedStatement[] {

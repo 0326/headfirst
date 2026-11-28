@@ -38,7 +38,8 @@ INSERT INTO provenance (id, source_key, url, snapshot_key, fetched_at, verbatim_
  (5, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative LIBERO figure pending live ingest', 0.4, 0),
  (6, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative LIBERO figure pending live ingest', 0.4, 0),
  (7, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative LIBERO figure pending live ingest', 0.4, 0),
- (8, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative SimplerEnv figure pending live ingest', 0.4, 0);
+ (8, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative SimplerEnv figure pending live ingest', 0.4, 0),
+ (9, 'allenai-vla', 'https://allenai.github.io/vla-evaluation-harness/leaderboard', NULL, '2026-05-20T00:00:00Z', 'representative π0.5 LIBERO figure pending live ingest', 0.4, 0);
 
 -- Leaderboard entries
 INSERT INTO leaderboard_entries (benchmark_key, model_slug, metric, score, success_rate, rank, evaluated_at, provenance_id, verified, comparability_flag) VALUES
@@ -46,6 +47,7 @@ INSERT INTO leaderboard_entries (benchmark_key, model_slug, metric, score, succe
  ('robochallenge', 'pi05', 'success_rate', 61.84, 42.67, 2, '2026-05-15', 2, 1, 'Real-robot Table30; not comparable to simulation scores.'),
  ('robochallenge', 'pi0', 'success_rate', NULL, 28.33, 3, '2026-05-15', 3, 1, 'Real-robot Table30; not comparable to simulation scores.'),
  ('roboarena', 'spirit-v15', 'elo', NULL, NULL, 1, '2026-05-18', 4, 1, NULL),
+ ('libero', 'pi05', 'success_rate', NULL, 91.0, 1, '2026-05-01', 9, 0, 'Simulation; representative, unverified — pending live ingest.'),
  ('libero', 'openvla', 'success_rate', NULL, 76.5, 1, '2026-05-01', 5, 0, 'Simulation; representative, unverified — pending live ingest.'),
  ('libero', 'pi0', 'success_rate', NULL, 85.2, 2, '2026-05-01', 6, 0, 'Simulation; representative, unverified — pending live ingest.'),
  ('libero', 'octo', 'success_rate', NULL, 71.0, 3, '2026-05-01', 7, 0, 'Simulation; representative, unverified — pending live ingest.'),
@@ -67,5 +69,6 @@ INSERT OR REPLACE INTO papers (arxiv_id, title, abstract, summary_two_sentence, 
 -- Events
 INSERT INTO events (kind, title, body, source_key, url, occurred_at) VALUES
  ('release', 'NVIDIA CES 2026: Cosmos 3, GR00T N1.6/N1.7, Isaac Lab-Arena', NULL, 'news', 'https://nvidianews.nvidia.com', '2026-01-05'),
+ ('funding', 'Physical Intelligence raises $400M to scale generalist robot policies', NULL, 'robotics-rss', 'https://www.physicalintelligence.company', '2026-05-15'),
  ('release', 'Spirit AI tops both RoboArena and RoboChallenge', NULL, 'news', 'https://robochallenge.ai', '2026-05-18'),
  ('star', 'huggingface/lerobot momentum', NULL, 'github-repos', 'https://github.com/huggingface/lerobot', '2026-05-19');
