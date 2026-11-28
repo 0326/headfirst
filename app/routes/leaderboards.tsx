@@ -26,6 +26,7 @@ const VIEWS = [
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const url = new URL(request.url);
+	const benchmark = url.searchParams.get("benchmark") ?? "";
 	const view = (url.searchParams.get("view") ?? "real") as
 		| "real"
 		| "sim"
@@ -40,11 +41,12 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		[],
 	);
 	const scatter = await safe(() => buildScatter(db), []);
-	return { view, rows, scatter };
+	const options = [...new Map(rows.map((row) => [row.benchmarkKey, row.benchmarkName]))];
+	return { view, rows: benchmark ? rows.filter((row) => row.benchmarkKey === benchmark) : rows, scatter, options, benchmark };
 }
 
 export default function Leaderboards({ loaderData }: Route.ComponentProps) {
-	const { view, rows, scatter } = loaderData;
+	const { view, rows, scatter, options, benchmark } = loaderData;
 	const { t } = useT();
 	return (
 		<div>
@@ -70,6 +72,18 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 					</NavLink>
 				))}
 			</div>
+			{options.length > 0 && (
+				<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
+					<input type="hidden" name="view" value={view} />
+					<label className="text-sm text-muted">{t("lb.col.benchmark")}
+						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="benchmark" defaultValue={benchmark}>
+							<option value="">{t("common.all")}</option>
+							{options.map(([key, name]) => <option key={key} value={key}>{name}</option>)}
+						</select>
+					</label>
+					<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
+				</form>
+			)}
 
 			{view === "aggregate" ? (
 				<div className="mb-6 rounded-lg border border-[color:var(--color-warn)]/30 bg-[#f7efda]/50 px-4 py-3 text-sm text-warn">
@@ -105,6 +119,7 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 					<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
 						<th className="px-4 py-3 font-medium">{t("lb.col.model")}</th>
 						<th className="px-4 py-3 font-medium">{t("lb.col.benchmark")}</th>
+						<th className="px-4 py-3 font-medium text-right">{t("lb.col.rank")}</th>
 						<th className="px-4 py-3 font-medium text-right">{t("lb.col.success")}</th>
 						<th className="px-4 py-3 font-medium text-right">{t("lb.col.score")}</th>
 						<th className="px-4 py-3 font-medium">{t("lb.col.source")}</th>
@@ -132,11 +147,12 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 									<div className="mt-1 text-xs text-warn">⚠ {r.comparabilityFlag}</div>
 								) : null}
 							</td>
+							<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(r.rank)}</td>
 							<td className="tnum px-4 py-3 text-right text-ink">
 								{fmtPct(r.successRate)}
 							</td>
 							<td className="tnum px-4 py-3 text-right text-muted">
-								{fmtNum(r.score)}
+								{fmtNum(r.score)}{r.score != null && r.metric === "elo" ? " Elo" : r.metric === "avg_len" ? " / 5" : ""}
 							</td>
 							<td className="px-4 py-3">
 								<div className="flex flex-col gap-1">

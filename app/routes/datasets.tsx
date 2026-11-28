@@ -18,7 +18,10 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {
-	const robotType = new URL(request.url).searchParams.get("robot") ?? undefined;
+	const params = new URL(request.url).searchParams;
+	const robotType = params.get("robot") ?? undefined;
+	const minimumFps = Math.max(0, Number(params.get("fps")) || 0);
+	const minimumCameras = Math.max(0, Number(params.get("cameras")) || 0);
 	const db = context.cloudflare.env.DB;
 	const datasets = await safeQuery(
 		() => listDatasets(db, { robotType, limit: 200 }),
@@ -29,14 +32,16 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		: datasets;
 	return {
 		robotType: robotType ?? null,
-		datasets,
+		datasets: datasets.filter((d) => (!minimumFps || (d.fps ?? 0) >= minimumFps) &&
+			(!minimumCameras || (d.cameras ?? 0) >= minimumCameras)),
 		facets: robotTypeFacets(all),
 		growth: monthlyGrowth(all),
+		minimumFps, minimumCameras,
 	};
 }
 
 export default function Datasets({ loaderData }: Route.ComponentProps) {
-	const { datasets, facets, growth, robotType } = loaderData;
+	const { datasets, facets, growth, robotType, minimumFps, minimumCameras } = loaderData;
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "ItemList",
@@ -92,6 +97,17 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 				))}
 			</div>
 
+			<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
+				{robotType && <input type="hidden" name="robot" value={robotType} />}
+				<label className="text-sm text-muted">{t("ds.minFps")}
+					<input className="ml-2 w-20 rounded border border-border bg-surface px-2 py-1" type="number" min="0" name="fps" defaultValue={minimumFps || undefined} />
+				</label>
+				<label className="text-sm text-muted">{t("ds.minCameras")}
+					<input className="ml-2 w-20 rounded border border-border bg-surface px-2 py-1" type="number" min="0" name="cameras" defaultValue={minimumCameras || undefined} />
+				</label>
+				<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
+			</form>
+
 			{datasets.length ? (
 				<div className="overflow-x-auto rounded-lg border border-border bg-surface">
 					<table className="w-full text-sm">
@@ -101,6 +117,7 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 								<th className="px-4 py-3 font-medium">{t("ds.col.robot")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("ds.col.episodes")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("ds.col.fps")}</th>
+								<th className="px-4 py-3 font-medium text-right">{t("ds.col.cameras")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("ds.col.downloads")}</th>
 								<th className="px-4 py-3 font-medium">{t("ds.col.license")}</th>
 							</tr>
@@ -118,12 +135,14 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 											{d.name}
 										</a>
 										<div className="text-xs text-faint">{d.hubId}</div>
+										{d.metadata && <a className="text-xs text-clay hover:underline" href={d.metadata.url}>{t("ds.metadata")}</a>}
 									</td>
 									<td className="px-4 py-3">
 										{d.robotType ? <Badge>{d.robotType}</Badge> : <span className="text-faint">—</span>}
 									</td>
 									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.episodes)}</td>
 									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.fps)}</td>
+									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.cameras)}</td>
 									<td className="tnum px-4 py-3 text-right text-ink">{fmtNum(d.downloads)}</td>
 									<td className="px-4 py-3 text-xs text-muted">{d.license ?? "—"}</td>
 								</tr>

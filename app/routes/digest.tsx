@@ -1,6 +1,6 @@
 import type { Route } from "./+types/digest";
 import { listEvents, listPapers } from "../../workers/db";
-import { getLatestDigest } from "../../workers/pipeline/digest";
+import { getLatestDigest, listDigestEditions } from "../../workers/pipeline/digest";
 import { PageHeader, Card, EmptyState, SourceTag, Badge } from "../components/ui";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -11,40 +11,53 @@ export function meta(_: Route.MetaArgs) {
 		{
 			name: "description",
 			content:
-				"A weekly, AI-drafted (human-reviewed) digest of embodied-AI: new models, dataset growth, benchmark SOTA shifts and notable papers.",
+				"A weekly digest of recent embodied-AI papers and project activity, with an RSS feed and previous editions.",
 		},
 	];
 }
 
 export async function loader({ context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
-	const [events, papers, digest] = await Promise.all([
+	const [events, papers, digest, editions] = await Promise.all([
 		safeQuery(() => listEvents(env.DB, 12), []),
 		safeQuery(() => listPapers(env.DB, { limit: 6 }), []),
 		safeQuery(() => getLatestDigest(env), null),
+		safeQuery(() => listDigestEditions(env), []),
 	]);
-	return { events, papers, digest };
+	return { events, papers, digest, editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt) };
 }
 
 export default function Digest({ loaderData }: Route.ComponentProps) {
-	const { events, papers, digest } = loaderData;
+	const { events, papers, digest, editions } = loaderData;
 	const { t } = useT();
 	const empty = !events.length && !papers.length;
 	return (
 		<div>
 			<PageHeader title={t("dg.title")} lede={t("dg.lede")} />
+			<a href="/digest.rss" className="mb-4 inline-block text-sm text-clay hover:underline">{t("dg.rss")}</a>
 			{digest ? (
 				<Card className="mb-6 border-l-2 border-l-clay">
 					<div className="mb-2 flex items-center gap-2">
-						<Badge tone="good">{t("dg.badge")}</Badge>
+						<Badge tone="good">{t(digest.judged ? "dg.badge" : "dg.sources")}</Badge>
 						<span className="text-xs text-faint">
 							{t("dg.generated")} {relTime(digest.generatedAt)}
 						</span>
 					</div>
-					<p className="text-ink">{digest.text}</p>
+					<p className="whitespace-pre-line text-ink">{digest.text}</p>
 				</Card>
 			) : (
 				<p className="mb-6 text-sm text-faint">{t("dg.none")}</p>
+			)}
+			{editions.length > 0 && (
+				<section className="mt-8 space-y-2">
+					<h2 className="text-xl">{t("dg.archive")}</h2>
+					{editions.map((edition) => (
+						<details key={edition.generatedAt} className="rounded-lg border border-border bg-surface p-3">
+							<summary className="cursor-pointer text-sm text-ink">{edition.week ?? fmtDate(edition.generatedAt)}</summary>
+							<p className="mt-2 whitespace-pre-line text-sm text-muted">{edition.text}</p>
+						</details>
+					))}
+				</section>
 			)}
 
 			{empty ? (

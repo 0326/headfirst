@@ -1,71 +1,70 @@
-import type { SourceAdapter, RawDoc } from "./index";
-import type { IngestRecord, LeaderboardEntry } from "../../shared/schema";
+import { z } from "zod";
+import type { SourceAdapter } from "./index";
+import type { Benchmark, IngestRecord } from "../../shared/schema";
+import { readScores, sourceSlug } from "./scores";
 
-/**
- * RoboArena — crowd-sourced real-world pairwise robot-policy comparisons on
- * DROID ("Chatbot Arena for robots"). Reports Elo-style rankings rather than
- * success rates. Defensive adapter; returns [] on unrecognized shape.
- */
-const RESULTS_URL = "https://robo-arena.github.io/data/leaderboard.json";
+const RESULTS_URL = "https://roboarena-api-domain-name.online/api/leaderboard";
+const PUBLIC_BOARD = "https://robo-arena.github.io/leaderboard";
+const benchmark: Benchmark = {
+	key: "roboarena",
+	name: "RoboArena",
+	kind: "real",
+	comparabilityNotes: "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
+};
+const board = z.object({
+	last_updated: z.string().nullish(),
+	board: z.array(z.object({
+		policy: z.string().min(1),
+		score: z.number().finite(),
+		num_evals: z.number().int().nonnegative().optional(),
+		open_source: z.boolean().optional(),
+	})),
+});
+const displayNames: Record<string, string> = {
+	"j2-vla": "Spirit v1.6",
+	dreaming_zebra: "DreamZero",
+	"cosmos3-nano-policy": "balsomsoc",
+	yckmtchl: "Cosmos3-Nano-Policy",
+};
 
 export const roboarenaAdapter: SourceAdapter = {
 	key: "roboarena",
 	cadence: "daily",
+	benchmarks: [benchmark],
 
-	async fetchRaw(): Promise<RawDoc[]> {
-		try {
-			const res = await fetch(RESULTS_URL, {
-				headers: { "User-Agent": "headfirst.tech/1.0" },
-			});
-			if (!res.ok) return [];
-			return [{ url: RESULTS_URL, body: await res.text(), fetchedAt: new Date().toISOString() }];
-		} catch {
-			return [];
-		}
+	async fetchRaw() {
+		const res = await fetch(RESULTS_URL, { signal: AbortSignal.timeout(12_000) });
+		if (!res.ok) throw new Error(`RoboArena leaderboard HTTP ${res.status}`);
+		return [{ url: RESULTS_URL, body: await res.text(), fetchedAt: new Date().toISOString() }];
 	},
 
-	normalize(raw: RawDoc): IngestRecord[] {
-		let rows: RoboArenaRow[];
-		try {
-			const parsed = JSON.parse(raw.body);
-			rows = Array.isArray(parsed) ? parsed : (parsed.leaderboard ?? []);
-		} catch {
-			return [];
-		}
-		return rows
-			.filter((r) => r.model && r.elo != null)
-			.map((r): IngestRecord => {
-				const entry: LeaderboardEntry = {
-					benchmarkKey: "roboarena",
-					modelSlug: slug(r.model),
-					metric: "elo",
-					score: r.elo ?? null,
-					successRate: null,
-					rank: r.rank ?? null,
-					evaluatedAt: r.date ?? raw.fetchedAt,
-					comparabilityFlag:
-						"Real-world Elo from pairwise battles; not comparable to success-rate benchmarks.",
+	normalize(raw): IngestRecord[] {
+		const { document, scoreToken } = readScores(raw.body, ["score"]);
+		const results = board.parse(document);
+		const original = (document as { board: object[] }).board;
+		const updatedAt = results.last_updated && Number.isFinite(Date.parse(results.last_updated))
+			? results.last_updated : raw.fetchedAt;
+		return results.board.slice(0, 25).flatMap((row, index): IngestRecord[] => {
+			const slug = `roboarena-${sourceSlug(row.policy)}`;
+			return [{
+				type: "model",
+				data: {
+					slug, name: displayNames[row.policy] ?? row.policy,
+					org: null, family: null, paperArxivId: null, updatedAt,
+					specs: { policy: row.policy, evaluations: row.num_evals ?? null },
+				},
+			}, {
+				type: "leaderboard",
+				data: {
+					benchmarkKey: benchmark.key, modelSlug: slug, metric: "elo",
+					score: row.score, successRate: null, rank: index + 1, evaluatedAt: updatedAt,
+					comparabilityFlag: benchmark.comparabilityNotes,
 					provenance: {
-						sourceKey: "roboarena",
-						url: raw.url,
-						fetchedAt: raw.fetchedAt,
-						verbatimExcerpt: `${r.model} Elo ${r.elo}`,
-						confidence: 0.85,
-						verified: true,
+						sourceKey: "roboarena", url: PUBLIC_BOARD, fetchedAt: raw.fetchedAt,
+						verbatimExcerpt: scoreToken(original[index], "score"), confidence: 1, verified: true,
 					},
-				};
-				return { type: "leaderboard", data: entry };
-			});
+				},
+			}];
+		});
 	},
 };
-
-interface RoboArenaRow {
-	model: string;
-	elo?: number;
-	rank?: number;
-	date?: string;
-}
-
-function slug(s: string): string {
-	return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}

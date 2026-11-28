@@ -47,6 +47,17 @@ export const Dataset = z.object({
 	sourceKey: z.string(),
 	updatedAt: z.string(),
 	previewKey: z.string().nullable(),
+	metadata: z.object({
+		url: z.string().url(),
+		totalFrames: z.number().int().nonnegative().nullable(),
+		codebaseVersion: z.string().nullable(),
+		actionDim: z.number().int().positive().nullable(),
+		cameraResolutions: z.array(z.object({
+			key: z.string(),
+			width: z.number().int().positive(),
+			height: z.number().int().positive(),
+		})),
+	}).optional(),
 });
 export type Dataset = z.infer<typeof Dataset>;
 
