@@ -26,7 +26,7 @@
 		{
 			"binding": "DB",
 			"database_name": "headfirst",
-			"database_id": "aa5a6348-9a11-4d00-8d81-0f8b14616a1d",
+			"database_id": "21302f1c-5595-4fe1-a421-9963ac1dd43b",
 			"migrations_dir": "migrations",
 			"remote": true
 		}

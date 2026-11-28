@@ -45,7 +45,7 @@
 		"lint": "eslint .",
 		"test": "vitest run",
 		"cf-typegen": "wrangler types",
-		"check": "react-router typegen && tsc && react-router build && wrangler deploy --dry-run",
+		"check": "npm run typecheck && npm run lint && npm run test && npm run build && wrangler deploy --dry-run",
 		"deploy": "react-router build && wrangler deploy",
 		"preview": "npm run build && vite preview",
 		"db:migrate:local": "wrangler d1 migrations apply headfirst --local",

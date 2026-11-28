@@ -44,36 +44,44 @@ npm run db:reset:local   # apply migrations + seed the local D1 mirror
 npm run dev              # http://localhost:5173
 ```
 
+`npm run dev` uses local D1, KV and R2 bindings. The seed command replaces the
+existing seed tables, so use it when initializing or deliberately resetting local data.
+
 ## Quality gates
 
 ```bash
 npm run typecheck   # react-router typegen && tsc
 npm run lint
 npm run test        # vitest (adapters + guardrails)
-npm run check       # typegen + tsc + build + wrangler dry-run (CI gate)
+npm run check       # typecheck + lint + tests + build + Wrangler dry run
 ```
 
 ## Deploy (Cloudflare)
 
-First provision the resources and put their real ids in `wrangler.json`:
+The production D1, KV and R2 bindings are set in `wrangler.json`. If you deploy
+into another Cloudflare account, provision those resources there and update the
+binding targets first.
 
 ```bash
-npx wrangler d1 create headfirst
-npx wrangler kv namespace create CACHE
-npx wrangler r2 bucket create headfirst-snapshots
 npx wrangler d1 migrations apply headfirst --remote
-npm run deploy
+npm run deploy -- --secrets-file /path/to/worker-secrets.env
 ```
 
-Paste the printed `database_id` (D1) and `id` (KV) into `wrangler.json` before
-deploying — the committed values are placeholders. All four bindings (D1, KV,
-R2, Workers AI) are available on the free plan.
+Keep the secrets file outside the repository and set `ADMIN_TOKEN` in it. Once
+the Worker secret is in place, subsequent deploys can use `npm run deploy`.
+Manual requests to `POST /api/ingest/:bucket` and `POST /api/digest/generate`
+require an `Authorization: Bearer <token>` header. For local testing, set a
+separate token in the Git-ignored `.dev.vars` file.
+
+Use `scripts/seed.sql` for local development. It deletes existing rows before
+loading sample records.
 
 ## Open data
 
 Dumps are published under `/data` (CC-BY-4.0): `/data/index.json`,
 `/data/datasets.json`, `/data/models.json`, `/data/papers.json`,
-`/data/leaderboard.json`. Export a Hugging Face mirror with:
+`/data/leaderboard.json`. When storage is unavailable, dump endpoints return
+a non-cacheable JSON `503`. Export a Hugging Face mirror with:
 
 ```bash
 BASE_URL=https://headfirst.tech npm run export:mirror   # -> ./mirror/

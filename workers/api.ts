@@ -1,4 +1,6 @@
 import { Hono } from "hono";
+import type { MiddlewareHandler } from "hono";
+import { createHash, timingSafeEqual } from "node:crypto";
 import {
 	listDatasets,
 	listLeaderboard,
@@ -13,19 +15,38 @@ import { generateDigest } from "./pipeline/digest";
  * /data/* serves the open-data dumps (CC-BY) — both an openness commitment and a
  * GEO surface (structured, dated, sourced facts AI assistants can cite).
  */
-export const api = new Hono<{ Bindings: Env }>();
+type ApiEnv = { Bindings: Env & { ADMIN_TOKEN?: string } };
+
+export const api = new Hono<ApiEnv>();
+
+const requireAdmin: MiddlewareHandler<ApiEnv> = async (c, next) => {
+	const authorization = c.req.header("Authorization");
+	const token = c.env.ADMIN_TOKEN;
+	if (
+		!authorization || !token?.trim() ||
+		!timingSafeEqual(
+			createHash("sha256").update(authorization).digest(),
+			createHash("sha256").update(`Bearer ${token}`).digest(),
+		)
+	) {
+		return c.json({ error: "Unauthorized" }, 401, {
+			"WWW-Authenticate": "Bearer",
+		});
+	}
+	await next();
+};
 
 api.get("/api/health", (c) => c.json({ ok: true, service: "headfirst.tech" }));
 
 // Manual ingestion trigger (admin/debug) — same path the cron uses.
-api.post("/api/ingest/:bucket", async (c) => {
+api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
 	const bucket = c.req.param("bucket") === "hourly" ? "hourly" : "daily";
 	const summary = await runIngestion(bucket, c.env);
 	return c.json({ bucket, summary });
 });
 
 // Manually (re)generate the judged weekly digest.
-api.post("/api/digest/generate", async (c) => {
+api.post("/api/digest/generate", requireAdmin, async (c) => {
 	const digest = await generateDigest(c.env);
 	return c.json({ digest });
 });
@@ -59,9 +80,17 @@ api.post("/api/report-issue", async (c) => {
 // ---- /data: open-data dumps ----
 
 const CC_BY = { "X-License": "CC-BY-4.0", "Cache-Control": "public, max-age=3600" };
+const dumps = new Hono<ApiEnv>();
+
+dumps.onError((error, c) => {
+	console.error("Data export failed", c.req.path, error);
+	return c.json({ error: "Data temporarily unavailable" }, 503, {
+		"Cache-Control": "no-store",
+	});
+});
 
 // Discoverable index of the open-data dumps (for humans, agents and the HF mirror).
-api.get("/data/index.json", (c) => {
+dumps.get("/index.json", (c) => {
 	const base = new URL(c.req.url).origin;
 	return c.json({
 		license: "CC-BY-4.0",
@@ -74,24 +103,26 @@ api.get("/data/index.json", (c) => {
 	});
 });
 
-api.get("/data/datasets.json", async (c) => {
+dumps.get("/datasets.json", async (c) => {
 	const rows = await listDatasets(c.env.DB, { limit: 500 });
 	return c.json({ license: "CC-BY-4.0", count: rows.length, datasets: rows }, 200, CC_BY);
 });
 
-api.get("/data/papers.json", async (c) => {
+dumps.get("/papers.json", async (c) => {
 	const rows = await listPapers(c.env.DB, { limit: 200 });
 	return c.json({ license: "CC-BY-4.0", count: rows.length, papers: rows }, 200, CC_BY);
 });
 
-api.get("/data/models.json", async (c) => {
+dumps.get("/models.json", async (c) => {
 	const rows = await listModels(c.env.DB);
 	return c.json({ license: "CC-BY-4.0", count: rows.length, models: rows }, 200, CC_BY);
 });
 
-api.get("/data/leaderboard.json", async (c) => {
+dumps.get("/leaderboard.json", async (c) => {
 	const rows = await listLeaderboard(c.env.DB);
 	return c.json({ license: "CC-BY-4.0", count: rows.length, entries: rows }, 200, CC_BY);
 });
+
+api.route("/data", dumps);
 
 export default api;
