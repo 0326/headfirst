@@ -180,7 +180,8 @@ describe("hf adapter normalize", () => {
 describe("canonical model resolution", () => {
 	it("maps live π0.5 variants and strips source prefixes", () => {
 		expect(resolveCanonicalModel({ source: "roboarena", rawId: "pi05_droid", displayName: "pi05_droid" }).slug).toBe("pi05");
-		expect(resolveCanonicalModel({ source: "allenai", rawId: "DOS_W1_PI05", displayName: "DOS_W1_PI05" }).slug).toBe("pi05");
+		expect(resolveCanonicalModel({ source: "roboarena", rawId: "pi0_fast_droid", displayName: "pi0_fast_droid" }).slug).toBe("pi0-fast");
+		expect(resolveCanonicalModel({ source: "allenai", rawId: "DOS_W1_PI05", displayName: "DOS_W1_PI05" }).slug).toBe("allenai-dos_w1_pi05");
 	});
 
 	it("only emits GitHub star milestones", () => {

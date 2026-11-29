@@ -272,6 +272,17 @@ export async function draftDigest(
 	}
 }
 
+export async function draftDigestZh(env: LlmEnv, input: { papers: string[]; events: string[] }): Promise<string | null> {
+	const provider = getProvider(env);
+	try {
+		const text = await provider.complete({
+			system: "你是具身智能行业编辑。只根据给定来源写简洁、中性、事实准确的中文每日简报，3到4句，不添加来源中没有的数字或判断。",
+			user: `论文:\n${input.papers.join("\n")}\n\n动态:\n${input.events.join("\n")}\n\n写中文简报。`,
+		});
+		return text.trim() || null;
+	} catch (err) { console.warn("draftDigestZh failed", err); return null; }
+}
+
 /**
  * Judge an LLM-drafted summary for hallucination against its source text.
  * Returns true only if the LLM judge confirms every claim is supported.

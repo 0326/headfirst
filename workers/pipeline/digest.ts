@@ -1,5 +1,5 @@
 import { listEvents, listPapers } from "../db";
-import { draftDigest, judgeGrounding } from "../llm/prompts";
+import { draftDigest, draftDigestZh, judgeGrounding } from "../llm/prompts";
 
 export interface StoredDigest {
 	text: string;
@@ -37,6 +37,8 @@ export async function generateDigest(env: Env): Promise<StoredDigest | null> {
 	});
 	const source = [...paperLines, ...eventLines].join("\n");
 	const judged = text ? await judgeGrounding(env, text, source) : false;
+	const textZhDraft = text ? await draftDigestZh(env, { papers: paperLines, events: eventLines }) : null;
+	const judgedZh = textZhDraft ? await judgeGrounding(env, textZhDraft, source) : false;
 
 	const sourceOnly = [
 		papers.length ? `Papers: ${papers.slice(0, 3).map((paper) => paper.title).join(" · ")}` : "",
@@ -49,6 +51,7 @@ export async function generateDigest(env: Env): Promise<StoredDigest | null> {
 	const week = edition.toISOString().slice(0, 10);
 	const stored: StoredDigest = {
 		text: judged && text ? text : sourceOnly,
+		textZh: judgedZh && textZhDraft ? textZhDraft : undefined,
 		generatedAt,
 		judged,
 		period: "daily",

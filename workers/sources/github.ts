@@ -52,13 +52,14 @@ export const githubAdapter: SourceAdapter = {
 			pushed_at: string;
 			html_url: string;
 		};
-		if (r.stargazers_count < 1_000 || r.stargazers_count % 1_000 !== 0) return [];
+		if (r.stargazers_count < 1_000) return [];
+		const tier = Math.floor(r.stargazers_count / 1_000) * 1_000;
 		return [
 			{
 				type: "event" as const,
 				data: {
 					kind: "star" as const,
-					title: `${r.full_name} — ${r.stargazers_count.toLocaleString()} stars`,
+					title: `${r.full_name} — ${tier.toLocaleString()}+ stars milestone`,
 					body: null,
 					sourceKey: "github-repos",
 					url: r.html_url,

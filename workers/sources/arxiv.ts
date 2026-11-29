@@ -9,9 +9,9 @@ import { DomUtils, parseDocument } from "htmlparser2";
 const ARXIV_API =
 	"https://export.arxiv.org/api/query?search_query=" +
 	encodeURIComponent(
-		'cat:cs.RO AND (abs:"vision-language-action" OR abs:VLA OR abs:embodied OR abs:manipulation OR abs:policy)',
+		'(cat:cs.RO OR cat:cs.CV OR cat:cs.LG) AND (abs:"vision-language-action" OR abs:VLA OR abs:embodied OR abs:manipulation OR abs:policy OR abs:"world model" OR abs:robot)',
 	) +
-	"&sortBy=submittedDate&sortOrder=descending&max_results=12";
+		"&sortBy=submittedDate&sortOrder=descending&max_results=24";
 const RECENT = "https://arxiv.org/list/cs.RO/recent";
 const ABS_ORIGIN = "https://arxiv.org";
 const RELEVANT_TITLE = /\b(?:vla|vision.language.action|embodied|manipulation|dexterous|robot(?:ic)?\s+(?:policy|policies|learning)|grasp\w*)\b/i;

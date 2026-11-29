@@ -1,19 +1,25 @@
--- Remove repeated hourly GitHub star samples. Keep the earliest row per URL.
+-- Remove repeated hourly GitHub star samples. Keep the latest row per milestone.
 DELETE FROM events
 WHERE kind = 'star' AND id NOT IN (
-  SELECT MIN(id) FROM events WHERE kind = 'star' AND url IS NOT NULL GROUP BY source_key, url
+  SELECT MAX(id) FROM events WHERE kind = 'star' AND url IS NOT NULL GROUP BY source_key, url, title
 );
 
--- Merge the historical prefixed aliases that are known to be π0/π0.5 rows.
+-- Merge only confirmed official upstream aliases. Researcher fine-tunes stay separate.
 DELETE FROM leaderboard_entries
-WHERE model_slug IN ('robochallenge-pi05_droid','robochallenge-pi0_droid','roboarena-pi05_droid','roboarena-pi0_droid','allenai-pi05_generalist','allenai-pi0_generalist')
+WHERE model_slug IN ('robochallenge-rc-baseline-pi0-5','robochallenge-rc-baseline-pi0','robochallenge-spirit-ai-spirit-v1-5','roboarena-j2-vla','robochallenge-zsz-rdt-1b','robochallenge-hsk-cogact','roboarena-pi05-droid','roboarena-pi0-droid','roboarena-pi0-fast-droid')
   AND EXISTS (SELECT 1 FROM leaderboard_entries canonical
     WHERE canonical.benchmark_key = leaderboard_entries.benchmark_key
       AND canonical.metric = leaderboard_entries.metric
-      AND canonical.model_slug = CASE WHEN lower(leaderboard_entries.model_slug) LIKE '%pi05%' THEN 'pi05' ELSE 'pi0' END);
-UPDATE leaderboard_entries SET model_slug = CASE
-  WHEN lower(model_slug) LIKE '%pi05%' THEN 'pi05'
-  WHEN lower(model_slug) LIKE '%pi0%' THEN 'pi0'
-  ELSE model_slug END
-WHERE lower(model_slug) IN ('robochallenge-pi05_droid','robochallenge-pi0_droid','roboarena-pi05_droid','roboarena-pi0_droid','allenai-pi05_generalist','allenai-pi0_generalist');
-DELETE FROM models WHERE lower(slug) IN ('robochallenge-pi05_droid','robochallenge-pi0_droid','roboarena-pi05_droid','roboarena-pi0_droid','allenai-pi05_generalist','allenai-pi0_generalist');
+      AND canonical.model_slug = CASE lower(leaderboard_entries.model_slug)
+        WHEN 'robochallenge-rc-baseline-pi0-5' THEN 'pi05' WHEN 'robochallenge-rc-baseline-pi0' THEN 'pi0'
+        WHEN 'robochallenge-spirit-ai-spirit-v1-5' THEN 'spirit-v15' WHEN 'roboarena-j2-vla' THEN 'spirit-v16'
+        WHEN 'robochallenge-zsz-rdt-1b' THEN 'rdt-1b' WHEN 'robochallenge-hsk-cogact' THEN 'cogact'
+        WHEN 'roboarena-pi05-droid' THEN 'pi05' WHEN 'roboarena-pi0-droid' THEN 'pi0' WHEN 'roboarena-pi0-fast-droid' THEN 'pi0-fast' END);
+UPDATE leaderboard_entries SET model_slug = CASE lower(model_slug)
+  WHEN 'robochallenge-rc-baseline-pi0-5' THEN 'pi05' WHEN 'robochallenge-rc-baseline-pi0' THEN 'pi0'
+  WHEN 'robochallenge-spirit-ai-spirit-v1-5' THEN 'spirit-v15' WHEN 'roboarena-j2-vla' THEN 'spirit-v16'
+  WHEN 'robochallenge-zsz-rdt-1b' THEN 'rdt-1b' WHEN 'robochallenge-hsk-cogact' THEN 'cogact'
+  WHEN 'roboarena-pi05-droid' THEN 'pi05'
+  WHEN 'roboarena-pi0-droid' THEN 'pi0' WHEN 'roboarena-pi0-fast-droid' THEN 'pi0-fast' ELSE model_slug END
+WHERE lower(model_slug) LIKE 'robochallenge-%' OR lower(model_slug) LIKE 'roboarena-%';
+DELETE FROM models WHERE lower(slug) IN ('robochallenge-rc-baseline-pi0-5','robochallenge-rc-baseline-pi0','robochallenge-spirit-ai-spirit-v1-5','roboarena-j2-vla','robochallenge-zsz-rdt-1b','robochallenge-hsk-cogact','roboarena-pi05-droid','roboarena-pi0-droid','roboarena-pi0-fast-droid');

@@ -10,8 +10,8 @@ export interface CanonicalModelSpec {
 }
 
 export const CANONICAL_MODELS: readonly CanonicalModelSpec[] = [
-	{ slug: "pi0", name: "π0", org: "Physical Intelligence", family: "pi", paperArxivId: "2410.24164", aliases: ["pi-0", "pi_0", "pi-zero", "pi0_droid", "pi0_generalist"] },
-	{ slug: "pi05", name: "π0.5", org: "Physical Intelligence", family: "pi", paperArxivId: "2504.16054", aliases: ["pi-05", "pi0.5", "pi0_5", "pi0-5", "pi05_droid", "pi05_TTA", "pi05_generalist", "DOS_W1_PI05", "ALOHA_PI05"] },
+	{ slug: "pi0", name: "π0", org: "Physical Intelligence", family: "pi", paperArxivId: "2410.24164", aliases: ["pi-0", "pi_0", "pi-zero", "pi0_droid"] },
+	{ slug: "pi05", name: "π0.5", org: "Physical Intelligence", family: "pi", paperArxivId: "2504.16054", aliases: ["pi-05", "pi0.5", "pi0_5", "pi0-5", "pi05_droid"] },
 	{ slug: "pi0-fast", name: "π0-FAST", org: "Physical Intelligence", family: "pi", paperArxivId: "2501.09747", aliases: ["pi0_fast", "pi-0-fast", "pi0_fast_droid"] },
 	{ slug: "openvla", name: "OpenVLA", org: "Stanford", family: "OpenVLA", paperArxivId: "2406.09246" },
 	{ slug: "openvla-oft", name: "OpenVLA-OFT", org: "Stanford", family: "OpenVLA", paperArxivId: "2502.19645", aliases: ["openvla_oft"] },

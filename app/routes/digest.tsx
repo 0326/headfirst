@@ -29,7 +29,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 
 export default function Digest({ loaderData }: Route.ComponentProps) {
 	const { events, papers, digest, editions } = loaderData;
-	const { t } = useT();
+	const { t, lang } = useT();
 	const empty = !events.length && !papers.length;
 	return (
 		<div>
@@ -43,7 +43,7 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 							{t("dg.generated")} {relTime(digest.generatedAt)}
 						</span>
 					</div>
-					<p className="whitespace-pre-line text-ink">{digest.text}</p>
+					<p className="whitespace-pre-line text-ink">{lang === "zh" && digest.textZh ? digest.textZh : digest.text}</p>
 				</Card>
 			) : (
 				<p className="mb-6 text-sm text-faint">{t("dg.none")}</p>

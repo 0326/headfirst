@@ -71,6 +71,7 @@ export async function listEvents(
 			* exp(-((julianday('now') - julianday(occurred_at)) * 0.35)) DESC, occurred_at DESC LIMIT ?`)
 		.bind(limit)
 		.all();
+	const seen = new Set<string>();
 	return results.map((r) => ({
 		kind: r.kind as EventItem["kind"],
 		title: r.title as string,
@@ -78,7 +79,12 @@ export async function listEvents(
 		sourceKey: r.source_key as string,
 		url: (r.url as string) ?? null,
 		occurredAt: r.occurred_at as string,
-	}));
+	})).filter((event) => {
+		const key = event.url ?? event.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+		if (seen.has(key)) return false;
+		seen.add(key);
+		return true;
+	});
 }
 
 export interface LeaderboardRow extends LeaderboardEntry {
@@ -362,10 +368,10 @@ export async function upsertBenchmark(
 
 export function prepareEventInsert(db: D1Database, e: EventItem): D1PreparedStatement {
 	const duplicateWhere = e.kind === "star"
-		? "kind = ? AND source_key = ? AND url IS ?"
+		? "kind = ? AND source_key = ? AND url IS ? AND title = ?"
 		: "kind = ? AND source_key = ? AND url IS ? AND occurred_at = ? AND title = ?";
 	const duplicateArgs = e.kind === "star"
-		? [e.kind, e.sourceKey, e.url]
+		? [e.kind, e.sourceKey, e.url, e.title]
 		: [e.kind, e.sourceKey, e.url, e.occurredAt, e.title];
 	return db
 		.prepare(
