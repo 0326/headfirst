@@ -3,12 +3,16 @@ import { draftDigest, judgeGrounding } from "../llm/prompts";
 
 export interface StoredDigest {
 	text: string;
+	textZh?: string;
 	generatedAt: string;
 	judged: boolean;
+	period?: "daily" | "weekly";
+	day?: string;
 	week?: string;
 }
 
 const KV_KEY = "digest:latest";
+const DAILY_PREFIX = "digest:day:";
 const ARCHIVE_PREFIX = "digest:week:";
 
 /**
@@ -40,15 +44,19 @@ export async function generateDigest(env: Env): Promise<StoredDigest | null> {
 	].filter(Boolean).join("\n");
 	const generatedAt = new Date().toISOString();
 	const edition = new Date(generatedAt);
+	const day = generatedAt.slice(0, 10);
 	edition.setUTCDate(edition.getUTCDate() - ((edition.getUTCDay() + 6) % 7));
 	const week = edition.toISOString().slice(0, 10);
 	const stored: StoredDigest = {
 		text: judged && text ? text : sourceOnly,
 		generatedAt,
 		judged,
+		period: "daily",
+		day,
 		week,
 	};
 	const payload = JSON.stringify(stored);
+	await env.CACHE.put(DAILY_PREFIX + day, payload);
 	await env.CACHE.put(ARCHIVE_PREFIX + week, payload);
 	await env.CACHE.put(KV_KEY, payload);
 	return stored;
@@ -60,8 +68,10 @@ export async function getLatestDigest(env: Env): Promise<StoredDigest | null> {
 }
 
 export async function listDigestEditions(env: Env): Promise<StoredDigest[]> {
-	const { keys } = await env.CACHE.list({ prefix: ARCHIVE_PREFIX });
-	const names = keys.map((key) => key.name).sort().reverse().slice(0, 12);
+	const [{ keys: daily }, { keys: weekly }] = await Promise.all([
+		env.CACHE.list({ prefix: DAILY_PREFIX }), env.CACHE.list({ prefix: ARCHIVE_PREFIX }),
+	]);
+	const names = [...daily, ...weekly].map((key) => key.name).sort().reverse().slice(0, 24);
 	const editions = await Promise.all(names.map((name) => env.CACHE.get<StoredDigest>(name, "json")));
 	return editions.filter((edition): edition is StoredDigest => !!edition);
 }

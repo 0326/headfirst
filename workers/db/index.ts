@@ -66,7 +66,9 @@ export async function listEvents(
 	limit = 20,
 ): Promise<EventItem[]> {
 	const { results } = await db
-		.prepare("SELECT * FROM events ORDER BY occurred_at DESC LIMIT ?")
+		.prepare(`SELECT * FROM events
+			ORDER BY CASE kind WHEN 'news' THEN 5 WHEN 'funding' THEN 5 WHEN 'release' THEN 4 WHEN 'star' THEN 2 ELSE 1 END
+			* exp(-((julianday('now') - julianday(occurred_at)) * 0.35)) DESC, occurred_at DESC LIMIT ?`)
 		.bind(limit)
 		.all();
 	return results.map((r) => ({
@@ -359,13 +361,19 @@ export async function upsertBenchmark(
 }
 
 export function prepareEventInsert(db: D1Database, e: EventItem): D1PreparedStatement {
+	const duplicateWhere = e.kind === "star"
+		? "kind = ? AND source_key = ? AND url IS ?"
+		: "kind = ? AND source_key = ? AND url IS ? AND occurred_at = ? AND title = ?";
+	const duplicateArgs = e.kind === "star"
+		? [e.kind, e.sourceKey, e.url]
+		: [e.kind, e.sourceKey, e.url, e.occurredAt, e.title];
 	return db
 		.prepare(
 			`INSERT INTO events (kind, title, body, source_key, url, occurred_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS (
-				SELECT 1 FROM events WHERE kind = ? AND source_key = ? AND url IS ? AND occurred_at = ? AND title = ?
+				SELECT 1 FROM events WHERE ${duplicateWhere}
 			)`,
 		)
-		.bind(e.kind, e.title, e.body, e.sourceKey, e.url, e.occurredAt, e.kind, e.sourceKey, e.url, e.occurredAt, e.title);
+		.bind(e.kind, e.title, e.body, e.sourceKey, e.url, e.occurredAt, ...duplicateArgs);
 }
 
 // ---- row mappers ----

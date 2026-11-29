@@ -26,12 +26,14 @@ import { arxivAdapter } from "./arxiv";
 import { githubAdapter } from "./github";
 import { leaderboardAdapters } from "./leaderboards";
 import { newsRssAdapter } from "./rss";
+import { communityHotAdapter } from "./community";
 
 export const ADAPTERS: SourceAdapter[] = [
 	hfDatasetsAdapter,
 	arxivAdapter,
 	githubAdapter,
 	newsRssAdapter,
+	communityHotAdapter,
 	...leaderboardAdapters,
 ];
 

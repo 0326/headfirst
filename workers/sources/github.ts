@@ -3,7 +3,7 @@ import type { IngestRecord } from "../../shared/schema";
 
 /**
  * GitHub adapter — tracks star/release momentum for key embodied-AI repos.
- * Emits `star` events that feed the live dashboard. Cheap → hourly cadence.
+ * Emits milestone `star` events that feed the live dashboard. Cheap → hourly cadence.
  */
 const REPOS = [
 	"huggingface/lerobot",
@@ -52,6 +52,7 @@ export const githubAdapter: SourceAdapter = {
 			pushed_at: string;
 			html_url: string;
 		};
+		if (r.stargazers_count < 1_000 || r.stargazers_count % 1_000 !== 0) return [];
 		return [
 			{
 				type: "event" as const,

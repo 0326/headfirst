@@ -6,6 +6,8 @@ import { allenaiAdapter } from "./leaderboards";
 import { roboarenaAdapter } from "./roboarena";
 import { robochallengeAdapter } from "./robochallenge";
 import { newsRssAdapter } from "./rss";
+import { githubAdapter } from "./github";
+import { resolveCanonicalModel } from "./models";
 
 afterEach(() => {
 	vi.unstubAllGlobals();
@@ -176,6 +178,16 @@ describe("hf adapter normalize", () => {
 });
 
 describe("canonical model resolution", () => {
+	it("maps live π0.5 variants and strips source prefixes", () => {
+		expect(resolveCanonicalModel({ source: "roboarena", rawId: "pi05_droid", displayName: "pi05_droid" }).slug).toBe("pi05");
+		expect(resolveCanonicalModel({ source: "allenai", rawId: "DOS_W1_PI05", displayName: "DOS_W1_PI05" }).slug).toBe("pi05");
+	});
+
+	it("only emits GitHub star milestones", () => {
+		const body = (stars: number) => JSON.stringify({ full_name: "org/repo", stargazers_count: stars, pushed_at: "2026-11-28T00:00:00Z", html_url: "https://github.com/org/repo" });
+		expect(githubAdapter.normalize({ url: "x", body: body(686), fetchedAt: "2026-11-28T00:00:00Z" })).toEqual([]);
+		expect(githubAdapter.normalize({ url: "x", body: body(1000), fetchedAt: "2026-11-28T00:00:00Z" })).toHaveLength(1);
+	});
 	const raw = (body: string, url = "https://example.com/results") => ({
 		url,
 		body,

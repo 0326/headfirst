@@ -11,7 +11,7 @@ export function meta(_: Route.MetaArgs) {
 		{
 			name: "description",
 			content:
-				"A weekly digest of recent embodied-AI papers and project activity, with an RSS feed and previous editions.",
+				"A daily briefing of recent embodied-AI papers and project activity, with an RSS feed and weekly archives.",
 		},
 	];
 }
