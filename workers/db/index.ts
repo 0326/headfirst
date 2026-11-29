@@ -367,10 +367,10 @@ export async function upsertBenchmark(
 }
 
 export function prepareEventInsert(db: D1Database, e: EventItem): D1PreparedStatement {
-	const duplicateWhere = e.kind === "star"
+	const duplicateWhere = e.url
 		? "kind = ? AND source_key = ? AND url IS ? AND title = ?"
 		: "kind = ? AND source_key = ? AND url IS ? AND occurred_at = ? AND title = ?";
-	const duplicateArgs = e.kind === "star"
+	const duplicateArgs = e.url
 		? [e.kind, e.sourceKey, e.url, e.title]
 		: [e.kind, e.sourceKey, e.url, e.occurredAt, e.title];
 	return db

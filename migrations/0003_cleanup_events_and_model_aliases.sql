@@ -1,7 +1,11 @@
 -- Remove repeated hourly GitHub star samples. Keep the latest row per milestone.
 DELETE FROM events
-WHERE kind = 'star' AND id NOT IN (
-  SELECT MAX(id) FROM events WHERE kind = 'star' AND url IS NOT NULL GROUP BY source_key, url, title
+WHERE kind = 'star' AND title NOT LIKE '%+ stars milestone' AND id NOT IN (
+  SELECT MAX(id) FROM events WHERE kind = 'star' AND title NOT LIKE '%+ stars milestone' AND url IS NOT NULL GROUP BY source_key, url
+);
+DELETE FROM events
+WHERE kind IN ('news', 'release', 'funding') AND url IS NOT NULL AND id NOT IN (
+  SELECT MAX(id) FROM events WHERE kind IN ('news', 'release', 'funding') AND url IS NOT NULL GROUP BY kind, source_key, url, title
 );
 
 -- Merge only confirmed official upstream aliases. Researcher fine-tunes stay separate.

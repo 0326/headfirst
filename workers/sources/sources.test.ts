@@ -8,6 +8,7 @@ import { robochallengeAdapter } from "./robochallenge";
 import { newsRssAdapter } from "./rss";
 import { githubAdapter } from "./github";
 import { resolveCanonicalModel } from "./models";
+import { prepareEventInsert } from "../db";
 
 afterEach(() => {
 	vi.unstubAllGlobals();
@@ -188,6 +189,18 @@ describe("canonical model resolution", () => {
 		const body = (stars: number) => JSON.stringify({ full_name: "org/repo", stargazers_count: stars, pushed_at: "2026-11-28T00:00:00Z", html_url: "https://github.com/org/repo" });
 		expect(githubAdapter.normalize({ url: "x", body: body(686), fetchedAt: "2026-11-28T00:00:00Z" })).toEqual([]);
 		expect(githubAdapter.normalize({ url: "x", body: body(1000), fetchedAt: "2026-11-28T00:00:00Z" })).toHaveLength(1);
+	});
+
+	it("deduplicates URL-backed events across fetch timestamps", () => {
+		let sql = "";
+		const db = { prepare(statement: string) { sql = statement; return { bind: (...args: unknown[]) => ({ args }) }; } } as never;
+		prepareEventInsert(db, {
+			kind: "news", title: "HF Daily Paper — VLA", body: null,
+			sourceKey: "community-hot", url: "https://huggingface.co/papers/1",
+			occurredAt: "2026-11-29T01:00:00Z",
+		} as never);
+		expect(sql).toContain("url IS ? AND title = ?");
+		expect(sql).not.toContain("occurred_at = ?");
 	});
 	const raw = (body: string, url = "https://example.com/results") => ({
 		url,
