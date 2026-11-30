@@ -1,14 +1,16 @@
 import { z } from "zod";
 import {
+	NewsAnalysis,
 	PaperClassification,
 	ResultExtraction,
 	type Benchmark,
 	type LeaderboardEntry,
 	type Model,
 	type Paper,
+	type SourceTier,
 } from "../../shared/schema";
 import { resolveCanonicalModel } from "../sources/models";
-import { generateStructured, getProvider, type LlmEnv } from "./index";
+import { consumeLlmBudget, generateStructured, getProvider, type LlmEnv } from "./index";
 
 export interface KnownBenchmarkSpec {
 	benchmark: Benchmark;
@@ -250,20 +252,89 @@ export async function extractPaperResults(
 	return results;
 }
 
+export interface StoryCandidate {
+	storyKey: string;
+	title: string;
+	entities: string[];
+}
+
 /**
- * Draft a short weekly digest paragraph from the week's highlights. A separate
+ * AIHOT-inspired editorial analysis for Embodied AI news:
+ * scores signal vs PR noise (0-100), writes an answer-first Chinese headline,
+ * concise 2-3 sentence summary, 1-sentence recommendation reason, extracts
+ * entities/tags, and matches against recent story candidates for clustering.
+ */
+export async function analyzeNewsItem(
+	env: LlmEnv,
+	item: {
+		sourceName: string;
+		sourceTier: SourceTier;
+		rawTitle: string;
+		rawBody: string | null;
+		url: string;
+	},
+	candidates: StoryCandidate[] = [],
+): Promise<NewsAnalysis | null> {
+	const candidateBlock = candidates.length
+		? `\nRecent active stories (if this article reports the EXACT same event/announcement, set matchedStoryKey to that storyKey; otherwise null):\n${candidates
+				.slice(0, 12)
+				.map((c) => `- ${c.storyKey}: ${c.title}${c.entities.length ? ` [${c.entities.join(", ")}]` : ""}`)
+				.join("\n")}`
+		: "";
+
+	return generateStructured(env, {
+		schema: NewsAnalysis,
+		maxTokens: 1100,
+		system: [
+			"你是「头号前沿（headfirst.tech）」具身智能资讯站主编，面向具身智能研究者、机器人工程师与硬科技投资人。",
+			"请严格基于原文内容评估并改写一条资讯，严禁编造原文未出现的公司、数字、指标或结论。",
+			"评分标准（0-100）：",
+			"- 85-100：重磅一手发布（头部 VLA/世界模型开源或发布、重大真机量产/评测突破、亿级美元融资、核心开源框架大版本）",
+			"- 70-84：高价值行业进展（重要具身论文、关键硬件/灵巧手/仿真器更新、头部公司合作或商业化落地）",
+			"- 55-69：常规有信息量的行业动态、中小型开源工具、垂直评测或分析",
+			"- 0-54：低价值噪声（泛 AI 无关具身、纯营销软文、无实质内容的转述、老旧新闻重复）",
+			"分类（category 必须为以下之一）：",
+			"- firsthand（官方一手发布）| model（VLA、世界模型、机器人策略）| hardware（人形机器人、灵巧手、传感器、芯片硬件）| industry（融资、商业落地、政策、行业动态）| paper（前沿论文与基准）| opensource（开源框架、数据集、仿真器与工具）",
+			"写作要求：",
+			"- titleZh：16-36字中文新闻标题，答案先行，必须自带主体与核心事实，不写标题党。",
+			"- summaryZh：2-3句精炼中文摘要，提炼核心数据、技术亮点或落地细节，中性客观。",
+			"- reasonZh：1句「推荐理由」，说明这条消息对具身智能从业者的实际参考价值。",
+			"- tags：2-4个简短中文标签（如 人形机器人、VLA、真机评测、开源、融资、仿真器）。",
+			"- entities：1-4个原文明确提及的核心机构/模型/项目名（如 NVIDIA、Physical Intelligence、宇树、LeRobot）。",
+		].join("\n"),
+		user: [
+			`Source: ${item.sourceName} (${item.sourceTier})`,
+			`URL: ${item.url}`,
+			`Title: ${item.rawTitle}`,
+			`Content: ${(item.rawBody ?? "").slice(0, 2200) || "(no excerpt)"}`,
+			candidateBlock,
+			"",
+			'Return JSON: {"relevant":boolean,"score":0-100 integer,"category":"firsthand|model|hardware|industry|paper|opensource","titleZh":string,"summaryZh":string,"reasonZh":string,"titleEn":string|null,"summaryEn":string|null,"tags":string[],"entities":string[],"matchedStoryKey":string|null}',
+		].join("\n"),
+	});
+}
+
+/**
+ * Draft a short daily/weekly digest paragraph from highlights. A separate
  * judge pass gates it before publish.
  */
 export async function draftDigest(
 	env: LlmEnv,
-	input: { papers: string[]; events: string[] },
+	input: { news?: string[]; papers: string[]; events: string[] },
 ): Promise<string | null> {
+	if (!(await consumeLlmBudget(env))) return null;
 	const provider = getProvider(env);
 	try {
+		const sections = [
+			input.news?.length ? `Top News:\n${input.news.join("\n")}` : "",
+			input.papers.length ? `Papers:\n${input.papers.join("\n")}` : "",
+			input.events.length ? `Events:\n${input.events.join("\n")}` : "",
+		].filter(Boolean);
 		const text = await provider.complete({
 			system:
-				"You write a concise, neutral weekly digest for an embodied-AI scoreboard. 3-4 sentences. Factual, no hype. Only reference the provided items.",
-			user: `Papers:\n${input.papers.join("\n")}\n\nEvents:\n${input.events.join("\n")}\n\nWrite the digest paragraph.`,
+				"You write a concise, neutral embodied-AI daily briefing for headfirst.tech (First in Embodied AI). 3-5 sentences. Factual, no hype. Only reference the provided items.",
+			user: `${sections.join("\n\n")}\n\nWrite the briefing paragraph.`,
+			maxTokens: 500,
 		});
 		return text.trim() || null;
 	} catch (err) {
@@ -272,15 +343,29 @@ export async function draftDigest(
 	}
 }
 
-export async function draftDigestZh(env: LlmEnv, input: { papers: string[]; events: string[] }): Promise<string | null> {
+export async function draftDigestZh(
+	env: LlmEnv,
+	input: { news?: string[]; papers: string[]; events: string[] },
+): Promise<string | null> {
+	if (!(await consumeLlmBudget(env))) return null;
 	const provider = getProvider(env);
 	try {
+		const sections = [
+			input.news?.length ? `今日精选资讯:\n${input.news.join("\n")}` : "",
+			input.papers.length ? `前沿论文:\n${input.papers.join("\n")}` : "",
+			input.events.length ? `社区与生态动态:\n${input.events.join("\n")}` : "",
+		].filter(Boolean);
 		const text = await provider.complete({
-			system: "你是具身智能行业编辑。只根据给定来源写简洁、中性、事实准确的中文每日简报，3到4句，不添加来源中没有的数字或判断。",
-			user: `论文:\n${input.papers.join("\n")}\n\n动态:\n${input.events.join("\n")}\n\n写中文简报。`,
+			system:
+				"你是「头号前沿 · 具身智能第一站」主编。只根据给定来源写简洁、中性、事实准确的中文具身智能日报总述（3-5句），先给核心主线再点关键进展，严禁添加来源中没有的数字或判断。",
+			user: `${sections.join("\n\n")}\n\n请撰写中文具身日报总述。`,
+			maxTokens: 600,
 		});
 		return text.trim() || null;
-	} catch (err) { console.warn("draftDigestZh failed", err); return null; }
+	} catch (err) {
+		console.warn("draftDigestZh failed", err);
+		return null;
+	}
 }
 
 /**

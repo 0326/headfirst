@@ -4,17 +4,28 @@ import { bodyLimit } from "hono/body-limit";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import {
+	ExternalNewsPushItem,
+	NewsCategory,
+} from "../shared/schema";
+import {
 	countAll,
+	countNewsStats,
 	countOpenIssueReports,
 	listDatasets,
+	listHotStories,
 	listIssueReports,
 	listLeaderboard,
 	listModels,
+	listNewsItems,
 	listPapers,
+	patchAdminNewsItem,
 	setIssueReportResolved,
 } from "./db";
+import { getLlmStatus, type LlmEnv } from "./llm";
 import { runIngestion } from "./pipeline/ingest";
 import { generateDigest, getLatestDigest } from "./pipeline/digest";
+import { enrichPendingNews, ingestExternalNewsItems } from "./pipeline/news";
+import { notifyDailyBriefing, type NotifyEnv } from "./pipeline/notify";
 import { ADAPTERS } from "./sources";
 
 /**
@@ -22,20 +33,26 @@ import { ADAPTERS } from "./sources";
  * /data/* serves the open-data dumps (CC-BY) — both an openness commitment and a
  * GEO surface (structured, dated, sourced facts AI assistants can cite).
  */
-type ApiEnv = { Bindings: Env & { ADMIN_TOKEN?: string } };
+type ApiEnv = {
+	Bindings: LlmEnv &
+		NotifyEnv & {
+			ADMIN_TOKEN?: string;
+			INGEST_TOKEN?: string;
+		};
+};
 
 export const api = new Hono<ApiEnv>();
 
+function tokenMatches(authorization: string | undefined, expected: string | undefined): boolean {
+	if (!authorization || !expected?.trim()) return false;
+	return timingSafeEqual(
+		createHash("sha256").update(authorization).digest(),
+		createHash("sha256").update(`Bearer ${expected}`).digest(),
+	);
+}
+
 const requireAdmin: MiddlewareHandler<ApiEnv> = async (c, next) => {
-	const authorization = c.req.header("Authorization");
-	const token = c.env.ADMIN_TOKEN;
-	if (
-		!authorization || !token?.trim() ||
-		!timingSafeEqual(
-			createHash("sha256").update(authorization).digest(),
-			createHash("sha256").update(`Bearer ${token}`).digest(),
-		)
-	) {
+	if (!tokenMatches(c.req.header("Authorization"), c.env.ADMIN_TOKEN)) {
 		return c.json({ error: "Unauthorized" }, 401, {
 			"WWW-Authenticate": "Bearer",
 		});
@@ -43,7 +60,85 @@ const requireAdmin: MiddlewareHandler<ApiEnv> = async (c, next) => {
 	await next();
 };
 
-api.get("/api/health", (c) => c.json({ ok: true, service: "headfirst.tech" }));
+const requireIngest: MiddlewareHandler<ApiEnv> = async (c, next) => {
+	const auth = c.req.header("Authorization");
+	const ok =
+		tokenMatches(auth, c.env.INGEST_TOKEN) ||
+		tokenMatches(auth, c.env.ADMIN_TOKEN);
+	if (!ok) {
+		return c.json({ error: "Unauthorized" }, 401, {
+			"WWW-Authenticate": "Bearer",
+		});
+	}
+	await next();
+};
+
+api.get("/api/health", (c) =>
+	c.json({
+		ok: true,
+		service: "headfirst.tech",
+		brandZh: "头号前沿",
+		slogan: "具身智能第一站",
+	}),
+);
+
+// ---- Public v1 News & Hot API (for Agents, widgets, and external consumers) ----
+
+api.get("/api/v1/news", async (c) => {
+	const mode = c.req.query("mode") === "all" ? "all" : "featured";
+	const rawCat = c.req.query("category");
+	const catParsed = rawCat && rawCat !== "all" ? NewsCategory.safeParse(rawCat) : null;
+	if (catParsed && !catParsed.success) {
+		return c.json({ error: "Invalid category" }, 400);
+	}
+	const rawLimit = c.req.query("limit");
+	const limit = rawLimit ? Math.min(Math.max(Math.trunc(Number(rawLimit) || 30), 1), 100) : 30;
+	const q = c.req.query("q") ?? undefined;
+	const items = await listNewsItems(c.env.DB, {
+		mode,
+		category: catParsed ? catParsed.data : "all",
+		query: q,
+		limit,
+	});
+	return c.json({ mode, count: items.length, items }, 200, {
+		"Cache-Control": "public, max-age=120",
+	});
+});
+
+api.get("/api/v1/hot", async (c) => {
+	const rawLimit = c.req.query("limit");
+	const limit = rawLimit ? Math.min(Math.max(Math.trunc(Number(rawLimit) || 15), 1), 50) : 15;
+	const stories = await listHotStories(c.env.DB, { limit });
+	return c.json({ count: stories.length, stories }, 200, {
+		"Cache-Control": "public, max-age=120",
+	});
+});
+
+// ---- External Push Ingestion API (WeChat OA / X / RSSHub / n8n) ----
+
+const pushBodySchema = z.union([
+	ExternalNewsPushItem.transform((item) => [item]),
+	z.array(ExternalNewsPushItem).min(1).max(50),
+	z.object({ items: z.array(ExternalNewsPushItem).min(1).max(50) }).transform((o) => o.items),
+]);
+
+api.post(
+	"/api/ingest/items",
+	requireIngest,
+	bodyLimit({
+		maxSize: 256_000,
+		onError: (c) => c.json({ error: "Payload too large" }, 413),
+	}),
+	async (c) => {
+		const parsed = pushBodySchema.safeParse(await c.req.json().catch(() => null));
+		if (!parsed.success) {
+			return c.json({ error: "Invalid news item payload", details: parsed.error.issues.slice(0, 3) }, 400);
+		}
+		const enrich = c.req.query("enrich") === "1" || c.req.query("enrich") === "true";
+		const result = await ingestExternalNewsItems(c.env, parsed.data, { enrich });
+		return c.json({ ok: true, ...result });
+	},
+);
 
 // Manual ingestion trigger (admin/debug) — same path the cron uses.
 api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
@@ -55,14 +150,59 @@ api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
 	return c.json({ bucket, summary });
 });
 
-// Manually (re)generate the judged weekly digest.
+// Manually trigger AI editorial scoring + Chinese rewrite for pending news items.
+api.post("/api/news/enrich", requireAdmin, async (c) => {
+	const rawLimit = c.req.query("limit");
+	const limit = rawLimit ? Math.min(Math.max(Math.trunc(Number(rawLimit) || 10), 1), 30) : 10;
+	const summary = await enrichPendingNews(c.env, limit);
+	return c.json({ ok: true, summary });
+});
+
+// Manually (re)generate the judged daily/weekly digest.
 api.post("/api/digest/generate", requireAdmin, async (c) => {
 	const digest = await generateDigest(c.env);
 	return c.json({ digest });
 });
 
+// Manually push today's daily briefing to configured Feishu / DingTalk webhooks.
+api.post("/api/notify/daily", requireAdmin, async (c) => {
+	const result = await notifyDailyBriefing(c.env);
+	return c.json({ ok: true, result });
+});
+
+// ---- Admin moderation endpoints ----
+
 const issueStatusSchema = z.enum(["open", "resolved", "all"]);
 const issueResolutionSchema = z.object({ resolved: z.boolean() });
+const adminNewsPatchSchema = z.object({
+	aiScore: z.number().int().min(0).max(100).optional(),
+	isFeatured: z.boolean().optional(),
+	category: NewsCategory.optional(),
+	titleZh: z.string().trim().min(1).max(300).optional(),
+	summaryZh: z.string().trim().min(1).max(1200).optional(),
+	reasonZh: z.string().trim().min(1).max(400).optional(),
+	storyKey: z.string().trim().min(1).max(80).optional(),
+});
+
+api.get("/api/admin/news", requireAdmin, async (c) => {
+	const mode = c.req.query("mode") === "featured" ? "featured" : "all";
+	const rawLimit = c.req.query("limit");
+	const limit = rawLimit ? Math.min(Math.max(Math.trunc(Number(rawLimit) || 40), 1), 150) : 40;
+	const items = await listNewsItems(c.env.DB, { mode, limit, dedupeStories: false });
+	return c.json({ count: items.length, items });
+});
+
+api.patch("/api/admin/news/:id", requireAdmin, async (c) => {
+	const rawId = c.req.param("id");
+	if (!/^\d+$/.test(rawId)) return c.json({ error: "Invalid news id" }, 400);
+	const id = Number(rawId);
+	if (!Number.isSafeInteger(id) || id < 1) return c.json({ error: "Invalid news id" }, 400);
+	const parsed = adminNewsPatchSchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) return c.json({ error: "Invalid news patch payload" }, 400);
+	const item = await patchAdminNewsItem(c.env.DB, id, parsed.data);
+	if (!item) return c.json({ error: "News item not found" }, 404);
+	return c.json({ ok: true, item });
+});
 
 api.get("/api/admin/issues", requireAdmin, async (c) => {
 	const parsedStatus = issueStatusSchema.safeParse(c.req.query("status") ?? "open");
@@ -102,18 +242,20 @@ api.patch("/api/admin/issues/:id", requireAdmin, async (c) => {
 });
 
 api.get("/api/admin/status", requireAdmin, async (c) => {
-	const [counts, openIssues, latestDigest, lastRuns] = await Promise.all([
+	const [counts, openIssues, latestDigest, lastRuns, newsStats, llm] = await Promise.all([
 		countAll(c.env.DB),
 		countOpenIssueReports(c.env.DB),
 		getLatestDigest(c.env),
 		Promise.all(ADAPTERS.map((adapter) => c.env.CACHE.get(`source:lastrun:${adapter.key}`))),
+		countNewsStats(c.env.DB).catch(() => ({ total: 0, featured: 0, todayFeatured: 0, pendingEnrich: 0 })),
+		getLlmStatus(c.env),
 	]);
 	const sources = ADAPTERS.map((adapter, index) => ({
 		key: adapter.key,
 		cadence: adapter.cadence,
 		lastRunAt: lastRuns[index] ?? null,
 	}));
-	return c.json({ counts, openIssues, latestDigest, sources });
+	return c.json({ counts, openIssues, latestDigest, sources, newsStats, llm });
 });
 
 // Community QC: anyone can flag a wrong row (free quality control).
@@ -166,12 +308,18 @@ dumps.get("/index.json", (c) => {
 	return c.json({
 		license: "CC-BY-4.0",
 		dumps: [
+			{ name: "news", url: `${base}/data/news.json` },
 			{ name: "datasets", url: `${base}/data/datasets.json` },
 			{ name: "models", url: `${base}/data/models.json` },
 			{ name: "papers", url: `${base}/data/papers.json` },
 			{ name: "leaderboard", url: `${base}/data/leaderboard.json` },
 		],
 	});
+});
+
+dumps.get("/news.json", async (c) => {
+	const rows = await listNewsItems(c.env.DB, { mode: "all", limit: 150, dedupeStories: false });
+	return c.json({ license: "CC-BY-4.0", count: rows.length, news: rows }, 200, CC_BY);
 });
 
 dumps.get("/datasets.json", async (c) => {

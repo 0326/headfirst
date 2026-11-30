@@ -1,0 +1,251 @@
+import {
+	computeFeatured,
+	computeStoryHeat,
+	type ExternalNewsPushItem,
+	type NewsItem,
+} from "../../shared/schema";
+import {
+	applyNewsEnrichment,
+	listRecentStoryCandidates,
+	listUnenrichedNews,
+	prepareNewsUpsert,
+} from "../db";
+import type { LlmEnv } from "../llm";
+import { analyzeNewsItem } from "../llm/prompts";
+import { canonicalizeNewsUrl, hashNewsUrl } from "../sources/news";
+
+export interface NewsEnrichSummary {
+	processed: number;
+	featured: number;
+	clustered: number;
+	failed: number;
+}
+
+/**
+ * Process unenriched news items in D1 with DeepSeek (primary) / Gemini (fallback):
+ * - Scores 0-100 on Embodied AI signal vs noise
+ * - Generates Chinese headline, answer-first summary, and recommendation reason
+ * - Clusters against recent active stories so multi-source coverage rolls up
+ */
+export async function enrichPendingNews(
+	env: LlmEnv,
+	limit = 10,
+): Promise<NewsEnrichSummary> {
+	const pending = await listUnenrichedNews(env.DB, limit);
+	const summary: NewsEnrichSummary = {
+		processed: 0,
+		featured: 0,
+		clustered: 0,
+		failed: 0,
+	};
+	if (pending.length === 0) return summary;
+
+	const candidates = await listRecentStoryCandidates(env.DB, 72);
+	const candidateKeys = new Set(candidates.map((c) => c.storyKey));
+
+	for (const item of pending) {
+		if (!item.id) continue;
+		try {
+			const analysis = await analyzeNewsItem(
+				env,
+				{
+					sourceName: item.sourceName,
+					sourceTier: item.sourceTier,
+					rawTitle: item.rawTitle,
+					rawBody: item.rawBody,
+					url: item.url,
+				},
+				candidates,
+			);
+			if (!analysis) {
+				summary.failed++;
+				continue;
+			}
+
+			const score = analysis.relevant ? analysis.score : Math.min(analysis.score, 25);
+			const isFeatured = analysis.relevant && computeFeatured(item.sourceTier, score);
+			const llmMatched =
+				analysis.matchedStoryKey && candidateKeys.has(analysis.matchedStoryKey)
+					? analysis.matchedStoryKey
+					: null;
+			const matched =
+				llmMatched ??
+				findDeterministicStoryMatch(analysis.titleZh, analysis.entities, candidates);
+			const storyKey = matched ?? makeStoryKey(analysis.entities, analysis.titleZh, item.urlHash);
+			if (matched) summary.clustered++;
+
+			const heatScore = computeStoryHeat({
+				distinctSources: matched ? 2 : 1,
+				t1Count: item.sourceTier === "T1" ? 1 : 0,
+				maxScore: score,
+				latestPublishedAt: item.publishedAt,
+			});
+
+			await applyNewsEnrichment(env.DB, item.id, {
+				category: analysis.category,
+				titleZh: analysis.titleZh.trim(),
+				summaryZh: analysis.summaryZh.trim(),
+				reasonZh: analysis.reasonZh.trim(),
+				titleEn: analysis.titleEn?.trim() || null,
+				summaryEn: analysis.summaryEn?.trim() || null,
+				tags: analysis.tags,
+				entities: analysis.entities,
+				aiScore: score,
+				isFeatured,
+				storyKey,
+				heatScore,
+				enrichedAt: new Date().toISOString(),
+			});
+
+			if (!matched && analysis.relevant && score >= 55) {
+				candidates.unshift({
+					storyKey,
+					title: analysis.titleZh.trim(),
+					entities: analysis.entities,
+				});
+				candidateKeys.add(storyKey);
+			}
+
+			summary.processed++;
+			if (isFeatured) summary.featured++;
+		} catch (err) {
+			console.warn("news enrichment failed", item.id, item.url, err);
+			summary.failed++;
+		}
+	}
+
+	return summary;
+}
+
+/**
+ * Ingest news items pushed from external collectors (WeChat OA, X/Twitter,
+ * RSSHub, n8n, or manual admin input).
+ */
+export async function ingestExternalNewsItems(
+	env: LlmEnv,
+	rawItems: ExternalNewsPushItem[],
+	opts: { enrich?: boolean } = {},
+): Promise<{ accepted: number; enrichSummary?: NewsEnrichSummary }> {
+	const now = new Date().toISOString();
+	const statements: D1PreparedStatement[] = [];
+
+	for (const raw of rawItems) {
+		const canonicalUrl = canonicalizeNewsUrl(raw.url);
+		const urlHash = hashNewsUrl(canonicalUrl);
+		const publishedAt =
+			raw.publishedAt && Number.isFinite(Date.parse(raw.publishedAt))
+				? new Date(raw.publishedAt).toISOString()
+				: now;
+		const preEnriched = Boolean(raw.titleZh && raw.summaryZh);
+		const aiScore = raw.aiScore ?? null;
+		const isFeatured =
+			raw.isFeatured ?? (aiScore != null ? computeFeatured(raw.sourceTier, aiScore) : false);
+		const item: NewsItem = {
+			urlHash,
+			url: canonicalUrl,
+			sourceKey: raw.sourceKey,
+			sourceName: raw.sourceName,
+			sourceTier: raw.sourceTier,
+			category: raw.category ?? "industry",
+			rawTitle: raw.title,
+			rawBody: raw.body ?? null,
+			titleZh: raw.titleZh ?? null,
+			summaryZh: raw.summaryZh ?? null,
+			reasonZh: raw.reasonZh ?? null,
+			titleEn: raw.title,
+			summaryEn: raw.body ? (raw.body.length > 260 ? `${raw.body.slice(0, 257)}…` : raw.body) : null,
+			tags: raw.tags ?? [],
+			entities: raw.entities ?? [],
+			aiScore,
+			isFeatured,
+			storyKey: preEnriched ? makeStoryKey(raw.entities ?? [], raw.titleZh ?? raw.title, urlHash) : null,
+			heatScore: aiScore != null
+				? computeStoryHeat({
+						distinctSources: 1,
+						t1Count: raw.sourceTier === "T1" ? 1 : 0,
+						maxScore: aiScore,
+						latestPublishedAt: publishedAt,
+					})
+				: 0,
+			publishedAt,
+			fetchedAt: now,
+			enrichedAt: preEnriched ? now : null,
+			manualOverride: preEnriched && raw.isFeatured !== undefined,
+		};
+		statements.push(prepareNewsUpsert(env.DB, item));
+	}
+
+	if (statements.length > 0) {
+		await env.DB.batch(statements);
+	}
+
+	const enrichSummary = opts.enrich
+		? await enrichPendingNews(env, Math.min(rawItems.length, 10))
+		: undefined;
+	return { accepted: statements.length, enrichSummary };
+}
+
+function makeStoryKey(entities: string[], title: string, fallbackHash: string): string {
+	const slugParts = entities
+		.slice(0, 2)
+		.map((e) => e.toLowerCase().replace(/[^a-z0-9\u4e00-\u9fa5]+/g, "-").replace(/^-+|-+$/g, ""))
+		.filter(Boolean);
+	const day = new Date().toISOString().slice(0, 10);
+	const tail = fallbackHash.replace(/^u_/, "").slice(0, 8);
+	const prefix = slugParts.length ? slugParts.join("-") : title.slice(0, 8).replace(/\s+/g, "-");
+	return `st-${day}-${prefix}-${tail}`.slice(0, 64);
+}
+
+/**
+ * Deterministic fallback event matcher: matches a new article to an active
+ * story when they share at least one canonical entity AND strong keyword overlap.
+ */
+export function findDeterministicStoryMatch(
+	title: string,
+	entities: string[],
+	candidates: Array<{ storyKey: string; title: string; entities: string[] }>,
+): string | null {
+	const entSet = new Set(entities.map((e) => e.trim().toLowerCase()).filter((e) => e.length >= 2));
+	const tokens = extractTokens(title);
+	if (tokens.size < 2) return null;
+
+	let bestKey: string | null = null;
+	let bestScore = 0;
+
+	for (const cand of candidates) {
+		const candEnts = cand.entities.map((e) => e.trim().toLowerCase());
+		const sharedEnts = candEnts.filter((e) => entSet.has(e)).length;
+		const candTokens = extractTokens(cand.title);
+		let overlap = 0;
+		for (const tok of tokens) {
+			if (candTokens.has(tok)) overlap++;
+		}
+		const union = tokens.size + candTokens.size - overlap;
+		const jaccard = union > 0 ? overlap / union : 0;
+		const score = jaccard + sharedEnts * 0.25;
+		if ((sharedEnts >= 1 && jaccard >= 0.28) || jaccard >= 0.55) {
+			if (score > bestScore) {
+				bestScore = score;
+				bestKey = cand.storyKey;
+			}
+		}
+	}
+	return bestKey;
+}
+
+function extractTokens(text: string): Set<string> {
+	const cleaned = text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+	const out = new Set<string>();
+	for (const word of cleaned.split(/\s+/)) {
+		if (!word) continue;
+		if (/^[\u4e00-\u9fa5]+$/.test(word)) {
+			// Emit Chinese bigrams for robust cross-headline matching.
+			for (let i = 0; i < word.length - 1; i++) {
+				out.add(word.slice(i, i + 2));
+			}
+		} else if (word.length >= 2) {
+			out.add(word);
+		}
+	}
+	return out;
+}

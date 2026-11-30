@@ -4,11 +4,11 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "About & Method | headfirst.tech" },
+		{ title: "关于头号前沿 | headfirst.tech — 具身智能第一站" },
 		{
 			name: "description",
 			content:
-				"headfirst.tech is a neutral, AI-maintained aggregator for embodied intelligence. Methodology, provenance guardrails, open data and how to report issues.",
+				"头号前沿（headfirst.tech）— 具身智能第一站。信源分级、AI 精选评分、跨源事件聚簇、防幻觉护栏与开放数据接口说明。",
 		},
 	];
 }
@@ -35,6 +35,26 @@ export default function About(_: Route.ComponentProps) {
 					<h2 className="mb-2 text-xl text-ink">{t("ab.openData.h")}</h2>
 					<p>
 						{t("ab.openData.p")}{" "}
+						<a className="text-clay hover:underline" href="/api/v1/news">
+							/api/v1/news
+						</a>
+						,{" "}
+						<a className="text-clay hover:underline" href="/api/v1/hot">
+							/api/v1/hot
+						</a>
+						,{" "}
+						<a className="text-clay hover:underline" href="/feed.xml">
+							/feed.xml
+						</a>
+						,{" "}
+						<a className="text-clay hover:underline" href="/llms.txt">
+							/llms.txt
+						</a>
+						,{" "}
+						<a className="text-clay hover:underline" href="/data/news.json">
+							news
+						</a>
+						,{" "}
 						<a className="text-clay hover:underline" href="/data/datasets.json">
 							datasets
 						</a>

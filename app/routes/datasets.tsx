@@ -8,7 +8,7 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Datasets — live LeRobot / Open-X / DROID index | headfirst.tech" },
+		{ title: "具身数据集 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

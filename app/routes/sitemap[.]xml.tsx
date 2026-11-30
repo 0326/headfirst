@@ -4,13 +4,14 @@ import { safeQuery } from "../lib/utils";
 
 const PATHS = [
 	"/",
+	"/hot",
+	"/digest",
 	"/leaderboards",
 	"/datasets",
 	"/models",
 	"/papers",
 	"/simulators",
 	"/glossary",
-	"/digest",
 	"/about",
 ];
 

@@ -127,6 +127,146 @@ export const IssueReport = z.object({
 });
 export type IssueReport = z.infer<typeof IssueReport>;
 
+export const SourceTier = z.enum(["T1", "T1_5", "T2"]);
+export type SourceTier = z.infer<typeof SourceTier>;
+
+export const NewsCategory = z.enum([
+	"firsthand",
+	"model",
+	"hardware",
+	"industry",
+	"paper",
+	"opensource",
+]);
+export type NewsCategory = z.infer<typeof NewsCategory>;
+
+export const TIER_THRESHOLDS: Record<SourceTier, number> = {
+	T1: 60,
+	T1_5: 65,
+	T2: 74,
+};
+
+export function computeFeatured(tier: SourceTier, score: number | null): boolean {
+	if (score == null) return false;
+	return score >= TIER_THRESHOLDS[tier];
+}
+
+export function computeStoryHeat(opts: {
+	distinctSources: number;
+	t1Count: number;
+	maxScore: number;
+	latestPublishedAt: string;
+	nowMs?: number;
+}): number {
+	const publishedMs = Date.parse(opts.latestPublishedAt);
+	const nowMs = opts.nowMs ?? Date.now();
+	const hoursAgo = Number.isFinite(publishedMs)
+		? Math.max(0, (nowMs - publishedMs) / 3_600_000)
+		: 48;
+	const raw =
+		Math.max(1, opts.distinctSources) * 240 +
+		opts.t1Count * 280 +
+		Math.max(0, opts.maxScore) * 12;
+	const decay = Math.exp(-hoursAgo / 36);
+	return Math.round(raw * decay);
+}
+
+export const NewsItem = z.object({
+	id: z.number().int().optional(),
+	urlHash: z.string().min(1),
+	url: z.string().url(),
+	sourceKey: z.string().min(1),
+	sourceName: z.string().min(1),
+	sourceTier: SourceTier.default("T2"),
+	category: NewsCategory.default("industry"),
+	rawTitle: z.string().min(1),
+	rawBody: z.string().nullable().default(null),
+	titleZh: z.string().nullable().default(null),
+	summaryZh: z.string().nullable().default(null),
+	reasonZh: z.string().nullable().default(null),
+	titleEn: z.string().nullable().default(null),
+	summaryEn: z.string().nullable().default(null),
+	tags: z.array(z.string()).default([]),
+	entities: z.array(z.string()).default([]),
+	aiScore: z.number().int().min(0).max(100).nullable().default(null),
+	isFeatured: z.boolean().default(false),
+	storyKey: z.string().nullable().default(null),
+	heatScore: z.number().default(0),
+	publishedAt: z.string(),
+	fetchedAt: z.string(),
+	enrichedAt: z.string().nullable().default(null),
+	manualOverride: z.boolean().default(false),
+});
+export type NewsItem = z.infer<typeof NewsItem>;
+
+export interface NewsItemWithRelated extends NewsItem {
+	relatedCount: number;
+	relatedItems: Array<{
+		id?: number;
+		url: string;
+		sourceName: string;
+		sourceTier: SourceTier;
+		titleZh: string | null;
+		rawTitle: string;
+		publishedAt: string;
+	}>;
+}
+
+export interface HotStory {
+	storyKey: string;
+	heatScore: number;
+	sourceCount: number;
+	t1Count: number;
+	maxScore: number;
+	latestPublishedAt: string;
+	lead: NewsItem;
+	coverage: Array<{
+		id?: number;
+		url: string;
+		sourceName: string;
+		sourceTier: SourceTier;
+		titleZh: string | null;
+		rawTitle: string;
+		aiScore: number | null;
+		publishedAt: string;
+	}>;
+}
+
+/** Structured output contract for AI scoring, Chinese rewrite & clustering of a news item. */
+export const NewsAnalysis = z.object({
+	relevant: z.boolean(),
+	score: z.number().int().min(0).max(100),
+	category: NewsCategory,
+	titleZh: z.string().min(1),
+	summaryZh: z.string().min(1),
+	reasonZh: z.string().min(1),
+	titleEn: z.string().nullable().optional(),
+	summaryEn: z.string().nullable().optional(),
+	tags: z.array(z.string()).max(6).default([]),
+	entities: z.array(z.string()).max(6).default([]),
+	matchedStoryKey: z.string().nullable().optional(),
+});
+export type NewsAnalysis = z.infer<typeof NewsAnalysis>;
+
+export const ExternalNewsPushItem = z.object({
+	url: z.string().url(),
+	title: z.string().trim().min(1).max(400),
+	body: z.string().trim().max(8000).nullish(),
+	sourceKey: z.string().trim().min(1).max(80).default("external-push"),
+	sourceName: z.string().trim().min(1).max(120),
+	sourceTier: SourceTier.default("T2"),
+	category: NewsCategory.optional(),
+	publishedAt: z.string().optional(),
+	titleZh: z.string().trim().max(300).optional(),
+	summaryZh: z.string().trim().max(1200).optional(),
+	reasonZh: z.string().trim().max(400).optional(),
+	tags: z.array(z.string().trim().min(1).max(40)).max(6).optional(),
+	entities: z.array(z.string().trim().min(1).max(60)).max(6).optional(),
+	aiScore: z.number().int().min(0).max(100).optional(),
+	isFeatured: z.boolean().optional(),
+});
+export type ExternalNewsPushItem = z.infer<typeof ExternalNewsPushItem>;
+
 /** A normalized record emitted by a source adapter, enqueued for enrichment. */
 export const IngestRecord = z.discriminatedUnion("type", [
 	z.object({ type: z.literal("dataset"), data: Dataset }),
@@ -134,6 +274,7 @@ export const IngestRecord = z.discriminatedUnion("type", [
 	z.object({ type: z.literal("model"), data: Model }),
 	z.object({ type: z.literal("leaderboard"), data: LeaderboardEntry }),
 	z.object({ type: z.literal("event"), data: EventItem }),
+	z.object({ type: z.literal("news"), data: NewsItem }),
 ]);
 export type IngestRecord = z.infer<typeof IngestRecord>;
 

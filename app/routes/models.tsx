@@ -7,7 +7,7 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Models — VLA / policy index | headfirst.tech" },
+		{ title: "具身模型库 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

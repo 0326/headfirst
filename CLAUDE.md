@@ -1,83 +1,56 @@
-# CLAUDE.md — headfirst.tech
+# CLAUDE.md — 头号前沿 · headfirst.tech
 
-A neutral, AI-maintained scoreboard + atlas for embodied intelligence. This file
-is the contract for AI coding agents extending the project. Read it before adding
-a data source, a page, or an LLM step.
+**头号前沿（headfirst.tech）— 具身智能第一站（First in Embodied AI）**：An AI-curated Chinese/English embodied-intelligence hot news hub + neutral cross-benchmark scoreboard & atlas running natively on Cloudflare Workers.
 
 ## Stack
 
-- **Runtime:** Cloudflare Workers (one Worker does it all: SSR, API, cron, queue).
-- **Render:** React Router v7 framework mode (`ssr: true`) — every content route
-  is server-rendered for GEO. Interactive bits (charts) are hydration islands.
-- **API:** Hono, mounted in `workers/app.ts` for `/api/*` and `/data/*`.
-- **Storage:** D1 (structured records), KV (cache/cursors), R2 (raw provenance
-  snapshots + open-data dumps). Ingestion is inline (cron → enrich → write), no
-  message queue — keeps the project deployable on the Workers free plan.
-- **LLM:** Workers AI (binding `AI`) or Anthropic Claude API (`LLM_PROVIDER=anthropic` + `ANTHROPIC_API_KEY`) via `workers/llm/` — callers never depend on a concrete provider.
+- **Runtime:** Cloudflare Workers Paid (one Worker handles SSR, Hono API, cron ingestion, AI editorial enrichment, and webhook push).
+- **Render:** React Router v7 framework mode (`ssr: true`), Chinese default (`zh`) with full EN toggle (`app/lib/i18n.ts`).
+- **API:** Hono mounted in `workers/app.ts` for `/api/*` and `/data/*`.
+- **Storage:** D1 (structured records + `news_items`), KV (cache, cursors, daily digest, daily LLM budget counter), R2 (raw provenance snapshots).
+- **LLM:** `workers/llm/index.ts` — `LLM_PROVIDER=auto` prioritizes **DeepSeek** (`DEEPSEEK_API_KEY`, default `deepseek-chat`) with automatic failover to **Gemini** (`GEMINI_API_KEY`, default `gemini-2.5-flash`), then Anthropic, then Workers AI. Guarded by `LLM_DAILY_LIMIT` in KV.
 - **Validation:** Zod. All data contracts live in `shared/schema.ts`.
 
 ## Layout
 
 ```
-app/                 React Router app (SSR)
-  routes/*.tsx       one file per route; loader reads D1 via context.cloudflare.env
-  components/        ui.tsx (design system), charts.tsx (client islands)
-  lib/               utils, static editorial content
-  app.css            Anthropic design tokens (Tailwind v4 @theme)
+app/
+  routes/*.tsx       SSR routes: home (/), hot (/hot), digest (/digest), leaderboards,
+                     datasets, models, papers, simulators, glossary, about, admin,
+                     feed.xml, digest.rss, llms.txt, sitemap.xml, robots.txt
+  components/        ui.tsx, NewsCard.tsx, charts.tsx, LanguageToggle.tsx
+  lib/               i18n.ts (zh default), utils.ts, content.ts
+  app.css            Warm ivory + clay editorial tokens (Tailwind v4 @theme)
 workers/
-  app.ts             entry: fetch (Hono | RR) + scheduled + queue
-  api.ts             Hono routes (/api, /data)
-  db/index.ts        typed D1 query + upsert layer
+  app.ts             entry: fetch (Hono | RR) + scheduled
+  api.ts             Hono routes (/api/v1/*, /api/ingest/*, /api/admin/*, /data/*)
+  db/index.ts        typed D1 queries + upserts (news, stories, leaderboards, datasets, papers)
   sources/
-    *.ts             one modular SourceAdapter per data source
+    news.ts          tiered Embodied AI RSS/Atom adapter (T1 / T1_5 / T2)
+    *.ts             modular SourceAdapters (HF, arXiv, GitHub, RoboArena, RoboChallenge, AllenAI)
     models.ts        canonical cross-benchmark model alias registry
-  pipeline/          ingest (scrape→R2→process), process (validate+enrich+write), enrich, digest
-  llm/               provider abstraction + prompts
-shared/schema.ts     Zod schemas + types (isomorphic; client + worker)
-migrations/          D1 SQL
-scripts/seed.sql     hand-initialized mirror data for local dev
+  pipeline/          ingest, process, enrich, news (scoring + clustering + external push), digest, notify, scheduled
+  llm/               DeepSeek + Gemini + Anthropic + Workers AI providers & prompts
+shared/schema.ts     Zod schemas, tier thresholds, and story heat scoring helpers
+migrations/          D1 SQL (0001_init .. 0004_news_hub)
+scripts/seed.sql     local dev seed data (leaderboards + clustered Chinese/English news)
 ```
-
-## How to add a data source
-
-1. Create `workers/sources/<name>.ts` exporting a `SourceAdapter`
-   (`key`, `cadence`, `fetchRaw`, `normalize`). `normalize` must return
-   `IngestRecord[]` validated by the Zod schema.
-2. Register it in `workers/sources/index.ts`.
-3. That's it — the pipeline archives raw to R2 (provenance), then enriches and
-   upserts each record inline. One source failing degrades gracefully.
-
-## How to add a page
-
-1. Add `app/routes/<name>.tsx` with `meta`, `loader` (read D1 via
-   `context.cloudflare.env.DB` using `workers/db`), and a default component.
-2. Register the route in `app/routes.ts`.
-3. Wrap loader queries in `safeQuery(...)` so a missing/empty table never 500s.
-4. Render a `<SourceTag>` with source + date — provenance is a first-class UI element.
 
 ## Guardrails (non-negotiable)
 
-- Every extracted number must carry a source URL + verbatim excerpt
-  (`Provenance` in `shared/schema.ts`). No provenance → drop the row.
-- Low-confidence rows: `verified: false`, rendered as "unverified", never as fact.
-- Cross-benchmark scores are NOT directly comparable — carry a `comparabilityFlag`
-  and surface it in the UI. Never present a single fake unified ranking.
-- A second LLM pass (judge) gates any summary/digest before publish.
+- Never fabricate companies, benchmarks, or numbers in news rewrites or leaderboard extractions.
+- Every extracted leaderboard number carries a source URL + verbatim excerpt (`Provenance`). Low-confidence rows render as `unverified`.
+- Cross-benchmark scores carry a `comparabilityFlag`.
+- Daily digests pass a second-pass grounding judge before publish.
+- Manual admin overrides (`manual_override = 1`) on `news_items` are never overwritten by automatic ingestion/enrichment.
 
 ## Commands
 
-```
+```bash
 npm run db:reset:local   # apply migrations + seed local D1
 npm run dev              # local dev (Vite + Miniflare)
 npm run typecheck        # react-router typegen && tsc
 npm run lint
 npm run test             # vitest
-npm run check            # typegen + tsc + build + wrangler dry-run (CI gate)
+npm run check            # typecheck + lint + test + build + wrangler dry-run
 ```
-
-## Design
-
-Anthropic/Claude visual language: warm ivory canvas, clay/coral accent, editorial
-serif headings, sans body, tabular monospace numerics (`.tnum`) for table
-alignment. Neutral and restrained — it's a scoreboard, not a marketing site.
-Tokens live in `app/app.css` (`@theme`).

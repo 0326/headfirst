@@ -6,6 +6,7 @@ import {
 	preparePaperUpsert,
 	prepareLeaderboardUpsert,
 	prepareEventInsert,
+	prepareNewsUpsert,
 } from "../db";
 import { extractPaperResults } from "../llm/prompts";
 import { enrichRecord } from "./enrich";
@@ -64,5 +65,7 @@ function prepareStatements(record: IngestRecord, db: D1Database): D1PreparedStat
 			return prepareLeaderboardUpsert(db, record.data);
 		case "event":
 			return [prepareEventInsert(db, record.data)];
+		case "news":
+			return [prepareNewsUpsert(db, record.data)];
 	}
 }

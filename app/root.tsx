@@ -23,7 +23,13 @@ export const links: Route.LinksFunction = () => [
 	},
 	{
 		rel: "stylesheet",
-		href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500&display=swap",
+		href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap",
+	},
+	{
+		rel: "alternate",
+		type: "application/rss+xml",
+		title: "头号前沿 · 具身智能精选 RSS",
+		href: "/feed.xml",
 	},
 ];
 
@@ -32,20 +38,20 @@ export function loader({ request }: Route.LoaderArgs) {
 }
 
 const NAV: { to: string; key: I18nKey }[] = [
-	{ to: "/", key: "nav.dashboard" },
+	{ to: "/", key: "nav.feed" },
+	{ to: "/hot", key: "nav.hot" },
+	{ to: "/digest", key: "nav.digest" },
 	{ to: "/leaderboards", key: "nav.leaderboards" },
 	{ to: "/datasets", key: "nav.datasets" },
 	{ to: "/models", key: "nav.models" },
 	{ to: "/papers", key: "nav.papers" },
 	{ to: "/simulators", key: "nav.simulators" },
-	{ to: "/glossary", key: "nav.glossary" },
-	{ to: "/digest", key: "nav.digest" },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
 	const { lang } = useT();
 	return (
-		<html lang={lang}>
+		<html lang={lang === "zh" ? "zh-CN" : "en"}>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -59,16 +65,22 @@ export function Layout({ children }: { children: React.ReactNode }) {
 						__html: JSON.stringify({
 							"@context": "https://schema.org",
 							"@type": "WebSite",
-							name: "headfirst.tech",
+							name: lang === "zh" ? "头号前沿" : "headfirst.tech",
+							alternateName: lang === "zh" ? "headfirst.tech" : "头号前沿",
 							description:
-								"A neutral, AI-maintained scoreboard and atlas for embodied intelligence.",
+								lang === "zh"
+									? "头号前沿 — 具身智能第一站。AI 自动追踪的具身智能热点资讯、每日精选、跨基准机器人榜单与开放数据图谱。"
+									: "headfirst.tech — First in Embodied AI. AI-curated robotics news, hot stories, daily briefings, cross-benchmark leaderboards and open datasets.",
 							url: "https://headfirst.tech",
-							publisher: { "@type": "Organization", name: "headfirst.tech" },
+							publisher: {
+								"@type": "Organization",
+								name: lang === "zh" ? "头号前沿 (headfirst.tech)" : "headfirst.tech",
+							},
 						}),
 					}}
 				/>
 				<SiteHeader />
-				<main className="mx-auto w-full max-w-6xl px-5 py-10">{children}</main>
+				<main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-5">{children}</main>
 				<SiteFooter />
 				<ScrollRestoration />
 				<Scripts />
@@ -78,16 +90,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 function SiteHeader() {
-	const { t, lang } = useT();
+	const { t } = useT();
 	return (
-		<header className="sticky top-0 z-20 border-b border-border bg-canvas/85 backdrop-blur">
-			<div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-5 py-3">
-				<NavLink to="/" prefetch="intent" className="flex items-baseline gap-1">
-					<span className="font-serif text-xl text-ink">{t("logo.name")}</span>
-					<span className="text-xs text-clay">{lang === "en" ? ".tech" : "·tech"}</span>
+		<header className="sticky top-0 z-20 border-b border-border bg-canvas/90 backdrop-blur">
+			<div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-5">
+				<NavLink to="/" prefetch="intent" className="flex items-baseline gap-2">
+					<span className="font-serif text-xl font-semibold tracking-tight text-ink">
+						{t("logo.name")}
+					</span>
+					<span className="hidden text-xs font-medium text-clay sm:inline">
+						{t("logo.slogan")}
+					</span>
 				</NavLink>
 
-				<nav className="flex flex-wrap items-center gap-1 text-sm">
+				<nav className="flex flex-wrap items-center gap-0.5 text-sm">
 					{NAV.map((n) => (
 						<NavLink
 							key={n.to}
@@ -130,23 +146,26 @@ function SiteFooter() {
 	const { t } = useT();
 	return (
 		<footer className="mt-16 border-t border-border">
-			<div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-				<p className="max-w-md">{t("footer.tagline")}</p>
-				<nav className="flex items-center gap-4">
+			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-5">
+				<p className="max-w-lg">{t("footer.tagline")}</p>
+				<nav className="flex flex-wrap items-center gap-4">
+					<a href="/glossary" className="hover:text-clay">
+						{t("nav.glossary")}
+					</a>
 					<a href="/about" className="hover:text-clay">
 						{t("footer.about")}
 					</a>
-					<a href="/data/datasets.json" className="hover:text-clay">
+					<a href="/feed.xml" className="hover:text-clay">
+						{t("footer.rss")}
+					</a>
+					<a href="/llms.txt" className="hover:text-clay">
+						{t("footer.agent")}
+					</a>
+					<a href="/data/index.json" className="hover:text-clay">
 						{t("footer.openData")}
 					</a>
-					<a
-						href={GITHUB_URL}
-						target="_blank"
-						rel="noreferrer"
-						aria-label="GitHub repository"
-						className="hover:text-clay"
-					>
-						<GitHubMark />
+					<a href="/admin" className="text-faint hover:text-clay">
+						{t("footer.admin")}
 					</a>
 				</nav>
 			</div>

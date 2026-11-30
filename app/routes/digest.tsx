@@ -1,69 +1,87 @@
 import type { Route } from "./+types/digest";
-import { listEvents, listPapers } from "../../workers/db";
+import { listEvents, listNewsItems, listPapers } from "../../workers/db";
 import { getLatestDigest, listDigestEditions } from "../../workers/pipeline/digest";
+import { NewsCard } from "../components/NewsCard";
 import { PageHeader, Card, EmptyState, SourceTag, Badge, EventTitle } from "../components/ui";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Digest — weekly embodied-AI summary | headfirst.tech" },
+		{ title: "具身日报 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:
-				"A daily briefing of recent embodied-AI papers and project activity, with an RSS feed and weekly archives.",
+				"头号前沿（headfirst.tech）每日具身智能简报：汇总今日精选重磅资讯、前沿 VLA 论文与开源生态动态。",
 		},
 	];
 }
 
 export async function loader({ context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
-	const [events, papers, digest, editions] = await Promise.all([
-		safeQuery(() => listEvents(env.DB, 12), []),
+	const [news, events, papers, digest, editions] = await Promise.all([
+		safeQuery(() => listNewsItems(env.DB, { mode: "featured", limit: 10 }), []),
+		safeQuery(() => listEvents(env.DB, 10), []),
 		safeQuery(() => listPapers(env.DB, { limit: 6 }), []),
 		safeQuery(() => getLatestDigest(env), null),
 		safeQuery(() => listDigestEditions(env), []),
 	]);
-	return { events, papers, digest, editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt) };
+	return {
+		news,
+		events,
+		papers,
+		digest,
+		editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt),
+	};
 }
 
 export default function Digest({ loaderData }: Route.ComponentProps) {
-	const { events, papers, digest, editions } = loaderData;
+	const { news, events, papers, digest, editions } = loaderData;
 	const { t, lang } = useT();
-	const empty = !events.length && !papers.length;
+	const empty = !news.length && !events.length && !papers.length;
 	return (
 		<div>
 			<PageHeader title={t("dg.title")} lede={t("dg.lede")} />
-			<a href="/digest.rss" className="mb-4 inline-block text-sm text-clay hover:underline">{t("dg.rss")}</a>
+			<div className="mb-5 flex flex-wrap gap-4 text-sm">
+				<a href="/digest.rss" className="text-clay hover:underline">
+					{t("dg.rss")}
+				</a>
+				<a href="/feed.xml" className="text-clay hover:underline">
+					{t("dg.newsRss")}
+				</a>
+			</div>
+
 			{digest ? (
-				<Card className="mb-6 border-l-2 border-l-clay">
+				<Card className="mb-8 border-l-2 border-l-clay">
 					<div className="mb-2 flex items-center gap-2">
 						<Badge tone="good">{t(digest.judged ? "dg.badge" : "dg.sources")}</Badge>
 						<span className="text-xs text-faint">
 							{t("dg.generated")} {relTime(digest.generatedAt)}
 						</span>
 					</div>
-					<p className="whitespace-pre-line text-ink">{lang === "zh" && digest.textZh ? digest.textZh : digest.text}</p>
+					<p className="whitespace-pre-line leading-relaxed text-ink">
+						{lang === "zh" && digest.textZh ? digest.textZh : digest.text}
+					</p>
 				</Card>
 			) : (
 				<p className="mb-6 text-sm text-faint">{t("dg.none")}</p>
-			)}
-			{editions.length > 0 && (
-				<section className="mt-8 space-y-2">
-					<h2 className="text-xl">{t("dg.archive")}</h2>
-					{editions.map((edition) => (
-						<details key={edition.generatedAt} className="rounded-lg border border-border bg-surface p-3">
-							<summary className="cursor-pointer text-sm text-ink">{edition.week ?? fmtDate(edition.generatedAt)}</summary>
-							<p className="mt-2 whitespace-pre-line text-sm text-muted">{edition.text}</p>
-						</details>
-					))}
-				</section>
 			)}
 
 			{empty ? (
 				<EmptyState>{t("dg.none")}</EmptyState>
 			) : (
-				<div className="space-y-8">
+				<div className="space-y-10">
+					{news.length > 0 && (
+						<section>
+							<h2 className="mb-3 text-xl">{t("dg.topNews")}</h2>
+							<div className="space-y-3">
+								{news.map((item) => (
+									<NewsCard key={item.urlHash} item={item} />
+								))}
+							</div>
+						</section>
+					)}
+
 					{papers.length > 0 && (
 						<section>
 							<h2 className="mb-3 text-xl">{t("dg.notablePapers")}</h2>
@@ -101,6 +119,22 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 						</section>
 					)}
 				</div>
+			)}
+
+			{editions.length > 0 && (
+				<section className="mt-10 space-y-2">
+					<h2 className="text-xl">{t("dg.archive")}</h2>
+					{editions.map((edition) => (
+						<details key={edition.generatedAt} className="rounded-lg border border-border bg-surface p-3">
+							<summary className="cursor-pointer text-sm text-ink">
+								{edition.day ?? edition.week ?? fmtDate(edition.generatedAt)}
+							</summary>
+							<p className="mt-2 whitespace-pre-line text-sm text-muted">
+								{lang === "zh" && edition.textZh ? edition.textZh : edition.text}
+							</p>
+						</details>
+					))}
+				</section>
 			)}
 		</div>
 	);

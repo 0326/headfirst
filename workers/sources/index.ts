@@ -27,8 +27,10 @@ import { githubAdapter } from "./github";
 import { leaderboardAdapters } from "./leaderboards";
 import { newsRssAdapter } from "./rss";
 import { communityHotAdapter } from "./community";
+import { embodiedNewsAdapter } from "./news";
 
 export const ADAPTERS: SourceAdapter[] = [
+	embodiedNewsAdapter,
 	hfDatasetsAdapter,
 	arxivAdapter,
 	githubAdapter,
