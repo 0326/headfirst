@@ -2,6 +2,8 @@ import { runIngestion } from "./ingest";
 import { generateDigest } from "./digest";
 import { enrichPendingNews } from "./news";
 import { notifyDailyBriefing } from "./notify";
+import { submitIndexNow, type IndexNowEnv } from "./indexnow";
+import { listNewsItems } from "../db";
 
 /**
  * Cron entry. wrangler.json schedules two crons:
@@ -26,6 +28,19 @@ export async function handleScheduled(
 		);
 		await notifyDailyBriefing(env).catch((err) =>
 			console.error("daily webhook notify failed", err),
+		);
+	}
+	if ((newsEnrich?.featured ?? 0) > 0 || bucket === "daily") {
+		const latest = await listNewsItems(env.DB, { mode: "featured", limit: 10 }).catch(() => []);
+		const paths = [
+			"/",
+			"/hot",
+			"/digest",
+			"/topics",
+			...latest.map((item) => `/news/${item.urlHash}`),
+		];
+		await submitIndexNow(env as unknown as IndexNowEnv, paths).catch((err) =>
+			console.warn("indexnow ping failed", err),
 		);
 	}
 }

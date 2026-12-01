@@ -14,6 +14,9 @@ import { Card, EmptyState } from "../components/ui";
 import { fmtNum, fmtPct, relTime, safeQuery } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
 
+import { buildSeoMeta } from "../lib/seo";
+import { TOPIC_HUBS } from "../lib/topics";
+
 const CATEGORIES: Array<{ key: "all" | NewsCategory; labelKey: I18nKey }> = [
 	{ key: "all", labelKey: "news.cat.all" },
 	{ key: "consumer", labelKey: "news.cat.consumer" },
@@ -26,14 +29,13 @@ const CATEGORIES: Array<{ key: "all" | NewsCategory; labelKey: I18nKey }> = [
 ];
 
 export function meta(_: Route.MetaArgs) {
-	return [
-		{ title: "头号前沿 · 具身智能第一站 | headfirst.tech" },
-		{
-			name: "description",
-			content:
-				"头号前沿（headfirst.tech）— 具身智能第一站。每日 AI 精选具身智能与机器人热点资讯、多源事件聚簇、具身日报与跨基准榜单。",
-		},
-	];
+	return buildSeoMeta({
+		title: "头号前沿 · 具身智能第一站 | 具身智能资讯、消费级机器人与跨基准榜单",
+		description:
+			"头号前沿（headfirst.tech）— 具身智能第一站。每小时 AI 追踪全球 30+ 可信信源，提供具身智能热点资讯、人形机器人与消费级机器人新品评测、每日具身日报与真机/仿真跨基准榜单。",
+		path: "/",
+		ogSubtitle: "具身智能第一站 · 热点资讯 · 消费级新品 · 跨基准榜单",
+	});
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {
@@ -422,6 +424,29 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							)}
 						</div>
 					</Card>
+
+					<div className="px-1">
+						<div className="mb-2.5 flex items-center justify-between text-xs">
+							<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
+								{lang === "zh" ? "热门专题" : "Topics"}
+							</h2>
+							<Link to="/topics" className="font-medium text-accent hover:text-accent-deep">
+								{lang === "zh" ? "全部 12 个 →" : "All 12 →"}
+							</Link>
+						</div>
+						<div className="flex flex-wrap gap-1.5">
+							{TOPIC_HUBS.slice(0, 8).map((topic) => (
+								<Link
+									key={topic.slug}
+									to={`/topics/${topic.slug}`}
+									prefetch="intent"
+									className="rounded-md border border-border bg-surface px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
+								>
+									{lang === "zh" ? topic.nameZh : topic.nameEn}
+								</Link>
+							))}
+						</div>
+					</div>
 				</aside>
 			</div>
 		</div>

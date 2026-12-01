@@ -22,15 +22,16 @@ const TIER_KEY: Record<SourceTier, I18nKey> = {
 	T2: "news.tier.T2",
 };
 
+import { buildSeoMeta } from "../lib/seo";
+
 export function meta(_: Route.MetaArgs) {
-	return [
-		{ title: "具身智能热点榜 | 头号前沿 · headfirst.tech" },
-		{
-			name: "description",
-			content:
-				"头号前沿（headfirst.tech）具身智能热点榜：按事件聚簇实时计算热度，追踪全球人形机器人、VLA 大模型与开源具身生态焦点事件。",
-		},
-	];
+	return buildSeoMeta({
+		title: "具身智能热点榜：今日人形机器人与消费级机器人焦点 | 头号前沿",
+		description:
+			"头号前沿（headfirst.tech）具身智能热点榜：按多源报道数、官方一手权重与时效实时计算热度，追踪全球人形机器人、消费级硬件与 VLA 大模型焦点事件。",
+		path: "/hot",
+		ogSubtitle: "跨源聚簇实时热度榜",
+	});
 }
 
 export async function loader({ context }: Route.LoaderArgs) {

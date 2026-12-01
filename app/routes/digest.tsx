@@ -7,15 +7,16 @@ import { PageHeader, Card, EmptyState, Badge, EventTitle } from "../components/u
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
+import { buildSeoMeta } from "../lib/seo";
+
 export function meta(_: Route.MetaArgs) {
-	return [
-		{ title: "具身日报 | 头号前沿 · headfirst.tech" },
-		{
-			name: "description",
-			content:
-				"头号前沿（headfirst.tech）每日具身智能简报：汇总今日精选重磅资讯、前沿 VLA 论文与开源生态动态。",
-		},
-	];
+	return buildSeoMeta({
+		title: "具身日报：每日经事实核验的具身智能与机器人速递 | 头号前沿",
+		description:
+			"头号前沿（headfirst.tech）每日具身智能简报：经第二轮事实核验裁判，汇总今日重磅具身资讯、消费级新品与前沿 VLA 论文。",
+		path: "/digest",
+		ogSubtitle: "每日事实核验具身简报",
+	});
 }
 
 export async function loader({ context }: Route.LoaderArgs) {

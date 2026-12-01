@@ -1,0 +1,149 @@
+#!/usr/bin/env node
+/**
+ * Daily automated SEO & GEO live health audit for headfirst.tech.
+ * Runs in GitHub Actions cron (`.github/workflows/seo-geo-monitor.yml`)
+ * to verify crawlability, structured data, sitemap freshness, GEO snapshots,
+ * and optionally push fresh URLs to IndexNow.
+ */
+
+const ORIGIN = process.env.SITE_ORIGIN || "https://headfirst.tech";
+const INDEXNOW_KEY = (process.env.INDEXNOW_KEY || "").trim();
+
+const HTML_PAGES = [
+	"/",
+	"/hot",
+	"/digest",
+	"/topics",
+	"/topics/humanoid-robots",
+	"/topics/consumer-robots",
+	"/leaderboards",
+];
+
+const MACHINE_ENDPOINTS = [
+	"/robots.txt",
+	"/sitemap.xml",
+	"/news-sitemap.xml",
+	"/llms.txt",
+	"/llms-full.txt",
+	"/feed.xml",
+	"/og.svg",
+];
+
+async function probe(path) {
+	const url = `${ORIGIN}${path}`;
+	const start = Date.now();
+	const res = await fetch(url, {
+		headers: { "User-Agent": "headfirst-seo-monitor/1.0 (+https://headfirst.tech)" },
+		signal: AbortSignal.timeout(15_000),
+	});
+	const body = await res.text();
+	return { path, url, status: res.status, ms: Date.now() - start, bytes: body.length, body };
+}
+
+async function main() {
+	const failures = [];
+	const rows = [];
+
+	for (const path of HTML_PAGES) {
+		try {
+			const r = await probe(path);
+			const hasCanonical = /<link[^>]+rel="canonical"/i.test(r.body);
+			const hasOg = /property="og:title"/i.test(r.body);
+			const hasLd = /type="application\/ld\+json"/i.test(r.body);
+			const ok = r.status === 200 && hasCanonical && hasOg && hasLd;
+			if (!ok) {
+				failures.push(`${path}: status=${r.status} canonical=${hasCanonical} og=${hasOg} jsonLd=${hasLd}`);
+			}
+			rows.push(
+				`| \`${path}\` | ${r.status} | ${r.ms}ms | ${hasCanonical ? "OK" : "MISS"} | ${hasOg ? "OK" : "MISS"} | ${hasLd ? "OK" : "MISS"} |`,
+			);
+		} catch (err) {
+			failures.push(`${path}: ${err.message}`);
+			rows.push(`| \`${path}\` | ERR | — | — | — | — |`);
+		}
+	}
+
+	let sitemapUrls = [];
+	let newsSitemapCount = 0;
+	let llmsFullBytes = 0;
+	const machineRows = [];
+
+	for (const path of MACHINE_ENDPOINTS) {
+		try {
+			const r = await probe(path);
+			let detail = `${r.bytes} B`;
+			if (path === "/sitemap.xml") {
+				sitemapUrls = [...r.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+				detail = `${sitemapUrls.length} URLs`;
+				if (sitemapUrls.length < 20) failures.push(`/sitemap.xml only has ${sitemapUrls.length} URLs`);
+			} else if (path === "/news-sitemap.xml") {
+				newsSitemapCount = (r.body.match(/<news:news>/g) || []).length;
+				detail = `${newsSitemapCount} recent stories`;
+			} else if (path === "/llms-full.txt") {
+				llmsFullBytes = r.bytes;
+				detail = `${r.bytes} B markdown`;
+				if (r.bytes < 400) failures.push(`/llms-full.txt too short (${r.bytes} B)`);
+			} else if (path === "/robots.txt") {
+				const hasNewsMap = r.body.includes("news-sitemap.xml");
+				const disallowsAdmin = r.body.includes("Disallow: /admin");
+				if (!hasNewsMap || !disallowsAdmin) failures.push("/robots.txt missing sitemap or admin disallow");
+				detail = hasNewsMap && disallowsAdmin ? "AI bots allowed, /admin blocked" : "incomplete";
+			}
+			if (r.status !== 200) failures.push(`${path}: HTTP ${r.status}`);
+			machineRows.push(`| \`${path}\` | ${r.status} | ${r.ms}ms | ${detail} |`);
+		} catch (err) {
+			failures.push(`${path}: ${err.message}`);
+			machineRows.push(`| \`${path}\` | ERR | — | ${err.message} |`);
+		}
+	}
+
+	let indexNowStatus = "skipped (INDEXNOW_KEY not set)";
+	if (INDEXNOW_KEY && sitemapUrls.length > 0) {
+		const res = await fetch("https://api.indexnow.org/indexnow", {
+			method: "POST",
+			headers: { "Content-Type": "application/json; charset=utf-8" },
+			body: JSON.stringify({
+				host: new URL(ORIGIN).hostname,
+				key: INDEXNOW_KEY,
+				keyLocation: `${ORIGIN}/indexnow.txt`,
+				urlList: sitemapUrls.slice(0, 50),
+			}),
+		});
+		indexNowStatus = `HTTP ${res.status} (${Math.min(sitemapUrls.length, 50)} URLs)`;
+	}
+
+	const day = new Date().toISOString().slice(0, 10);
+	const report = [
+		`### SEO & GEO Daily Telemetry — ${day}`,
+		"",
+		`- **Status**: ${failures.length === 0 ? "PASS (all checks healthy)" : `ALERT (${failures.length} issues)`}`,
+		`- **Sitemap Coverage**: ${sitemapUrls.length} indexable URLs (\`news-sitemap.xml\`: ${newsSitemapCount} recent briefings)`,
+		`- **GEO Live Snapshot (\`/llms-full.txt\`)**: ${llmsFullBytes} bytes`,
+		`- **IndexNow Push**: ${indexNowStatus}`,
+		"",
+		"#### HTML SEO & Structured Data",
+		"| Route | Status | TTFB | Canonical | OG | JSON-LD |",
+		"| :--- | :---: | :---: | :---: | :---: | :---: |",
+		...rows,
+		"",
+		"#### Discovery & GEO Endpoints",
+		"| Endpoint | Status | TTFB | Signal |",
+		"| :--- | :---: | :---: | :--- |",
+		...machineRows,
+		...(failures.length ? ["", "#### Alerts", ...failures.map((f) => `- ${f}`)] : []),
+	].join("\n");
+
+	console.log(report);
+	if (process.env.GITHUB_OUTPUT) {
+		const fs = await import("node:fs");
+		fs.writeFileSync("seo-geo-report.md", report, "utf8");
+	}
+	if (failures.length > 0) {
+		process.exitCode = 1;
+	}
+}
+
+main().catch((err) => {
+	console.error(err);
+	process.exit(1);
+});
