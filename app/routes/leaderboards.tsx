@@ -56,37 +56,46 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 				flag={<Badge tone="warn">{t("lb.honesty")}</Badge>}
 			/>
 
-			<div className="mb-6 flex gap-1 rounded-lg border border-border bg-surface p-1 text-sm w-fit">
-				{VIEWS.map((v) => (
-					<NavLink
-						key={v.key}
-						to={`/leaderboards?view=${v.key}`}
-						prefetch="intent"
-						className={
-							v.key === view
-								? "rounded-md bg-clay-bg px-3 py-1.5 font-medium text-clay-deep"
-								: "rounded-md px-3 py-1.5 text-muted hover:text-ink"
-						}
-					>
-						{t(v.label)}
-					</NavLink>
-				))}
+			<div className="mb-6 flex flex-wrap items-center gap-3">
+				<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
+					{VIEWS.map((v) => (
+						<NavLink
+							key={v.key}
+							to={`/leaderboards?view=${v.key}`}
+							prefetch="intent"
+							className={
+								v.key === view
+									? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
+									: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
+							}
+						>
+							{t(v.label)}
+						</NavLink>
+					))}
+				</div>
+				{options.length > 0 && (
+					<form method="get" className="flex flex-wrap items-center gap-2 text-xs sm:ml-auto">
+						<input type="hidden" name="view" value={view} />
+						<label className="flex items-center gap-2 text-muted">
+							<span>{t("lb.col.benchmark")}</span>
+							<select
+								className="rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+								name="benchmark"
+								defaultValue={benchmark}
+							>
+								<option value="">{t("common.all")}</option>
+								{options.map(([key, name]) => <option key={key} value={key}>{name}</option>)}
+							</select>
+						</label>
+						<button className="rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-canvas transition-opacity hover:opacity-90">
+							{t("common.filter")}
+						</button>
+					</form>
+				)}
 			</div>
-			{options.length > 0 && (
-				<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
-					<input type="hidden" name="view" value={view} />
-					<label className="text-sm text-muted">{t("lb.col.benchmark")}
-						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="benchmark" defaultValue={benchmark}>
-							<option value="">{t("common.all")}</option>
-							{options.map(([key, name]) => <option key={key} value={key}>{name}</option>)}
-						</select>
-					</label>
-					<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
-				</form>
-			)}
 
 			{view === "aggregate" ? (
-				<div className="mb-6 rounded-lg border border-warn/30 bg-warn-bg px-4 py-3 text-sm text-warn">
+				<div className="mb-6 rounded-xl border border-warn/30 bg-warn-bg px-4 py-3 text-xs leading-relaxed text-warn">
 					{t("lb.aggregateWarning")}
 				</div>
 			) : null}
@@ -98,8 +107,8 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 			)}
 
 			{scatter.length > 0 && (
-				<section className="mt-12">
-					<h2 className="mb-1 text-xl">{t("lb.scatter.title")}</h2>
+				<section className="mt-10">
+					<h2 className="mb-1 text-lg font-semibold tracking-tight text-ink">{t("lb.scatter.title")}</h2>
 					<p className="mb-4 max-w-2xl text-sm text-muted">{t("lb.scatter.lede")}</p>
 					<Card>
 						<SimVsRealScatter data={scatter} />
@@ -113,10 +122,10 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 	const { t } = useT();
 	return (
-		<div className="overflow-x-auto rounded-lg border border-border bg-surface">
+		<div className="overflow-x-auto rounded-xl border border-border bg-surface">
 			<table className="w-full text-sm">
 				<thead>
-					<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
+					<tr className="border-b border-border text-left text-[11px] font-medium uppercase tracking-wider text-faint">
 						<th className="px-4 py-3 font-medium">{t("lb.col.model")}</th>
 						<th className="px-4 py-3 font-medium">{t("lb.col.benchmark")}</th>
 						<th className="px-4 py-3 font-medium text-right">{t("lb.col.rank")}</th>
@@ -125,18 +134,18 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 						<th className="px-4 py-3 font-medium">{t("lb.col.source")}</th>
 					</tr>
 				</thead>
-				<tbody>
+				<tbody className="divide-y divide-border">
 					{rows.map((r) => (
 						<tr
 							key={`${r.benchmarkKey}-${r.modelSlug}-${r.metric}`}
-							className="border-b border-border last:border-0"
+							className="transition-colors hover:bg-surface-hover"
 						>
-							<td className="px-4 py-3 font-medium text-ink">
-								<Link to={`/models/${r.modelSlug}`} className="hover:text-clay">
+							<td className="px-4 py-3.5 font-medium text-ink">
+								<Link to={`/models/${r.modelSlug}`} className="transition-colors hover:text-accent">
 									{r.modelName}
 								</Link>
 							</td>
-							<td className="px-4 py-3">
+							<td className="px-4 py-3.5">
 								<div className="flex items-center gap-2">
 									<Badge tone={r.benchmarkKind === "real" ? "real" : "sim"}>
 										{r.benchmarkKind}
@@ -147,14 +156,14 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 									<div className="mt-1 text-xs text-warn">⚠ {r.comparabilityFlag}</div>
 								) : null}
 							</td>
-							<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(r.rank)}</td>
-							<td className="tnum px-4 py-3 text-right text-ink">
+							<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(r.rank)}</td>
+							<td className="tnum px-4 py-3.5 text-right font-medium text-ink">
 								{fmtPct(r.successRate)}
 							</td>
-							<td className="tnum px-4 py-3 text-right text-muted">
+							<td className="tnum px-4 py-3.5 text-right text-muted">
 								{fmtNum(r.score)}{r.score != null && r.metric === "elo" ? " Elo" : r.metric === "avg_len" ? " / 5" : ""}
 							</td>
-							<td className="px-4 py-3">
+							<td className="px-4 py-3.5">
 								<div className="flex flex-col gap-1">
 									<SourceTag
 										source={r.provenance.sourceKey}

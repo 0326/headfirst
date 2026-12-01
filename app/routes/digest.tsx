@@ -1,8 +1,9 @@
+import { ArrowUpRight } from "lucide-react";
 import type { Route } from "./+types/digest";
 import { listEvents, listNewsItems, listPapers } from "../../workers/db";
 import { getLatestDigest, listDigestEditions } from "../../workers/pipeline/digest";
 import { NewsCard } from "../components/NewsCard";
-import { PageHeader, Card, EmptyState, SourceTag, Badge, EventTitle } from "../components/ui";
+import { PageHeader, Card, EmptyState, Badge, EventTitle } from "../components/ui";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
@@ -40,31 +41,37 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 	const { t, lang } = useT();
 	const empty = !news.length && !events.length && !papers.length;
 	return (
-		<div>
-			<PageHeader title={t("dg.title")} lede={t("dg.lede")} />
-			<div className="mb-5 flex flex-wrap gap-4 text-sm">
-				<a href="/digest.rss" className="text-clay hover:underline">
-					{t("dg.rss")}
-				</a>
-				<a href="/feed.xml" className="text-clay hover:underline">
-					{t("dg.newsRss")}
-				</a>
-			</div>
+		<div className="max-w-4xl">
+			<PageHeader
+				title={t("dg.title")}
+				lede={t("dg.lede")}
+				flag={
+					<div className="ml-auto flex items-center gap-3 text-xs font-medium">
+						<a href="/feed.xml" className="text-accent hover:text-accent-deep hover:underline">
+							{t("dg.newsRss")}
+						</a>
+						<span className="text-border-strong">·</span>
+						<a href="/digest.rss" className="text-muted hover:text-ink hover:underline">
+							{t("dg.rss")}
+						</a>
+					</div>
+				}
+			/>
 
 			{digest ? (
-				<Card className="mb-8 border-l-2 border-l-clay">
-					<div className="mb-2 flex items-center gap-2">
-						<Badge tone="good">{t(digest.judged ? "dg.badge" : "dg.sources")}</Badge>
-						<span className="text-xs text-faint">
+				<Card className="mb-10 border-l-2 border-l-accent p-6">
+					<div className="mb-3 flex items-center gap-2.5">
+						<Badge tone="accent">{t(digest.judged ? "dg.badge" : "dg.sources")}</Badge>
+						<span className="tnum text-xs text-faint">
 							{t("dg.generated")} {relTime(digest.generatedAt)}
 						</span>
 					</div>
-					<p className="whitespace-pre-line leading-relaxed text-ink">
+					<p className="max-w-3xl whitespace-pre-line text-[15px] leading-7 text-ink">
 						{lang === "zh" && digest.textZh ? digest.textZh : digest.text}
 					</p>
 				</Card>
 			) : (
-				<p className="mb-6 text-sm text-faint">{t("dg.none")}</p>
+				<p className="mb-8 text-sm text-faint">{t("dg.none")}</p>
 			)}
 
 			{empty ? (
@@ -73,8 +80,10 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 				<div className="space-y-10">
 					{news.length > 0 && (
 						<section>
-							<h2 className="mb-3 text-lg font-semibold text-ink">{t("dg.topNews")}</h2>
-							<div className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
+							<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+								{t("dg.topNews")}
+							</h2>
+							<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 								{news.map((item) => (
 									<NewsCard key={item.urlHash} item={item} variant="stream" />
 								))}
@@ -84,35 +93,49 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 
 					{papers.length > 0 && (
 						<section>
-							<h2 className="mb-3 text-xl">{t("dg.notablePapers")}</h2>
-							<div className="space-y-3">
+							<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+								{t("dg.notablePapers")}
+							</h2>
+							<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 								{papers.map((p) => (
-									<Card key={p.arxivId}>
-										<h3 className="text-base text-ink">{p.title}</h3>
-										<p className="mt-1 text-sm text-muted">
-											{p.summaryTwoSentence ?? p.abstract.slice(0, 160) + "…"}
-										</p>
-										<div className="mt-2">
-											<SourceTag
-												source="arXiv"
-												url={`https://arxiv.org/abs/${p.arxivId}`}
-												at={p.publishedAt}
-											/>
+									<article
+										key={p.arxivId}
+										className="group px-5 py-5 transition-colors hover:bg-surface-hover sm:px-6"
+									>
+										<div className="flex items-center gap-2 text-xs text-faint">
+											<span className="font-medium text-muted">arXiv</span>
+											<span className="tnum">{fmtDate(p.publishedAt)}</span>
 										</div>
-									</Card>
+										<h3 className="mt-1.5 text-[16px] font-semibold leading-snug text-ink">
+											<a
+												href={`https://arxiv.org/abs/${p.arxivId}`}
+												target="_blank"
+												rel="noreferrer"
+												className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
+											>
+												<span>{p.title}</span>
+												<ArrowUpRight className="inline h-3.5 w-3.5 shrink-0 translate-y-0.5 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
+											</a>
+										</h3>
+										<p className="mt-1.5 line-clamp-2 text-[14px] leading-relaxed text-muted">
+											{p.summaryTwoSentence ?? p.abstract}
+										</p>
+									</article>
 								))}
 							</div>
 						</section>
 					)}
 
-					{events.length > 0 && (
+					{news.length === 0 && events.length > 0 && (
 						<section>
-							<h2 className="mb-3 text-xl">{t("dg.momentum")}</h2>
-							<ul className="space-y-2">
+							<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+								{t("dg.momentum")}
+							</h2>
+							<ul className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 								{events.map((ev, i) => (
-									<li key={i} className="flex items-baseline justify-between gap-3 border-b border-border pb-2 text-sm last:border-0">
+									<li key={i} className="flex items-baseline justify-between gap-3 px-5 py-3.5 text-sm">
 										<EventTitle event={ev} />
-										<span className="shrink-0 text-xs text-faint">{fmtDate(ev.occurredAt)}</span>
+										<span className="tnum shrink-0 text-xs text-faint">{fmtDate(ev.occurredAt)}</span>
 									</li>
 								))}
 							</ul>
@@ -122,18 +145,22 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 			)}
 
 			{editions.length > 0 && (
-				<section className="mt-10 space-y-2">
-					<h2 className="text-xl">{t("dg.archive")}</h2>
-					{editions.map((edition) => (
-						<details key={edition.generatedAt} className="rounded-lg border border-border bg-surface p-3">
-							<summary className="cursor-pointer text-sm text-ink">
-								{edition.day ?? edition.week ?? fmtDate(edition.generatedAt)}
-							</summary>
-							<p className="mt-2 whitespace-pre-line text-sm text-muted">
-								{lang === "zh" && edition.textZh ? edition.textZh : edition.text}
-							</p>
-						</details>
-					))}
+				<section className="mt-10">
+					<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+						{t("dg.archive")}
+					</h2>
+					<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
+						{editions.map((edition) => (
+							<details key={edition.generatedAt} className="px-5 py-3.5">
+								<summary className="tnum cursor-pointer select-none text-sm font-medium text-ink hover:text-accent">
+									{edition.day ?? edition.week ?? fmtDate(edition.generatedAt)}
+								</summary>
+								<p className="mt-2.5 max-w-3xl whitespace-pre-line text-sm leading-relaxed text-muted">
+									{lang === "zh" && edition.textZh ? edition.textZh : edition.text}
+								</p>
+							</details>
+						))}
+					</div>
 				</section>
 			)}
 		</div>

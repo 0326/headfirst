@@ -71,13 +71,13 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 				</Card>
 			)}
 
-			<div className="mb-6 flex flex-wrap items-center gap-2">
+			<div className="mb-5 flex flex-wrap items-center gap-1.5">
 				<a
 					href="/datasets"
 					className={
 						robotType
-							? "rounded-full border border-border px-3 py-1 text-xs text-muted hover:text-ink"
-							: "rounded-full border border-border bg-clay-bg px-3 py-1 text-xs text-clay-deep"
+							? "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
+							: "rounded-md bg-ink px-2.5 py-1.5 text-xs font-semibold text-canvas"
 					}
 				>
 					{t("common.all")}
@@ -88,31 +88,47 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 						href={`/datasets?robot=${encodeURIComponent(f.type)}`}
 						className={
 							robotType === f.type
-								? "rounded-full border border-border bg-clay-bg px-3 py-1 text-xs text-clay-deep"
-								: "rounded-full border border-border px-3 py-1 text-xs text-muted hover:text-ink"
+								? "rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
+								: "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
 						}
 					>
-						{f.type} <span className="text-faint">{f.count}</span>
+						{f.type} <span className="tnum text-faint">{f.count}</span>
 					</a>
 				))}
 			</div>
 
-			<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
+			<form method="get" className="mb-6 flex flex-wrap items-center gap-3 text-xs">
 				{robotType && <input type="hidden" name="robot" value={robotType} />}
-				<label className="text-sm text-muted">{t("ds.minFps")}
-					<input className="ml-2 w-20 rounded border border-border bg-surface px-2 py-1" type="number" min="0" name="fps" defaultValue={minimumFps || undefined} />
+				<label className="flex items-center gap-2 text-muted">
+					<span>{t("ds.minFps")}</span>
+					<input
+						className="w-20 rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+						type="number"
+						min="0"
+						name="fps"
+						defaultValue={minimumFps || undefined}
+					/>
 				</label>
-				<label className="text-sm text-muted">{t("ds.minCameras")}
-					<input className="ml-2 w-20 rounded border border-border bg-surface px-2 py-1" type="number" min="0" name="cameras" defaultValue={minimumCameras || undefined} />
+				<label className="flex items-center gap-2 text-muted">
+					<span>{t("ds.minCameras")}</span>
+					<input
+						className="w-20 rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+						type="number"
+						min="0"
+						name="cameras"
+						defaultValue={minimumCameras || undefined}
+					/>
 				</label>
-				<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
+				<button className="rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-canvas transition-opacity hover:opacity-90">
+					{t("common.filter")}
+				</button>
 			</form>
 
 			{datasets.length ? (
-				<div className="overflow-x-auto rounded-lg border border-border bg-surface">
+				<div className="overflow-x-auto rounded-xl border border-border bg-surface">
 					<table className="w-full text-sm">
 						<thead>
-							<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
+							<tr className="border-b border-border text-left text-[11px] font-medium uppercase tracking-wider text-faint">
 								<th className="px-4 py-3 font-medium">{t("ds.col.dataset")}</th>
 								<th className="px-4 py-3 font-medium">{t("ds.col.robot")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("ds.col.episodes")}</th>
@@ -122,29 +138,33 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 								<th className="px-4 py-3 font-medium">{t("ds.col.license")}</th>
 							</tr>
 						</thead>
-						<tbody>
+						<tbody className="divide-y divide-border">
 							{datasets.map((d) => (
-								<tr key={d.hubId} className="border-b border-border last:border-0">
-									<td className="px-4 py-3">
+								<tr key={d.hubId} className="transition-colors hover:bg-surface-hover">
+									<td className="px-4 py-3.5">
 										<a
 											href={`https://huggingface.co/datasets/${d.hubId}`}
 											target="_blank"
 											rel="noreferrer"
-											className="font-medium text-ink hover:text-clay"
+											className="font-medium text-ink transition-colors hover:text-accent"
 										>
 											{d.name}
 										</a>
 										<div className="text-xs text-faint">{d.hubId}</div>
-										{d.metadata && <a className="text-xs text-clay hover:underline" href={d.metadata.url}>{t("ds.metadata")}</a>}
+										{d.metadata && (
+											<a className="text-xs text-accent hover:underline" href={d.metadata.url}>
+												{t("ds.metadata")}
+											</a>
+										)}
 									</td>
-									<td className="px-4 py-3">
+									<td className="px-4 py-3.5">
 										{d.robotType ? <Badge>{d.robotType}</Badge> : <span className="text-faint">—</span>}
 									</td>
-									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.episodes)}</td>
-									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.fps)}</td>
-									<td className="tnum px-4 py-3 text-right text-muted">{fmtNum(d.cameras)}</td>
-									<td className="tnum px-4 py-3 text-right text-ink">{fmtNum(d.downloads)}</td>
-									<td className="px-4 py-3 text-xs text-muted">{d.license ?? "—"}</td>
+									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.episodes)}</td>
+									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.fps)}</td>
+									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.cameras)}</td>
+									<td className="tnum px-4 py-3.5 text-right font-medium text-ink">{fmtNum(d.downloads)}</td>
+									<td className="px-4 py-3.5 text-xs text-muted">{d.license ?? "—"}</td>
 								</tr>
 							))}
 						</tbody>

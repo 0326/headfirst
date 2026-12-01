@@ -1,6 +1,7 @@
+import { ArrowUpRight } from "lucide-react";
 import type { Route } from "./+types/papers";
 import { listPapers } from "../../workers/db";
-import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
+import { PageHeader, Badge, EmptyState } from "../components/ui";
 import { JsonLd } from "../components/JsonLd";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -53,59 +54,76 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 	};
 	const { t } = useT();
 	return (
-		<div>
+		<div className="max-w-4xl">
 			<JsonLd data={jsonLd} />
 			<PageHeader title={t("pp.title")} lede={t("pp.lede")} />
 			{(benchmarks.length > 0 || embodiments.length > 0) && (
-				<form method="get" className="mb-6 flex flex-wrap items-end gap-3">
-					<label className="text-sm text-muted">{t("lb.col.benchmark")}
-						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="benchmark" defaultValue={benchmark}>
+				<form method="get" className="mb-6 flex flex-wrap items-center gap-2.5 text-xs">
+					<label className="flex items-center gap-2 text-muted">
+						<span>{t("lb.col.benchmark")}</span>
+						<select
+							className="rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+							name="benchmark"
+							defaultValue={benchmark}
+						>
 							<option value="">{t("common.all")}</option>
 							{benchmarks.map((key) => <option key={key}>{key}</option>)}
 						</select>
 					</label>
-					<label className="text-sm text-muted">{t("pp.embodiment")}
-						<select className="ml-2 rounded border border-border bg-surface px-2 py-1" name="embodiment" defaultValue={embodiment}>
+					<label className="flex items-center gap-2 text-muted">
+						<span>{t("pp.embodiment")}</span>
+						<select
+							className="rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs text-ink focus:border-accent focus:outline-none"
+							name="embodiment"
+							defaultValue={embodiment}
+						>
 							<option value="">{t("common.all")}</option>
 							{embodiments.map((key) => <option key={key}>{key}</option>)}
 						</select>
 					</label>
-					<button className="rounded border border-border bg-surface px-3 py-1 text-sm hover:text-clay">{t("common.filter")}</button>
+					<button className="rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-canvas transition-opacity hover:opacity-90">
+						{t("common.filter")}
+					</button>
 				</form>
 			)}
 			{papers.length ? (
-				<div className="space-y-3">
+				<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 					{papers.map((p) => (
-						<Card key={p.arxivId}>
-							<div className="flex items-start justify-between gap-4">
-								<div className="min-w-0">
-									<h2 className="text-base text-ink">{p.title}</h2>
-									<p className="mt-1 text-sm text-muted">
-										{p.summaryTwoSentence ?? p.abstract.slice(0, 240) + "…"}
-									</p>
-									<div className="mt-2 flex flex-wrap gap-1.5">
-										{p.embodiment ? <Badge tone="real">{p.embodiment}</Badge> : null}
-										{p.benchmarks.map((b) => (
-											<Badge key={b} tone="sim">
-												{b}
-											</Badge>
-										))}
-										{p.tasks.slice(0, 4).map((t) => (
-											<Badge key={t}>{t}</Badge>
-										))}
-										{!p.classifiedAt ? <Badge tone="warn">{t("pp.unclassified")}</Badge> : null}
-									</div>
-								</div>
-								<span className="shrink-0 text-xs text-faint">{fmtDate(p.publishedAt)}</span>
+						<article
+							key={p.arxivId}
+							className="group px-5 py-5 transition-colors hover:bg-surface-hover sm:px-6"
+						>
+							{/* Quiet meta row */}
+							<div className="flex flex-wrap items-center gap-2 text-xs text-faint">
+								<span className="tnum">{fmtDate(p.publishedAt)}</span>
+								<span className="font-medium text-muted">arXiv:{p.arxivId}</span>
+								{p.embodiment ? <Badge tone="real">{p.embodiment}</Badge> : null}
+								{p.benchmarks.slice(0, 2).map((b) => (
+									<Badge key={b} tone="sim">
+										{b}
+									</Badge>
+								))}
+								{!p.classifiedAt ? <Badge tone="warn">{t("pp.unclassified")}</Badge> : null}
 							</div>
-							<div className="mt-3">
-								<SourceTag
-									source="arXiv"
-									url={`https://arxiv.org/abs/${p.arxivId}`}
-									at={p.publishedAt}
-								/>
-							</div>
-						</Card>
+
+							{/* Clear headline */}
+							<h2 className="mt-2 text-[17px] font-semibold leading-snug tracking-tight text-ink">
+								<a
+									href={`https://arxiv.org/abs/${p.arxivId}`}
+									target="_blank"
+									rel="noreferrer"
+									className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
+								>
+									<span>{p.title}</span>
+									<ArrowUpRight className="inline h-3.5 w-3.5 shrink-0 translate-y-0.5 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
+								</a>
+							</h2>
+
+							{/* Calm 2-line summary */}
+							<p className="mt-2 line-clamp-2 text-[14px] leading-relaxed text-muted">
+								{p.summaryTwoSentence ?? p.abstract}
+							</p>
+						</article>
 					))}
 				</div>
 			) : (

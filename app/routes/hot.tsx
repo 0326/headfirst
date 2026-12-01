@@ -40,129 +40,159 @@ export async function loader({ context }: Route.LoaderArgs) {
 export default function Hot({ loaderData }: Route.ComponentProps) {
 	const { stories } = loaderData;
 	const { t, lang } = useT();
+	const [topStory, ...restStories] = stories;
+
+	function renderStoryContent(story: (typeof stories)[number], isLead: boolean) {
+		const lead = story.lead;
+		const title =
+			lang === "zh"
+				? (lead.titleZh ?? lead.rawTitle)
+				: (lead.titleEn ?? lead.rawTitle);
+		const summary =
+			lang === "zh"
+				? (lead.summaryZh ?? lead.summaryEn ?? lead.rawBody?.slice(0, 200))
+				: (lead.summaryEn ?? lead.rawBody?.slice(0, 200) ?? lead.summaryZh);
+		const hasAiNote = Boolean(lead.reasonZh && lang === "zh");
+
+		return (
+			<div className="min-w-0 flex-1">
+				<div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-faint">
+					<span className="tnum font-semibold text-accent">
+						+{story.heatScore.toLocaleString()} {t("hot.heat")}
+					</span>
+					{story.sourceCount > 1 ? (
+						<span className="font-medium text-muted">
+							{t("hot.sourcesCount", { n: story.sourceCount })}
+						</span>
+					) : (
+						<span className="font-medium text-muted">{lead.sourceName}</span>
+					)}
+					{lead.sourceTier === "T1" ? (
+						<span className="rounded bg-real-bg px-1.5 py-0.5 text-[10px] font-semibold text-real">
+							{t(TIER_KEY.T1)}
+						</span>
+					) : null}
+					<span className="hidden text-faint/80 sm:inline">{t(CATEGORY_KEY[lead.category])}</span>
+					{story.maxScore ? (
+						<span className="tnum ml-auto text-[11px] font-medium text-faint">
+							{story.maxScore}
+						</span>
+					) : null}
+				</div>
+
+				<h2
+					className={
+						isLead
+							? "mt-2.5 text-xl font-semibold leading-snug tracking-tight text-ink sm:text-[22px]"
+							: "mt-2 text-[17px] font-semibold leading-snug tracking-tight text-ink"
+					}
+				>
+					<a
+						href={lead.url}
+						target="_blank"
+						rel="noreferrer"
+						className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
+					>
+						<span>{title}</span>
+						<ArrowUpRight className="inline h-3.5 w-3.5 shrink-0 translate-y-0.5 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
+					</a>
+				</h2>
+
+				{summary ? (
+					<p className="mt-2 line-clamp-2 text-[14px] leading-relaxed text-muted">{summary}</p>
+				) : null}
+
+				{hasAiNote || story.coverage.length > 1 ? (
+					<div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
+						{hasAiNote ? (
+							<details className="inline-block open:w-full">
+								<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
+									<span>{t("news.reason")}</span>
+									<ChevronDown className="h-3 w-3" />
+								</summary>
+								<p className="mt-2 rounded-md bg-surface-soft px-3 py-2 text-xs leading-relaxed text-muted">
+									{lead.reasonZh}
+								</p>
+							</details>
+						) : null}
+
+						{story.coverage.length > 1 ? (
+							<details className="inline-block open:w-full">
+								<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-muted hover:text-accent">
+									<span>{t("hot.coverageTimeline", { n: story.coverage.length })}</span>
+									<ChevronDown className="h-3 w-3" />
+								</summary>
+								<ul className="mt-2 space-y-1.5 rounded-md bg-surface-soft/70 px-3 py-2 text-xs">
+									{story.coverage.map((c) => (
+										<li key={c.url} className="flex items-baseline justify-between gap-3">
+											<a
+												href={c.url}
+												target="_blank"
+												rel="noreferrer"
+												className="min-w-0 truncate text-muted transition-colors hover:text-accent hover:underline"
+											>
+												<span className="mr-1.5 font-medium text-ink">{c.sourceName}</span>
+												{lang === "zh" ? (c.titleZh ?? c.rawTitle) : c.rawTitle}
+											</a>
+											<span className="tnum shrink-0 text-[11px] text-faint">
+												{fmtDate(c.publishedAt)}
+											</span>
+										</li>
+									))}
+								</ul>
+							</details>
+						) : null}
+					</div>
+				) : null}
+			</div>
+		);
+	}
 
 	return (
 		<div>
 			<PageHeader title={t("hot.title")} lede={t("hot.lede")} />
-			{stories.length === 0 ? (
+			{!topStory ? (
 				<EmptyState>{t("hot.empty")}</EmptyState>
 			) : (
-				<ol className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
-					{stories.map((story, idx) => {
-						const lead = story.lead;
-						const title =
-							lang === "zh"
-								? (lead.titleZh ?? lead.rawTitle)
-								: (lead.titleEn ?? lead.rawTitle);
-						const summary =
-							lang === "zh"
-								? (lead.summaryZh ?? lead.summaryEn ?? lead.rawBody?.slice(0, 220))
-								: (lead.summaryEn ?? lead.rawBody?.slice(0, 220) ?? lead.summaryZh);
-						const tierClass =
-							lead.sourceTier === "T1"
-								? "text-real font-semibold"
-								: lead.sourceTier === "T1_5"
-									? "text-good font-medium"
-									: "text-faint";
+				<div className="space-y-6">
+					{/* #01 Featured Top Story */}
+					<article className="group rounded-xl border border-border bg-surface p-5 transition-colors hover:border-border-strong sm:p-6">
+						<div className="flex items-start gap-4">
+							<div className="tnum flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent-bg text-sm font-bold text-accent-deep">
+								01
+							</div>
+							{renderStoryContent(topStory, true)}
+						</div>
+					</article>
 
-						return (
-							<li
-								key={story.storyKey}
-								className="group px-4 py-4 transition-colors hover:bg-surface-hover sm:px-5 sm:py-5"
-							>
-								<div className="flex items-start gap-4">
-									<div
-										className={
-											idx < 3
-												? "tnum flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-accent-bg text-sm font-bold text-accent-deep"
-												: "tnum flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-surface-soft text-xs font-semibold text-muted"
-										}
+					{/* #02-#25 Breathable Ranked List */}
+					{restStories.length > 0 ? (
+						<ol className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
+							{restStories.map((story, i) => {
+								const rank = i + 2;
+								return (
+									<li
+										key={story.storyKey}
+										className="group px-5 py-5 transition-colors hover:bg-surface-hover sm:px-6"
 									>
-										{String(idx + 1).padStart(2, "0")}
-									</div>
-
-									<div className="min-w-0 flex-1">
-										<div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
-											<span className="tnum font-semibold text-accent">
-												+{story.heatScore.toLocaleString()} {t("hot.heat")}
-											</span>
-											<span className="text-border-strong">·</span>
-											<span className="font-medium text-ink">
-												{t("hot.sourcesCount", { n: story.sourceCount })}
-											</span>
-											<span className="text-border-strong">·</span>
-											<span className={`text-[11px] ${tierClass}`}>
-												{t(TIER_KEY[lead.sourceTier])}
-											</span>
-											<span className="text-border-strong">·</span>
-											<span className="text-[11px] text-muted">
-												{t(CATEGORY_KEY[lead.category])}
-											</span>
-											{story.maxScore ? (
-												<span className="tnum ml-auto rounded bg-surface-soft px-2 py-0.5 text-[11px] font-medium text-muted">
-													{t("news.score")} {story.maxScore}
-												</span>
-											) : null}
-										</div>
-
-										<h2 className="mt-2 text-[17px] font-semibold leading-snug tracking-tight text-ink">
-											<a
-												href={lead.url}
-												target="_blank"
-												rel="noreferrer"
-												className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
+										<div className="flex items-start gap-4">
+											<div
+												className={
+													rank <= 3
+														? "tnum flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-accent-bg text-xs font-bold text-accent-deep"
+														: "tnum flex h-7 w-7 shrink-0 items-center justify-center text-xs font-semibold text-faint"
+												}
 											>
-												<span>{title}</span>
-												<ArrowUpRight className="inline h-3.5 w-3.5 shrink-0 translate-y-0.5 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
-											</a>
-										</h2>
-
-										{summary ? (
-											<p className="mt-1.5 text-[13.5px] leading-relaxed text-muted">{summary}</p>
-										) : null}
-
-										{lead.reasonZh && lang === "zh" ? (
-											<div className="mt-2.5 flex items-start gap-2 rounded-md bg-surface-soft/80 px-3 py-2 text-xs leading-relaxed text-ink">
-												<span className="mt-0.5 h-3.5 w-0.5 shrink-0 rounded-full bg-accent" />
-												<p>
-													<span className="font-semibold text-accent-deep">{t("news.reason")}：</span>
-													{lead.reasonZh}
-												</p>
+												{String(rank).padStart(2, "0")}
 											</div>
-										) : null}
-
-										{story.coverage.length > 1 ? (
-											<details className="mt-2.5 border-t border-border/70 pt-2 text-xs">
-												<summary className="inline-flex cursor-pointer select-none items-center gap-1 font-medium text-muted transition-colors hover:text-accent">
-													<ChevronDown className="h-3.5 w-3.5" />
-													<span>{t("hot.coverageTimeline", { n: story.coverage.length })}</span>
-												</summary>
-												<ul className="mt-2 space-y-1.5 pl-4">
-													{story.coverage.map((c) => (
-														<li key={c.url} className="flex items-baseline justify-between gap-3">
-															<a
-																href={c.url}
-																target="_blank"
-																rel="noreferrer"
-																className="min-w-0 truncate text-muted transition-colors hover:text-accent hover:underline"
-															>
-																<span className="mr-1.5 font-medium text-ink">{c.sourceName}</span>
-																{lang === "zh" ? (c.titleZh ?? c.rawTitle) : c.rawTitle}
-															</a>
-															<span className="tnum shrink-0 text-[11px] text-faint">
-																{fmtDate(c.publishedAt)}
-															</span>
-														</li>
-													))}
-												</ul>
-											</details>
-										) : null}
-									</div>
-								</div>
-							</li>
-						);
-					})}
-				</ol>
+											{renderStoryContent(story, false)}
+										</div>
+									</li>
+								);
+							})}
+						</ol>
+					) : null}
+				</div>
 			)}
 		</div>
 	);

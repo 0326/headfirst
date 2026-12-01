@@ -35,39 +35,39 @@ export default function About(_: Route.ComponentProps) {
 					<h2 className="mb-2 text-xl text-ink">{t("ab.openData.h")}</h2>
 					<p>
 						{t("ab.openData.p")}{" "}
-						<a className="text-clay hover:underline" href="/api/v1/news">
+						<a className="text-accent hover:underline" href="/api/v1/news">
 							/api/v1/news
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/api/v1/hot">
+						<a className="text-accent hover:underline" href="/api/v1/hot">
 							/api/v1/hot
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/feed.xml">
+						<a className="text-accent hover:underline" href="/feed.xml">
 							/feed.xml
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/llms.txt">
+						<a className="text-accent hover:underline" href="/llms.txt">
 							/llms.txt
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/data/news.json">
+						<a className="text-accent hover:underline" href="/data/news.json">
 							news
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/data/datasets.json">
+						<a className="text-accent hover:underline" href="/data/datasets.json">
 							datasets
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/data/leaderboard.json">
+						<a className="text-accent hover:underline" href="/data/leaderboard.json">
 							leaderboard
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/data/papers.json">
+						<a className="text-accent hover:underline" href="/data/papers.json">
 							papers
 						</a>
 						,{" "}
-						<a className="text-clay hover:underline" href="/data/models.json">
+						<a className="text-accent hover:underline" href="/data/models.json">
 							models
 						</a>
 						.

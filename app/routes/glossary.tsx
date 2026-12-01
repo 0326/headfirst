@@ -28,24 +28,26 @@ export default function Glossary(_: Route.ComponentProps) {
 		})),
 	};
 	return (
-		<div>
+		<div className="max-w-3xl">
 			<PageHeader title={t("gl.title")} lede={t("gl.lede")} />
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
 			/>
-			<dl className="space-y-6">
+			<dl className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 				{GLOSSARY.map((term) => (
-					<div key={term.slug} id={term.slug} className="border-b border-border pb-6 last:border-0">
-						<dt className="font-display text-lg font-semibold tracking-tight text-ink">{term.term}</dt>
-						<dd className="mt-1 max-w-2xl text-muted">{term.definition}</dd>
+					<div key={term.slug} id={term.slug} className="px-5 py-5 sm:px-6">
+						<dt className="font-display text-[17px] font-semibold tracking-tight text-ink">
+							{term.term}
+						</dt>
+						<dd className="mt-1.5 text-[14px] leading-relaxed text-muted">{term.definition}</dd>
 						{term.related?.length ? (
-							<dd className="mt-2 text-sm text-faint">
+							<dd className="mt-2.5 text-xs text-faint">
 								{t("common.seeAlso")}{" "}
 								{term.related.map((r, i) => (
 									<span key={r}>
-										{i > 0 ? ", " : ""}
-										<a href={`#${r}`} className="text-clay hover:underline">
+										{i > 0 ? " · " : ""}
+										<a href={`#${r}`} className="font-medium text-accent hover:underline">
 											{r}
 										</a>
 									</span>
