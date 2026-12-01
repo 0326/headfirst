@@ -43,8 +43,24 @@ export function normalizeTeamDomain(raw: string): string {
 	return trimmed.toLowerCase();
 }
 
+export function parseAllowedEmails(raw: string | undefined): string[] {
+	if (!raw) return [];
+	return raw
+		.split(",")
+		.map((e) => e.trim().toLowerCase())
+		.filter(Boolean);
+}
+
+/**
+ * Fail-closed: Cloudflare Access admin auth requires team domain, AUD tag,
+ * AND an explicit finite admin email allowlist (`CF_ACCESS_ALLOWED_EMAILS`).
+ */
 export function isCloudflareAccessConfigured(env: AccessEnv): boolean {
-	return Boolean(env.CF_ACCESS_TEAM_DOMAIN?.trim() && env.CF_ACCESS_AUD?.trim());
+	return Boolean(
+		env.CF_ACCESS_TEAM_DOMAIN?.trim() &&
+			env.CF_ACCESS_AUD?.trim() &&
+			parseAllowedEmails(env.CF_ACCESS_ALLOWED_EMAILS).length > 0,
+	);
 }
 
 /** Extract JWT from Cloudflare Access header or HttpOnly `CF_Authorization` cookie. */
@@ -183,14 +199,10 @@ export async function verifyCloudflareAccess(
 	if (typeof payload.exp !== "number" || payload.exp <= nowSec) return null;
 	if (typeof payload.nbf === "number" && payload.nbf > nowSec + 60) return null;
 
-	// 4. Optional email allowlist
+	// 4. Mandatory finite admin email allowlist (defense in depth alongside Zero Trust policy)
 	const email = (payload.email ?? "").trim().toLowerCase();
-	if (env.CF_ACCESS_ALLOWED_EMAILS?.trim()) {
-		const allowed = env.CF_ACCESS_ALLOWED_EMAILS.split(",")
-			.map((e) => e.trim().toLowerCase())
-			.filter(Boolean);
-		if (!email || !allowed.includes(email)) return null;
-	}
+	const allowed = parseAllowedEmails(env.CF_ACCESS_ALLOWED_EMAILS);
+	if (!email || allowed.length === 0 || !allowed.includes(email)) return null;
 
 	// 5. Verify RS256 cryptographic signature against Cloudflare Access JWKS
 	let keys: JwkWithKid[];

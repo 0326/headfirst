@@ -46,11 +46,11 @@ Merges to `main` (and manual runs of **Actions → Deploy**) automatically run c
 
 1. In **Cloudflare Dashboard → Workers & Pages → `headfirst` → Settings → Variables and Secrets**, add your runtime secrets once:
    - `CF_ACCESS_TEAM_DOMAIN` (your Zero Trust team domain, e.g. `myteam.cloudflareaccess.com`)
-   - `CF_ACCESS_AUD` (Cloudflare Access Application Audience tag for `/admin` + `/api/admin*`)
-   - `CF_ACCESS_ALLOWED_EMAILS` (optional comma-separated admin email allowlist)
+   - `CF_ACCESS_AUD` (Cloudflare Access Application Audience tag protecting `/admin*` and `/api/admin*`)
+   - `CF_ACCESS_ALLOWED_EMAILS` (**required** comma-separated finite admin email allowlist — fail-closed)
    - `DEEPSEEK_API_KEY` (primary Chinese editorial LLM)
    - `GEMINI_API_KEY` (automatic failover LLM)
-   - `INGEST_TOKEN` (external push token for `POST /api/ingest/items`)
+   - `INGEST_TOKEN` (headless external push token for `POST /api/ingest/items`)
    - Optional: `ADMIN_TOKEN` (programmatic CLI fallback; omit or set `ADMIN_DISABLE_BEARER=true` for Zero-Trust-only), `GITHUB_TOKEN`, `FEISHU_WEBHOOK_URL`, `DINGTALK_WEBHOOK_URL`
 2. In **GitHub Repo → Settings → Secrets and variables → Actions**, add:
    - `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + D1 Edit permissions)

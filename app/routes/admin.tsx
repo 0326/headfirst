@@ -68,19 +68,19 @@ function AccessSetupGuide() {
 				<ol className="list-decimal space-y-2.5 pl-5 leading-relaxed">
 					<li>
 						打开 <strong>Cloudflare Zero Trust → Access → Applications → Add an application → Self-hosted</strong>，
-						添加域名路径 <code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/admin*</code>
-						（并添加第二条路径或同一应用下的 <code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/admin*</code>、
-						<code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/ingest*</code>、
-						<code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/news/enrich</code>、
-						<code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/digest/generate</code>、
-						<code className="rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/notify*</code>）。
+						只需添加 <strong>2 条路径</strong>：
+						<code className="mx-1 rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/admin*</code>
+						与
+						<code className="mx-1 rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/admin*</code>
+						（前台公开页面与 API 完全不受影响）。
 					</li>
 					<li>
-						配置 <strong>Policy（策略）</strong>：Action 选 <strong>Allow</strong>，Include 选 <strong>Emails</strong> 填入你自己的邮箱（推荐开启 Email One-Time PIN 或 GitHub 登录）。
+						配置 <strong>Policy（白名单策略）</strong>：Action 选 <strong>Allow</strong>，Include 选 <strong>Emails</strong>，
+						<strong>只填允许登录的有限管理员邮箱</strong>（Cloudflare Access 默认拒绝其他所有账号）。
 					</li>
 					<li>
 						保存应用后复制 <strong>Application Audience (AUD) Tag</strong>，到{" "}
-						<strong>Workers &amp; Pages → headfirst → Settings → Variables and Secrets</strong> 添加：
+						<strong>Workers &amp; Pages → headfirst → Settings → Variables and Secrets</strong> 添加以下 3 个 Secret（缺一不可）：
 						<ul className="mt-2 space-y-1 pl-4 text-xs">
 							<li>
 								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_TEAM_DOMAIN</code>
@@ -88,11 +88,11 @@ function AccessSetupGuide() {
 							</li>
 							<li>
 								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_AUD</code>
-								（上面复制的 AUD Tag，建议选 Secret）
+								（上面复制的 AUD Tag）
 							</li>
 							<li>
 								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_ALLOWED_EMAILS</code>
-								（可选，逗号分隔的管理员邮箱白名单）
+								（必填，逗号分隔的有限管理员邮箱白名单，Worker 二次强校验）
 							</li>
 						</ul>
 					</li>
@@ -193,7 +193,7 @@ function AdminConsole({ email }: { email: string }) {
 		setNotice(null);
 		setError(null);
 		try {
-			const res = await apiFetch<Record<string, unknown>>("/api/ingest/items?enrich=1", {
+			const res = await apiFetch<Record<string, unknown>>("/api/admin/items?enrich=1", {
 				method: "POST",
 				body: JSON.stringify({
 					url: pushUrl.trim(),
@@ -333,7 +333,7 @@ function AdminConsole({ email }: { email: string }) {
 				<div className="flex flex-wrap gap-2">
 					<button
 						type="button"
-						onClick={() => void runAction("抓取具身资讯源", "/api/ingest/hourly?source=embodied-news")}
+						onClick={() => void runAction("抓取具身资讯源", "/api/admin/ingest/hourly?source=embodied-news")}
 						disabled={busy !== null}
 						className="rounded-md bg-ink px-3.5 py-2 text-xs font-medium text-canvas transition-colors hover:bg-accent disabled:opacity-50"
 					>
@@ -341,7 +341,7 @@ function AdminConsole({ email }: { email: string }) {
 					</button>
 					<button
 						type="button"
-						onClick={() => void runAction("AI 中文打分与改写", "/api/news/enrich?limit=10")}
+						onClick={() => void runAction("AI 中文打分与改写", "/api/admin/news/enrich?limit=10")}
 						disabled={busy !== null}
 						className="rounded-md bg-accent px-3.5 py-2 text-xs font-medium text-white transition-colors hover:bg-accent-deep disabled:opacity-50"
 					>
@@ -349,7 +349,7 @@ function AdminConsole({ email }: { email: string }) {
 					</button>
 					<button
 						type="button"
-						onClick={() => void runAction("生成今日具身日报", "/api/digest/generate")}
+						onClick={() => void runAction("生成今日具身日报", "/api/admin/digest/generate")}
 						disabled={busy !== null}
 						className="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent disabled:opacity-50"
 					>
@@ -357,7 +357,7 @@ function AdminConsole({ email }: { email: string }) {
 					</button>
 					<button
 						type="button"
-						onClick={() => void runAction("推送日报到群机器人", "/api/notify/daily")}
+						onClick={() => void runAction("推送日报到群机器人", "/api/admin/notify/daily")}
 						disabled={busy !== null}
 						className="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent disabled:opacity-50"
 					>

@@ -56,6 +56,7 @@ afterEach(() => {
 const baseEnv: AccessEnv = {
 	CF_ACCESS_TEAM_DOMAIN: "headfirst.cloudflareaccess.com",
 	CF_ACCESS_AUD: "aud-tag-123456",
+	CF_ACCESS_ALLOWED_EMAILS: "founder@headfirst.tech",
 };
 
 function stubJwks() {
@@ -168,7 +169,7 @@ describe("verifyCloudflareAccess", () => {
 		).toBeNull();
 	});
 
-	it("enforces CF_ACCESS_ALLOWED_EMAILS allowlist when configured", async () => {
+	it("fails closed when CF_ACCESS_ALLOWED_EMAILS is missing and enforces explicit allowlist", async () => {
 		stubJwks();
 		const jwt = await signJwt({
 			iss: "https://headfirst.cloudflareaccess.com",
@@ -179,6 +180,12 @@ describe("verifyCloudflareAccess", () => {
 		const req = new Request("https://headfirst.tech/admin", {
 			headers: { "Cf-Access-Jwt-Assertion": jwt },
 		});
+		expect(
+			await verifyCloudflareAccess(req, {
+				CF_ACCESS_TEAM_DOMAIN: baseEnv.CF_ACCESS_TEAM_DOMAIN,
+				CF_ACCESS_AUD: baseEnv.CF_ACCESS_AUD,
+			}),
+		).toBeNull();
 		expect(
 			await verifyCloudflareAccess(req, {
 				...baseEnv,
