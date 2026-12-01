@@ -21,6 +21,10 @@ import {
 	patchAdminNewsItem,
 	setIssueReportResolved,
 } from "./db";
+import {
+	verifyCloudflareAccess,
+	type AccessEnv,
+} from "./auth/access";
 import { getLlmStatus, type LlmEnv } from "./llm";
 import { runIngestion } from "./pipeline/ingest";
 import { generateDigest, getLatestDigest } from "./pipeline/digest";
@@ -35,7 +39,8 @@ import { ADAPTERS } from "./sources";
  */
 type ApiEnv = {
 	Bindings: LlmEnv &
-		NotifyEnv & {
+		NotifyEnv &
+		AccessEnv & {
 			ADMIN_TOKEN?: string;
 			INGEST_TOKEN?: string;
 		};
@@ -52,19 +57,34 @@ function tokenMatches(authorization: string | undefined, expected: string | unde
 }
 
 const requireAdmin: MiddlewareHandler<ApiEnv> = async (c, next) => {
-	if (!tokenMatches(c.req.header("Authorization"), c.env.ADMIN_TOKEN)) {
-		return c.json({ error: "Unauthorized" }, 401, {
-			"WWW-Authenticate": "Bearer",
-		});
+	// 1. Primary (browser / Zero Trust): cryptographically verified Cloudflare Access JWT
+	const accessUser = await verifyCloudflareAccess(c.req.raw, c.env);
+	if (accessUser) {
+		await next();
+		return;
 	}
-	await next();
+	// 2. Optional programmatic fallback: Bearer ADMIN_TOKEN (can be disabled via ADMIN_DISABLE_BEARER=true or removing ADMIN_TOKEN)
+	const bearerAllowed = c.env.ADMIN_DISABLE_BEARER?.trim().toLowerCase() !== "true";
+	if (bearerAllowed && tokenMatches(c.req.header("Authorization"), c.env.ADMIN_TOKEN)) {
+		await next();
+		return;
+	}
+	return c.json({ error: "Unauthorized" }, 401, {
+		"WWW-Authenticate": "Bearer",
+	});
 };
 
 const requireIngest: MiddlewareHandler<ApiEnv> = async (c, next) => {
+	const accessUser = await verifyCloudflareAccess(c.req.raw, c.env);
+	if (accessUser) {
+		await next();
+		return;
+	}
 	const auth = c.req.header("Authorization");
+	const bearerAdminAllowed = c.env.ADMIN_DISABLE_BEARER?.trim().toLowerCase() !== "true";
 	const ok =
 		tokenMatches(auth, c.env.INGEST_TOKEN) ||
-		tokenMatches(auth, c.env.ADMIN_TOKEN);
+		(bearerAdminAllowed && tokenMatches(auth, c.env.ADMIN_TOKEN));
 	if (!ok) {
 		return c.json({ error: "Unauthorized" }, 401, {
 			"WWW-Authenticate": "Bearer",
@@ -122,53 +142,62 @@ const pushBodySchema = z.union([
 	z.object({ items: z.array(ExternalNewsPushItem).min(1).max(50) }).transform((o) => o.items),
 ]);
 
-api.post(
-	"/api/ingest/items",
-	requireIngest,
-	bodyLimit({
-		maxSize: 256_000,
-		onError: (c) => c.json({ error: "Payload too large" }, 413),
-	}),
-	async (c) => {
-		const parsed = pushBodySchema.safeParse(await c.req.json().catch(() => null));
-		if (!parsed.success) {
-			return c.json({ error: "Invalid news item payload", details: parsed.error.issues.slice(0, 3) }, 400);
-		}
-		const enrich = c.req.query("enrich") === "1" || c.req.query("enrich") === "true";
-		const result = await ingestExternalNewsItems(c.env, parsed.data, { enrich });
-		return c.json({ ok: true, ...result });
-	},
-);
+const pushPayloadLimit = bodyLimit({
+	maxSize: 256_000,
+	onError: (c) => c.json({ error: "Payload too large" }, 413),
+});
 
-// Manual ingestion trigger (admin/debug) — same path the cron uses.
-api.post("/api/ingest/:bucket", requireAdmin, async (c) => {
+const handlePushItems: MiddlewareHandler<ApiEnv> = async (c) => {
+	const parsed = pushBodySchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) {
+		return c.json({ error: "Invalid news item payload", details: parsed.error.issues.slice(0, 3) }, 400);
+	}
+	const enrich = c.req.query("enrich") === "1" || c.req.query("enrich") === "true";
+	const result = await ingestExternalNewsItems(c.env, parsed.data, { enrich });
+	return c.json({ ok: true, ...result });
+};
+
+const handleTriggerIngest: MiddlewareHandler<ApiEnv> = async (c) => {
 	const bucket = c.req.param("bucket");
 	if (bucket !== "hourly" && bucket !== "daily") return c.json({ error: "Unknown ingestion bucket" }, 400);
 	const source = c.req.query("source");
 	const summary = await runIngestion(bucket, c.env, source);
 	if (source && !summary.length) return c.json({ error: "Unknown source for this bucket" }, 404);
 	return c.json({ bucket, summary });
-});
+};
 
-// Manually trigger AI editorial scoring + Chinese rewrite for pending news items.
-api.post("/api/news/enrich", requireAdmin, async (c) => {
+const handleEnrichNews: MiddlewareHandler<ApiEnv> = async (c) => {
 	const rawLimit = c.req.query("limit");
 	const limit = rawLimit ? Math.min(Math.max(Math.trunc(Number(rawLimit) || 10), 1), 30) : 10;
 	const summary = await enrichPendingNews(c.env, limit);
 	return c.json({ ok: true, summary });
-});
+};
 
-// Manually (re)generate the judged daily/weekly digest.
-api.post("/api/digest/generate", requireAdmin, async (c) => {
+const handleGenerateDigest: MiddlewareHandler<ApiEnv> = async (c) => {
 	const digest = await generateDigest(c.env);
 	return c.json({ digest });
-});
+};
 
-// Manually push today's daily briefing to configured Feishu / DingTalk webhooks.
-api.post("/api/notify/daily", requireAdmin, async (c) => {
+const handleNotifyDaily: MiddlewareHandler<ApiEnv> = async (c) => {
 	const result = await notifyDailyBriefing(c.env);
 	return c.json({ ok: true, result });
-});
+};
+
+// Headless external push endpoint (WeChat OA / X / RSSHub / n8n via INGEST_TOKEN — NOT gated by browser Access login)
+api.post("/api/ingest/items", requireIngest, pushPayloadLimit, handlePushItems);
+
+// Unified Admin APIs (all under /api/admin/* so Cloudflare Access only needs to protect /admin* and /api/admin*)
+api.post("/api/admin/items", requireAdmin, pushPayloadLimit, handlePushItems);
+api.post("/api/admin/ingest/:bucket", requireAdmin, handleTriggerIngest);
+api.post("/api/admin/news/enrich", requireAdmin, handleEnrichNews);
+api.post("/api/admin/digest/generate", requireAdmin, handleGenerateDigest);
+api.post("/api/admin/notify/daily", requireAdmin, handleNotifyDaily);
+
+// Legacy CLI aliases (protected by the same requireAdmin guard)
+api.post("/api/ingest/:bucket", requireAdmin, handleTriggerIngest);
+api.post("/api/news/enrich", requireAdmin, handleEnrichNews);
+api.post("/api/digest/generate", requireAdmin, handleGenerateDigest);
+api.post("/api/notify/daily", requireAdmin, handleNotifyDaily);
 
 // ---- Admin moderation endpoints ----
 

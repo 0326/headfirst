@@ -1,6 +1,13 @@
 import { useCallback, useEffect, useState } from "react";
+import { data } from "react-router";
+import { LogOut, RefreshCw, ShieldCheck, ShieldAlert } from "lucide-react";
 import type { Route } from "./+types/admin";
 import type { IssueReport, NewsCategory, NewsItem, SourceTier } from "../../shared/schema";
+import {
+	isCloudflareAccessConfigured,
+	verifyCloudflareAccess,
+	type AccessEnv,
+} from "../../workers/auth/access";
 import { Badge, Card, PageHeader } from "../components/ui";
 
 interface AdminStatus {
@@ -18,9 +25,98 @@ export function meta(_: Route.MetaArgs) {
 	];
 }
 
-export default function Admin() {
-	const [token, setToken] = useState("");
-	const [authedToken, setAuthedToken] = useState("");
+export async function loader({ request, context }: Route.LoaderArgs) {
+	const env = context.cloudflare.env as Env & AccessEnv;
+	if (!isCloudflareAccessConfigured(env)) {
+		return { authState: "unconfigured" as const, email: null };
+	}
+	const identity = await verifyCloudflareAccess(request, env);
+	if (!identity) {
+		return data(
+			{ authState: "unauthorized" as const, email: null },
+			{ status: 401, headers: { "Cache-Control": "no-store" } },
+		);
+	}
+	return data(
+		{ authState: "authenticated" as const, email: identity.email },
+		{ headers: { "Cache-Control": "no-store" } },
+	);
+}
+
+export default function Admin({ loaderData }: Route.ComponentProps) {
+	if (loaderData.authState === "unconfigured") {
+		return <AccessSetupGuide />;
+	}
+	if (loaderData.authState === "unauthorized") {
+		return <AccessDenied />;
+	}
+	return <AdminConsole email={loaderData.email} />;
+}
+
+function AccessSetupGuide() {
+	return (
+		<div className="mx-auto max-w-2xl py-6">
+			<PageHeader
+				title="头号前沿 · Cloudflare Access 认证未启用"
+				lede="为避免浏览器端 Token 泄露风险，/admin 后台已切换为 Cloudflare Zero Trust（Access）免密单点认证，不再支持前端输入或缓存 ADMIN_TOKEN。"
+			/>
+			<Card className="space-y-4 text-sm text-muted">
+				<div className="flex items-center gap-2 font-semibold text-ink">
+					<ShieldAlert className="h-4 w-4 text-warn" />
+					<span>3 步完成 Cloudflare Access 接入（免费套餐支持 50 用户）</span>
+				</div>
+				<ol className="list-decimal space-y-2.5 pl-5 leading-relaxed">
+					<li>
+						打开 <strong>Cloudflare Zero Trust → Access → Applications → Add an application → Self-hosted</strong>，
+						只需添加 <strong>2 条路径</strong>：
+						<code className="mx-1 rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/admin*</code>
+						与
+						<code className="mx-1 rounded bg-surface-soft px-1.5 py-0.5 text-xs text-ink">headfirst.tech/api/admin*</code>
+						（前台公开页面与 API 完全不受影响）。
+					</li>
+					<li>
+						配置 <strong>Policy（白名单策略）</strong>：Action 选 <strong>Allow</strong>，Include 选 <strong>Emails</strong>，
+						<strong>只填允许登录的有限管理员邮箱</strong>（Cloudflare Access 默认拒绝其他所有账号）。
+					</li>
+					<li>
+						保存应用后复制 <strong>Application Audience (AUD) Tag</strong>，到{" "}
+						<strong>Workers &amp; Pages → headfirst → Settings → Variables and Secrets</strong> 添加以下 3 个 Secret（缺一不可）：
+						<ul className="mt-2 space-y-1 pl-4 text-xs">
+							<li>
+								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_TEAM_DOMAIN</code>
+								（如 <code className="text-ink">your-team.cloudflareaccess.com</code>）
+							</li>
+							<li>
+								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_AUD</code>
+								（上面复制的 AUD Tag）
+							</li>
+							<li>
+								<code className="rounded bg-surface-soft px-1.5 py-0.5 text-ink">CF_ACCESS_ALLOWED_EMAILS</code>
+								（必填，逗号分隔的有限管理员邮箱白名单，Worker 二次强校验）
+							</li>
+						</ul>
+					</li>
+				</ol>
+			</Card>
+		</div>
+	);
+}
+
+function AccessDenied() {
+	return (
+		<div className="mx-auto max-w-lg py-12">
+			<Card className="space-y-3 text-center">
+				<ShieldAlert className="mx-auto h-8 w-8 text-warn" />
+				<h1 className="text-xl font-semibold text-ink">需要 Cloudflare Access 身份验证</h1>
+				<p className="text-sm text-muted">
+					当前请求未携带有效的 Cloudflare Access JWT（请通过已配置 Zero Trust Access 策略的正式域名访问，勿绕过自定义域名直接访问 workers.dev）。
+				</p>
+			</Card>
+		</div>
+	);
+}
+
+function AdminConsole({ email }: { email: string }) {
 	const [status, setStatus] = useState<AdminStatus | null>(null);
 	const [news, setNews] = useState<NewsItem[]>([]);
 	const [issues, setIssues] = useState<IssueReport[]>([]);
@@ -35,30 +131,30 @@ export default function Admin() {
 	const [pushTier, setPushTier] = useState<SourceTier>("T1_5");
 	const [pushBody, setPushBody] = useState("");
 
-	const apiFetch = useCallback(async <T,>(path: string, tok: string, init?: RequestInit): Promise<T> => {
+	const apiFetch = useCallback(async <T,>(path: string, init?: RequestInit): Promise<T> => {
 		const res = await fetch(path, {
 			...init,
+			credentials: "same-origin",
 			headers: {
-				Authorization: `Bearer ${tok}`,
 				"Content-Type": "application/json",
 				...(init?.headers ?? {}),
 			},
 		});
-		const data = (await res.json().catch(() => ({}))) as { error?: string } & T;
+		const payload = (await res.json().catch(() => ({}))) as { error?: string } & T;
 		if (!res.ok) {
-			throw new Error(data.error || `HTTP ${res.status}`);
+			throw new Error(payload.error || `HTTP ${res.status}`);
 		}
-		return data;
+		return payload;
 	}, []);
 
-	const loadAll = useCallback(async (tok: string) => {
+	const loadAll = useCallback(async () => {
 		setBusy("load");
 		setError(null);
 		try {
 			const [st, nw, iss] = await Promise.all([
-				apiFetch<AdminStatus>("/api/admin/status", tok),
-				apiFetch<{ items: NewsItem[] }>("/api/admin/news?limit=40", tok),
-				apiFetch<{ issues: IssueReport[] }>("/api/admin/issues?status=open&limit=30", tok),
+				apiFetch<AdminStatus>("/api/admin/status"),
+				apiFetch<{ items: NewsItem[] }>("/api/admin/news?limit=40"),
+				apiFetch<{ issues: IssueReport[] }>("/api/admin/issues?status=open&limit=30"),
 			]);
 			setStatus(st);
 			setNews(nw.items);
@@ -72,42 +168,17 @@ export default function Admin() {
 	}, [apiFetch]);
 
 	useEffect(() => {
-		const saved = window.sessionStorage.getItem("hf_admin_token");
-		if (saved) {
-			setToken(saved);
-			setAuthedToken(saved);
-		}
-	}, []);
-
-	useEffect(() => {
-		if (!authedToken) return;
-		void loadAll(authedToken);
-	}, [authedToken, loadAll]);
-
-	function handleLogin(e: React.FormEvent) {
-		e.preventDefault();
-		const trimmed = token.trim();
-		if (!trimmed) return;
-		window.sessionStorage.setItem("hf_admin_token", trimmed);
-		setAuthedToken(trimmed);
-	}
-
-	function handleLogout() {
-		window.sessionStorage.removeItem("hf_admin_token");
-		setAuthedToken("");
-		setStatus(null);
-		setNews([]);
-		setIssues([]);
-	}
+		void loadAll();
+	}, [loadAll]);
 
 	async function runAction(label: string, path: string) {
 		setBusy(label);
 		setNotice(null);
 		setError(null);
 		try {
-			const res = await apiFetch<Record<string, unknown>>(path, authedToken, { method: "POST" });
+			const res = await apiFetch<Record<string, unknown>>(path, { method: "POST" });
 			setNotice(`${label}完成：${JSON.stringify(res).slice(0, 220)}`);
-			await loadAll(authedToken);
+			await loadAll();
 		} catch (err) {
 			setError(err instanceof Error ? err.message : String(err));
 		} finally {
@@ -122,7 +193,7 @@ export default function Admin() {
 		setNotice(null);
 		setError(null);
 		try {
-			const res = await apiFetch<Record<string, unknown>>("/api/ingest/items?enrich=1", authedToken, {
+			const res = await apiFetch<Record<string, unknown>>("/api/admin/items?enrich=1", {
 				method: "POST",
 				body: JSON.stringify({
 					url: pushUrl.trim(),
@@ -136,7 +207,7 @@ export default function Admin() {
 			setPushUrl("");
 			setPushTitle("");
 			setPushBody("");
-			await loadAll(authedToken);
+			await loadAll();
 		} catch (err) {
 			setError(err instanceof Error ? err.message : String(err));
 		} finally {
@@ -147,7 +218,7 @@ export default function Admin() {
 	async function toggleFeatured(item: NewsItem) {
 		if (!item.id) return;
 		try {
-			const res = await apiFetch<{ item: NewsItem }>(`/api/admin/news/${item.id}`, authedToken, {
+			const res = await apiFetch<{ item: NewsItem }>(`/api/admin/news/${item.id}`, {
 				method: "PATCH",
 				body: JSON.stringify({ isFeatured: !item.isFeatured }),
 			});
@@ -160,7 +231,7 @@ export default function Admin() {
 	async function updateCategory(item: NewsItem, category: NewsCategory) {
 		if (!item.id) return;
 		try {
-			const res = await apiFetch<{ item: NewsItem }>(`/api/admin/news/${item.id}`, authedToken, {
+			const res = await apiFetch<{ item: NewsItem }>(`/api/admin/news/${item.id}`, {
 				method: "PATCH",
 				body: JSON.stringify({ category }),
 			});
@@ -172,7 +243,7 @@ export default function Admin() {
 
 	async function resolveIssue(id: number) {
 		try {
-			await apiFetch(`/api/admin/issues/${id}`, authedToken, {
+			await apiFetch(`/api/admin/issues/${id}`, {
 				method: "PATCH",
 				body: JSON.stringify({ resolved: true }),
 			});
@@ -182,60 +253,41 @@ export default function Admin() {
 		}
 	}
 
-	if (!authedToken) {
-		return (
-			<div className="mx-auto max-w-md py-8">
-				<PageHeader title="头号前沿 · 后台管理" lede="请输入 Cloudflare Worker 配置的 ADMIN_TOKEN 登录。" />
-				<Card>
-					<form onSubmit={handleLogin} className="space-y-4">
-						<div>
-							<label className="mb-1 block text-xs font-medium text-muted">ADMIN_TOKEN</label>
-							<input
-								type="password"
-								value={token}
-								onChange={(e) => setToken(e.target.value)}
-								placeholder="Bearer token"
-								className="w-full rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink focus:border-clay focus:outline-none"
-							/>
-						</div>
-						<button
-							type="submit"
-							className="w-full rounded-lg bg-ink px-4 py-2 text-sm font-medium text-canvas hover:bg-clay-deep"
-						>
-							登录后台
-						</button>
-					</form>
-				</Card>
-			</div>
-		);
-	}
-
 	return (
-		<div className="space-y-8">
+		<div className="space-y-6">
 			<div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4">
 				<div>
-					<h1 className="text-3xl text-ink">头号前沿 · 运营后台</h1>
-					<p className="mt-1 text-sm text-muted">
+					<div className="flex flex-wrap items-center gap-2.5">
+						<h1 className="text-2xl font-semibold text-ink sm:text-3xl">头号前沿 · 运营后台</h1>
+						<span className="inline-flex items-center gap-1 rounded-md bg-good-bg px-2 py-0.5 text-[11px] font-medium text-good">
+							<ShieldCheck className="h-3 w-3" />
+							<span>Cloudflare Access · {email}</span>
+						</span>
+					</div>
+					<p className="mt-1.5 text-xs text-muted">
 						LLM 路由：{status?.llm?.chain.join(" → ") || "读取中…"} · 今日调用{" "}
-						<span className="tnum font-medium text-ink">
+						<span className="tnum font-semibold text-ink">
 							{status?.llm?.dailyCalls ?? 0} / {status?.llm?.dailyLimit ?? 400}
 						</span>
 					</p>
 				</div>
 				<div className="flex items-center gap-2">
 					<button
-						onClick={() => void loadAll(authedToken)}
+						type="button"
+						onClick={() => void loadAll()}
 						disabled={busy !== null}
-						className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs text-ink hover:border-clay"
+						className="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-border-strong"
 					>
-						刷新状态
+						<RefreshCw className="h-3.5 w-3.5" />
+						<span>刷新状态</span>
 					</button>
-					<button
-						onClick={handleLogout}
-						className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs text-muted hover:text-ink"
+					<a
+						href="/cdn-cgi/access/logout"
+						className="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
 					>
-						退出
-					</button>
+						<LogOut className="h-3.5 w-3.5" />
+						<span>退出登录</span>
+					</a>
 				</div>
 			</div>
 
@@ -250,71 +302,76 @@ export default function Admin() {
 				</div>
 			) : null}
 
-			{/* Quick overview + pipeline controls */}
-			<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+			{/* Quick overview */}
+			<div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
 				<Card className="p-4">
 					<div className="text-xs text-faint">资讯总量 / 精选</div>
-					<div className="tnum mt-1 text-2xl text-ink">
+					<div className="tnum mt-1 text-2xl font-semibold text-ink">
 						{status?.newsStats?.total ?? 0} / {status?.newsStats?.featured ?? 0}
 					</div>
 				</Card>
 				<Card className="p-4">
 					<div className="text-xs text-faint">待 AI 评分改写</div>
-					<div className="tnum mt-1 text-2xl text-clay-deep">
+					<div className="tnum mt-1 text-2xl font-semibold text-accent">
 						{status?.newsStats?.pendingEnrich ?? 0}
 					</div>
 				</Card>
 				<Card className="p-4">
 					<div className="text-xs text-faint">榜单 / 模型 / 数据集</div>
-					<div className="tnum mt-1 text-2xl text-ink">
+					<div className="tnum mt-1 text-2xl font-semibold text-ink">
 						{status?.counts.benchmarks ?? 0} / {status?.counts.models ?? 0} / {status?.counts.datasets ?? 0}
 					</div>
 				</Card>
 				<Card className="p-4">
 					<div className="text-xs text-faint">待处理社区纠错</div>
-					<div className="tnum mt-1 text-2xl text-ink">{status?.openIssues ?? 0}</div>
+					<div className="tnum mt-1 text-2xl font-semibold text-ink">{status?.openIssues ?? 0}</div>
 				</Card>
 			</div>
 
 			<Card>
-				<h2 className="mb-3 text-lg text-ink">一键触发流水线</h2>
+				<h2 className="mb-3 text-base font-semibold text-ink">一键触发流水线</h2>
 				<div className="flex flex-wrap gap-2">
 					<button
-						onClick={() => void runAction("抓取具身资讯源", "/api/ingest/hourly?source=embodied-news")}
+						type="button"
+						onClick={() => void runAction("抓取具身资讯源", "/api/admin/ingest/hourly?source=embodied-news")}
 						disabled={busy !== null}
-						className="rounded-lg bg-ink px-3.5 py-2 text-xs font-medium text-canvas hover:bg-clay-deep disabled:opacity-50"
+						className="rounded-md bg-ink px-3.5 py-2 text-xs font-medium text-canvas transition-colors hover:bg-accent disabled:opacity-50"
 					>
 						{busy === "抓取具身资讯源" ? "抓取中…" : "1. 抓取具身资讯源"}
 					</button>
 					<button
-						onClick={() => void runAction("AI 中文打分与改写", "/api/news/enrich?limit=10")}
+						type="button"
+						onClick={() => void runAction("AI 中文打分与改写", "/api/admin/news/enrich?limit=10")}
 						disabled={busy !== null}
-						className="rounded-lg bg-clay px-3.5 py-2 text-xs font-medium text-white hover:bg-clay-deep disabled:opacity-50"
+						className="rounded-md bg-accent px-3.5 py-2 text-xs font-medium text-white transition-colors hover:bg-accent-deep disabled:opacity-50"
 					>
 						{busy === "AI 中文打分与改写" ? "DeepSeek/Gemini 处理中…" : "2. 运行 AI 评分与中文改写（10条）"}
 					</button>
 					<button
-						onClick={() => void runAction("生成今日具身日报", "/api/digest/generate")}
+						type="button"
+						onClick={() => void runAction("生成今日具身日报", "/api/admin/digest/generate")}
 						disabled={busy !== null}
-						className="rounded-lg border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink hover:border-clay disabled:opacity-50"
+						className="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent disabled:opacity-50"
 					>
 						{busy === "生成今日具身日报" ? "生成中…" : "3. 重新生成今日日报"}
 					</button>
 					<button
-						onClick={() => void runAction("推送日报到群机器人", "/api/notify/daily")}
+						type="button"
+						onClick={() => void runAction("推送日报到群机器人", "/api/admin/notify/daily")}
 						disabled={busy !== null}
-						className="rounded-lg border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink hover:border-clay disabled:opacity-50"
+						className="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-xs font-medium text-ink transition-colors hover:border-accent disabled:opacity-50"
 					>
 						{busy === "推送日报到群机器人" ? "推送中…" : "4. 推送日报至飞书/钉钉"}
 					</button>
 				</div>
 			</Card>
 
-			{/* Manual external push (for WeChat / X / manual tips) */}
+			{/* Manual external push */}
 			<Card>
-				<h2 className="mb-1 text-lg text-ink">手动录入 / 外部信源推送（支持公众号、X 帖子）</h2>
+				<h2 className="mb-1 text-base font-semibold text-ink">手动录入 / 外部信源推送（支持公众号、X 帖子）</h2>
 				<p className="mb-4 text-xs text-muted">
-					也可由外部脚本调用 <code className="rounded bg-surface-soft px-1">POST /api/ingest/items?enrich=1</code> 自动推入。
+					也可由外部脚本携带 <code className="rounded bg-surface-soft px-1">INGEST_TOKEN</code> 调用{" "}
+					<code className="rounded bg-surface-soft px-1">POST /api/ingest/items?enrich=1</code> 自动推入。
 				</p>
 				<form onSubmit={handlePush} className="grid gap-3 sm:grid-cols-2">
 					<input
@@ -323,7 +380,7 @@ export default function Admin() {
 						value={pushUrl}
 						onChange={(e) => setPushUrl(e.target.value)}
 						placeholder="原文 URL（https://...）"
-						className="rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink"
+						className="rounded-md border border-border bg-canvas px-3 py-2 text-sm text-ink"
 					/>
 					<input
 						type="text"
@@ -331,19 +388,19 @@ export default function Admin() {
 						value={pushTitle}
 						onChange={(e) => setPushTitle(e.target.value)}
 						placeholder="原标题或核心要点"
-						className="rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink"
+						className="rounded-md border border-border bg-canvas px-3 py-2 text-sm text-ink"
 					/>
 					<input
 						type="text"
 						value={pushSource}
 						onChange={(e) => setPushSource(e.target.value)}
 						placeholder="来源名称（如 宇树科技公众号 / @karpathy）"
-						className="rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink"
+						className="rounded-md border border-border bg-canvas px-3 py-2 text-sm text-ink"
 					/>
 					<select
 						value={pushTier}
 						onChange={(e) => setPushTier(e.target.value as SourceTier)}
-						className="rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink"
+						className="rounded-md border border-border bg-canvas px-3 py-2 text-sm text-ink"
 					>
 						<option value="T1">T1 一手官方（精选门槛 60）</option>
 						<option value="T1_5">T1.5 前沿开源/官号（精选门槛 65）</option>
@@ -354,13 +411,13 @@ export default function Admin() {
 						value={pushBody}
 						onChange={(e) => setPushBody(e.target.value)}
 						placeholder="粘贴正文节选（供 DeepSeek/Gemini 精准提炼摘要与打分）"
-						className="rounded-lg border border-border bg-canvas px-3 py-2 text-sm text-ink sm:col-span-2"
+						className="rounded-md border border-border bg-canvas px-3 py-2 text-sm text-ink sm:col-span-2"
 					/>
 					<div className="sm:col-span-2">
 						<button
 							type="submit"
 							disabled={busy !== null}
-							className="rounded-lg bg-ink px-4 py-2 text-xs font-medium text-canvas hover:bg-clay-deep disabled:opacity-50"
+							className="rounded-md bg-ink px-4 py-2 text-xs font-medium text-canvas transition-colors hover:bg-accent disabled:opacity-50"
 						>
 							{busy === "push" ? "提交并 AI 处理中…" : "推送并立即 AI 精选改写"}
 						</button>
@@ -370,7 +427,7 @@ export default function Admin() {
 
 			{/* News moderation */}
 			<Card>
-				<h2 className="mb-3 text-lg text-ink">最新资讯审核与精选管理</h2>
+				<h2 className="mb-3 text-base font-semibold text-ink">最新资讯审核与精选管理</h2>
 				<div className="overflow-x-auto">
 					<table className="w-full text-left text-xs">
 						<thead>
@@ -385,7 +442,7 @@ export default function Admin() {
 						<tbody className="divide-y divide-border">
 							{news.map((item) => (
 								<tr key={item.urlHash}>
-									<td className="tnum py-2.5 pr-3 font-medium text-ink">
+									<td className="tnum py-2.5 pr-3 font-semibold text-ink">
 										{item.aiScore ?? "—"}
 									</td>
 									<td className="py-2.5 pr-3">
@@ -397,7 +454,7 @@ export default function Admin() {
 										<select
 											value={item.category}
 											onChange={(e) => void updateCategory(item, e.target.value as NewsCategory)}
-											className="rounded border border-border bg-canvas px-1.5 py-0.5 text-xs"
+											className="rounded border border-border bg-canvas px-1.5 py-0.5 text-xs text-ink"
 										>
 											<option value="firsthand">一手</option>
 											<option value="model">VLA/模型</option>
@@ -412,7 +469,7 @@ export default function Admin() {
 											href={item.url}
 											target="_blank"
 											rel="noreferrer"
-											className="font-medium text-ink hover:text-clay"
+											className="font-medium text-ink transition-colors hover:text-accent"
 										>
 											{item.titleZh ?? item.rawTitle}
 										</a>
@@ -422,8 +479,9 @@ export default function Admin() {
 									</td>
 									<td className="py-2.5 text-right">
 										<button
+											type="button"
 											onClick={() => void toggleFeatured(item)}
-											className="rounded border border-border px-2 py-1 text-xs hover:border-clay hover:text-clay-deep"
+											className="rounded border border-border px-2 py-1 text-xs transition-colors hover:border-accent hover:text-accent"
 										>
 											{item.isFeatured ? "移出精选" : "设为精选"}
 										</button>
@@ -437,7 +495,7 @@ export default function Admin() {
 
 			{issues.length > 0 ? (
 				<Card>
-					<h2 className="mb-3 text-lg text-ink">待处理社区纠错</h2>
+					<h2 className="mb-3 text-base font-semibold text-ink">待处理社区纠错</h2>
 					<ul className="divide-y divide-border text-xs">
 						{issues.map((issue) => (
 							<li key={issue.id} className="flex items-start justify-between gap-3 py-2.5">
@@ -448,8 +506,9 @@ export default function Admin() {
 									<p className="mt-0.5 text-muted">{issue.message}</p>
 								</div>
 								<button
+									type="button"
 									onClick={() => void resolveIssue(issue.id)}
-									className="shrink-0 rounded border border-border px-2.5 py-1 hover:border-good hover:text-good"
+									className="shrink-0 rounded border border-border px-2.5 py-1 transition-colors hover:border-good hover:text-good"
 								>
 									标记已解决
 								</button>
