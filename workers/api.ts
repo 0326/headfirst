@@ -21,6 +21,10 @@ import {
 	patchAdminNewsItem,
 	setIssueReportResolved,
 } from "./db";
+import {
+	verifyCloudflareAccess,
+	type AccessEnv,
+} from "./auth/access";
 import { getLlmStatus, type LlmEnv } from "./llm";
 import { runIngestion } from "./pipeline/ingest";
 import { generateDigest, getLatestDigest } from "./pipeline/digest";
@@ -35,7 +39,8 @@ import { ADAPTERS } from "./sources";
  */
 type ApiEnv = {
 	Bindings: LlmEnv &
-		NotifyEnv & {
+		NotifyEnv &
+		AccessEnv & {
 			ADMIN_TOKEN?: string;
 			INGEST_TOKEN?: string;
 		};
@@ -52,19 +57,34 @@ function tokenMatches(authorization: string | undefined, expected: string | unde
 }
 
 const requireAdmin: MiddlewareHandler<ApiEnv> = async (c, next) => {
-	if (!tokenMatches(c.req.header("Authorization"), c.env.ADMIN_TOKEN)) {
-		return c.json({ error: "Unauthorized" }, 401, {
-			"WWW-Authenticate": "Bearer",
-		});
+	// 1. Primary (browser / Zero Trust): cryptographically verified Cloudflare Access JWT
+	const accessUser = await verifyCloudflareAccess(c.req.raw, c.env);
+	if (accessUser) {
+		await next();
+		return;
 	}
-	await next();
+	// 2. Optional programmatic fallback: Bearer ADMIN_TOKEN (can be disabled via ADMIN_DISABLE_BEARER=true or removing ADMIN_TOKEN)
+	const bearerAllowed = c.env.ADMIN_DISABLE_BEARER?.trim().toLowerCase() !== "true";
+	if (bearerAllowed && tokenMatches(c.req.header("Authorization"), c.env.ADMIN_TOKEN)) {
+		await next();
+		return;
+	}
+	return c.json({ error: "Unauthorized" }, 401, {
+		"WWW-Authenticate": "Bearer",
+	});
 };
 
 const requireIngest: MiddlewareHandler<ApiEnv> = async (c, next) => {
+	const accessUser = await verifyCloudflareAccess(c.req.raw, c.env);
+	if (accessUser) {
+		await next();
+		return;
+	}
 	const auth = c.req.header("Authorization");
+	const bearerAdminAllowed = c.env.ADMIN_DISABLE_BEARER?.trim().toLowerCase() !== "true";
 	const ok =
 		tokenMatches(auth, c.env.INGEST_TOKEN) ||
-		tokenMatches(auth, c.env.ADMIN_TOKEN);
+		(bearerAdminAllowed && tokenMatches(auth, c.env.ADMIN_TOKEN));
 	if (!ok) {
 		return c.json({ error: "Unauthorized" }, 401, {
 			"WWW-Authenticate": "Bearer",

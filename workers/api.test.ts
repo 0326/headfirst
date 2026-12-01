@@ -284,4 +284,14 @@ describe("news hub APIs", () => {
 		expect(ok.status).toBe(200);
 		expect(await ok.json()).toEqual({ mode: "featured", count: 0, items: [] });
 	});
+
+	it("rejects Bearer ADMIN_TOKEN when ADMIN_DISABLE_BEARER=true (Zero Trust only)", async () => {
+		const res = await api.request("/api/admin/status", {
+			headers: { Authorization: "Bearer secret-token" },
+		}, {
+			ADMIN_TOKEN: "secret-token",
+			ADMIN_DISABLE_BEARER: "true",
+		});
+		expect(res.status).toBe(401);
+	});
 });

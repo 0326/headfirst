@@ -45,11 +45,13 @@ npm run check       # typecheck + lint + tests + build + Wrangler dry run
 Merges to `main` (and manual runs of **Actions → Deploy**) automatically run checks, apply remote D1 migrations, and deploy via `.github/workflows/deploy.yml`:
 
 1. In **Cloudflare Dashboard → Workers & Pages → `headfirst` → Settings → Variables and Secrets**, add your runtime secrets once:
-   - `ADMIN_TOKEN` (admin console password)
-   - `INGEST_TOKEN` (external push token for `POST /api/ingest/items`)
+   - `CF_ACCESS_TEAM_DOMAIN` (your Zero Trust team domain, e.g. `myteam.cloudflareaccess.com`)
+   - `CF_ACCESS_AUD` (Cloudflare Access Application Audience tag for `/admin` + `/api/admin*`)
+   - `CF_ACCESS_ALLOWED_EMAILS` (optional comma-separated admin email allowlist)
    - `DEEPSEEK_API_KEY` (primary Chinese editorial LLM)
    - `GEMINI_API_KEY` (automatic failover LLM)
-   - Optional: `GITHUB_TOKEN`, `FEISHU_WEBHOOK_URL`, `DINGTALK_WEBHOOK_URL`
+   - `INGEST_TOKEN` (external push token for `POST /api/ingest/items`)
+   - Optional: `ADMIN_TOKEN` (programmatic CLI fallback; omit or set `ADMIN_DISABLE_BEARER=true` for Zero-Trust-only), `GITHUB_TOKEN`, `FEISHU_WEBHOOK_URL`, `DINGTALK_WEBHOOK_URL`
 2. In **GitHub Repo → Settings → Secrets and variables → Actions**, add:
    - `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + D1 Edit permissions)
    - `CLOUDFLARE_ACCOUNT_ID` (your Cloudflare Account ID)
