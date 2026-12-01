@@ -1,39 +1,105 @@
 @import "tailwindcss";
 
 /*
- * headfirst.tech design tokens — Anthropic/Claude visual language.
- * Warm ivory canvas, clay/coral accent, editorial serif headings, sans body,
- * tabular monospace numerics for leaderboard alignment. Neutral, restrained,
- * document-like — fitting a "neutral scoreboard" brand.
+ * 头号前沿 (headfirst.tech) Design System — Precision Frontier Tech
+ * Default: Crisp Cool Light (titanium alabaster + pure white + cobalt accent).
+ * Toggleable Dark Mode via `html.dark` (obsidian slate + hairline borders).
  */
 @theme {
-	--color-canvas: #faf9f5;
-	--color-surface: #ffffff;
-	--color-surface-soft: #f4f2ea;
-	--color-border: #e7e3d8;
-	--color-border-strong: #d8d3c5;
-	--color-ink: #1f1e1b;
-	--color-muted: #6b675e;
-	--color-faint: #9a958a;
-	--color-clay: #cc785c;
-	--color-clay-deep: #b3553a;
-	--color-clay-bg: #f6ece6;
-	--color-sim: #5f7fa6;
-	--color-real: #b5663f;
-	--color-good: #5c7d59;
-	--color-warn: #b08a3e;
+	--color-canvas: var(--hf-canvas);
+	--color-surface: var(--hf-surface);
+	--color-surface-soft: var(--hf-surface-soft);
+	--color-surface-hover: var(--hf-surface-hover);
+	--color-border: var(--hf-border);
+	--color-border-strong: var(--hf-border-strong);
+	--color-ink: var(--hf-ink);
+	--color-muted: var(--hf-muted);
+	--color-faint: var(--hf-faint);
+
+	/* Primary frontier tech accent (Precision Cobalt) */
+	--color-accent: var(--hf-accent);
+	--color-accent-deep: var(--hf-accent-deep);
+	--color-accent-bg: var(--hf-accent-bg);
+
+	/* Legacy alias kept mapped to precision accent so no route breaks */
+	--color-clay: var(--hf-accent);
+	--color-clay-deep: var(--hf-accent-deep);
+	--color-clay-bg: var(--hf-accent-bg);
+
+	/* Semantic status tones (theme-adaptive) */
+	--color-real: var(--hf-real);
+	--color-real-bg: var(--hf-real-bg);
+	--color-sim: var(--hf-sim);
+	--color-sim-bg: var(--hf-sim-bg);
+	--color-good: var(--hf-good);
+	--color-good-bg: var(--hf-good-bg);
+	--color-warn: var(--hf-warn);
+	--color-warn-bg: var(--hf-warn-bg);
 
 	--font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "PingFang SC",
-		"Microsoft YaHei", sans-serif;
-	--font-serif: "Tiempos Text", Georgia, "Times New Roman", "Noto Serif SC",
-		"Songti SC", serif;
-	--font-mono: ui-monospace, "SF Mono", "Menlo", monospace;
+		"Noto Sans SC", "Microsoft YaHei", sans-serif;
+	--font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui,
+		"PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+	--font-serif: var(--font-display);
+	--font-mono: "JetBrains Mono", ui-monospace, "SF Mono", "Menlo", monospace;
+}
+
+:root {
+	color-scheme: light;
+	--hf-canvas: #f6f8fb;
+	--hf-surface: #ffffff;
+	--hf-surface-soft: #eef2f7;
+	--hf-surface-hover: #f8fafc;
+	--hf-border: #e2e8f0;
+	--hf-border-strong: #cbd5e1;
+	--hf-ink: #0f172a;
+	--hf-muted: #475569;
+	--hf-faint: #64748b;
+
+	--hf-accent: #2563eb;
+	--hf-accent-deep: #1d4ed8;
+	--hf-accent-bg: #eff6ff;
+
+	--hf-real: #0284c7;
+	--hf-real-bg: #f0f9ff;
+	--hf-sim: #4f46e5;
+	--hf-sim-bg: #eef2ff;
+	--hf-good: #059669;
+	--hf-good-bg: #ecfdf5;
+	--hf-warn: #b45309;
+	--hf-warn-bg: #fffbeb;
+}
+
+html.dark {
+	color-scheme: dark;
+	--hf-canvas: #090d16;
+	--hf-surface: #101624;
+	--hf-surface-soft: #172033;
+	--hf-surface-hover: #141c2e;
+	--hf-border: #1e293b;
+	--hf-border-strong: #334155;
+	--hf-ink: #f1f5f9;
+	--hf-muted: #94a3b8;
+	--hf-faint: #64748b;
+
+	--hf-accent: #3b82f6;
+	--hf-accent-deep: #60a5fa;
+	--hf-accent-bg: rgba(59, 130, 246, 0.14);
+
+	--hf-real: #38bdf8;
+	--hf-real-bg: rgba(56, 189, 248, 0.14);
+	--hf-sim: #818cf8;
+	--hf-sim-bg: rgba(129, 140, 248, 0.14);
+	--hf-good: #34d399;
+	--hf-good-bg: rgba(52, 211, 153, 0.14);
+	--hf-warn: #fbbf24;
+	--hf-warn-bg: rgba(251, 191, 36, 0.14);
 }
 
 html,
 body {
-	background-color: var(--color-canvas);
-	color: var(--color-ink);
+	background-color: var(--hf-canvas);
+	color: var(--hf-ink);
 	font-family: var(--font-sans);
 	-webkit-font-smoothing: antialiased;
 	text-rendering: optimizeLegibility;
@@ -42,12 +108,12 @@ body {
 h1,
 h2,
 h3 {
-	font-family: var(--font-serif);
-	font-weight: 500;
-	letter-spacing: -0.01em;
+	font-family: var(--font-display);
+	font-weight: 600;
+	letter-spacing: -0.02em;
 }
 
-/* Numeric cells line up in leaderboards & dataset tables. */
+/* Precision tabular numerics for scores, heat indices, and leaderboard columns. */
 .tnum {
 	font-family: var(--font-mono);
 	font-variant-numeric: tabular-nums;
@@ -55,4 +121,10 @@ h3 {
 
 a {
 	color: inherit;
+}
+
+/* Subtle custom focus ring for keyboard accessibility */
+:focus-visible {
+	outline: 2px solid var(--hf-accent);
+	outline-offset: 2px;
 }

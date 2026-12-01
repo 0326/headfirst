@@ -1,10 +1,10 @@
+import { ArrowUpRight, ChevronDown } from "lucide-react";
 import type {
 	NewsCategory,
 	NewsItemWithRelated,
 	SourceTier,
 } from "../../shared/schema";
 import { useT, type I18nKey, type Lang } from "../lib/i18n";
-import { Badge } from "./ui";
 
 const CATEGORY_KEY: Record<NewsCategory, I18nKey> = {
 	firsthand: "news.cat.firsthand",
@@ -65,7 +65,13 @@ export function formatDayHeading(dayIso: string, lang: Lang): string {
 	return `${prefix}${dayIso}`;
 }
 
-export function NewsCard({ item }: { item: NewsItemWithRelated }) {
+export function NewsCard({
+	item,
+	variant = "stream",
+}: {
+	item: NewsItemWithRelated;
+	variant?: "stream" | "card";
+}) {
 	const { t, lang } = useT();
 	const title =
 		lang === "zh"
@@ -78,20 +84,37 @@ export function NewsCard({ item }: { item: NewsItemWithRelated }) {
 	const timeStr = formatTimeHm(item.publishedAt);
 	const highScore = (item.aiScore ?? 0) >= 80;
 
+	const tierTextClass =
+		item.sourceTier === "T1"
+			? "text-real font-semibold"
+			: item.sourceTier === "T1_5"
+				? "text-good font-medium"
+				: "text-faint";
+
+	const containerClass =
+		variant === "card"
+			? "group rounded-lg border border-border bg-surface p-4 transition-colors hover:border-border-strong sm:p-5"
+			: "group px-4 py-4 transition-colors hover:bg-surface-hover sm:px-5 sm:py-4.5";
+
 	return (
-		<article className="rounded-xl border border-border bg-surface p-4 transition-colors hover:border-border-strong sm:p-5">
-			<div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs">
-				{timeStr ? <span className="tnum font-medium text-faint">{timeStr}</span> : null}
+		<article className={containerClass}>
+			{/* Quiet precision metadata bar */}
+			<div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+				{timeStr ? (
+					<span className="tnum text-[11px] font-medium text-faint">{timeStr}</span>
+				) : null}
 				<span className="font-medium text-ink">{item.sourceName}</span>
-				<Badge tone={tierTone(item.sourceTier)}>{t(TIER_KEY[item.sourceTier])}</Badge>
-				<Badge tone={categoryTone(item.category)}>{t(CATEGORY_KEY[item.category])}</Badge>
+				<span className="text-border-strong">·</span>
+				<span className={`text-[11px] ${tierTextClass}`}>{t(TIER_KEY[item.sourceTier])}</span>
+				<span className="text-border-strong">·</span>
+				<span className="text-[11px] text-muted">{t(CATEGORY_KEY[item.category])}</span>
 
 				{item.aiScore != null ? (
 					<span
 						className={
 							highScore
-								? "tnum ml-auto inline-flex items-center gap-1 rounded-full bg-clay-bg px-2.5 py-0.5 font-semibold text-clay-deep"
-								: "tnum ml-auto inline-flex items-center gap-1 rounded-full bg-surface-soft px-2.5 py-0.5 font-medium text-muted"
+								? "tnum ml-auto inline-flex items-center gap-1 rounded bg-accent-bg px-2 py-0.5 text-[11px] font-semibold text-accent-deep"
+								: "tnum ml-auto inline-flex items-center gap-1 rounded bg-surface-soft px-2 py-0.5 text-[11px] font-medium text-muted"
 						}
 					>
 						<span>{t("news.score")}</span>
@@ -100,71 +123,80 @@ export function NewsCard({ item }: { item: NewsItemWithRelated }) {
 				) : null}
 			</div>
 
-			<h3 className="mt-2.5 text-lg leading-snug text-ink">
+			{/* Crisp headline */}
+			<h3 className="mt-2 text-[17px] font-semibold leading-snug tracking-tight text-ink">
 				<a
 					href={item.url}
 					target="_blank"
 					rel="noreferrer"
-					className="transition-colors hover:text-clay-deep"
+					className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
 				>
-					{title}
+					<span>{title}</span>
+					<ArrowUpRight className="inline h-3.5 w-3.5 shrink-0 translate-y-0.5 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
 				</a>
 			</h3>
 
+			{/* Answer-first summary */}
 			{summary ? (
-				<p className="mt-2 text-sm leading-relaxed text-muted">{summary}</p>
+				<p className="mt-1.5 text-[13.5px] leading-relaxed text-muted">{summary}</p>
 			) : null}
 
+			{/* Minimalist recommendation reason */}
 			{item.reasonZh && lang === "zh" ? (
-				<div className="mt-3 rounded-lg border-l-2 border-l-clay bg-surface-soft/80 px-3 py-2 text-xs leading-relaxed text-ink">
-					<span className="font-semibold text-clay-deep">{t("news.reason")}：</span>
-					{item.reasonZh}
+				<div className="mt-2.5 flex items-start gap-2 rounded-md bg-surface-soft/80 px-3 py-2 text-xs leading-relaxed text-ink">
+					<span className="mt-0.5 h-3.5 w-0.5 shrink-0 rounded-full bg-accent" />
+					<p>
+						<span className="font-semibold text-accent-deep">{t("news.reason")}：</span>
+						{item.reasonZh}
+					</p>
 				</div>
 			) : null}
 
-			<div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-				<div className="flex flex-wrap items-center gap-1.5">
-					{item.entities.slice(0, 3).map((ent) => (
-						<span
-							key={`e-${ent}`}
-							className="rounded border border-border bg-canvas px-1.5 py-0.5 text-[11px] font-medium text-ink"
-						>
-							{ent}
-						</span>
-					))}
-					{item.tags.slice(0, 3).map((tag) => (
-						<span
-							key={`t-${tag}`}
-							className="rounded px-1.5 py-0.5 text-[11px] text-faint"
-						>
-							#{tag}
-						</span>
-					))}
+			{/* Compact entity/tag footer + source link */}
+			{(item.entities.length > 0 || item.tags.length > 0 || item.relatedCount > 0) ? (
+				<div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+					<div className="flex flex-wrap items-center gap-1.5">
+						{item.entities.slice(0, 3).map((ent) => (
+							<span
+								key={`e-${ent}`}
+								className="rounded bg-surface-soft px-1.5 py-0.5 font-medium text-ink"
+							>
+								{ent}
+							</span>
+						))}
+						{item.tags.slice(0, 3).map((tag) => (
+							<span key={`t-${tag}`} className="text-faint">
+								#{tag}
+							</span>
+						))}
+					</div>
+
+					<a
+						href={item.url}
+						target="_blank"
+						rel="noreferrer"
+						className="font-medium text-faint transition-colors hover:text-accent"
+					>
+						{t("news.readSource")}
+					</a>
 				</div>
+			) : null}
 
-				<a
-					href={item.url}
-					target="_blank"
-					rel="noreferrer"
-					className="text-xs font-medium text-clay hover:underline"
-				>
-					{t("news.readSource")}
-				</a>
-			</div>
-
+			{/* Collapsible multi-source coverage */}
 			{item.relatedCount > 0 ? (
-				<details className="mt-3 border-t border-border/70 pt-2.5 text-xs">
-					<summary className="cursor-pointer select-none font-medium text-muted hover:text-clay-deep">
-						{t("news.moreCoverage", { n: item.relatedCount })}
+				<details className="mt-2.5 border-t border-border/70 pt-2 text-xs">
+					<summary className="inline-flex cursor-pointer select-none items-center gap-1 font-medium text-muted transition-colors hover:text-accent">
+						<ChevronDown className="h-3.5 w-3.5" />
+						<span>{t("news.moreCoverage", { n: item.relatedCount })}</span>
 					</summary>
-					<ul className="mt-2 space-y-1.5 pl-2">
+					<ul className="mt-2 space-y-1.5 pl-4">
 						{item.relatedItems.map((rel) => (
 							<li key={rel.url} className="flex items-baseline justify-between gap-3">
 								<a
 									href={rel.url}
 									target="_blank"
 									rel="noreferrer"
-									className="min-w-0 truncate text-muted hover:text-clay-deep hover:underline"
+									className="min-w-0 truncate text-muted transition-colors hover:text-accent hover:underline"
 								>
 									<span className="mr-1.5 font-medium text-ink">{rel.sourceName}</span>
 									{lang === "zh" ? (rel.titleZh ?? rel.rawTitle) : rel.rawTitle}

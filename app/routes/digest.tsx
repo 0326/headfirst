@@ -73,10 +73,10 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 				<div className="space-y-10">
 					{news.length > 0 && (
 						<section>
-							<h2 className="mb-3 text-xl">{t("dg.topNews")}</h2>
-							<div className="space-y-3">
+							<h2 className="mb-3 text-lg font-semibold text-ink">{t("dg.topNews")}</h2>
+							<div className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
 								{news.map((item) => (
-									<NewsCard key={item.urlHash} item={item} />
+									<NewsCard key={item.urlHash} item={item} variant="stream" />
 								))}
 							</div>
 						</section>

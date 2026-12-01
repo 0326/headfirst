@@ -11,6 +11,7 @@ import type { Route } from "./+types/root";
 import "./app.css";
 import { getLang, useT, type I18nKey } from "./lib/i18n";
 import { LanguageToggle } from "./components/LanguageToggle";
+import { ThemeToggle } from "./components/ThemeToggle";
 
 const GITHUB_URL = "https://github.com/0326/headfirst";
 
@@ -23,7 +24,7 @@ export const links: Route.LinksFunction = () => [
 	},
 	{
 		rel: "stylesheet",
-		href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap",
+		href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap",
 	},
 	{
 		rel: "alternate",
@@ -48,17 +49,20 @@ const NAV: { to: string; key: I18nKey }[] = [
 	{ to: "/simulators", key: "nav.simulators" },
 ];
 
+const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem('hf_theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();`;
+
 export function Layout({ children }: { children: React.ReactNode }) {
 	const { lang } = useT();
 	return (
-		<html lang={lang === "zh" ? "zh-CN" : "en"}>
+		<html lang={lang === "zh" ? "zh-CN" : "en"} suppressHydrationWarning>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
 				<Meta />
 				<Links />
 			</head>
-			<body className="min-h-screen">
+			<body className="min-h-screen bg-canvas text-ink">
 				<script
 					type="application/ld+json"
 					dangerouslySetInnerHTML={{
@@ -80,7 +84,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 					}}
 				/>
 				<SiteHeader />
-				<main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-5">{children}</main>
+				<main className="mx-auto w-full max-w-6xl px-4 py-7 sm:px-6">{children}</main>
 				<SiteFooter />
 				<ScrollRestoration />
 				<Scripts />
@@ -92,18 +96,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
 function SiteHeader() {
 	const { t } = useT();
 	return (
-		<header className="sticky top-0 z-20 border-b border-border bg-canvas/90 backdrop-blur">
-			<div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-5">
-				<NavLink to="/" prefetch="intent" className="flex items-baseline gap-2">
-					<span className="font-serif text-xl font-semibold tracking-tight text-ink">
-						{t("logo.name")}
-					</span>
-					<span className="hidden text-xs font-medium text-clay sm:inline">
-						{t("logo.slogan")}
+		<header className="sticky top-0 z-30 border-b border-border bg-surface/85 backdrop-blur-md">
+			<div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2.5 sm:px-6">
+				<NavLink to="/" prefetch="intent" className="group flex items-center gap-2.5">
+					<BrandMark />
+					<span className="flex items-baseline gap-2">
+						<span className="font-display text-base font-bold tracking-tight text-ink">
+							{t("logo.name")}
+						</span>
+						<span className="hidden text-xs font-medium text-faint sm:inline">
+							/ {t("logo.slogan")}
+						</span>
 					</span>
 				</NavLink>
 
-				<nav className="flex flex-wrap items-center gap-0.5 text-sm">
+				<nav className="flex flex-wrap items-center gap-0.5 text-[13px]">
 					{NAV.map((n) => (
 						<NavLink
 							key={n.to}
@@ -112,10 +119,10 @@ function SiteHeader() {
 							prefetch="intent"
 							className={({ isActive, isPending }) =>
 								[
-									"rounded-md px-2.5 py-1 transition-colors",
+									"rounded-md px-2.5 py-1.5 transition-colors",
 									isActive
-										? "bg-clay-bg font-medium text-clay-deep"
-										: "text-muted hover:bg-surface-soft hover:text-ink",
+										? "bg-accent-bg font-semibold text-accent-deep"
+										: "font-medium text-muted hover:bg-surface-soft hover:text-ink",
 									isPending ? "opacity-60" : "",
 								].join(" ")
 							}
@@ -125,14 +132,15 @@ function SiteHeader() {
 					))}
 				</nav>
 
-				<div className="ml-auto flex items-center gap-3">
+				<div className="ml-auto flex items-center gap-2">
+					<ThemeToggle />
 					<LanguageToggle />
 					<a
 						href={GITHUB_URL}
 						target="_blank"
 						rel="noreferrer"
 						aria-label="GitHub repository"
-						className="text-muted transition-colors hover:text-ink"
+						className="flex h-7 w-7 items-center justify-center rounded-md border border-border bg-surface text-muted transition-colors hover:border-border-strong hover:text-ink"
 					>
 						<GitHubMark />
 					</a>
@@ -142,29 +150,58 @@ function SiteHeader() {
 	);
 }
 
+function BrandMark() {
+	return (
+		<svg
+			width="24"
+			height="24"
+			viewBox="0 0 24 24"
+			fill="none"
+			aria-hidden="true"
+			className="shrink-0"
+		>
+			<rect
+				x="1"
+				y="1"
+				width="22"
+				height="22"
+				rx="5.5"
+				fill="var(--hf-accent)"
+			/>
+			<path
+				d="M7 6.5V17.5M17 6.5V17.5M7 12H17"
+				stroke="white"
+				strokeWidth="2.1"
+				strokeLinecap="square"
+			/>
+			<circle cx="17" cy="6.5" r="1.5" fill="white" />
+		</svg>
+	);
+}
+
 function SiteFooter() {
 	const { t } = useT();
 	return (
-		<footer className="mt-16 border-t border-border">
-			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-5">
-				<p className="max-w-lg">{t("footer.tagline")}</p>
-				<nav className="flex flex-wrap items-center gap-4">
-					<a href="/glossary" className="hover:text-clay">
+		<footer className="mt-16 border-t border-border bg-surface/50">
+			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-7 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+				<p className="max-w-lg leading-relaxed">{t("footer.tagline")}</p>
+				<nav className="flex flex-wrap items-center gap-4 font-medium">
+					<a href="/glossary" className="transition-colors hover:text-accent">
 						{t("nav.glossary")}
 					</a>
-					<a href="/about" className="hover:text-clay">
+					<a href="/about" className="transition-colors hover:text-accent">
 						{t("footer.about")}
 					</a>
-					<a href="/feed.xml" className="hover:text-clay">
+					<a href="/feed.xml" className="transition-colors hover:text-accent">
 						{t("footer.rss")}
 					</a>
-					<a href="/llms.txt" className="hover:text-clay">
+					<a href="/llms.txt" className="transition-colors hover:text-accent">
 						{t("footer.agent")}
 					</a>
-					<a href="/data/index.json" className="hover:text-clay">
+					<a href="/data/index.json" className="transition-colors hover:text-accent">
 						{t("footer.openData")}
 					</a>
-					<a href="/admin" className="text-faint hover:text-clay">
+					<a href="/admin" className="text-faint transition-colors hover:text-accent">
 						{t("footer.admin")}
 					</a>
 				</nav>
@@ -176,8 +213,8 @@ function SiteFooter() {
 function GitHubMark() {
 	return (
 		<svg
-			width="18"
-			height="18"
+			width="15"
+			height="15"
 			viewBox="0 0 16 16"
 			fill="currentColor"
 			aria-hidden="true"

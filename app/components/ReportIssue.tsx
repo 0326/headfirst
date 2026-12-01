@@ -43,7 +43,7 @@ export function ReportIssue({
 		return (
 			<button
 				onClick={() => setOpen(true)}
-				className="text-xs text-faint underline-offset-2 hover:text-clay hover:underline"
+				className="text-xs text-faint underline-offset-2 hover:text-accent hover:underline"
 			>
 				{t("common.reportIssue")}
 			</button>
@@ -56,12 +56,12 @@ export function ReportIssue({
 				value={message}
 				onChange={(e) => setMessage(e.target.value)}
 				placeholder={t("common.reportPlaceholder")}
-				className="w-56 rounded border border-border bg-surface px-2 py-1 text-xs"
+				className="w-56 rounded border border-border bg-surface px-2 py-1 text-xs text-ink"
 			/>
 			<button
 				type="submit"
 				disabled={state === "sending"}
-				className="rounded bg-clay px-2 py-1 text-xs text-white disabled:opacity-50"
+				className="rounded bg-accent px-2 py-1 text-xs font-medium text-white hover:bg-accent-deep disabled:opacity-50"
 			>
 				{state === "sending" ? "…" : t("common.send")}
 			</button>

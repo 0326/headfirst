@@ -86,7 +86,7 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 			)}
 
 			{view === "aggregate" ? (
-				<div className="mb-6 rounded-lg border border-[color:var(--color-warn)]/30 bg-[#f7efda]/50 px-4 py-3 text-sm text-warn">
+				<div className="mb-6 rounded-lg border border-warn/30 bg-warn-bg px-4 py-3 text-sm text-warn">
 					{t("lb.aggregateWarning")}
 				</div>
 			) : null}

@@ -2,9 +2,8 @@ import { useRevalidator } from "react-router";
 import { LANGS, useT, type Lang } from "../lib/i18n";
 
 /**
- * EN / 中 switcher. Persists the choice in a `lang` cookie (read server-side by
- * the root loader) and revalidates so every loader re-runs in the new language
- * without a full page reload.
+ * 中 / EN switcher. Persists the choice in a `lang` cookie (read server-side by
+ * the root loader) and revalidates without a full page reload.
  */
 export function LanguageToggle() {
 	const { lang } = useT();
@@ -18,16 +17,17 @@ export function LanguageToggle() {
 	}
 
 	return (
-		<div className="flex items-center rounded-full border border-border text-xs">
+		<div className="inline-flex h-7 items-center rounded-md border border-border bg-surface p-0.5 text-[11px]">
 			{LANGS.map((l) => (
 				<button
 					key={l}
+					type="button"
 					onClick={() => setLang(l)}
 					aria-pressed={l === lang}
 					className={
 						l === lang
-							? "rounded-full bg-ink px-2.5 py-1 font-medium text-canvas"
-							: "px-2.5 py-1 text-muted hover:text-ink"
+							? "rounded px-2 py-0.5 font-semibold bg-ink text-canvas transition-colors"
+							: "rounded px-2 py-0.5 font-medium text-muted transition-colors hover:text-ink"
 					}
 				>
 					{l === "en" ? "EN" : "中"}
