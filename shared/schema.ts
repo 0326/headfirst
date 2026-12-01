@@ -132,6 +132,7 @@ export type SourceTier = z.infer<typeof SourceTier>;
 
 export const NewsCategory = z.enum([
 	"firsthand",
+	"consumer",
 	"model",
 	"hardware",
 	"industry",

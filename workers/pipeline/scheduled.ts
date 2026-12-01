@@ -15,7 +15,7 @@ export async function handleScheduled(
 ): Promise<void> {
 	const bucket = event.cron === "0 * * * *" ? "hourly" : "daily";
 	const summary = await runIngestion(bucket, env);
-	const newsEnrich = await enrichPendingNews(env, bucket === "hourly" ? 10 : 16).catch((err) => {
+	const newsEnrich = await enrichPendingNews(env, bucket === "hourly" ? 15 : 24).catch((err) => {
 		console.error("news enrichment failed", err);
 		return null;
 	});

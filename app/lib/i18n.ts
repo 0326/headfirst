@@ -58,6 +58,7 @@ const dict = {
 	"news.mode.featured": { en: "Featured", zh: "精选" },
 	"news.mode.all": { en: "All", zh: "全部" },
 	"news.cat.all": { en: "All", zh: "全部" },
+	"news.cat.consumer": { en: "Consumer", zh: "消费" },
 	"news.cat.firsthand": { en: "Official", zh: "一手" },
 	"news.cat.model": { en: "Models", zh: "模型" },
 	"news.cat.hardware": { en: "Hardware", zh: "硬件" },

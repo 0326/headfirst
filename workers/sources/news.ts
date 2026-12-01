@@ -14,19 +14,22 @@ export interface EmbodiedFeedSpec {
 	sourceName: string;
 	tier: SourceTier;
 	defaultCategory: NewsCategory;
-	/** When true, require embodied/robotics keywords to filter general AI feeds. */
+	/** When true, require embodied/robotics keywords to filter general tech/AI feeds. */
 	requireKeyword: boolean;
+	/** When true (e.g. Google News RSS), extract the real publisher from `<source>` and clean ` - Publisher` from title. */
+	useItemSource?: boolean;
 	limit: number;
 }
 
 /**
- * Curated Embodied AI news sources modeled after AIHOT's tiered source design:
- * - T1: Official research & vendor announcements (threshold 60)
- * - T1_5: Core open-source repos & frontier paper streams (threshold 65)
- * - T2: Specialist robotics media & tech press (threshold 74)
+ * Curated 30-source Embodied AI & Consumer Robotics feed matrix:
+ * - T1 (threshold 60): Official labs & frontier AI/robotics vendors
+ * - T1_5 (threshold 65): Core open-source repos & global robotics community
+ * - T2 (threshold 74): Balanced across Global Consumer Tech, Chinese Consumer & Tech Media,
+ *                      Specialist Robotics Press, and real-time thematic Google News RSS streams.
  */
 export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
-	// T1: Official / first-hand sources
+	// ── T1: Official labs & first-hand announcements ─────────────────────────
 	{
 		key: "nvidia-blog",
 		url: "https://blogs.nvidia.com/feed/",
@@ -34,7 +37,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1",
 		defaultCategory: "firsthand",
 		requireKeyword: true,
-		limit: 6,
+		limit: 5,
 	},
 	{
 		key: "hf-blog",
@@ -43,7 +46,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1",
 		defaultCategory: "opensource",
 		requireKeyword: true,
-		limit: 6,
+		limit: 5,
 	},
 	{
 		key: "deepmind-blog",
@@ -52,9 +55,19 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1",
 		defaultCategory: "model",
 		requireKeyword: true,
-		limit: 6,
+		limit: 5,
 	},
-	// T1_5: Key open-source robotics repositories (Atom release feeds)
+	{
+		key: "openai-news",
+		url: "https://openai.com/news/rss.xml",
+		sourceName: "OpenAI",
+		tier: "T1",
+		defaultCategory: "firsthand",
+		requireKeyword: true,
+		limit: 4,
+	},
+
+	// ── T1_5: Core open-source robotics repos & global robotics community ───
 	{
 		key: "gh-lerobot",
 		url: "https://github.com/huggingface/lerobot/releases.atom",
@@ -62,7 +75,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "opensource",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
 	{
 		key: "gh-gr00t",
@@ -71,7 +84,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "model",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
 	{
 		key: "gh-genesis",
@@ -80,7 +93,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "opensource",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
 	{
 		key: "gh-openpi",
@@ -89,7 +102,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "model",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
 	{
 		key: "gh-isaaclab",
@@ -98,7 +111,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "opensource",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
 	{
 		key: "gh-unitree",
@@ -107,9 +120,122 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T1_5",
 		defaultCategory: "opensource",
 		requireKeyword: false,
-		limit: 3,
+		limit: 2,
 	},
-	// T2: Specialist robotics & tech media
+	{
+		key: "robohub",
+		url: "https://robohub.org/feed/",
+		sourceName: "Robohub",
+		tier: "T1_5",
+		defaultCategory: "hardware",
+		requireKeyword: false,
+		limit: 4,
+	},
+
+	// ── T2: Global consumer tech & hands-on hardware media ──────────────────
+	{
+		key: "theverge",
+		url: "https://www.theverge.com/rss/index.xml",
+		sourceName: "The Verge",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 6,
+	},
+	{
+		key: "engadget",
+		url: "https://www.engadget.com/rss.xml",
+		sourceName: "Engadget",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 5,
+	},
+	{
+		key: "wired-gear",
+		url: "https://www.wired.com/feed/category/gear/latest/rss",
+		sourceName: "WIRED Gear",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 5,
+	},
+	{
+		key: "arstechnica-gadgets",
+		url: "https://arstechnica.com/gadgets/feed/",
+		sourceName: "Ars Technica",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 5,
+	},
+	{
+		key: "newatlas-robotics",
+		url: "https://newatlas.com/robotics/index.rss",
+		sourceName: "New Atlas",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: false,
+		limit: 6,
+	},
+	{
+		key: "guardian-robots",
+		url: "https://www.theguardian.com/technology/robots/rss",
+		sourceName: "The Guardian",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: false,
+		limit: 4,
+	},
+
+	// ── T2: Chinese consumer hardware & tech media ──────────────────────────
+	{
+		key: "ifanr",
+		url: "https://www.ifanr.com/feed",
+		sourceName: "爱范儿",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 5,
+	},
+	{
+		key: "sspai",
+		url: "https://sspai.com/feed",
+		sourceName: "少数派",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 4,
+	},
+	{
+		key: "ithome",
+		url: "https://www.ithome.com/rss/",
+		sourceName: "IT之家",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: true,
+		limit: 6,
+	},
+	{
+		key: "qbitai",
+		url: "https://www.qbitai.com/feed",
+		sourceName: "量子位",
+		tier: "T2",
+		defaultCategory: "industry",
+		requireKeyword: true,
+		limit: 6,
+	},
+	{
+		key: "geekpark",
+		url: "https://www.geekpark.net/rss",
+		sourceName: "极客公园",
+		tier: "T2",
+		defaultCategory: "industry",
+		requireKeyword: true,
+		limit: 5,
+	},
+
+	// ── T2: Global specialist robotics & frontier tech press ────────────────
 	{
 		key: "therobotreport",
 		url: "https://www.therobotreport.com/feed/",
@@ -117,7 +243,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T2",
 		defaultCategory: "industry",
 		requireKeyword: false,
-		limit: 8,
+		limit: 6,
 	},
 	{
 		key: "ieee-robotics",
@@ -126,7 +252,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T2",
 		defaultCategory: "hardware",
 		requireKeyword: false,
-		limit: 6,
+		limit: 5,
 	},
 	{
 		key: "techcrunch-robotics",
@@ -135,15 +261,67 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 		tier: "T2",
 		defaultCategory: "industry",
 		requireKeyword: false,
+		limit: 5,
+	},
+	{
+		key: "mit-techreview",
+		url: "https://www.technologyreview.com/feed/",
+		sourceName: "MIT Tech Review",
+		tier: "T2",
+		defaultCategory: "industry",
+		requireKeyword: true,
+		limit: 4,
+	},
+	{
+		key: "robotics-automation-news",
+		url: "https://roboticsandautomationnews.com/feed/",
+		sourceName: "Robotics & Automation",
+		tier: "T2",
+		defaultCategory: "industry",
+		requireKeyword: true,
+		limit: 5,
+	},
+
+	// ── T2: Real-time thematic breaking news (Google News RSS, 3-day window) ──
+	{
+		key: "gnews-zh-consumer",
+		url: "https://news.google.com/rss/search?q=(%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E5%AE%B6%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E6%9C%BA%E5%99%A8%E7%8B%97+OR+%E5%A4%96%E9%AA%A8%E9%AA%BC%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E6%89%AB%E5%9C%B0%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%9C%BA%E6%A2%B0%E8%87%82+OR+%E9%99%AA%E4%BC%B4%E6%9C%BA%E5%99%A8%E4%BA%BA)+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+		sourceName: "具身消费快讯",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: false,
+		useItemSource: true,
 		limit: 6,
+	},
+	{
+		key: "gnews-zh-embodied",
+		url: "https://news.google.com/rss/search?q=(%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD+OR+%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80+OR+%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E4%BC%98%E5%BF%85%E9%80%89+OR+%E9%93%B6%E6%B2%B3%E9%80%9A%E7%94%A8+OR+%E7%81%B5%E5%B7%A7%E6%89%8B)+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+		sourceName: "具身行业快讯",
+		tier: "T2",
+		defaultCategory: "industry",
+		requireKeyword: false,
+		useItemSource: true,
+		limit: 6,
+	},
+	{
+		key: "gnews-en-consumer",
+		url: "https://news.google.com/rss/search?q=(%22home+robot%22+OR+%22humanoid+robot%22+OR+%22robot+vacuum%22+arm+OR+%22exoskeleton%22+consumer+OR+%221X+NEO%22+OR+%22Unitree%22+OR+%22Tesla+Optimus%22)+when:3d&hl=en-US&gl=US&ceid=US:en",
+		sourceName: "Global Robotics Wire",
+		tier: "T2",
+		defaultCategory: "consumer",
+		requireKeyword: false,
+		useItemSource: true,
+		limit: 5,
 	},
 ];
 
 const EMBODIED_RE =
-	/\b(robot(?:ic|ics)?|embodied|vla|vision[- ]language[- ]action|humanoid|manipulation|dexterous|lerobot|gr00t|isaac(?:\s+(?:sim|lab))?|cosmos|sim[- ]to[- ]real|teleop\w*|world\s+model|unitree|figure\s*(?:0\d|ai)?|physical\s+intelligence|agibot|1x\s+neo|boston\s+dynamics|agility|optimus|bimanual|locomotion|actuator|end[- ]effector)\b|具身|人形机器人|灵巧手|宇树|智元|机器人/i;
+	/\b(robot(?:ic|ics)?|embodied|physical\s+ai|vla|vision[- ]language[- ]action|humanoid|manipulation|dexterous|lerobot|gr00t|isaac(?:\s+(?:sim|lab))?|cosmos|sim[- ]to[- ]real|teleop\w*|world\s+model|unitree|figure\s*(?:0\d|ai)?|physical\s+intelligence|agibot|1x\s+neo|boston\s+dynamics|agility|optimus|bimanual|locomotion|actuator|end[- ]effector|exoskeleton|exosuit|robot\s+vacuum|roborock|dreame|ecovacs|roomba|home\s+robot|companion\s+robot|robot\s+dog|quadruped|delivery\s+robot|surgical\s+robot|lawn\s+mower\s+robot|pool\s+robot|robotic\s+arm)\b|具身|人形机器人|机器狗|四足机器人|灵巧手|机械臂|外骨骼|扫地机器人|家用机器人|陪伴机器人|服务机器人|割草机器人|泳池机器人|配送机器人|手术机器人|智能机器人|机器人|宇树|智元|优必选|银河通用|星动纪元|众擎|松延动力|傅利叶|乐聚|逐际动力|魔法原子|波士顿动力|石头科技|追觅|科沃斯/i;
 
-const MODEL_RE = /\b(vla|vision[- ]language[- ]action|policy|world\s+model|gr00t|cosmos|pi0|openpi|openvla|spirit|gemini\s+robotics|diffusion\s+policy)\b/i;
-const HARDWARE_RE = /\b(humanoid|dexterous\s+hand|actuator|tactile|sensor|bipedal|quadruped|optimus|unitree|figure\s*0|digit|atlas|neo|g1|h1)\b|人形|灵巧手|本体|关节/i;
+const CONSUMER_RE =
+	/\b(robot\s+vacuum|roborock|dreame|ecovacs|roomba|home\s+robot|companion\s+robot|pet\s+robot|robot\s+dog|exoskeleton|exosuit|lawn\s+mower|pool\s+robot|consumer\s+robot|pre-?order|hands-?on|review|ces\s+20\d\d|smart\s+home)\b|扫地机器人|家用机器人|陪伴机器人|机器狗|外骨骼|消费级|开售|售价|预售|上手|评测|体验|割草机器人|泳池机器人/i;
+const MODEL_RE = /\b(vla|vision[- ]language[- ]action|policy|world\s+model|gr00t|cosmos|pi0|openpi|openvla|spirit|gemini\s+robotics|diffusion\s+policy)\b|世界模型|具身大模型/i;
+const HARDWARE_RE = /\b(humanoid|dexterous\s+hand|actuator|tactile|sensor|bipedal|quadruped|optimus|unitree|figure\s*0|digit|atlas|neo|g1|h1)\b|人形|灵巧手|本体|关节|传感器/i;
 const PAPER_RE = /\b(arxiv|paper|benchmark|roboarena|robochallenge|libero|calvin|simplerenv|maniskill|icra|corl|rss|cvpr)\b|论文|基准/i;
 
 export function canonicalizeNewsUrl(rawUrl: string): string {
@@ -188,7 +366,7 @@ export const embodiedNewsAdapter: SourceAdapter = {
 						"User-Agent": "headfirst.tech/2.0 (+https://headfirst.tech)",
 						Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1",
 					},
-					signal: AbortSignal.timeout(9_000),
+					signal: AbortSignal.timeout(8_000),
 				});
 				if (!res.ok) throw new Error(`${feed.sourceName} HTTP ${res.status}`);
 				return {
@@ -260,13 +438,24 @@ function parseNewsEntry(
 	fetchedAt: string,
 	feed: EmbodiedFeedSpec,
 ): NewsItem | null {
-	const rawTitle = cleanText(childText(entry, "title"));
+	let rawTitle = cleanText(childText(entry, "title"));
 	if (!rawTitle) return null;
 	const url = extractEntryUrl(entry, baseUrl);
 	if (!url) return null;
 
+	// For aggregator feeds (e.g. Google News RSS), surface the real publisher from <source>
+	// and strip the redundant " - Publisher" suffix appended to titles.
+	const itemSource = feed.useItemSource ? cleanText(childText(entry, "source")) : "";
+	const resolvedSourceName = itemSource || feed.sourceName;
+	if (itemSource) {
+		const suffix = ` - ${itemSource}`;
+		if (rawTitle.endsWith(suffix) && rawTitle.length > suffix.length + 4) {
+			rawTitle = rawTitle.slice(0, -suffix.length).trim();
+		}
+	}
+
 	const isGithubAtom = feed.url.endsWith("releases.atom");
-	const repoSlug = isGithubAtom ? feed.sourceName.replace(/^GitHub ·\s*/, "") : "";
+	const repoSlug = isGithubAtom ? resolvedSourceName.replace(/^GitHub ·\s*/, "") : "";
 	const title =
 		isGithubAtom && repoSlug && !rawTitle.toLowerCase().includes(repoSlug.toLowerCase())
 			? `${repoSlug} ${rawTitle}`
@@ -292,7 +481,7 @@ function parseNewsEntry(
 		urlHash: hashNewsUrl(canonicalUrl),
 		url: canonicalUrl,
 		sourceKey: feed.key,
-		sourceName: feed.sourceName,
+		sourceName: resolvedSourceName,
 		sourceTier: feed.tier,
 		category: inferCategory(feed.defaultCategory, combined),
 		rawTitle: title,
@@ -317,6 +506,7 @@ function parseNewsEntry(
 
 function inferCategory(fallback: NewsCategory, text: string): NewsCategory {
 	if (MODEL_RE.test(text)) return "model";
+	if (CONSUMER_RE.test(text)) return "consumer";
 	if (HARDWARE_RE.test(text)) return "hardware";
 	if (PAPER_RE.test(text)) return "paper";
 	return fallback;

@@ -16,12 +16,13 @@ import { useT, type I18nKey } from "../lib/i18n";
 
 const CATEGORIES: Array<{ key: "all" | NewsCategory; labelKey: I18nKey }> = [
 	{ key: "all", labelKey: "news.cat.all" },
+	{ key: "consumer", labelKey: "news.cat.consumer" },
 	{ key: "firsthand", labelKey: "news.cat.firsthand" },
-	{ key: "model", labelKey: "news.cat.model" },
 	{ key: "hardware", labelKey: "news.cat.hardware" },
+	{ key: "model", labelKey: "news.cat.model" },
 	{ key: "industry", labelKey: "news.cat.industry" },
-	{ key: "paper", labelKey: "news.cat.paper" },
 	{ key: "opensource", labelKey: "news.cat.opensource" },
+	{ key: "paper", labelKey: "news.cat.paper" },
 ];
 
 export function meta(_: Route.MetaArgs) {

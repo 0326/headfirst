@@ -457,6 +457,7 @@ function AdminConsole({ email }: { email: string }) {
 											className="rounded border border-border bg-canvas px-1.5 py-0.5 text-xs text-ink"
 										>
 											<option value="firsthand">一手</option>
+											<option value="consumer">消费/评测</option>
 											<option value="model">VLA/模型</option>
 											<option value="hardware">本体/硬件</option>
 											<option value="industry">行业/融资</option>
