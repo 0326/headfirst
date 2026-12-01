@@ -40,6 +40,23 @@ npm run check       # typecheck + lint + tests + build + Wrangler dry run
 
 ## Deploy (Cloudflare Workers Paid)
 
+### Option A: Automated via GitHub Actions (Recommended)
+
+Merges to `main` (and manual runs of **Actions → Deploy**) automatically run checks, apply remote D1 migrations, and deploy via `.github/workflows/deploy.yml`:
+
+1. In **Cloudflare Dashboard → Workers & Pages → `headfirst` → Settings → Variables and Secrets**, add your runtime secrets once:
+   - `ADMIN_TOKEN` (admin console password)
+   - `INGEST_TOKEN` (external push token for `POST /api/ingest/items`)
+   - `DEEPSEEK_API_KEY` (primary Chinese editorial LLM)
+   - `GEMINI_API_KEY` (automatic failover LLM)
+   - Optional: `GITHUB_TOKEN`, `FEISHU_WEBHOOK_URL`, `DINGTALK_WEBHOOK_URL`
+2. In **GitHub Repo → Settings → Secrets and variables → Actions**, add:
+   - `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + D1 Edit permissions)
+   - `CLOUDFLARE_ACCOUNT_ID` (your Cloudflare Account ID)
+3. Merge to `main` or click **Actions → Deploy → Run workflow**.
+
+### Option B: Manual local deploy
+
 1. Apply D1 migrations (including `0004_news_hub.sql`):
 
 ```bash
