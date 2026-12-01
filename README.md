@@ -1,106 +1,85 @@
-# headfirst.tech
+# 头号前沿 · headfirst.tech
 
-A neutral, AI-maintained **scoreboard + atlas for embodied intelligence**:
-cross-benchmark robot-policy leaderboards, a live dataset index, a classified
-arXiv paper stream, and a weekly digest — every fact carries a source and a date.
+**具身智能第一站（First in Embodied AI）** — 一个运行在 **Cloudflare Workers 付费版（\$5/月）** 的 AI 驱动具身智能热点资讯站与跨基准数据图谱：
 
-Built on **React Router v7 (SSR) + Hono + Cloudflare Workers**. One Worker renders
-the site, serves the API, and runs the scheduled ingestion pipeline.
+- **每日精选与热点榜（`/` · `/hot`）**：按 T1（一手官方）/ T1.5（前沿开源）/ T2（行业媒体）分级抓取具身资讯，由 **DeepSeek（优先）+ Gemini（自动故障切换）** 评分精选、撰写中文答案先行标题与推荐理由，并跨源聚簇计算事件热度（“另外 N 家也报道了”）。
+- **具身日报与多端分发（`/digest` · `/feed.xml` · `/digest.rss` · `/llms.txt`）**：自动编排并事实核验的具身日报，开放给读者与 AI Agent 的 JSON API（`/api/v1/news` · `/api/v1/hot`）与可选飞书/钉钉群每日推送。
+- **具身垂类数据护城河（`/leaderboards` · `/datasets` · `/models` · `/papers` · `/simulators`）**：跨厂商真实世界与仿真机器人策略榜单（RoboArena、RoboChallenge、AllenAI VLA）、Hugging Face LeRobot 数据集浏览器、arXiv `cs.RO` 自动分类论文流与 CC-BY 开放数据转储。
+- **轻量运营后台（`/admin`）**：一键触发抓取/AI 精选/日报生成、手动录入或外部推送公众号与 X 资讯（`POST /api/ingest/items`）、调整评分与精选状态、查看 LLM 每日调用配额。
+
+Built on **React Router v7 (SSR) + Hono + Cloudflare Workers (D1 / KV / R2 / Workers AI)**.
 
 ## Architecture
 
 ```
- data sources ──cron──► ingest (scrape → R2 snapshot → process)
- HF · arXiv · GitHub · RSS    │
- RoboArena · RoboChallenge    ▼
- AllenAI              process: validate → LLM enrich + guardrails → D1
-                                                   │
-   React Router SSR loaders ◄── D1 ── Hono /api + /data (CC-BY dumps)
-   (islands: charts, report-issue)
+ embodied news feeds (T1/T1.5/T2) ──cron / POST /api/ingest/items──► D1 news_items
+ HF · arXiv · GitHub · Leaderboards                                        │
+                                                                           ▼
+                                               DeepSeek (primary) → Gemini (fallback) → Workers AI
+                                               score + Chinese rewrite + story clustering + daily digest
+                                                                           │
+   React Router SSR (/, /hot, /digest, /leaderboards, /admin) ◄── D1/KV ── Hono /api/v1 + /data + RSS
 ```
-
-- **D1** — normalized records (datasets, models, papers, benchmarks, leaderboard
-  entries, provenance, events, issue reports).
-- **R2** — raw provenance snapshots + open-data dumps.
-- **KV** — scrape cursors, cache, the judged weekly digest.
-- **LLM** — Workers AI by default (paper classification, abstract result extraction,
-  digest drafting, judge QC); set `LLM_PROVIDER=anthropic` with `ANTHROPIC_API_KEY`
-  (and optional `ANTHROPIC_MODEL`) to use the Claude Messages API.
-
-Ingestion runs inline in the cron handler (no message queue) so the project
-deploys on the Workers **free** plan.
-
-Every extracted number carries a source URL + verbatim excerpt; numbers absent
-from their excerpt are flagged **unverified** rather than published as fact,
-cross-benchmark models are canonicalized via `workers/sources/models.ts`, and
-cross-benchmark scores carry a "not directly comparable" honesty flag.
-
-See [CLAUDE.md](CLAUDE.md) for conventions (how to add a source / a page).
 
 ## Develop
 
 ```bash
 npm install
-npm run db:reset:local   # apply migrations + seed the local D1 mirror
+npm run db:reset:local   # apply migrations (0001–0004) + seed local D1
 npm run dev              # http://localhost:5173
 ```
-
-`npm run dev` uses local D1, KV and R2 bindings. The seed command replaces the
-existing seed tables, so use it when initializing or deliberately resetting local data.
 
 ## Quality gates
 
 ```bash
 npm run typecheck   # react-router typegen && tsc
 npm run lint
-npm run test        # vitest (adapters + guardrails)
+npm run test        # vitest (adapters, LLM providers, clustering, APIs)
 npm run check       # typecheck + lint + tests + build + Wrangler dry run
 ```
 
-## Deploy (Cloudflare)
+## Deploy (Cloudflare Workers Paid)
 
-The production D1, KV and R2 bindings are set in `wrangler.json`. If you deploy
-into another Cloudflare account, provision those resources there and update the
-binding targets first.
+1. Apply D1 migrations (including `0004_news_hub.sql`):
 
 ```bash
 npx wrangler d1 migrations apply headfirst --remote
+```
+
+2. Configure Worker secrets (keep the secrets file outside the repository):
+
+```env
+ADMIN_TOKEN=your-strong-admin-token
+INGEST_TOKEN=your-external-push-token
+DEEPSEEK_API_KEY=sk-...
+GEMINI_API_KEY=AIza...
+# Optional:
+# GITHUB_TOKEN=ghp_...
+# FEISHU_WEBHOOK_URL=https://open.feishu.cn/open-apis/bot/v2/hook/...
+# DINGTALK_WEBHOOK_URL=https://oapi.dingtalk.com/robot/send?access_token=...
+```
+
+3. Deploy:
+
+```bash
 npm run deploy -- --secrets-file /path/to/worker-secrets.env
 ```
 
-Keep the secrets file outside the repository and set `ADMIN_TOKEN` in it
-(along with optional `GITHUB_TOKEN`, `LLM_PROVIDER=anthropic`, and
-`ANTHROPIC_API_KEY`). Once the Worker secret is in place, subsequent deploys
-can use `npm run deploy`.
-Manual admin requests require an `Authorization: Bearer <token>` header (for
-local testing, set a separate token in the Git-ignored `.dev.vars` file):
+By default `wrangler.json` sets `LLM_PROVIDER=auto`, which prioritizes **DeepSeek** (`deepseek-chat`) and automatically falls back to **Gemini** (`gemini-2.5-flash`) → Anthropic → Workers AI if a provider errors or is not configured. Daily LLM calls are guarded by `LLM_DAILY_LIMIT` (default `400`).
 
-- `POST /api/ingest/:bucket` (`?source=<adapter-key>` to rerun one source, e.g. `robotics-rss`)
-- `POST /api/digest/generate`
-- `GET /api/admin/status` — D1 counts, open issue count, latest digest, adapter `lastRunAt`
-- `GET /api/admin/issues?status=open|resolved|all&limit=50`
-- `PATCH /api/admin/issues/:id` with `{"resolved": true|false}`
+## APIs & Feeds
 
-Scheduled runs emit the ingestion summary in Workers Logs as `ingestion.completed`.
-Pull requests and pushes to `main` run `.github/workflows/ci.yml` (`typecheck`,
-`lint`, `test`, `build`).
-
-Use `scripts/seed.sql` for local development. It deletes existing rows before
-loading sample records.
-
-## Open data
-
-Dumps are published under `/data` (CC-BY-4.0): `/data/index.json`,
-`/data/datasets.json`, `/data/models.json`, `/data/papers.json`,
-`/data/leaderboard.json`. When storage is unavailable, dump endpoints return
-a non-cacheable JSON `503`. Export a Hugging Face mirror with:
-
-```bash
-BASE_URL=https://headfirst.tech npm run export:mirror   # -> ./mirror/
-```
+- **Public News & Hot API**: `GET /api/v1/news?mode=featured|all&category=...&q=...` · `GET /api/v1/hot`
+- **External Push API** (WeChat OA / X / RSSHub / n8n): `POST /api/ingest/items?enrich=1` with `Authorization: Bearer <INGEST_TOKEN>`
+- **Admin APIs** (`Authorization: Bearer <ADMIN_TOKEN>`):
+  - `POST /api/ingest/:bucket` (`?source=embodied-news`)
+  - `POST /api/news/enrich?limit=10`
+  - `POST /api/digest/generate`
+  - `POST /api/notify/daily`
+  - `GET /api/admin/status` · `GET /api/admin/news` · `PATCH /api/admin/news/:id`
+  - `GET /api/admin/issues` · `PATCH /api/admin/issues/:id`
+- **Feeds & Agent Discovery**: `/feed.xml` · `/digest.rss` · `/llms.txt` · `/data/index.json` (CC-BY-4.0)
 
 ## Routes
 
-`/` dashboard · `/leaderboards` (real / sim / aggregate + sim-vs-real scatter) ·
-`/datasets` · `/models` (+ `/models/:slug`) · `/papers` · `/simulators` ·
-`/glossary` · `/digest` · `/digest.rss` · `/about` · `/sitemap.xml` · `/robots.txt`.
+`/` curated feed · `/hot` hot stories board · `/digest` daily briefing · `/leaderboards` · `/datasets` · `/models` (+ `/models/:slug`) · `/papers` · `/simulators` · `/glossary` · `/about` · `/admin` · `/feed.xml` · `/digest.rss` · `/llms.txt` · `/sitemap.xml` · `/robots.txt`.

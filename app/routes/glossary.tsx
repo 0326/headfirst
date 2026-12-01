@@ -5,7 +5,7 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Glossary — embodied AI terms | headfirst.tech" },
+		{ title: "具身术语表 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

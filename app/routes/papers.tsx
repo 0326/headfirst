@@ -7,7 +7,7 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Papers — classified VLA / embodied-AI arXiv stream | headfirst.tech" },
+		{ title: "前沿论文 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

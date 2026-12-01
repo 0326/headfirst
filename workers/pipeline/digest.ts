@@ -1,4 +1,4 @@
-import { listEvents, listPapers } from "../db";
+import { listEvents, listNewsItems, listPapers } from "../db";
 import { draftDigest, draftDigestZh, judgeGrounding } from "../llm/prompts";
 
 export interface StoredDigest {
@@ -20,29 +20,43 @@ const ARCHIVE_PREFIX = "digest:week:";
  * still gives readers a current edition when AI is unavailable.
  */
 export async function generateDigest(env: Env): Promise<StoredDigest | null> {
-	const [papers, events] = await Promise.all([
+	const [news, papers, events] = await Promise.all([
+		listNewsItems(env.DB, { mode: "featured", limit: 8 }).catch(() => []),
 		listPapers(env.DB, { limit: 6 }),
 		listEvents(env.DB, 8),
 	]);
-	if (papers.length === 0 && events.length === 0) return null;
+	if (news.length === 0 && papers.length === 0 && events.length === 0) return null;
 
+	const newsLines = news.map(
+		(n) => `${n.titleZh ?? n.rawTitle}（${n.sourceName}）— ${n.summaryZh ?? n.summaryEn ?? ""}`,
+	);
 	const paperLines = papers.map(
 		(p) => `${p.title} — ${p.summaryTwoSentence ?? p.abstract.slice(0, 120)}`,
 	);
 	const eventLines = events.map((e) => e.title);
 
 	const text = await draftDigest(env, {
+		news: newsLines,
 		papers: paperLines,
 		events: eventLines,
 	});
-	const source = [...paperLines, ...eventLines].join("\n");
+	const source = [...newsLines, ...paperLines, ...eventLines].join("\n");
 	const judged = text ? await judgeGrounding(env, text, source) : false;
-	const textZhDraft = text ? await draftDigestZh(env, { papers: paperLines, events: eventLines }) : null;
+	const textZhDraft = await draftDigestZh(env, {
+		news: newsLines,
+		papers: paperLines,
+		events: eventLines,
+	});
 	const judgedZh = textZhDraft ? await judgeGrounding(env, textZhDraft, source) : false;
 
 	const sourceOnly = [
+		news.length ? `Top News: ${news.slice(0, 4).map((n) => n.titleEn ?? n.rawTitle).join(" · ")}` : "",
 		papers.length ? `Papers: ${papers.slice(0, 3).map((paper) => paper.title).join(" · ")}` : "",
 		events.length ? `Activity: ${events.slice(0, 3).map((event) => event.title).join(" · ")}` : "",
+	].filter(Boolean).join("\n");
+	const sourceOnlyZh = [
+		news.length ? `今日精选：${news.slice(0, 4).map((n) => n.titleZh ?? n.rawTitle).join("；")}` : "",
+		papers.length ? `前沿论文：${papers.slice(0, 3).map((paper) => paper.title).join("；")}` : "",
 	].filter(Boolean).join("\n");
 	const generatedAt = new Date().toISOString();
 	const edition = new Date(generatedAt);
@@ -51,9 +65,9 @@ export async function generateDigest(env: Env): Promise<StoredDigest | null> {
 	const week = edition.toISOString().slice(0, 10);
 	const stored: StoredDigest = {
 		text: judged && text ? text : sourceOnly,
-		textZh: judgedZh && textZhDraft ? textZhDraft : undefined,
+		textZh: judgedZh && textZhDraft ? textZhDraft : (sourceOnlyZh || undefined),
 		generatedAt,
-		judged,
+		judged: judged || judgedZh,
 		period: "daily",
 		day,
 		week,

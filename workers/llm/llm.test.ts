@@ -52,6 +52,78 @@ describe("AnthropicProvider", () => {
 	});
 });
 
+describe("DeepSeek & Gemini providers with priority failover", () => {
+	it("prioritizes DeepSeek in auto mode when both DeepSeek and Gemini keys exist", async () => {
+		const fetchMock = vi.fn(async () => new Response(JSON.stringify({
+			choices: [{ message: { content: "DeepSeek 中文输出" } }],
+		}), { status: 200 }));
+		vi.stubGlobal("fetch", fetchMock);
+
+		const provider = getProvider({
+			LLM_PROVIDER: "auto",
+			DEEPSEEK_API_KEY: "sk-ds-test",
+			DEEPSEEK_MODEL: "deepseek-chat",
+			GEMINI_API_KEY: "gem-test",
+			GEMINI_MODEL: "gemini-2.5-flash",
+		} as unknown as LlmEnv);
+
+		await expect(provider.complete({ system: "sys", user: "usr" })).resolves.toBe("DeepSeek 中文输出");
+		expect(fetchMock).toHaveBeenCalledTimes(1);
+		expect(fetchMock).toHaveBeenCalledWith(
+			"https://api.deepseek.com/chat/completions",
+			expect.objectContaining({
+				method: "POST",
+				headers: expect.objectContaining({ Authorization: "Bearer sk-ds-test" }),
+			}),
+		);
+	});
+
+	it("automatically falls back from DeepSeek to Gemini when DeepSeek returns 503", async () => {
+		vi.spyOn(console, "warn").mockImplementation(() => {});
+		const fetchMock = vi.fn(async (url: string) => {
+			if (url.includes("deepseek.com")) {
+				return new Response("upstream busy", { status: 503 });
+			}
+			return new Response(JSON.stringify({
+				candidates: [{ content: { parts: [{ text: "Gemini fallback output" }] } }],
+			}), { status: 200 });
+		});
+		vi.stubGlobal("fetch", fetchMock);
+
+		const provider = getProvider({
+			LLM_PROVIDER: "auto",
+			DEEPSEEK_API_KEY: "sk-ds-test",
+			GEMINI_API_KEY: "gem-test",
+			GEMINI_MODEL: "gemini-2.5-flash",
+		} as unknown as LlmEnv);
+
+		await expect(provider.complete({ system: "sys", user: "usr" })).resolves.toBe("Gemini fallback output");
+		expect(fetchMock).toHaveBeenCalledTimes(2);
+		expect(fetchMock.mock.calls[1][0]).toContain("generativelanguage.googleapis.com");
+	});
+
+	it("calls Gemini directly when LLM_PROVIDER=gemini", async () => {
+		const fetchMock = vi.fn(async () => new Response(JSON.stringify({
+			candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }],
+		}), { status: 200 }));
+		vi.stubGlobal("fetch", fetchMock);
+
+		const provider = getProvider({
+			LLM_PROVIDER: "gemini",
+			GEMINI_API_KEY: "gem-direct",
+			GEMINI_MODEL: "gemini-2.5-flash",
+		} as unknown as LlmEnv);
+
+		await expect(provider.complete({ system: "sys", user: "usr", jsonMode: true })).resolves.toBe('{"ok":true}');
+		expect(fetchMock).toHaveBeenCalledWith(
+			"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+			expect.objectContaining({
+				headers: expect.objectContaining({ "x-goog-api-key": "gem-direct" }),
+			}),
+		);
+	});
+});
+
 describe("extractJson", () => {
 	it("extracts a bare JSON object", () => {
 		expect(extractJson('{"a":1}')).toBe('{"a":1}');

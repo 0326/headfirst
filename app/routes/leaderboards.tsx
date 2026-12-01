@@ -9,7 +9,7 @@ import { useT, type I18nKey } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Leaderboards — cross-benchmark robot-policy scoreboard | headfirst.tech" },
+		{ title: "具身模型榜单 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

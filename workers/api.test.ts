@@ -235,3 +235,53 @@ describe("admin endpoints", () => {
 		});
 	});
 });
+
+describe("news hub APIs", () => {
+	it("requires INGEST_TOKEN or ADMIN_TOKEN on POST /api/ingest/items and accepts pushed items", async () => {
+		const unauth = await api.request("/api/ingest/items", {
+			method: "POST",
+			headers: { "Content-Type": "application/json" },
+			body: JSON.stringify({ url: "https://example.com/a", title: "Test", sourceName: "WeChat" }),
+		}, { INGEST_TOKEN: "push-secret" });
+		expect(unauth.status).toBe(401);
+
+		const batch = vi.fn(async () => []);
+		const env = {
+			INGEST_TOKEN: "push-secret",
+			DB: {
+				prepare: () => ({ bind: (...args: unknown[]) => ({ args }) }),
+				batch,
+			},
+		};
+		const res = await api.request("/api/ingest/items", {
+			method: "POST",
+			headers: {
+				Authorization: "Bearer push-secret",
+				"Content-Type": "application/json",
+			},
+			body: JSON.stringify({
+				url: "https://mp.weixin.qq.com/s/test-unitree",
+				title: "宇树科技发布新一代人形机器人",
+				sourceName: "宇树科技公众号",
+				sourceTier: "T1",
+			}),
+		}, env);
+		expect(res.status).toBe(200);
+		expect(await res.json()).toEqual({ ok: true, accepted: 1 });
+		expect(batch).toHaveBeenCalledTimes(1);
+	});
+
+	it("validates category on GET /api/v1/news", async () => {
+		const bad = await api.request("/api/v1/news?category=invalid", {}, {});
+		expect(bad.status).toBe(400);
+
+		const env = {
+			DB: {
+				prepare: () => ({ bind: () => ({ all: async () => ({ results: [] }) }) }),
+			},
+		};
+		const ok = await api.request("/api/v1/news?mode=featured&category=model", {}, env);
+		expect(ok.status).toBe(200);
+		expect(await ok.json()).toEqual({ mode: "featured", count: 0, items: [] });
+	});
+});

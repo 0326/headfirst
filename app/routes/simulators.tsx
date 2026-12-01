@@ -5,7 +5,7 @@ import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
 	return [
-		{ title: "Simulators — Isaac Sim, Genesis, MuJoCo, Genie Sim, SAPIEN | headfirst.tech" },
+		{ title: "具身仿真器 | 头号前沿 · headfirst.tech" },
 		{
 			name: "description",
 			content:

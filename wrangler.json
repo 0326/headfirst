@@ -46,7 +46,10 @@
 		},
 	],
 	"vars": {
-		"LLM_PROVIDER": "workers-ai",
-		"WORKERS_AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+		"LLM_PROVIDER": "auto",
+		"DEEPSEEK_MODEL": "deepseek-chat",
+		"GEMINI_MODEL": "gemini-2.5-flash",
+		"WORKERS_AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+		"LLM_DAILY_LIMIT": "400"
 	}
 }
