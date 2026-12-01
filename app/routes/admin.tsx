@@ -240,12 +240,12 @@ export default function Admin() {
 			</div>
 
 			{error ? (
-				<div className="rounded-lg border border-real/40 bg-clay-bg px-4 py-2.5 text-sm text-clay-deep">
+				<div className="rounded-lg border border-warn/40 bg-warn-bg px-4 py-2.5 text-sm text-warn">
 					{error}
 				</div>
 			) : null}
 			{notice ? (
-				<div className="rounded-lg border border-good/40 bg-[#eaf0e8] px-4 py-2.5 text-xs text-good">
+				<div className="rounded-lg border border-good/40 bg-good-bg px-4 py-2.5 text-xs text-good">
 					{notice}
 				</div>
 			) : null}

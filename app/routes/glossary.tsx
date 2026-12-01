@@ -37,7 +37,7 @@ export default function Glossary(_: Route.ComponentProps) {
 			<dl className="space-y-6">
 				{GLOSSARY.map((term) => (
 					<div key={term.slug} id={term.slug} className="border-b border-border pb-6 last:border-0">
-						<dt className="font-serif text-xl text-ink">{term.term}</dt>
+						<dt className="font-display text-lg font-semibold tracking-tight text-ink">{term.term}</dt>
 						<dd className="mt-1 max-w-2xl text-muted">{term.definition}</dd>
 						{term.related?.length ? (
 							<dd className="mt-2 text-sm text-faint">
