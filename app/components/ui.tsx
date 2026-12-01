@@ -85,14 +85,14 @@ export function PageHeader({
 	flag?: ReactNode;
 }) {
 	return (
-		<header className="mb-7 border-b border-border pb-5">
+		<header className="mb-6 border-b border-border pb-4">
 			<div className="flex flex-wrap items-center gap-2.5">
-				<h1 className="text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+				<h1 className="text-2xl font-semibold tracking-tight text-ink">
 					{title}
 				</h1>
 				{flag}
 			</div>
-			{lede ? <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">{lede}</p> : null}
+			{lede ? <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-muted">{lede}</p> : null}
 		</header>
 	);
 }
@@ -105,7 +105,7 @@ export function Card({
 	className?: string;
 }) {
 	return (
-		<div className={cn("rounded-lg border border-border bg-surface p-5", className)}>
+		<div className={cn("rounded-xl border border-border bg-surface p-5", className)}>
 			{children}
 		</div>
 	);
@@ -113,7 +113,7 @@ export function Card({
 
 export function EmptyState({ children }: { children: ReactNode }) {
 	return (
-		<div className="rounded-lg border border-dashed border-border-strong bg-surface-soft/60 px-6 py-10 text-center text-sm text-muted">
+		<div className="rounded-xl border border-dashed border-border-strong bg-surface-soft/60 px-6 py-10 text-center text-sm text-muted">
 			{children}
 		</div>
 	);

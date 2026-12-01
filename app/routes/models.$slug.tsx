@@ -1,4 +1,5 @@
 import { data, Link } from "react-router";
+import { ArrowUpRight } from "lucide-react";
 import type { Route } from "./+types/models.$slug";
 import { getModel, listLeaderboardForModel } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
@@ -34,40 +35,44 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 				title={model.name}
 				lede={[model.org, model.family].filter(Boolean).join(" · ") || undefined}
 			/>
-			<Link to="/models" prefetch="intent" className="mb-6 inline-block text-sm text-clay hover:underline">
+			<Link to="/models" prefetch="intent" className="mb-6 inline-block text-xs font-medium text-accent hover:text-accent-deep hover:underline">
 				{t("md.allModels")}
 			</Link>
 
 			{Object.keys(model.specs).length > 0 && (
 				<Card className="mb-8">
-					<h2 className="mb-3 text-lg">{t("md.specs")}</h2>
-					<dl className="grid grid-cols-2 gap-x-6 gap-y-1 text-sm sm:grid-cols-3">
+					<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+						{t("md.specs")}
+					</h2>
+					<dl className="grid grid-cols-1 gap-x-6 gap-y-1 text-sm sm:grid-cols-2 lg:grid-cols-3">
 						{Object.entries(model.specs).map(([k, v]) => (
-							<div key={k} className="flex justify-between gap-2 border-b border-border py-1">
-								<dt className="text-faint">{k}</dt>
-								<dd className="text-ink">{String(v)}</dd>
+							<div key={k} className="flex justify-between gap-3 border-b border-border/70 py-1.5">
+								<dt className="shrink-0 text-faint">{k}</dt>
+								<dd className="truncate text-right text-ink">{String(v)}</dd>
 							</div>
 						))}
 					</dl>
 				</Card>
 			)}
 
-			<h2 className="mb-4 text-xl">{t("md.results")}</h2>
+			<h2 className="mb-3 font-sans text-xs font-semibold uppercase tracking-wider text-faint">
+				{t("md.results")}
+			</h2>
 			{rows.length ? (
-				<div className="overflow-x-auto rounded-lg border border-border bg-surface">
+				<div className="overflow-x-auto rounded-xl border border-border bg-surface">
 					<table className="w-full text-sm">
 						<thead>
-							<tr className="border-b border-border text-left text-xs uppercase tracking-wide text-faint">
+							<tr className="border-b border-border text-left text-[11px] font-medium uppercase tracking-wider text-faint">
 								<th className="px-4 py-3 font-medium">{t("lb.col.benchmark")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("lb.col.success")}</th>
 								<th className="px-4 py-3 font-medium text-right">{t("lb.col.score")}</th>
 								<th className="px-4 py-3 font-medium">{t("lb.col.source")}</th>
 							</tr>
 						</thead>
-						<tbody>
+						<tbody className="divide-y divide-border">
 							{rows.map((r) => (
-								<tr key={`${r.benchmarkKey}-${r.metric}`} className="border-b border-border last:border-0">
-									<td className="px-4 py-3">
+								<tr key={`${r.benchmarkKey}-${r.metric}`} className="transition-colors hover:bg-surface-hover">
+									<td className="px-4 py-3.5">
 										<div className="flex items-center gap-2">
 											<Badge tone={r.benchmarkKind === "real" ? "real" : "sim"}>
 												{r.benchmarkKind}
@@ -78,11 +83,11 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 											<div className="mt-1 text-xs text-warn">⚠ {r.comparabilityFlag}</div>
 										) : null}
 									</td>
-									<td className="tnum px-4 py-3 text-right text-ink">{fmtPct(r.successRate)}</td>
-									<td className="tnum px-4 py-3 text-right text-muted">
+									<td className="tnum px-4 py-3.5 text-right font-medium text-ink">{fmtPct(r.successRate)}</td>
+									<td className="tnum px-4 py-3.5 text-right text-muted">
 										{fmtNum(r.score)}{r.score != null && r.metric === "elo" ? " Elo" : r.metric === "avg_len" ? " / 5" : ""}
 									</td>
-									<td className="px-4 py-3">
+									<td className="px-4 py-3.5">
 										<div className="flex flex-col gap-1">
 											<SourceTag
 												source={r.provenance.sourceKey}
@@ -107,12 +112,13 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 
 			{model.paperArxivId ? (
 				<a
-					className="mt-6 inline-block text-sm text-clay hover:underline"
+					className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-accent hover:text-accent-deep hover:underline"
 					href={`https://arxiv.org/abs/${model.paperArxivId}`}
 					target="_blank"
 					rel="noreferrer"
 				>
-					{t("common.paper")}
+					<span>{t("common.paper")}</span>
+					<ArrowUpRight className="h-3.5 w-3.5" />
 				</a>
 			) : null}
 		</div>

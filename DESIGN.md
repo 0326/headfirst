@@ -14,6 +14,7 @@ Design system contract for **头号前沿 · 具身智能第一站 (First in Emb
 - **Data & Numerics (`.tnum`)**: `JetBrains Mono` with `font-variant-numeric: tabular-nums` for timestamps, AI scores, heat values, benchmark scores, and counts.
 
 ## Layout & Information Flow Principles
-- **Scan-first hierarchy**: Every news row directs the eye cleanly: `Timestamp + Source + AI Score` → `Headline` → `2-sentence Summary` → `Quiet Recommendation Reason` → `Collapsible Multi-source Coverage`.
-- **No card-in-card clutter**: Day groups use a single clean container with `1px` dividers rather than stacked rounded boxes inside boxes.
-- **Semantic token safety**: All status tones (`real`, `sim`, `good`, `warn`, `accent`) use CSS custom properties with dedicated light & dark backgrounds so contrast passes WCAG AA in both themes.
+- **Focal-point-first layout**: Never flatten everything to equal visual weight. Homepage leads with an asymmetric 1 Lead + 2 Secondary spotlight; `/hot` elevates `#01` above the ranked stream; secondary directories constrain reading measure (`max-w-3xl` / `max-w-4xl`) where prose dominates.
+- **3-layer scan discipline**: Every stream row exposes at most 3 immediate layers (`Quiet Meta` → `Bold Headline` → `2-line Clamped Summary`). Secondary commentary (`AI 点评`) and multi-source coverage timelines stay tucked in progressive `<details>` disclosures so scanning stays effortless.
+- **No card-in-card clutter**: Stream pages (`/`, `/hot`, `/digest`, `/papers`, `/glossary`) use unified `rounded-xl` containers with `1px` dividers rather than stacked boxed cards.
+- **Tailwind v4 layer hygiene & WCAG AA tokens**: All base element resets (`html, body, h1–h3, a`) live inside `@layer base` so utility color classes never lose specificity; all semantic tones (`real`, `sim`, `good`, `warn`, `accent`) adapt cleanly between Light and Dark modes.

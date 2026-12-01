@@ -1,10 +1,8 @@
 import { Form, Link, useSearchParams } from "react-router";
-import { ArrowRight, Flame, Search } from "lucide-react";
+import { ArrowUpRight, Flame, Search } from "lucide-react";
 import type { Route } from "./+types/home";
 import { NewsCategory, type NewsItemWithRelated } from "../../shared/schema";
 import {
-	countAll,
-	countNewsStats,
 	listHotStories,
 	listLeaderboard,
 	listNewsItems,
@@ -32,7 +30,7 @@ export function meta(_: Route.MetaArgs) {
 		{
 			name: "description",
 			content:
-				"头号前沿（headfirst.tech）— 具身智能第一站。每日 AI 精选具身智能与机器人热点资讯、多源事件聚簇、具身日报、跨基准真机与仿真榜单及数据集图谱。",
+				"头号前沿（headfirst.tech）— 具身智能第一站。每日 AI 精选具身智能与机器人热点资讯、多源事件聚簇、具身日报与跨基准榜单。",
 		},
 	];
 }
@@ -46,31 +44,22 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const parsedCat = rawCat === "all" ? "all" : (NewsCategory.safeParse(rawCat).success ? (rawCat as NewsCategory) : "all");
 	const query = url.searchParams.get("q")?.trim() ?? "";
 
-	const [newsPrimary, hotStories, newsStats, counts, leaderboard, latestDigest] = await Promise.all([
+	const [newsPrimary, hotStories, leaderboard, latestDigest] = await Promise.all([
 		safeQuery(
 			() =>
 				listNewsItems(db, {
 					mode: requestedMode,
 					category: parsedCat,
 					query: query || undefined,
-					limit: 60,
+					limit: 50,
 				}),
 			[],
 		),
-		safeQuery(() => listHotStories(db, { limit: 5 }), []),
-		safeQuery(
-			() => countNewsStats(db),
-			{ total: 0, featured: 0, todayFeatured: 0, pendingEnrich: 0 },
-		),
-		safeQuery(
-			() => countAll(db),
-			{ datasets: 0, models: 0, papers: 0, benchmarks: 0, lastUpdated: null },
-		),
+		safeQuery(() => listHotStories(db, { limit: 3 }), []),
 		safeQuery(() => listLeaderboard(db, { kind: "real" }), []),
 		safeQuery(() => getLatestDigest(env), null),
 	]);
 
-	// If Featured is empty on a fresh DB (before AI enrichment), gracefully display latest All items.
 	let items = newsPrimary;
 	let usedFallback = false;
 	if (requestedMode === "featured" && !query && parsedCat === "all" && items.length === 0) {
@@ -85,8 +74,6 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		items,
 		usedFallback,
 		hotStories,
-		newsStats,
-		counts,
 		sota: pickBalancedSota(leaderboard, 5),
 		latestDigest,
 	};
@@ -132,14 +119,13 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 		items,
 		usedFallback,
 		hotStories,
-		newsStats,
-		counts,
 		sota,
 		latestDigest,
 	} = loaderData;
 	const { t, lang } = useT();
 	const [searchParams] = useSearchParams();
 	const grouped = groupByDay(items);
+	const [leadStory, ...runnerUps] = hotStories;
 
 	function buildUrl(patch: Record<string, string | null>) {
 		const next = new URLSearchParams(searchParams);
@@ -155,147 +141,135 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 	}
 
 	return (
-		<div className="space-y-6">
-			{/* Compact frontier masthead — get readers into the feed immediately */}
-			<section className="flex flex-col justify-between gap-4 border-b border-border pb-5 sm:flex-row sm:items-end">
-				<div className="min-w-0">
-					<h1 className="text-2xl font-bold tracking-tight text-ink sm:text-[28px]">
-						{t("logo.name")}
-						<span className="ml-2.5 font-sans text-sm font-medium text-accent">
-							{t("logo.slogan")}
-						</span>
-					</h1>
-					<p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-muted">
-						{t("home.lede")}
-					</p>
-				</div>
+		<div className="space-y-8">
+			{/* Screen-reader H1 for SEO without duplicating the visible header brand */}
+			<h1 className="sr-only">
+				{t("logo.name")} — {t("logo.slogan")}
+			</h1>
 
-				<div className="flex shrink-0 items-center divide-x divide-border rounded-lg border border-border bg-surface text-xs">
-					<div className="px-3 py-2">
-						<div className="tnum text-sm font-semibold text-ink">{newsStats.featured}</div>
-						<div className="text-[11px] text-faint">{t("home.stat.today")}</div>
-					</div>
-					<Link to="/leaderboards" className="px-3 py-2 transition-colors hover:bg-surface-hover">
-						<div className="tnum text-sm font-semibold text-ink">{counts.benchmarks}</div>
-						<div className="text-[11px] text-faint">{t("home.stat.benchmarks")}</div>
-					</Link>
-					<Link to="/models" className="px-3 py-2 transition-colors hover:bg-surface-hover">
-						<div className="tnum text-sm font-semibold text-ink">{counts.models}</div>
-						<div className="text-[11px] text-faint">{t("home.stat.models")}</div>
-					</Link>
-				</div>
-			</section>
-
-			{/* Trending Now Top 5 precision rail — single unified container, zero nested card clutter */}
-			{hotStories.length > 0 ? (
-				<section className="overflow-hidden rounded-lg border border-border bg-surface">
-					<div className="flex items-center justify-between border-b border-border bg-surface-soft/50 px-4 py-2.5">
+			{/* Focused Editorial Spotlight: 1 Lead Story + 2 Secondary (clear visual anchor!) */}
+			{leadStory ? (
+				<section className="overflow-hidden rounded-xl border border-border bg-surface">
+					<div className="flex items-center justify-between border-b border-border px-5 py-3">
 						<div className="flex items-center gap-1.5">
 							<Flame className="h-3.5 w-3.5 text-accent" />
-							<h2 className="font-sans text-xs font-semibold uppercase tracking-wider text-ink">
+							<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
 								{t("hot.top5")}
 							</h2>
 						</div>
 						<Link
 							to="/hot"
-							className="inline-flex items-center gap-1 text-xs font-medium text-accent transition-colors hover:text-accent-deep"
+							className="text-xs font-medium text-accent transition-colors hover:text-accent-deep"
 						>
-							<span>{t("hot.fullBoard")}</span>
+							{t("hot.fullBoard")}
 						</Link>
 					</div>
-					<ol className="grid divide-y divide-border sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-5 lg:divide-x">
-						{hotStories.map((story, idx) => (
-							<li key={story.storyKey} className="transition-colors hover:bg-surface-hover">
-								<a
-									href={story.lead.url}
-									target="_blank"
-									rel="noreferrer"
-									className="flex h-full flex-col justify-between p-3.5"
-								>
-									<div>
-										<div className="flex items-center justify-between gap-2 text-[11px]">
-											<span className="tnum font-semibold text-accent">
-												{String(idx + 1).padStart(2, "0")}
+
+					<div className="grid divide-y divide-border lg:grid-cols-12 lg:divide-x lg:divide-y-0">
+						{/* #1 Lead Focal Story */}
+						<a
+							href={leadStory.lead.url}
+							target="_blank"
+							rel="noreferrer"
+							className="group flex flex-col justify-between p-5 transition-colors hover:bg-surface-hover sm:p-6 lg:col-span-7"
+						>
+							<div>
+								<div className="flex items-center gap-2 text-xs">
+									<span className="tnum rounded bg-accent-bg px-1.5 py-0.5 text-[11px] font-semibold text-accent-deep">
+										01
+									</span>
+									<span className="font-medium text-muted">{leadStory.lead.sourceName}</span>
+									<span className="tnum ml-auto text-[11px] font-medium text-accent">
+										+{leadStory.heatScore.toLocaleString()} {t("hot.heat")}
+									</span>
+								</div>
+								<h3 className="mt-3 text-xl font-semibold leading-snug tracking-tight text-ink transition-colors group-hover:text-accent sm:text-[22px]">
+									<span>
+										{lang === "zh"
+											? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
+											: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)}
+									</span>
+									<ArrowUpRight className="ml-1 inline h-4 w-4 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
+								</h3>
+								{(lang === "zh" ? leadStory.lead.summaryZh : leadStory.lead.summaryEn) ? (
+									<p className="mt-2.5 line-clamp-2 text-sm leading-relaxed text-muted">
+										{lang === "zh"
+											? (leadStory.lead.summaryZh ?? leadStory.lead.summaryEn)
+											: (leadStory.lead.summaryEn ?? leadStory.lead.summaryZh)}
+									</p>
+								) : null}
+							</div>
+							{leadStory.sourceCount > 1 ? (
+								<div className="mt-4 text-xs font-medium text-faint">
+									{t("hot.sourcesCount", { n: leadStory.sourceCount })}
+								</div>
+							) : null}
+						</a>
+
+						{/* #2 & #3 Secondary Focus Stories */}
+						{runnerUps.length > 0 ? (
+							<div className="divide-y divide-border lg:col-span-5">
+								{runnerUps.map((story, i) => (
+									<a
+										key={story.storyKey}
+										href={story.lead.url}
+										target="_blank"
+										rel="noreferrer"
+										className="group block p-5 transition-colors hover:bg-surface-hover"
+									>
+										<div className="flex items-center gap-2 text-xs">
+											<span className="tnum font-semibold text-faint">
+												0{i + 2}
 											</span>
-											<span className="tnum text-faint">
+											<span className="truncate font-medium text-muted">
+												{story.lead.sourceName}
+											</span>
+											<span className="tnum ml-auto text-[11px] text-faint">
 												+{story.heatScore.toLocaleString()}
 											</span>
 										</div>
-										<p className="mt-1.5 line-clamp-2 text-[13px] font-medium leading-snug text-ink">
+										<h3 className="mt-2 line-clamp-2 text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-accent">
 											{lang === "zh"
 												? (story.lead.titleZh ?? story.lead.rawTitle)
 												: (story.lead.titleEn ?? story.lead.rawTitle)}
-										</p>
-									</div>
-									<div className="mt-2 flex items-center justify-between text-[11px] text-faint">
-										<span className="truncate">{story.lead.sourceName}</span>
-										{story.sourceCount > 1 ? (
-											<span className="tnum shrink-0 font-medium text-muted">
-												{t("hot.sourcesCount", { n: story.sourceCount })}
-											</span>
-										) : null}
-									</div>
-								</a>
-							</li>
-						))}
-					</ol>
+										</h3>
+									</a>
+								))}
+							</div>
+						) : null}
+					</div>
 				</section>
 			) : null}
 
-			{/* Main 2-column layout: Precision News Stream + Embodied Atlas Sidebar */}
-			<div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_300px]">
+			{/* Main 2-column layout: Breathable News Stream + Minimal 2-Widget Sidebar */}
+			<div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px]">
 				<section className="min-w-0">
-					{/* Filter & search toolbar */}
-					<div className="mb-4 space-y-3">
-						<div className="flex flex-wrap items-center justify-between gap-3">
-							<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
-								<Link
-									to={buildUrl({ mode: "featured" })}
-									className={
-										mode === "featured"
-											? "rounded-md bg-ink px-3.5 py-1.5 font-semibold text-canvas transition-colors"
-											: "rounded-md px-3.5 py-1.5 font-medium text-muted transition-colors hover:text-ink"
-									}
-								>
-									{t("news.mode.featured")}
-								</Link>
-								<Link
-									to={buildUrl({ mode: "all" })}
-									className={
-										mode === "all"
-											? "rounded-md bg-ink px-3.5 py-1.5 font-semibold text-canvas transition-colors"
-											: "rounded-md px-3.5 py-1.5 font-medium text-muted transition-colors hover:text-ink"
-									}
-								>
-									{t("news.mode.all")}
-								</Link>
-							</div>
-
-							<Form method="get" action="/" className="flex flex-1 items-center gap-2 sm:max-w-xs">
-								{mode === "all" ? <input type="hidden" name="mode" value="all" /> : null}
-								{category !== "all" ? <input type="hidden" name="category" value={category} /> : null}
-								<div className="relative flex-1">
-									<Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-faint" />
-									<input
-										type="search"
-										name="q"
-										defaultValue={query}
-										placeholder={t("common.search")}
-										className="w-full rounded-lg border border-border bg-surface py-1.5 pl-8 pr-3 text-xs text-ink placeholder:text-faint transition-colors focus:border-accent focus:outline-none"
-									/>
-								</div>
-								{query ? (
-									<Link
-										to={buildUrl({ q: null })}
-										className="shrink-0 text-xs font-medium text-muted hover:text-ink"
-									>
-										{t("common.clear")}
-									</Link>
-								) : null}
-							</Form>
+					{/* Single-row crisp filter & search bar */}
+					<div className="mb-6 flex flex-wrap items-center gap-3">
+						<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
+							<Link
+								to={buildUrl({ mode: "featured" })}
+								className={
+									mode === "featured"
+										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
+										: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
+								}
+							>
+								{t("news.mode.featured")}
+							</Link>
+							<Link
+								to={buildUrl({ mode: "all" })}
+								className={
+									mode === "all"
+										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
+										: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
+								}
+							>
+								{t("news.mode.all")}
+							</Link>
 						</div>
 
-						<div className="flex flex-wrap items-center gap-1 border-b border-border pb-3">
+						<div className="flex flex-wrap items-center gap-1">
 							{CATEGORIES.map((c) => {
 								const active = category === c.key;
 								return (
@@ -304,8 +278,8 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 										to={buildUrl({ category: c.key })}
 										className={
 											active
-												? "rounded-md bg-accent-bg px-2.5 py-1 text-xs font-semibold text-accent-deep"
-												: "rounded-md px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
+												? "rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
+												: "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
 										}
 									>
 										{t(c.labelKey)}
@@ -313,28 +287,51 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 								);
 							})}
 						</div>
+
+						<Form method="get" action="/" className="ml-auto flex w-full items-center gap-2 sm:w-52">
+							{mode === "all" ? <input type="hidden" name="mode" value="all" /> : null}
+							{category !== "all" ? <input type="hidden" name="category" value={category} /> : null}
+							<div className="relative flex-1">
+								<Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-faint" />
+								<input
+									type="search"
+									name="q"
+									defaultValue={query}
+									placeholder={t("common.search")}
+									className="w-full rounded-lg border border-border bg-surface py-1.5 pl-8 pr-3 text-xs text-ink placeholder:text-faint transition-colors focus:border-accent focus:outline-none"
+								/>
+							</div>
+							{query ? (
+								<Link
+									to={buildUrl({ q: null })}
+									className="shrink-0 text-xs font-medium text-muted hover:text-ink"
+								>
+									{t("common.clear")}
+								</Link>
+							) : null}
+						</Form>
 					</div>
 
 					{usedFallback ? (
-						<p className="mb-4 rounded-lg border border-border bg-surface-soft px-3 py-2 text-xs text-muted">
+						<p className="mb-5 rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-xs text-muted">
 							{t("news.fallbackHint")}
 						</p>
 					) : null}
 
-					{/* Day-grouped unified stream containers */}
+					{/* Day-grouped breathable news stream */}
 					{grouped.length > 0 ? (
-						<div className="space-y-6">
+						<div className="space-y-8">
 							{grouped.map((group) => (
 								<div key={group.day}>
-									<div className="mb-2 flex items-center gap-2 px-0.5">
-										<h2 className="font-sans text-xs font-semibold uppercase tracking-wider text-muted">
+									<div className="mb-2.5 flex items-center gap-2">
+										<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
 											{formatDayHeading(group.day, lang)}
 										</h2>
-										<span className="tnum rounded bg-surface-soft px-1.5 py-0.5 text-[11px] font-medium text-faint">
+										<span className="tnum text-[11px] text-faint/80">
 											{group.items.length}
 										</span>
 									</div>
-									<div className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface">
+									<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 										{group.items.map((item) => (
 											<NewsCard key={item.urlHash} item={item} variant="stream" />
 										))}
@@ -347,19 +344,18 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 					)}
 				</section>
 
-				{/* Right sidebar: Embodied AI proprietary data moat */}
-				<aside className="space-y-4">
-					{/* Real-world SOTA scoreboard */}
-					<Card className="p-0 overflow-hidden">
-						<div className="flex items-center justify-between border-b border-border bg-surface-soft/50 px-4 py-2.5">
-							<h2 className="font-sans text-xs font-semibold uppercase tracking-wider text-ink">
+				{/* Minimal 2-widget sidebar: SOTA + Daily Briefing only */}
+				<aside className="space-y-5">
+					<Card className="overflow-hidden p-0">
+						<div className="flex items-center justify-between border-b border-border px-4 py-3">
+							<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
 								{t("home.sota")}
 							</h2>
 							<Link
 								to="/leaderboards"
-								className="inline-flex items-center gap-0.5 text-xs font-medium text-accent hover:text-accent-deep"
+								className="text-xs font-medium text-accent hover:text-accent-deep"
 							>
-								<span>{t("home.sotaMore")}</span>
+								{t("home.sotaMore")}
 							</Link>
 						</div>
 						{sota.length > 0 ? (
@@ -367,7 +363,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 								{sota.map((e) => (
 									<li
 										key={`${e.benchmarkKey}-${e.modelSlug}-${e.metric}`}
-										className="flex items-center justify-between gap-2 px-4 py-2.5 transition-colors hover:bg-surface-hover"
+										className="flex items-center justify-between gap-2 px-4 py-3 transition-colors hover:bg-surface-hover"
 									>
 										<div className="min-w-0">
 											<Link
@@ -376,7 +372,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 											>
 												{e.modelName}
 											</Link>
-											<span className="block truncate text-[11px] text-faint">
+											<span className="mt-0.5 block truncate text-[11px] text-faint">
 												{e.benchmarkName}
 											</span>
 										</div>
@@ -395,10 +391,9 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						)}
 					</Card>
 
-					{/* Latest Daily Briefing card */}
-					<Card className="p-0 overflow-hidden">
-						<div className="flex items-center justify-between border-b border-border bg-surface-soft/50 px-4 py-2.5">
-							<h2 className="font-sans text-xs font-semibold uppercase tracking-wider text-ink">
+					<Card className="overflow-hidden p-0">
+						<div className="flex items-center justify-between border-b border-border px-4 py-3">
+							<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
 								{t("home.dailyCard")}
 							</h2>
 							<Link
@@ -411,10 +406,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						<div className="p-4">
 							{latestDigest ? (
 								<>
-									<p className="line-clamp-5 whitespace-pre-line text-xs leading-relaxed text-muted">
+									<p className="line-clamp-4 whitespace-pre-line text-xs leading-relaxed text-muted">
 										{lang === "zh" && latestDigest.textZh ? latestDigest.textZh : latestDigest.text}
 									</p>
-									<div className="mt-3 flex items-center justify-between border-t border-border pt-2.5 text-[11px] text-faint">
+									<div className="mt-3 flex items-center justify-between text-[11px] text-faint">
 										<span className="tnum">{relTime(latestDigest.generatedAt)}</span>
 										<a href="/feed.xml" className="font-medium text-accent hover:underline">
 											RSS
@@ -424,54 +419,6 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							) : (
 								<p className="text-xs text-faint">{t("dg.none")}</p>
 							)}
-						</div>
-					</Card>
-
-					{/* Embodied Atlas quick links */}
-					<Card className="p-0 overflow-hidden">
-						<div className="border-b border-border bg-surface-soft/50 px-4 py-2.5">
-							<h2 className="font-sans text-xs font-semibold uppercase tracking-wider text-ink">
-								{t("home.atlasCard")}
-							</h2>
-						</div>
-						<div className="grid grid-cols-2 divide-x divide-y divide-border text-xs">
-							<Link to="/datasets" className="p-3.5 transition-colors hover:bg-surface-hover">
-								<div className="tnum text-lg font-semibold text-ink">
-									{counts.datasets.toLocaleString()}
-								</div>
-								<div className="text-[11px] text-faint">{t("home.stat.datasets")}</div>
-							</Link>
-							<Link to="/papers" className="p-3.5 transition-colors hover:bg-surface-hover">
-								<div className="tnum text-lg font-semibold text-ink">
-									{counts.papers.toLocaleString()}
-								</div>
-								<div className="text-[11px] text-faint">{t("home.stat.papers")}</div>
-							</Link>
-							<Link to="/models" className="p-3.5 transition-colors hover:bg-surface-hover">
-								<div className="tnum text-lg font-semibold text-ink">
-									{counts.models.toLocaleString()}
-								</div>
-								<div className="text-[11px] text-faint">{t("home.stat.models")}</div>
-							</Link>
-							<Link to="/simulators" className="p-3.5 transition-colors hover:bg-surface-hover">
-								<div className="tnum text-lg font-semibold text-ink">5+</div>
-								<div className="text-[11px] text-faint">{t("nav.simulators")}</div>
-							</Link>
-						</div>
-						<div className="flex flex-wrap items-center justify-between gap-2 border-t border-border bg-surface-soft/30 px-4 py-2.5 text-[11px] font-medium">
-							<a href="/feed.xml" className="text-muted transition-colors hover:text-accent">
-								{t("footer.rss")}
-							</a>
-							<a href="/llms.txt" className="text-muted transition-colors hover:text-accent">
-								{t("footer.agent")}
-							</a>
-							<a
-								href="/data/index.json"
-								className="inline-flex items-center gap-0.5 text-accent hover:text-accent-deep"
-							>
-								<span>{t("footer.openData")}</span>
-								<ArrowRight className="h-3 w-3" />
-							</a>
 						</div>
 					</Card>
 				</aside>
