@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import type {
 	NewsCategory,
@@ -121,58 +122,64 @@ export function NewsCard({
 				</p>
 			) : null}
 
-			{/* Quiet progressive disclosures: max 2 entities + collapsible AI Note / related coverage */}
-			{item.entities.length > 0 || hasAiNote || item.relatedCount > 0 ? (
-				<div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
-					{item.entities.slice(0, 2).map((ent) => (
-						<span
-							key={`e-${ent}`}
-							className="text-[11px] font-medium text-faint"
-						>
-							{ent}
-						</span>
-					))}
+			{/* Quiet progressive disclosures: max 2 entities + collapsible AI Note / related coverage + briefing link */}
+			<div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
+				{item.entities.slice(0, 2).map((ent) => (
+					<span
+						key={`e-${ent}`}
+						className="text-[11px] font-medium text-faint"
+					>
+						{ent}
+					</span>
+				))}
 
-					{hasAiNote ? (
-						<details className="inline-block open:w-full">
-							<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
-								<span>{t("news.reason")}</span>
-								<ChevronDown className="h-3 w-3" />
-							</summary>
-							<p className="mt-2 rounded-md bg-surface-soft px-3 py-2 text-xs leading-relaxed text-muted">
-								{item.reasonZh}
-							</p>
-						</details>
-					) : null}
+				{hasAiNote ? (
+					<details className="inline-block open:w-full">
+						<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
+							<span>{t("news.reason")}</span>
+							<ChevronDown className="h-3 w-3" />
+						</summary>
+						<p className="mt-2 rounded-md bg-surface-soft px-3 py-2 text-xs leading-relaxed text-muted">
+							{item.reasonZh}
+						</p>
+					</details>
+				) : null}
 
-					{item.relatedCount > 0 ? (
-						<details className="inline-block open:w-full">
-							<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-muted hover:text-accent">
-								<span>{t("news.moreCoverage", { n: item.relatedCount })}</span>
-								<ChevronDown className="h-3 w-3" />
-							</summary>
-							<ul className="mt-2 space-y-1.5 rounded-md bg-surface-soft/70 px-3 py-2 text-xs">
-								{item.relatedItems.map((rel) => (
-									<li key={rel.url} className="flex items-baseline justify-between gap-3">
-										<a
-											href={rel.url}
-											target="_blank"
-											rel="noreferrer"
-											className="min-w-0 truncate text-muted transition-colors hover:text-accent hover:underline"
-										>
-											<span className="mr-1.5 font-medium text-ink">{rel.sourceName}</span>
-											{lang === "zh" ? (rel.titleZh ?? rel.rawTitle) : rel.rawTitle}
-										</a>
-										<span className="tnum shrink-0 text-[11px] text-faint">
-											{rel.publishedAt.slice(5, 10)}
-										</span>
-									</li>
-								))}
-							</ul>
-						</details>
-					) : null}
-				</div>
-			) : null}
+				{item.relatedCount > 0 ? (
+					<details className="inline-block open:w-full">
+						<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-muted hover:text-accent">
+							<span>{t("news.moreCoverage", { n: item.relatedCount })}</span>
+							<ChevronDown className="h-3 w-3" />
+						</summary>
+						<ul className="mt-2 space-y-1.5 rounded-md bg-surface-soft/70 px-3 py-2 text-xs">
+							{item.relatedItems.map((rel) => (
+								<li key={rel.url} className="flex items-baseline justify-between gap-3">
+									<a
+										href={rel.url}
+										target="_blank"
+										rel="noreferrer"
+										className="min-w-0 truncate text-muted transition-colors hover:text-accent hover:underline"
+									>
+										<span className="mr-1.5 font-medium text-ink">{rel.sourceName}</span>
+										{lang === "zh" ? (rel.titleZh ?? rel.rawTitle) : rel.rawTitle}
+									</a>
+									<span className="tnum shrink-0 text-[11px] text-faint">
+										{rel.publishedAt.slice(5, 10)}
+									</span>
+								</li>
+							))}
+						</ul>
+					</details>
+				) : null}
+
+				<Link
+					to={`/news/${item.urlHash}`}
+					prefetch="intent"
+					className="ml-auto text-[11px] font-medium text-faint transition-colors hover:text-accent"
+				>
+					{lang === "zh" ? "解读 →" : "Brief →"}
+				</Link>
+			</div>
 		</article>
 	);
 }

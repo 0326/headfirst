@@ -1,0 +1,65 @@
+name: SEO & GEO Daily Monitor
+
+on:
+  schedule:
+    # Daily at 07:00 UTC (15:00 Beijing Time, right after daily digest cron)
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run live SEO & GEO audit
+        id: audit
+        continue-on-error: true
+        env:
+          SITE_ORIGIN: https://headfirst.tech
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: node scripts/seo-geo-audit.mjs
+
+      - name: Post daily telemetry to GitHub Issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const report = fs.existsSync("seo-geo-report.md")
+              ? fs.readFileSync("seo-geo-report.md", "utf8")
+              : "Audit script did not produce a report.";
+            const title = "[Telemetry] SEO & GEO Daily Monitor";
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 50,
+            });
+            let tracker = issues.find((i) => i.title === title);
+            if (!tracker) {
+              const created = await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body: "Automated daily SEO & GEO telemetry log for `https://headfirst.tech` (canonicals, JSON-LD, sitemap coverage, news freshness, `llms-full.txt`, and IndexNow push status).",
+              });
+              tracker = created.data;
+            }
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: tracker.number,
+              body: report,
+            });
+
+      - name: Fail job if SEO/GEO regression detected
+        if: steps.audit.outcome == 'failure'
+        run: exit 1

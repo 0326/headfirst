@@ -589,6 +589,93 @@ export async function listNewsItems(
 	return out;
 }
 
+/**
+ * Fetch a single news item by urlHash along with any sibling multi-source coverage
+ * sharing the same story_key, used by canonical `/news/:hash` briefing pages.
+ */
+export async function getNewsItemByHash(
+	db: D1Database,
+	urlHash: string,
+): Promise<NewsItemWithRelated | null> {
+	const row = await db
+		.prepare("SELECT * FROM news_items WHERE url_hash = ? LIMIT 1")
+		.bind(urlHash)
+		.first();
+	if (!row) return null;
+	const item = rowToNewsItem(row);
+
+	if (!item.storyKey) {
+		return { ...item, relatedCount: 0, relatedItems: [] };
+	}
+
+	const sibRes = await db
+		.prepare("SELECT * FROM news_items WHERE story_key = ? ORDER BY published_at DESC LIMIT 20")
+		.bind(item.storyKey)
+		.all();
+	const related = sibRes.results
+		.map(rowToNewsItem)
+		.filter((s) => s.urlHash !== item.urlHash)
+		.map((s) => ({
+			id: s.id,
+			url: s.url,
+			sourceName: s.sourceName,
+			sourceTier: s.sourceTier,
+			titleZh: s.titleZh,
+			rawTitle: s.rawTitle,
+			publishedAt: s.publishedAt,
+		}));
+
+	return {
+		...item,
+		relatedCount: related.length,
+		relatedItems: related,
+	};
+}
+
+/**
+ * Query curated/relevant news items matching a TopicHub's keywords and optional categories.
+ */
+export async function listNewsForTopic(
+	db: D1Database,
+	opts: { keywords: string[]; categories?: NewsCategory[]; limit?: number },
+): Promise<NewsItemWithRelated[]> {
+	const limit = Math.min(Math.max(opts.limit ?? 30, 1), 60);
+	const orClauses: string[] = [];
+	const values: unknown[] = [];
+
+	if (opts.categories?.length) {
+		const placeholders = opts.categories.map(() => "?").join(",");
+		orClauses.push(`category IN (${placeholders})`);
+		values.push(...opts.categories);
+	}
+	for (const kw of opts.keywords.slice(0, 12)) {
+		const like = `%${kw}%`;
+		orClauses.push(
+			"(title_zh LIKE ? OR summary_zh LIKE ? OR raw_title LIKE ? OR tags_json LIKE ? OR entities_json LIKE ?)",
+		);
+		values.push(like, like, like, like, like);
+	}
+	if (orClauses.length === 0) return [];
+
+	const sql = `SELECT * FROM news_items
+		WHERE (ai_score IS NULL OR ai_score >= 55) AND (${orClauses.join(" OR ")})
+		ORDER BY is_featured DESC, published_at DESC
+		LIMIT ?`;
+	const { results } = await db.prepare(sql).bind(...values, limit * 2).all();
+	const items = results.map(rowToNewsItem);
+
+	const seen = new Set<string>();
+	const out: NewsItemWithRelated[] = [];
+	for (const item of items) {
+		const key = item.storyKey || item.urlHash;
+		if (seen.has(key)) continue;
+		seen.add(key);
+		out.push({ ...item, relatedCount: 0, relatedItems: [] });
+		if (out.length >= limit) break;
+	}
+	return out;
+}
+
 export async function listHotStories(
 	db: D1Database,
 	opts: { limit?: number; days?: number } = {},

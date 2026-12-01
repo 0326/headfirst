@@ -7,15 +7,16 @@ import { ReportIssue } from "../components/ReportIssue";
 import { fmtPct, fmtNum } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
 
+import { buildSeoMeta } from "../lib/seo";
+
 export function meta(_: Route.MetaArgs) {
-	return [
-		{ title: "具身模型榜单 | 头号前沿 · headfirst.tech" },
-		{
-			name: "description",
-			content:
-				"The only place that unifies real-world (RoboArena, RoboChallenge) and simulation (LIBERO, SimplerEnv, CALVIN, ManiSkill) robot-policy leaderboards, with an honest 'not directly comparable' layer.",
-		},
-	];
+	return buildSeoMeta({
+		title: "具身模型榜单：真机（RoboArena/RoboChallenge）与仿真对比 | 头号前沿",
+		description:
+			"头号前沿跨厂商具身机器人策略榜单，分离对比真实世界基准（RoboArena、RoboChallenge）与仿真基准（LIBERO、SimplerEnv、CALVIN），拒绝虚假单一总榜。",
+		path: "/leaderboards",
+		ogSubtitle: "真机 vs 仿真跨基准榜单",
+	});
 }
 
 const VIEWS = [

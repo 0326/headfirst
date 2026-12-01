@@ -6,6 +6,7 @@ import {
 	Scripts,
 	ScrollRestoration,
 	isRouteErrorResponse,
+	useRouteLoaderData,
 } from "react-router";
 import type { Route } from "./+types/root";
 import "./app.css";
@@ -34,8 +35,13 @@ export const links: Route.LinksFunction = () => [
 	},
 ];
 
+import { resolveCanonicalPath, SITE_ORIGIN } from "./lib/seo";
+
 export function loader({ request }: Route.LoaderArgs) {
-	return { lang: getLang(request) };
+	return {
+		lang: getLang(request),
+		canonicalPath: resolveCanonicalPath(request.url),
+	};
 }
 
 const NAV: { to: string; key: I18nKey }[] = [
@@ -53,11 +59,18 @@ const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem('hf_theme')==
 
 export function Layout({ children }: { children: React.ReactNode }) {
 	const { lang } = useT();
+	const rootData = useRouteLoaderData<{ lang?: string; canonicalPath?: string }>("root");
+	const canonicalPath = rootData?.canonicalPath ?? "/";
+	const canonicalUrl = `${SITE_ORIGIN}${canonicalPath === "/" ? "" : canonicalPath}`;
 	return (
 		<html lang={lang === "zh" ? "zh-CN" : "en"} suppressHydrationWarning>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<link rel="canonical" href={canonicalUrl} />
+				<link rel="alternate" hrefLang="zh-CN" href={canonicalUrl} />
+				<link rel="alternate" hrefLang="en" href={`${canonicalUrl}?lang=en`} />
+				<link rel="alternate" hrefLang="x-default" href={canonicalUrl} />
 				<script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
 				<Meta />
 				<Links />
@@ -70,15 +83,22 @@ export function Layout({ children }: { children: React.ReactNode }) {
 							"@context": "https://schema.org",
 							"@type": "WebSite",
 							name: lang === "zh" ? "头号前沿" : "headfirst.tech",
-							alternateName: lang === "zh" ? "headfirst.tech" : "头号前沿",
+							alternateName: ["头号前沿", "headfirst.tech", "具身智能第一站", "First in Embodied AI"],
 							description:
 								lang === "zh"
-									? "头号前沿 — 具身智能第一站。AI 自动追踪的具身智能热点资讯、每日精选、跨基准机器人榜单与开放数据图谱。"
-									: "headfirst.tech — First in Embodied AI. AI-curated robotics news, hot stories, daily briefings, cross-benchmark leaderboards and open datasets.",
-							url: "https://headfirst.tech",
+									? "头号前沿（headfirst.tech）— 具身智能第一站。每日 AI 追踪的具身智能热点资讯、消费级机器人新品评测、每日精选与跨基准机器人榜单。"
+									: "headfirst.tech — First in Embodied AI. AI-curated embodied AI & consumer robotics news, hot stories, daily briefings, cross-benchmark leaderboards and open datasets.",
+							url: SITE_ORIGIN,
+							potentialAction: {
+								"@type": "SearchAction",
+								target: `${SITE_ORIGIN}/?q={search_term_string}`,
+								"query-input": "required name=search_term_string",
+							},
 							publisher: {
 								"@type": "Organization",
-								name: lang === "zh" ? "头号前沿 (headfirst.tech)" : "headfirst.tech",
+								name: "头号前沿 (headfirst.tech)",
+								url: SITE_ORIGIN,
+								logo: `${SITE_ORIGIN}/og.svg`,
 							},
 						}),
 					}}
@@ -186,6 +206,9 @@ function SiteFooter() {
 			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-7 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
 				<p className="max-w-lg leading-relaxed">{t("footer.tagline")}</p>
 				<nav className="flex flex-wrap items-center gap-4 font-medium">
+					<a href="/topics" className="transition-colors hover:text-accent">
+						专题
+					</a>
 					<a href="/glossary" className="transition-colors hover:text-accent">
 						{t("nav.glossary")}
 					</a>
