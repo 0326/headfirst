@@ -119,6 +119,74 @@ describe("embodiedNewsAdapter", () => {
 			},
 		});
 	});
+
+	it("matches Chinese consumer robotics news on general tech feeds and classifies as consumer", () => {
+		const rss = `<?xml version="1.0" encoding="UTF-8"?>
+		<rss version="2.0"><channel>
+			<item>
+				<title>石头科技发布新款带折叠机械臂扫地机器人，售价 6999 元正式开售</title>
+				<link>https://www.ifanr.com/1600001</link>
+				<pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+				<description>搭载五轴折叠仿生机械臂，可自主拾取袜子与拖鞋。</description>
+			</item>
+			<item>
+				<title>新款无线降噪耳机上手评测</title>
+				<link>https://www.ifanr.com/1600002</link>
+				<pubDate>Tue, 01 Dec 2026 05:00:00 GMT</pubDate>
+				<description>续航升级至 40 小时。</description>
+			</item>
+		</channel></rss>`;
+
+		const records = embodiedNewsAdapter.normalize({
+			url: "https://www.ifanr.com/feed",
+			body: rss,
+			fetchedAt: "2026-12-01T07:00:00Z",
+		});
+
+		expect(records).toHaveLength(1);
+		expect(records[0]).toMatchObject({
+			type: "news",
+			data: {
+				sourceKey: "ifanr",
+				sourceName: "爱范儿",
+				sourceTier: "T2",
+				category: "consumer",
+			},
+		});
+		expect(IngestRecord.safeParse(records[0]).success).toBe(true);
+	});
+
+	it("extracts real publisher name and cleans title suffix for Google News RSS feeds", () => {
+		const gnewsUrl =
+			"https://news.google.com/rss/search?q=(%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E5%AE%B6%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E6%9C%BA%E5%99%A8%E7%8B%97+OR+%E5%A4%96%E9%AA%A8%E9%AA%BC%E6%9C%BA%E5%99%A8%E4%BA%BA+OR+%E6%89%AB%E5%9C%B0%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%9C%BA%E6%A2%B0%E8%87%82+OR+%E9%99%AA%E4%BC%B4%E6%9C%BA%E5%99%A8%E4%BA%BA)+when:3d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans";
+		const rss = `<?xml version="1.0" encoding="UTF-8"?>
+		<rss version="2.0"><channel>
+			<item>
+				<title>消费级登山外骨骼开启预售，重量仅 1.8kg - 36氪</title>
+				<link>https://news.google.com/rss/articles/CBMiTest123</link>
+				<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+				<source url="https://36kr.com">36氪</source>
+				<description>面向普通户外用户的轻量外骨骼机器人。</description>
+			</item>
+		</channel></rss>`;
+
+		const records = embodiedNewsAdapter.normalize({
+			url: gnewsUrl,
+			body: rss,
+			fetchedAt: "2026-12-01T09:00:00Z",
+		});
+
+		expect(records).toHaveLength(1);
+		expect(records[0]).toMatchObject({
+			type: "news",
+			data: {
+				sourceKey: "gnews-zh-consumer",
+				sourceName: "36氪",
+				rawTitle: "消费级登山外骨骼开启预售，重量仅 1.8kg",
+				category: "consumer",
+			},
+		});
+	});
 });
 
 describe("findDeterministicStoryMatch", () => {

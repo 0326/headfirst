@@ -8,6 +8,7 @@ import type { NewsCategory, SourceTier } from "../../shared/schema";
 
 const CATEGORY_KEY: Record<NewsCategory, I18nKey> = {
 	firsthand: "news.cat.firsthand",
+	consumer: "news.cat.consumer",
 	model: "news.cat.model",
 	hardware: "news.cat.hardware",
 	industry: "news.cat.industry",
