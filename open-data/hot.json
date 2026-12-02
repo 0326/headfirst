@@ -3,7 +3,7 @@
   "stories": [
     {
       "storyKey": "st-2026-12-02-nvidia-rev-lebaredian-1a6x9s2_",
-      "heatScore": 1112,
+      "heatScore": 1098,
       "sourceCount": 2,
       "t1Count": 1,
       "maxScore": 82,
@@ -69,7 +69,7 @@
     },
     {
       "storyKey": "st-2026-12-02-小米-xiaomi-robotics-u1-hqujnz_n",
-      "heatScore": 1056,
+      "heatScore": 1042,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 88,
@@ -124,7 +124,7 @@
     },
     {
       "storyKey": "st-2026-12-02-工业和信息化部-1hiozum_",
-      "heatScore": 1007,
+      "heatScore": 994,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 70,
@@ -158,7 +158,7 @@
         "storyKey": "st-2026-12-02-工业和信息化部-1hiozum_",
         "heatScore": 1051,
         "publishedAt": "2026-12-02T15:02:44.000Z",
-        "fetchedAt": "2026-12-02T17:00:21.770Z",
+        "fetchedAt": "2026-12-02T18:00:22.904Z",
         "enrichedAt": "2026-12-02T16:01:37.093Z",
         "manualOverride": false
       },
@@ -177,7 +177,7 @@
     },
     {
       "storyKey": "st-2026-12-02-realsense-cognex-1alz0yh_",
-      "heatScore": 973,
+      "heatScore": 961,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 72,
@@ -214,7 +214,7 @@
         "storyKey": "st-2026-12-02-realsense-cognex-1alz0yh_",
         "heatScore": 1073,
         "publishedAt": "2026-12-02T13:00:33.000Z",
-        "fetchedAt": "2026-12-02T17:00:21.147Z",
+        "fetchedAt": "2026-12-02T18:00:21.237Z",
         "enrichedAt": "2026-12-02T14:01:23.013Z",
         "manualOverride": false
       },
@@ -233,7 +233,7 @@
     },
     {
       "storyKey": "st-2026-12-02-高通-cristiano-amon-tkjco4_a",
-      "heatScore": 939,
+      "heatScore": 927,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 70,
@@ -270,7 +270,7 @@
         "storyKey": "st-2026-12-02-高通-cristiano-amon-tkjco4_a",
         "heatScore": 1065,
         "publishedAt": "2026-12-02T12:31:26.000Z",
-        "fetchedAt": "2026-12-02T17:00:21.770Z",
+        "fetchedAt": "2026-12-02T18:00:22.904Z",
         "enrichedAt": "2026-12-02T13:01:19.514Z",
         "manualOverride": false
       },
@@ -288,8 +288,54 @@
       ]
     },
     {
+      "storyKey": "u_i46pze_1i8az0e",
+      "heatScore": 924,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-02T17:34:07.000Z",
+      "lead": {
+        "id": 2175,
+        "urlHash": "u_i46pze_1i8az0e",
+        "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
+        "sourceKey": "therobotreport",
+        "sourceName": "The Robot Report",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Enchanted Tools enters liquidation, seeks buyer",
+        "rawBody": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer. Enchanted Tools said several strategic investors had shown strong commitment to the funding round, but the company was unable to close it. The notice did not identify the investors or say how much the company had sought to raise. Enchanted Tools closed a €15 million ($16.3M) seed round in February 2022, according to Crunchbase. Enchanted Tools has opened a call for bids to buy the company, with submissions due Dec. 11. It said it is looking for a buyer that can take over and develop its team, technology, and products. The company also said it had prospective customers ready to deploy Mirokaï after successful trials. It did not name those customers or say how many robots they planned to deploy. The liquidation comes less than six months after Enchanted Tools unveiled a new generation of Mirokaï. The robot paired an animated face and two arms with a rolling spherical base. Enchanted Tools designed it to greet and assist people in settings such as hospitals, hotels, airports, and stores. Mirokaï balanced on a single rolling sphere, allowing it to move in any direction without turning first. An early commercial example of this approach came in 2012, when Bossa Nova Robotics introduced mObi at RoboBusiness, an event now produced by The Robot Report. mObi used technology pioneered by Carnegie Mellon University roboticist Ralph Hollis in his Ballbot. Enchanted Tools applied the same principle to a service robot designed to greet and assist people in hospitals, hotels, airports, and stores. The June redesign tu…",
+        "titleZh": null,
+        "summaryZh": null,
+        "reasonZh": null,
+        "titleEn": "Enchanted Tools enters liquidation, seeks buyer",
+        "summaryEn": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it see…",
+        "tags": [],
+        "entities": [],
+        "aiScore": null,
+        "isFeatured": false,
+        "storyKey": null,
+        "heatScore": 0,
+        "publishedAt": "2026-12-02T17:34:07.000Z",
+        "fetchedAt": "2026-12-02T18:00:21.237Z",
+        "enrichedAt": null,
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 2175,
+          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
+          "sourceName": "The Robot Report",
+          "sourceTier": "T2",
+          "titleZh": null,
+          "rawTitle": "Enchanted Tools enters liquidation, seeks buyer",
+          "aiScore": null,
+          "publishedAt": "2026-12-02T17:34:07.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2026-12-01-cnbc-ev:253",
-      "heatScore": 913,
+      "heatScore": 901,
       "sourceCount": 4,
       "t1Count": 0,
       "maxScore": 78,
@@ -371,7 +417,7 @@
     },
     {
       "storyKey": "st-2026-12-02-nvidia-aerial-sense-1v7l69v_",
-      "heatScore": 859,
+      "heatScore": 848,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
@@ -426,7 +472,7 @@
     },
     {
       "storyKey": "st-2026-12-02-三星电子-三星sdi-160959o_",
-      "heatScore": 839,
+      "heatScore": 828,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 68,
@@ -481,7 +527,7 @@
     },
     {
       "storyKey": "st-2026-12-02-nvidia-kari-briski-19i3ioj_",
-      "heatScore": 803,
+      "heatScore": 793,
       "sourceCount": 1,
       "t1Count": 1,
       "maxScore": 68,
@@ -518,7 +564,7 @@
         "storyKey": "st-2026-12-02-nvidia-kari-briski-19i3ioj_",
         "heatScore": 1307,
         "publishedAt": "2026-12-01T23:13:57.000Z",
-        "fetchedAt": "2026-12-02T17:00:21.145Z",
+        "fetchedAt": "2026-12-02T18:00:21.179Z",
         "enrichedAt": "2026-12-02T00:01:29.958Z",
         "manualOverride": false
       },
@@ -532,62 +578,6 @@
           "rawTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
           "aiScore": 68,
           "publishedAt": "2026-12-01T23:13:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-01-nvidia-aws-nggvuo_e",
-      "heatScore": 801,
-      "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 85,
-      "latestPublishedAt": "2026-12-01T18:00:22.000Z",
-      "lead": {
-        "id": 363,
-        "urlHash": "u_nggvuo_e0x3he",
-        "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-        "sourceKey": "nvidia-blog",
-        "sourceName": "NVIDIA Robotics",
-        "sourceTier": "T1",
-        "category": "industry",
-        "rawTitle": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "rawBody": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics. For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment. These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads. Bringing NVIDIA Vera Rubin to AWS Customers Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale, training and serving the largest frontier models. In addition, Amazon EC2 P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances. Accelerated by NVIDIA Rubin…",
-        "titleZh": "英伟达与AWS将Vera Rubin平台推向Amazon EC2的普遍可用性，推进Agentic和物理AI",
-        "summaryZh": "英伟达与AWS合作，将Vera Rubin平台推向Amazon EC2的普遍可用性，为客户提供加速计算能力，用于模型训练、推理和Agentic AI。新的EC2 P7 UltraServers和实例提供了2.3倍和2.6倍的GPU计算能力，适合大规模模型训练和推理。",
-        "reasonZh": "这条消息对具身智能从业者具有重要参考价值，因为它涉及到英伟达和AWS在Agentic和物理AI领域的合作和技术进展，可能会影响到该领域的发展和应用。",
-        "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "summaryEn": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The n…",
-        "tags": [
-          "人形机器人",
-          "Agentic AI",
-          "物理AI",
-          "英伟达",
-          "AWS"
-        ],
-        "entities": [
-          "NVIDIA",
-          "AWS",
-          "Vera Rubin"
-        ],
-        "aiScore": 85,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-01-nvidia-aws-nggvuo_e",
-        "heatScore": 1497,
-        "publishedAt": "2026-12-01T18:00:22.000Z",
-        "fetchedAt": "2026-12-02T17:00:21.145Z",
-        "enrichedAt": "2026-12-01T19:00:59.741Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 363,
-          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "英伟达与AWS将Vera Rubin平台推向Amazon EC2的普遍可用性，推进Agentic和物理AI",
-          "rawTitle": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-          "aiScore": 85,
-          "publishedAt": "2026-12-01T18:00:22.000Z"
         }
       ]
     }

@@ -1,8 +1,10 @@
-# 头号前沿 · Embodied AI Open Data & Scoreboard
+# headfirst.tech · Embodied AI Open Data & Scoreboard
 
-> Auto-updated daily snapshot from **[headfirst.tech](https://headfirst.tech)** (具身智能第一站 · First in Embodied AI).
+**English** · [简体中文](./README.zh-CN.md) · [Repository Home](../README.md) · [Interactive Explorer](https://headfirst.tech/leaderboards)
+
+> Auto-updated daily snapshot from **[headfirst.tech](https://headfirst.tech)** (*First in Embodied AI*).
 >
-> **Last updated:** `2026-12-02` (`2026-12-02T17:33:00.778Z`) · **License:** CC-BY-4.0 · **Interactive Explorer:** [https://headfirst.tech/leaderboards](https://headfirst.tech/leaderboards)
+> **Last updated:** `2026-12-02` (`2026-12-02T18:00:57.416Z`) · **License:** CC-BY-4.0
 
 - **Tracked:** 178 benchmark rows · 169 models · 108 datasets · 48 papers
 - **Live Feeds & Agent Discovery:** [`/llms.txt`](https://headfirst.tech/llms.txt) · [`/api/v1/hot`](https://headfirst.tech/api/v1/hot) · [`/api/v1/news`](https://headfirst.tech/api/v1/news) · [`/feed.xml`](https://headfirst.tech/feed.xml)
@@ -12,18 +14,18 @@
 
 ## Hot Embodied AI Stories
 
-| # | Story | Sources | Score | Date |
+| # | Story | Sources | AI Score | Date |
 | ---: | :--- | ---: | ---: | :--- |
-| 1 | [英伟达发布GR00T 2：人形机器人看5次示范即可上手，成功率95%](https://www.ithome.com/1/035/426.htm) | 2 | 82 | 2026-12-02 |
-| 2 | [小米发布首个通用具身多视角生成与编辑模型Xiaomi-Robotics-U1](https://www.ithome.com/1/035/837.htm) | 1 | 88 | 2026-12-02 |
-| 3 | [工信部拟制定人形机器人伦理强制国标：开机须持续提示身份、限制过度情感陪伴](https://www.ithome.com/1/036/037.htm) | 1 | 70 | 2026-12-02 |
-| 4 | [Cognex以约5亿美元现金收购RealSense，深度相机团队再归大公司](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another) | 1 | 72 | 2026-12-02 |
-| 5 | [高通预告MWC发布HBC架构小尺寸芯片，可作机器人协处理器](https://www.ithome.com/1/035/977.htm) | 1 | 70 | 2026-12-02 |
-| 6 | [中国限制人形机器人及底层技术出口，引发行业关注](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) | 4 | 78 | 2026-12-01 |
-| 7 | [英伟达开源Aerial Sense：用5G信号实现空间感知，无需专用雷达](https://www.ithome.com/1/035/208.htm) | 1 | 76 | 2026-12-02 |
-| 8 | [三星人形机器人传采用双电池组设计，续航2至4小时](https://www.ithome.com/1/035/803.htm) | 1 | 68 | 2026-12-02 |
-| 9 | [英伟达Kari Briski：开放模型正推动软件开发根本性转变](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models) | 1 | 68 | 2026-12-01 |
-| 10 | [英伟达与AWS将Vera Rubin平台推向Amazon EC2的普遍可用性，推进Agentic和物理AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) | 1 | 85 | 2026-12-01 |
+| 1 | [NVIDIA Unveils GR00T 2: Humanoid Robots Hit 95% Success After Five Demonstrations](https://www.ithome.com/1/035/426.htm) | 2 | 82 | 2026-12-02 |
+| 2 | [Xiaomi Releases Xiaomi-Robotics-U1, First General Embodied Multi-View Generation and Editing Model](https://www.ithome.com/1/035/837.htm) | 1 | 88 | 2026-12-02 |
+| 3 | [我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等](https://www.ithome.com/1/036/037.htm) | 1 | 70 | 2026-12-02 |
+| 4 | [Cognex closes roughly $500M cash acquisition of RealSense](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another) | 1 | 72 | 2026-12-02 |
+| 5 | [高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片](https://www.ithome.com/1/035/977.htm) | 1 | 70 | 2026-12-02 |
+| 6 | [Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer) | 1 | 58 | 2026-12-02 |
+| 7 | [China restricts exports of humanoid robots and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html) | 4 | 78 | 2026-12-01 |
+| 8 | [NVIDIA Open-Sources Aerial Sense for 5G-Based Spatial Sensing Without Dedicated Radar](https://www.ithome.com/1/035/208.htm) | 1 | 76 | 2026-12-02 |
+| 9 | [Samsung's humanoid robot reportedly to use dual battery packs with 2-4 hour runtime](https://www.ithome.com/1/035/803.htm) | 1 | 68 | 2026-12-02 |
+| 10 | [NVIDIA's Kari Briski: Open Models Are Driving a 'Fundamental Shift in Developing and Building Software'](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models) | 1 | 68 | 2026-12-01 |
 
 > Full clustered feed & daily digest: **[headfirst.tech/hot](https://headfirst.tech/hot)** · **[headfirst.tech/digest](https://headfirst.tech/digest)**
 
