@@ -11,6 +11,7 @@ import {
 } from "./news";
 import { findDeterministicStoryMatch } from "../pipeline/news";
 import { notifyDailyBriefing } from "../pipeline/notify";
+import { submitBaiduPush } from "../pipeline/baidu";
 
 afterEach(() => {
 	vi.unstubAllGlobals();
@@ -287,5 +288,40 @@ describe("notifyDailyBriefing", () => {
 
 		expect(result).toEqual({ feishu: "sent", dingtalk: "sent", itemCount: 1 });
 		expect(fetchMock).toHaveBeenCalledTimes(2);
+	});
+});
+
+describe("submitBaiduPush", () => {
+	it("skips silently when BAIDU_PUSH_URL is not configured", async () => {
+		const result = await submitBaiduPush({}, ["/", "/hot"]);
+		expect(result).toEqual({ ok: true, submitted: 0, skipped: true });
+	});
+
+	it("aligns relative and apex paths to the site origin declared in BAIDU_PUSH_URL", async () => {
+		let capturedBody = "";
+		let capturedContentType = "";
+		const fetchMock = vi.fn(async (_url: string, init?: RequestInit) => {
+			capturedBody = String(init?.body ?? "");
+			capturedContentType = String((init?.headers as Record<string, string>)?.["Content-Type"] ?? "");
+			return new Response(JSON.stringify({ remain: 8, success: 2 }), { status: 200 });
+		});
+		vi.stubGlobal("fetch", fetchMock);
+
+		const result = await submitBaiduPush(
+			{ BAIDU_PUSH_URL: "http://data.zz.baidu.com/urls?site=https://www.headfirst.tech&token=test-token" },
+			["/", "https://headfirst.tech/news/u_abc"],
+			10,
+		);
+
+		expect(result).toEqual({
+			ok: true,
+			submitted: 2,
+			status: 200,
+			success: 2,
+			remain: 8,
+			message: undefined,
+		});
+		expect(capturedContentType).toBe("text/plain");
+		expect(capturedBody).toBe("https://www.headfirst.tech/\nhttps://www.headfirst.tech/news/u_abc");
 	});
 });

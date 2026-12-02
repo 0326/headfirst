@@ -8,6 +8,7 @@
 
 const ORIGIN = process.env.SITE_ORIGIN || "https://headfirst.tech";
 const INDEXNOW_KEY = (process.env.INDEXNOW_KEY || "").trim();
+const BAIDU_PUSH_URL = (process.env.BAIDU_PUSH_URL || "").trim();
 
 const HTML_PAGES = [
 	"/",
@@ -112,6 +113,39 @@ async function main() {
 		indexNowStatus = `HTTP ${res.status} (${Math.min(sitemapUrls.length, 50)} URLs)`;
 	}
 
+	let baiduStatus = "skipped (BAIDU_PUSH_URL not set)";
+	if (BAIDU_PUSH_URL && sitemapUrls.length > 0) {
+		try {
+			const rawSite = new URL(BAIDU_PUSH_URL).searchParams.get("site")?.trim();
+			const siteOrigin = rawSite
+				? (rawSite.startsWith("http://") || rawSite.startsWith("https://")
+						? rawSite
+						: `https://${rawSite}`
+					).replace(/\/+$/, "")
+				: ORIGIN;
+			// Prioritize fresh /news/* briefings + core hubs within Baidu's daily quota
+			const newsUrls = sitemapUrls.filter((u) => u.includes("/news/")).slice(0, 6);
+			const coreUrls = sitemapUrls.filter((u) => !u.includes("/news/")).slice(0, 4);
+			const targets = [...new Set([...coreUrls, ...newsUrls])]
+				.slice(0, 10)
+				.map((u) => {
+					const parsed = new URL(u);
+					return `${siteOrigin}${parsed.pathname}${parsed.search}`;
+				});
+			const res = await fetch(BAIDU_PUSH_URL, {
+				method: "POST",
+				headers: { "Content-Type": "text/plain" },
+				body: targets.join("\n"),
+			});
+			const data = await res.json().catch(() => ({}));
+			baiduStatus = res.ok
+				? `HTTP ${res.status} (success=${data.success ?? "?"}, remain=${data.remain ?? "?"})`
+				: `HTTP ${res.status} (${data.message ?? "error"})`;
+		} catch (err) {
+			baiduStatus = `ERR (${err.message})`;
+		}
+	}
+
 	const day = new Date().toISOString().slice(0, 10);
 	const report = [
 		`### SEO & GEO Daily Telemetry — ${day}`,
@@ -120,6 +154,7 @@ async function main() {
 		`- **Sitemap Coverage**: ${sitemapUrls.length} indexable URLs (\`news-sitemap.xml\`: ${newsSitemapCount} recent briefings)`,
 		`- **GEO Live Snapshot (\`/llms-full.txt\`)**: ${llmsFullBytes} bytes`,
 		`- **IndexNow Push**: ${indexNowStatus}`,
+		`- **Baidu API Push**: ${baiduStatus}`,
 		"",
 		"#### HTML SEO & Structured Data",
 		"| Route | Status | TTFB | Canonical | OG | JSON-LD |",
