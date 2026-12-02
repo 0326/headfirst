@@ -67,6 +67,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<meta name="baidu-site-verification" content="codeva-vk5UaeKZko" />
 				<link rel="canonical" href={canonicalUrl} />
 				<link rel="alternate" hrefLang="zh-CN" href={canonicalUrl} />
 				<link rel="alternate" hrefLang="en" href={`${canonicalUrl}?lang=en`} />
