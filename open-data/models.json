@@ -1,0 +1,1719 @@
+{
+  "license": "CC-BY-4.0",
+  "count": 169,
+  "models": [
+    {
+      "slug": "robochallenge-robotera-era0",
+      "name": "Era0",
+      "family": null,
+      "org": "Robotera",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-dexmal-dm0",
+      "name": "DM0",
+      "family": null,
+      "org": "Dexmal",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-lyf-gigabrain-0-1",
+      "name": "GigaBrain-0.1",
+      "family": null,
+      "org": "lyf",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-atlas-lira-generalist",
+      "name": "Lira_generalist",
+      "family": null,
+      "org": "Atlas",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-atlas-atlas-generalist",
+      "name": "Atlas_generalist",
+      "family": null,
+      "org": "Atlas",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-dexmal-dm0-generalist",
+      "name": "DM0_generalist",
+      "family": null,
+      "org": "Dexmal",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-pushi-zhang-wall-oss-v0-1",
+      "name": "wall-oss-v0.1",
+      "family": null,
+      "org": "Pushi Zhang",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-sicheng-xie-vlo",
+      "name": "VLO",
+      "family": null,
+      "org": "Sicheng Xie",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-chongyang-xu-x-vla",
+      "name": "X-VLA",
+      "family": null,
+      "org": "Chongyang Xu",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-wyf-pi05-generalist",
+      "name": "pi05_generalist",
+      "family": null,
+      "org": "wyf",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-sicheng-xie-gr00t",
+      "name": "GR00T",
+      "family": null,
+      "org": "Sicheng Xie",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-sicheng-xie-gr00t-multi",
+      "name": "GR00T-MULTI",
+      "family": null,
+      "org": "Sicheng Xie",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-atlas-zr-0-generalist",
+      "name": "ZR-0_generalist",
+      "family": null,
+      "org": "Atlas",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-xiangyue-wu-vla-test-0204",
+      "name": "VLA_test_0204",
+      "family": null,
+      "org": "Xiangyue Wu",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-wyf-pi0-generalist",
+      "name": "pi0_generalist",
+      "family": null,
+      "org": "wyf",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "robochallenge-xiangyue-wu-vla-test-0119",
+      "name": "VLA_test_0119",
+      "family": null,
+      "org": "Xiangyue Wu",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "pi05",
+      "name": "π0.5",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2504.16054",
+      "specs": {
+        "policy": "pi05_droid",
+        "evaluations": 745
+      },
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "spirit-v15",
+      "name": "Spirit v1.5",
+      "family": "Spirit",
+      "org": "Spirit AI",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "pi0",
+      "name": "π0",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "policy": "pi0_droid",
+        "evaluations": 1120
+      },
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "rdt-1b",
+      "name": "RDT-1B",
+      "family": "RDT",
+      "org": "Tsinghua",
+      "paperArxivId": "2410.07864",
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "cogact",
+      "name": "CogACT",
+      "family": "CogACT",
+      "org": "Microsoft Research",
+      "paperArxivId": "2411.19650",
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "openvla-oft",
+      "name": "OpenVLA-OFT",
+      "family": "OpenVLA",
+      "org": "Stanford",
+      "paperArxivId": "2502.19645",
+      "specs": {},
+      "updatedAt": "2026-12-02T06:00:52.702Z"
+    },
+    {
+      "slug": "roboarena-apricot",
+      "name": "Apricot",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Apricot",
+        "evaluations": 63
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-redroid-0-0",
+      "name": "ReDROID-0.0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "ReDROID-0.0",
+        "evaluations": 6
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-allenai-molmoact2-droid",
+      "name": "allenai/MolmoAct2-DROID",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "allenai/MolmoAct2-DROID",
+        "evaluations": 5
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-195k-temp1p0",
+      "name": "floppy_bagel_195k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_195k_temp1p0",
+        "evaluations": 8
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-g0-5-droid-ar",
+      "name": "G0.5-Droid-AR",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "G0.5-Droid-AR",
+        "evaluations": 45
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-525k-temp1p0",
+      "name": "floppy_bagel_525k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_525k_temp1p0",
+        "evaluations": 33
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-vq-droid",
+      "name": "paligemma_vq_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_vq_droid",
+        "evaluations": 952
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-diffusion-droid",
+      "name": "paligemma_diffusion_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_diffusion_droid",
+        "evaluations": 949
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-fast-specialist-droid",
+      "name": "paligemma_fast_specialist_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_fast_specialist_droid",
+        "evaluations": 1057
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-fast-droid",
+      "name": "paligemma_fast_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_fast_droid",
+        "evaluations": 1062
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-dam",
+      "name": "dam",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "dam",
+        "evaluations": 60
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-pi05-tta",
+      "name": "pi05_TTA",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "pi05_TTA",
+        "evaluations": 9
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-norm-droid",
+      "name": "paligemma_norm_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_norm_droid",
+        "evaluations": 28
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-420k",
+      "name": "floppy_bagel_420k",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_420k",
+        "evaluations": 29
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-285k-temp1p0",
+      "name": "floppy_bagel_285k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_285k_temp1p0",
+        "evaluations": 12
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-90k-temp1p0",
+      "name": "floppy_bagel_90k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_90k_temp1p0",
+        "evaluations": 10
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-phoenix",
+      "name": "Phoenix",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Phoenix",
+        "evaluations": 8
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "roboarena-paligemma-binning-droid",
+      "name": "paligemma_binning_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_binning_droid",
+        "evaluations": 629
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "spirit-v16",
+      "name": "Spirit v1.6",
+      "family": "Spirit",
+      "org": "Spirit AI",
+      "paperArxivId": null,
+      "specs": {
+        "policy": "j2-vla",
+        "evaluations": 25
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "dreamzero",
+      "name": "DreamZero",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "dreaming_zebra",
+        "evaluations": 190
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "cosmos3-nano-policy",
+      "name": "Cosmos3-Nano-Policy",
+      "family": "Cosmos",
+      "org": "NVIDIA",
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Cosmos3-Nano-Policy",
+        "evaluations": 2
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "pi0-fast",
+      "name": "π0-FAST",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2501.09747",
+      "specs": {
+        "policy": "pi0_fast_droid",
+        "evaluations": 941
+      },
+      "updatedAt": "2026-12-02T05:43:50.413100Z"
+    },
+    {
+      "slug": "sva-wam",
+      "name": "SVA-WAM",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2611.40464",
+      "specs": {
+        "source": "https://arxiv.org/abs/2611.40464"
+      },
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "slug": "roma-27b",
+      "name": "RoMA-27B",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2611.41797",
+      "specs": {
+        "source": "https://arxiv.org/abs/2611.41797"
+      },
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "slug": "robochallenge-gkf-openvla-oft",
+      "name": "openvla-oft",
+      "family": null,
+      "org": "gkf",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-28T07:41:56.241Z"
+    },
+    {
+      "slug": "roboarena-dreaming-zebra",
+      "name": "DreamZero",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "dreaming_zebra",
+        "evaluations": 190
+      },
+      "updatedAt": "2026-11-28T07:34:11.314726Z"
+    },
+    {
+      "slug": "roboarena-cosmos3-nano-policy",
+      "name": "Cosmos3-Nano-Policy",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Cosmos3-Nano-Policy",
+        "evaluations": 2
+      },
+      "updatedAt": "2026-11-28T07:34:11.314726Z"
+    },
+    {
+      "slug": "dm0-5",
+      "name": "DM0.5",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2611.34538",
+      "specs": {
+        "source": "https://arxiv.org/abs/2611.34538"
+      },
+      "updatedAt": "2026-11-25"
+    },
+    {
+      "slug": "robochallenge-averse001-ambase",
+      "name": "ambase",
+      "family": "VLA",
+      "org": "AVerse001",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-12"
+    },
+    {
+      "slug": "robochallenge-dwc-dwc-m",
+      "name": "DWC-M",
+      "family": "VLA",
+      "org": "DWC",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "slug": "robochallenge-yao-li-pager-press-arx5",
+      "name": " PAGER-press-ARX5",
+      "family": "VLA",
+      "org": "Yao Li",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "slug": "robochallenge-hua-xue-r1",
+      "name": "r1",
+      "family": "VLA",
+      "org": "Hua Xue",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "slug": "robochallenge-yuhao-chen-egovla",
+      "name": "EgoVLA",
+      "family": "VLA",
+      "org": "Yuhao Chen",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "slug": "robochallenge-zhicheng-dai-dos-w1-pi05",
+      "name": "DOS_W1_PI05",
+      "family": "VLA",
+      "org": "Zhicheng Dai",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "slug": "robochallenge-zhicheng-dai-aloha-pi05",
+      "name": "ALOHA_PI05",
+      "family": "VLA",
+      "org": "Zhicheng Dai",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "slug": "robochallenge-zhicheng-dai-arx5-pi05",
+      "name": "ARX5_PI05",
+      "family": "VLA",
+      "org": "Zhicheng Dai",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-09"
+    },
+    {
+      "slug": "robochallenge-smartvla-pi05-loom",
+      "name": "pi05_loom",
+      "family": "VLA",
+      "org": "smartVLA",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-06"
+    },
+    {
+      "slug": "robochallenge-zhicheng-dai-ur5-pi05",
+      "name": "UR5_PI05",
+      "family": "VLA",
+      "org": "Zhicheng Dai",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-03"
+    },
+    {
+      "slug": "robochallenge-smartvla-pi05-base",
+      "name": "pi05_base",
+      "family": "VLA",
+      "org": "smartVLA",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-11-02"
+    },
+    {
+      "slug": "robochallenge-zhe-tao-objsight",
+      "name": "objsight",
+      "family": "VLA",
+      "org": "Zhe Tao",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-10-23"
+    },
+    {
+      "slug": "robochallenge-kddi-research-vla-agent",
+      "name": "VLA-Agent",
+      "family": "VLA",
+      "org": "KDDI Research",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-10-15"
+    },
+    {
+      "slug": "robochallenge-yuze-xuan-astraeus-v1-7",
+      "name": "Astraeus_V1.7",
+      "family": "VLA",
+      "org": "Yuze Xuan",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-10-13"
+    },
+    {
+      "slug": "robochallenge-modelbest-minicpm-robotmanip",
+      "name": "MiniCPM-RobotManip",
+      "family": "VLA",
+      "org": "Modelbest",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-30"
+    },
+    {
+      "slug": "robochallenge-hua-xue-ur5-multitask",
+      "name": "UR5-multitask",
+      "family": "VLA",
+      "org": "Hua Xue",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-29"
+    },
+    {
+      "slug": "robochallenge-loopwam-loopwam",
+      "name": "LoopWAM",
+      "family": "VLA",
+      "org": "LoopWAM",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-24"
+    },
+    {
+      "slug": "robochallenge-wenjuan-han-dm-opd",
+      "name": "DM-OPD",
+      "family": "VLA",
+      "org": "Wenjuan Han",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-22"
+    },
+    {
+      "slug": "robochallenge-kddi-research-vla-dm0-5",
+      "name": "VLA-DM0.5",
+      "family": "VLA",
+      "org": "KDDI Research",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-16"
+    },
+    {
+      "slug": "robochallenge-hua-xue-arx5-multitask",
+      "name": "ARX5-multitask",
+      "family": "VLA",
+      "org": "Hua Xue",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-11"
+    },
+    {
+      "slug": "robochallenge-jiahao-wu-ei-wam-53m",
+      "name": "EI-WAM-53M",
+      "family": "VLA",
+      "org": "Jiahao Wu",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-11"
+    },
+    {
+      "slug": "robochallenge-hua-xue-dos-w1-multitask",
+      "name": "DOS-W1-multitask",
+      "family": "VLA",
+      "org": "Hua Xue",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-09"
+    },
+    {
+      "slug": "robochallenge-vertex-multivla",
+      "name": "MultiVLA",
+      "family": "VLA",
+      "org": "Vertex",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-04"
+    },
+    {
+      "slug": "robochallenge-hua-xue-aloha-multitask",
+      "name": "ALOHA-multitask",
+      "family": "VLA",
+      "org": "Hua Xue",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-04"
+    },
+    {
+      "slug": "robochallenge-yimin-chen-tengenx0-1",
+      "name": "TengenX0.1",
+      "family": "VLA",
+      "org": "Yimin Chen",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-09-03"
+    },
+    {
+      "slug": "robochallenge-zhenyang-wei-ustb-linketic",
+      "name": "USTB-Linketic",
+      "family": "VLA",
+      "org": "Zhenyang Wei",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-08-21"
+    },
+    {
+      "slug": "allenai-baker2022vpt__wen2024atmb",
+      "name": "VPT (from ATM)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2206.11795",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi010libero__nguyen2026clp",
+      "name": "π₀ (10% LIBERO data) (from CLP)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__guo2026reflex",
+      "name": "π₀ (from Reflex)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__ha2026equivla",
+      "name": "π₀ (from EquiVLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__li2026prigo",
+      "name": "π₀ (from PriGo)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__liang2026tfp",
+      "name": "π₀ (from TFP)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__liu2026phyagentos",
+      "name": "π₀ (from PhyAgentOS)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__nguyen2026clp",
+      "name": "π₀ (from CLP)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__peng2026g3vla",
+      "name": "π₀ (from G3VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__tae2026drift",
+      "name": "π0 (from DRIFT)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-cui2025openhelix__yang2026tsmaskvla",
+      "name": "OpenHelix (from TS-Mask VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2505.03912",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-dalal2026anchoralignvla",
+      "name": "Anchor-Align VLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2607.13429",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-ding2026mindvla",
+      "name": "Mind-VLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2608.04633",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-fan2025dtp__li2026prigodp",
+      "name": "DTP (from PriGo-DP)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2502.10040",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-goyal2024rvt2__zhang2026geomola",
+      "name": "RVT2 (from GeoMoLa)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2406.08545",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-intelligence2025pi05__liu2026phyagentos",
+      "name": "π₀.₅ (from PhyAgentOS)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2504.16054",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-li2026prigodp",
+      "name": "PriGo-DP",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2607.07076",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-liu2026mmadavla",
+      "name": "MMaDA-VLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2603.25406",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-liu2026sam3dvla",
+      "name": "SAM3D-VLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2607.25912",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-zhang2026ocvlapp",
+      "name": "OC-VLA++ (Dita)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2608.01066",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__cui2026atvla",
+      "name": "π₀ (from AtVLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__lin2026fibvla",
+      "name": "π₀ (from FibVLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__sun2026sage",
+      "name": "π₀ (from SAGE)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-collaboration2023rt2x__li2026prigo",
+      "name": "RT-2-X (from PriGo)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2310.08864",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-cui2026atvla",
+      "name": "AtVLA (Full)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2608.02197",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-cui2026pi0cropping",
+      "name": "π₀ + Cropping",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2608.02197",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-cui2026pi0registers",
+      "name": "π₀ + Registers",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2608.02197",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-hejna2025deminf__wu2026sieve",
+      "name": "DemInf (from SIEVE)",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-kim2024openvla__li2026prigo",
+      "name": "OpenVLA (from PriGo)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2406.09246",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-kim2025openvlaoft__sun2026sage",
+      "name": "OpenVLA-OFT (from SAGE)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2502.19645",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-lee2025molmoact__ye2026etts",
+      "name": "MolmoAct (from E-TTS)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2508.07917",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-li2024cogact__li2026prigo",
+      "name": "CogACT (from PriGo)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2411.19650",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-li2024robovlm__sun2026sage",
+      "name": "RoboVLM (from SAGE)",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-li2024robovlmft__sun2026sage",
+      "name": "RoboVLM(FT) (from SAGE)",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-lin2026fibvla",
+      "name": "FibVLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2607.29596",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-qu2025spatialvla__lin2026fibvla",
+      "name": "SpatialVLA (from FibVLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2501.15830",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__ma2026internvlaa15",
+      "name": "π₀ (from InternVLA-A1.5)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__qu2026lamemvla",
+      "name": "π₀ (from LaMem-VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__shi2026tap",
+      "name": "π₀ (from TAP)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__xie2026sva",
+      "name": "π₀ (from SVA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0__xu2026semanticanchor",
+      "name": "π₀ (from Semantic Anchoring)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0beta__xie2026s2vla",
+      "name": "π₀-Beta (from S2-VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0robomonkey__xie2026sva",
+      "name": "π₀ + RoboMonkey (from SVA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-black2024pi0uniform__xie2026s2vla",
+      "name": "π₀-Uniform (from S2-VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "allenai-cai2026xiaomirobotics0__ma2026internvlaa15",
+      "name": "Xiaomi-Robotics-0 (from InternVLA-A1.5)",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-08-10"
+    },
+    {
+      "slug": "robochallenge-yuze-xuan-astraeus-v1-6",
+      "name": "Astraeus_V1.6",
+      "family": "VLA",
+      "org": "Yuze Xuan",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-08-07"
+    },
+    {
+      "slug": "robochallenge-lutos-sanzu-kp-robot",
+      "name": "kp-robot",
+      "family": "VLA",
+      "org": "Lutos_sanzu",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-07-31"
+    },
+    {
+      "slug": "robochallenge-nanfang-zheng-wam-v0",
+      "name": "WAM_v0",
+      "family": "VLA",
+      "org": "Nanfang Zheng",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-07-28"
+    },
+    {
+      "slug": "robochallenge-yuze-xuan-astraeus-v1-5",
+      "name": "Astraeus_V1.5",
+      "family": "VLA",
+      "org": "Yuze Xuan",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-07-20"
+    },
+    {
+      "slug": "robochallenge-bo-zhang-m36-e0",
+      "name": "M36-E0",
+      "family": "VLA",
+      "org": "Bo Zhang",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-07-15"
+    },
+    {
+      "slug": "robochallenge-jiafan-aloha05",
+      "name": "Aloha05",
+      "family": "VLA",
+      "org": "jiafan",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-07-07"
+    },
+    {
+      "slug": "robochallenge-yuze-xuan-astraeus-v1",
+      "name": "Astraeus_V1",
+      "family": "VLA",
+      "org": "Yuze Xuan",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-06-30"
+    },
+    {
+      "slug": "allenai-hou2024ditpolicy",
+      "name": "DiT Policy",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2410.15959",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-hou2025dita",
+      "name": "Dita",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2503.19757",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-hou2025dita__sun2025geovla",
+      "name": "Dita (from GeoVLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2503.19757",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-hou2025ditarobotbasecontinuous__zhang2025ocvla",
+      "name": "Dita (Robot Base, Continuous) (from OC-VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2503.19757",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-hou2025ditarobotbasediscrete__zhang2025ocvla",
+      "name": "Dita (Robot Base, Discrete) (from OC-VLA)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2503.19757",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-kim2025openvlaoft__xie2025dbcogact",
+      "name": "OFT (from DB-CogACT)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2502.19645",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-li2024cogact__xie2025dbcogact",
+      "name": "CogACT (from DB-CogACT)",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2411.19650",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-sun2025geovla",
+      "name": "GeoVLA",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2508.09071",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "allenai-xie2025dbcogact",
+      "name": "DB-CogACT",
+      "family": null,
+      "org": null,
+      "paperArxivId": "2510.23511",
+      "specs": {
+        "source": "https://allenai.github.io/vla-evaluation-harness/leaderboard/"
+      },
+      "updatedAt": "2026-06-22"
+    },
+    {
+      "slug": "robochallenge-datawhale-eai-datawhale-vla",
+      "name": "Datawhale-VLA",
+      "family": "VLA",
+      "org": "Datawhale-EAI",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-06-04"
+    },
+    {
+      "slug": "robochallenge-tymtbo-my16",
+      "name": "my16",
+      "family": "VLA",
+      "org": "Tymtbo",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-mcbrains-mc",
+      "name": "mc",
+      "family": "VLA",
+      "org": "mcBrains",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-magicbot-magicbot",
+      "name": "MagicBot",
+      "family": "VLA",
+      "org": "MagicBot",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-hrl-holobrain",
+      "name": "holobrain",
+      "family": "VLA",
+      "org": "HRL",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-vla-test-01",
+      "name": "test_01",
+      "family": "VLA",
+      "org": "VLA",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-wma-w0",
+      "name": "W0",
+      "family": "VLA",
+      "org": "WMA",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-debuggers-debuggers-vla",
+      "name": "debuggers_vla",
+      "family": "VLA",
+      "org": "debuggers",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-smartvla-smartvla",
+      "name": "smartVLA",
+      "family": "VLA",
+      "org": "smartVLA",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-echomind-master-echomind-master",
+      "name": "EchoMind Master",
+      "family": "VLA",
+      "org": "EchoMind Master",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-15"
+    },
+    {
+      "slug": "robochallenge-metrics-metrics",
+      "name": "metrics",
+      "family": "VLA",
+      "org": "Metrics",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-14"
+    },
+    {
+      "slug": "robochallenge-robotpioneer-robotpioneer",
+      "name": "RobotPioneer",
+      "family": "VLA",
+      "org": "RobotPioneer",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-14"
+    },
+    {
+      "slug": "robochallenge-keti-keti-pi0-5",
+      "name": "KETI_pi0.5",
+      "family": "VLA",
+      "org": "KETI",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-13"
+    },
+    {
+      "slug": "robochallenge-xyz-xyz",
+      "name": "xyz",
+      "family": "VLA",
+      "org": "xyz",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-12"
+    },
+    {
+      "slug": "robochallenge-any-01-avp",
+      "name": "AVP",
+      "family": "VLA",
+      "org": "Any-01",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-12"
+    },
+    {
+      "slug": "robochallenge-yzf-happy-farm",
+      "name": "happy_farm",
+      "family": "VLA",
+      "org": "YZF",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-12"
+    },
+    {
+      "slug": "robochallenge-averse001-pi-aloha-base",
+      "name": "pi-aloha-base",
+      "family": "VLA",
+      "org": "AVerse001",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-12"
+    },
+    {
+      "slug": "robochallenge-jiiov-jv0",
+      "name": "JV0",
+      "family": "VLA",
+      "org": "JIIOV",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-11"
+    },
+    {
+      "slug": "robochallenge-next-gen-robot-ngrob",
+      "name": "NGRob",
+      "family": "VLA",
+      "org": "Next Gen Robot",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-11"
+    },
+    {
+      "slug": "robochallenge--moveon",
+      "name": "moveon",
+      "family": "VLA",
+      "org": "能动就行",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-11"
+    },
+    {
+      "slug": "robochallenge-hcp-e-hcp-e",
+      "name": "hcp-e",
+      "family": "VLA",
+      "org": "HCP-E",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-09"
+    },
+    {
+      "slug": "robochallenge-victory-team-vict",
+      "name": "vict",
+      "family": "VLA",
+      "org": "victory team",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-09"
+    },
+    {
+      "slug": "robochallenge-roborush-roborush",
+      "name": "RoboRush",
+      "family": "VLA",
+      "org": "RoboRush",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-09"
+    },
+    {
+      "slug": "robochallenge-zhaogs-wp",
+      "name": "wp",
+      "family": "VLA",
+      "org": "zhaogs",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-07"
+    },
+    {
+      "slug": "robochallenge-robocare-pi05",
+      "name": "pi05",
+      "family": "VLA",
+      "org": "robocare",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-07"
+    },
+    {
+      "slug": "robochallenge-thuee-testmulti6",
+      "name": "testmulti6",
+      "family": "VLA",
+      "org": "THUEE",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-05-06"
+    },
+    {
+      "slug": "robochallenge-vertical-vertical",
+      "name": "vertical",
+      "family": "VLA",
+      "org": "Vertical",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-30"
+    },
+    {
+      "slug": "robochallenge-pb-pb-vla",
+      "name": "pb_vla",
+      "family": "VLA",
+      "org": "PB",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-27"
+    },
+    {
+      "slug": "robochallenge-yunjinbrains-brainc",
+      "name": "BrainC",
+      "family": "VLA",
+      "org": "YunJinBrains",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-24"
+    },
+    {
+      "slug": "robochallenge-tvt-tvt",
+      "name": "TvT",
+      "family": "VLA",
+      "org": "TvT",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-24"
+    },
+    {
+      "slug": "robochallenge-vlm-r0",
+      "name": "R0",
+      "family": "VLA",
+      "org": "VLM",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-23"
+    },
+    {
+      "slug": "robochallenge-robochallenge-baseline-model",
+      "name": "Baseline Model",
+      "family": "VLA",
+      "org": "RoboChallenge",
+      "paperArxivId": null,
+      "specs": {},
+      "updatedAt": "2026-04-15"
+    }
+  ]
+}

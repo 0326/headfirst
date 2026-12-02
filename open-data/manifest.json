@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-02T17:33:00.778Z",
+  "siteUrl": "https://headfirst.tech",
+  "license": "CC-BY-4.0",
+  "files": [
+    {
+      "name": "news",
+      "file": "news.json",
+      "count": 150
+    },
+    {
+      "name": "datasets",
+      "file": "datasets.json",
+      "count": 108
+    },
+    {
+      "name": "models",
+      "file": "models.json",
+      "count": 169
+    },
+    {
+      "name": "papers",
+      "file": "papers.json",
+      "count": 48
+    },
+    {
+      "name": "leaderboard",
+      "file": "leaderboard.json",
+      "count": 178
+    },
+    {
+      "name": "hot",
+      "file": "hot.json",
+      "count": 10
+    }
+  ]
+}

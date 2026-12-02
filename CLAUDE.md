@@ -44,6 +44,23 @@ scripts/seed.sql     local dev seed data (leaderboards + clustered Chinese/Engli
 - Daily digests pass a second-pass grounding judge before publish.
 - Manual admin overrides (`manual_override = 1`) on `news_items` are never overwritten by automatic ingestion/enrichment.
 
+## Operating Principles (Solo Part-Time + 95% AI Automation)
+
+This project is operated by a **solo part-time maintainer (target ≤ 2h/week)** with **95% AI automation**. Every new feature or content workflow MUST pass this filter before implementation:
+
+- **Automate production, distribution, and health monitoring**:
+  - Data ingestion, scoring, clustering, daily digests, open-data snapshots (`open-data/` via GitHub Actions), and webhook/newsletter broadcasts must run unattended.
+  - Prefer official APIs, RSS/Atom, GitHub Releases, and clean external push (`POST /api/ingest/items`) over brittle custom scrapers for high-anti-bot platforms.
+  - Surface failures via passive alerts (only ping on broken feeds, schema drift, or budget limits); avoid dashboards that require daily manual checking.
+- **Invest the 5% human effort only in non-replicable moats**:
+  - **Exclusive, low-frequency structured tables** that cannot be scraped from generic RSS (e.g., real hardware pricing/shipping tracker, Demo authenticity audit, open-source VLA reproduction requirements).
+  - **Weekly human editorial judgment** (brief opinionated commentary on top weekly stories) rather than competing on 24/7 breaking-news speed.
+  - **Open-data & Agent/GEO distribution**: keep `open-data/` (auto-updated Markdown leaderboards + CC-BY JSON), `/llms.txt`, and public `/api/v1/*` crisp so GitHub, Hugging Face, search engines, and AI Agents continuously drive passive traffic and community PRs.
+- **Explicit anti-goals (do not build)**:
+  - No 24/7 breaking-news race against full-time media teams.
+  - No fragile anti-bot scrapers for closed social platforms that demand weekend maintenance.
+  - No heavy two-way community chat/forum moderation; stick to one-way high-signal broadcasts (site, RSS, weekly digest, webhook bots, GitHub PR/Issue QC).
+
 ## Commands
 
 ```bash

@@ -6,6 +6,7 @@
 - **具身日报与多端分发（`/digest` · `/feed.xml` · `/digest.rss` · `/llms.txt`）**：自动编排并事实核验的具身日报，开放给读者与 AI Agent 的 JSON API（`/api/v1/news` · `/api/v1/hot`）与可选飞书/钉钉群每日推送。
 - **具身垂类数据护城河（`/leaderboards` · `/datasets` · `/models` · `/papers` · `/simulators`）**：跨厂商真实世界与仿真机器人策略榜单（RoboArena、RoboChallenge、AllenAI VLA）、Hugging Face LeRobot 数据集浏览器、arXiv `cs.RO` 自动分类论文流与 CC-BY 开放数据转储。
 - **轻量运营后台（`/admin`）**：一键触发抓取/AI 精选/日报生成、手动录入或外部推送公众号与 X 资讯（`POST /api/ingest/items`）、调整评分与精选状态、查看 LLM 每日调用配额。
+- **每日自动更新的开放数据与榜单快照（[`open-data/`](./open-data/README.md)）**：GitHub Actions 每日自动从线上拉取最新跨基准榜单、热点事件、LeRobot 数据集与 arXiv 论文，生成可读 Markdown 榜单与 CC-BY-4.0 JSON 快照。
 
 Built on **React Router v7 (SSR) + Hono + Cloudflare Workers (D1 / KV / R2 / Workers AI)**.
 
