@@ -3,6 +3,7 @@ import { generateDigest } from "./digest";
 import { enrichPendingNews } from "./news";
 import { notifyDailyBriefing } from "./notify";
 import { submitIndexNow, type IndexNowEnv } from "./indexnow";
+import { submitBaiduPush, type BaiduPushEnv } from "./baidu";
 import { listNewsItems } from "../db";
 
 /**
@@ -39,8 +40,13 @@ export async function handleScheduled(
 			"/topics",
 			...latest.map((item) => `/news/${item.urlHash}`),
 		];
-		await submitIndexNow(env as unknown as IndexNowEnv, paths).catch((err) =>
-			console.warn("indexnow ping failed", err),
-		);
+		await Promise.all([
+			submitIndexNow(env as unknown as IndexNowEnv, paths).catch((err) =>
+				console.warn("indexnow ping failed", err),
+			),
+			submitBaiduPush(env as unknown as BaiduPushEnv, paths, bucket === "daily" ? 10 : 5).catch(
+				(err) => console.warn("baidu push failed", err),
+			),
+		]);
 	}
 }

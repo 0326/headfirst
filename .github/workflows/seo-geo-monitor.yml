@@ -26,6 +26,7 @@ jobs:
         env:
           SITE_ORIGIN: https://headfirst.tech
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          BAIDU_PUSH_URL: ${{ secrets.BAIDU_PUSH_URL }}
         run: node scripts/seo-geo-audit.mjs
 
       - name: Post daily telemetry to GitHub Issue
