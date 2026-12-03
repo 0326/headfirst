@@ -27,7 +27,10 @@ const TIER_KEY: Record<SourceTier, I18nKey> = {
 	T2: "news.tier.T2",
 };
 
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { buildSeoMeta } from "../lib/seo";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return buildSeoMeta({
@@ -42,6 +45,10 @@ export function meta(_: Route.MetaArgs) {
 export async function loader({ context }: Route.LoaderArgs) {
 	const stories = await safeQuery(() => listHotStories(context.cloudflare.env.DB, { limit: 25 }), []);
 	return { stories };
+}
+
+export async function clientLoader({ serverLoader }: Route.ClientLoaderArgs) {
+	return cachedClientLoad("hot", () => serverLoader(), 60_000);
 }
 
 export default function Hot({ loaderData }: Route.ComponentProps) {

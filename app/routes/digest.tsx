@@ -8,7 +8,10 @@ import { EntityMark } from "../components/visuals";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { buildSeoMeta } from "../lib/seo";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return buildSeoMeta({
@@ -36,6 +39,10 @@ export async function loader({ context }: Route.LoaderArgs) {
 		digest,
 		editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt),
 	};
+}
+
+export async function clientLoader({ serverLoader }: Route.ClientLoaderArgs) {
+	return cachedClientLoad("digest", () => serverLoader(), 90_000);
 }
 
 export default function Digest({ loaderData }: Route.ComponentProps) {

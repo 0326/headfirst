@@ -1,4 +1,5 @@
 import {
+	Link,
 	Links,
 	Meta,
 	NavLink,
@@ -6,6 +7,8 @@ import {
 	Scripts,
 	ScrollRestoration,
 	isRouteErrorResponse,
+	useLocation,
+	useNavigation,
 	useRouteLoaderData,
 } from "react-router";
 import type { Route } from "./+types/root";
@@ -14,6 +17,7 @@ import { getLang, useT, type I18nKey } from "./lib/i18n";
 import { LanguageToggle } from "./components/LanguageToggle";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { TelemetryTracker } from "./components/TelemetryTracker";
+import { RouteSkeleton, TopProgressBar } from "./components/Skeletons";
 
 const GITHUB_URL = "https://github.com/0326/headfirst";
 
@@ -61,8 +65,18 @@ const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem('hf_theme')==
 export function Layout({ children }: { children: React.ReactNode }) {
 	const { lang } = useT();
 	const rootData = useRouteLoaderData<{ lang?: string; canonicalPath?: string }>("root");
+	const location = useLocation();
+	const navigation = useNavigation();
 	const canonicalPath = rootData?.canonicalPath ?? "/";
 	const canonicalUrl = `${SITE_ORIGIN}${canonicalPath === "/" ? "" : canonicalPath}`;
+
+	const isNavigating = navigation.state !== "idle";
+	const nextPathname = navigation.location?.pathname;
+	const isRouteChanging =
+		navigation.state === "loading" &&
+		Boolean(nextPathname) &&
+		nextPathname !== location.pathname;
+
 	return (
 		<html lang={lang === "zh" ? "zh-CN" : "en"} suppressHydrationWarning>
 			<head>
@@ -105,8 +119,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
 						}),
 					}}
 				/>
-				<SiteHeader />
-				<main className="mx-auto w-full max-w-6xl px-4 py-7 sm:px-6">{children}</main>
+				<TopProgressBar active={isNavigating} />
+				<SiteHeader pendingPathname={isRouteChanging ? nextPathname : undefined} />
+				<main className="mx-auto w-full max-w-6xl px-4 py-7 sm:px-6">
+					{isRouteChanging && nextPathname ? (
+						<RouteSkeleton pathname={nextPathname} />
+					) : (
+						children
+					)}
+				</main>
 				<SiteFooter />
 				<ScrollRestoration />
 				<Scripts />
@@ -115,7 +136,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 	);
 }
 
-function SiteHeader() {
+function SiteHeader({ pendingPathname }: { pendingPathname?: string }) {
 	const { t } = useT();
 	return (
 		<header className="sticky top-0 z-30 border-b border-border bg-surface/85 backdrop-blur-md">
@@ -139,15 +160,20 @@ function SiteHeader() {
 							to={n.to}
 							end={n.to === "/"}
 							prefetch="intent"
-							className={({ isActive, isPending }) =>
-								[
+							className={({ isActive, isPending }) => {
+								const visuallyActive = pendingPathname
+									? isPending ||
+										(n.to === "/"
+											? pendingPathname === "/"
+											: pendingPathname.startsWith(n.to))
+									: isActive;
+								return [
 									"rounded-md px-2.5 py-1.5 transition-colors",
-									isActive
+									visuallyActive
 										? "bg-accent-bg font-semibold text-accent-deep"
 										: "font-medium text-muted hover:bg-surface-soft hover:text-ink",
-									isPending ? "opacity-60" : "",
-								].join(" ")
-							}
+								].join(" ");
+							}}
 						>
 							{t(n.key)}
 						</NavLink>
@@ -208,15 +234,15 @@ function SiteFooter() {
 			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-7 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
 				<p className="max-w-lg leading-relaxed">{t("footer.tagline")}</p>
 				<nav className="flex flex-wrap items-center gap-4 font-medium">
-					<a href="/topics" className="transition-colors hover:text-accent">
+					<Link to="/topics" prefetch="intent" className="transition-colors hover:text-accent">
 						专题
-					</a>
-					<a href="/glossary" className="transition-colors hover:text-accent">
+					</Link>
+					<Link to="/glossary" prefetch="intent" className="transition-colors hover:text-accent">
 						{t("nav.glossary")}
-					</a>
-					<a href="/about" className="transition-colors hover:text-accent">
+					</Link>
+					<Link to="/about" prefetch="intent" className="transition-colors hover:text-accent">
 						{t("footer.about")}
-					</a>
+					</Link>
 					<a href="/feed.xml" className="transition-colors hover:text-accent">
 						{t("footer.rss")}
 					</a>

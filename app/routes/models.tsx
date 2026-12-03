@@ -4,8 +4,11 @@ import type { Route } from "./+types/models";
 import { listModels } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
 import { EntityMark } from "../components/visuals";
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -21,6 +24,10 @@ export function meta(_: Route.MetaArgs) {
 export async function loader({ context }: Route.LoaderArgs) {
 	const models = await safeQuery(() => listModels(context.cloudflare.env.DB), []);
 	return { models };
+}
+
+export async function clientLoader({ serverLoader }: Route.ClientLoaderArgs) {
+	return cachedClientLoad("models", () => serverLoader(), 120_000);
 }
 
 function cleanPreviewSpecs(specs: Record<string, unknown>): Array<[string, string]> {

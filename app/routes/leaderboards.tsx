@@ -1,15 +1,19 @@
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useNavigation } from "react-router";
 import { Bot, Boxes, Layers, Trophy } from "lucide-react";
 import type { Route } from "./+types/leaderboards";
 import { listLeaderboard, type LeaderboardRow } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
+import { TableSkeleton } from "../components/Skeletons";
 import { EntityMark, ScoreBar } from "../components/visuals";
 import { SimVsRealScatter } from "../components/charts";
 import { ReportIssue } from "../components/ReportIssue";
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtPct, fmtNum } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
 
 import { buildSeoMeta } from "../lib/seo";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return buildSeoMeta({
@@ -48,9 +52,24 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	return { view, rows: benchmark ? rows.filter((row) => row.benchmarkKey === benchmark) : rows, scatter, options, benchmark };
 }
 
+export async function clientLoader({ request, serverLoader }: Route.ClientLoaderArgs) {
+	const url = new URL(request.url);
+	return cachedClientLoad(`leaderboards:${url.search}`, () => serverLoader(), 90_000);
+}
+
 export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 	const { view, rows, scatter, options, benchmark } = loaderData;
 	const { t } = useT();
+	const navigation = useNavigation();
+	const isSwitchingView =
+		navigation.state === "loading" && navigation.location?.pathname === "/leaderboards";
+	const activeView = isSwitchingView
+		? ((new URLSearchParams(navigation.location?.search ?? "").get("view") ?? "real") as
+				| "real"
+				| "sim"
+				| "aggregate")
+		: view;
+
 	return (
 		<div>
 			<PageHeader
@@ -69,8 +88,9 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 								key={v.key}
 								to={`/leaderboards?view=${v.key}`}
 								prefetch="intent"
+								preventScrollReset
 								className={
-									v.key === view
+									v.key === activeView
 										? "inline-flex items-center gap-1.5 rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
 										: "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
 								}
@@ -83,7 +103,7 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 				</div>
 				{options.length > 0 && (
 					<form method="get" className="flex flex-wrap items-center gap-2 text-xs sm:ml-auto">
-						<input type="hidden" name="view" value={view} />
+						<input type="hidden" name="view" value={activeView} />
 						<label className="flex items-center gap-2 text-muted">
 							<span>{t("lb.col.benchmark")}</span>
 							<select
@@ -102,13 +122,15 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 				)}
 			</div>
 
-			{view === "aggregate" ? (
+			{activeView === "aggregate" ? (
 				<div className="mb-6 rounded-xl border border-warn/30 bg-warn-bg px-4 py-3 text-xs leading-relaxed text-warn">
 					{t("lb.aggregateWarning")}
 				</div>
 			) : null}
 
-			{rows.length ? (
+			{isSwitchingView ? (
+				<TableSkeleton rows={7} />
+			) : rows.length ? (
 				<LeaderboardTable rows={rows} />
 			) : (
 				<EmptyState icon={<Trophy className="h-4 w-4" />}>{t("lb.empty")}</EmptyState>

@@ -1,12 +1,17 @@
+import { Link, useNavigation } from "react-router";
 import { Database } from "lucide-react";
 import type { Route } from "./+types/datasets";
 import { listDatasets } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
+import { TableSkeleton } from "../components/Skeletons";
 import { EntityMark } from "../components/visuals";
 import { GrowthChart } from "../components/charts";
 import { JsonLd } from "../components/JsonLd";
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtNum, fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -42,8 +47,20 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	};
 }
 
+export async function clientLoader({ request, serverLoader }: Route.ClientLoaderArgs) {
+	const url = new URL(request.url);
+	return cachedClientLoad(`datasets:${url.search}`, () => serverLoader(), 90_000);
+}
+
 export default function Datasets({ loaderData }: Route.ComponentProps) {
 	const { datasets, facets, growth, robotType, minimumFps, minimumCameras } = loaderData;
+	const navigation = useNavigation();
+	const isFiltering =
+		navigation.state === "loading" && navigation.location?.pathname === "/datasets";
+	const activeRobotType = isFiltering
+		? new URLSearchParams(navigation.location?.search ?? "").get("robot")
+		: robotType;
+
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "ItemList",
@@ -78,33 +95,37 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 			)}
 
 			<div className="mb-5 flex flex-wrap items-center gap-1.5">
-				<a
-					href="/datasets"
+				<Link
+					to="/datasets"
+					prefetch="intent"
+					preventScrollReset
 					className={
-						robotType
+						activeRobotType
 							? "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
 							: "rounded-md bg-ink px-2.5 py-1.5 text-xs font-semibold text-canvas"
 					}
 				>
 					{t("common.all")}
-				</a>
+				</Link>
 				{facets.map((f) => (
-					<a
+					<Link
 						key={f.type}
-						href={`/datasets?robot=${encodeURIComponent(f.type)}`}
+						to={`/datasets?robot=${encodeURIComponent(f.type)}`}
+						prefetch="intent"
+						preventScrollReset
 						className={
-							robotType === f.type
+							activeRobotType === f.type
 								? "rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
 								: "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
 						}
 					>
 						{f.type} <span className="tnum text-faint">{f.count}</span>
-					</a>
+					</Link>
 				))}
 			</div>
 
 			<form method="get" className="mb-6 flex flex-wrap items-center gap-3 text-xs">
-				{robotType && <input type="hidden" name="robot" value={robotType} />}
+				{activeRobotType && <input type="hidden" name="robot" value={activeRobotType} />}
 				<label className="flex items-center gap-2 text-muted">
 					<span>{t("ds.minFps")}</span>
 					<input
@@ -130,7 +151,9 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 				</button>
 			</form>
 
-			{datasets.length ? (
+			{isFiltering ? (
+				<TableSkeleton rows={8} />
+			) : datasets.length ? (
 				<div className="overflow-x-auto rounded-xl border border-border bg-surface">
 					<table className="w-full text-sm">
 						<thead>

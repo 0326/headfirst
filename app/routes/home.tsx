@@ -1,15 +1,16 @@
-import { Form, Link, useSearchParams } from "react-router";
+import { Form, Link, useNavigation, useSearchParams } from "react-router";
 import { ArrowUpRight, Compass, Flame, Newspaper, Search, Trophy } from "lucide-react";
 import type { Route } from "./+types/home";
-import { NewsCategory, type NewsItemWithRelated } from "../../shared/schema";
+import { NewsCategory, type HotStory, type NewsItemWithRelated } from "../../shared/schema";
 import {
 	listHotStories,
 	listLeaderboard,
 	listNewsItems,
 	type LeaderboardRow,
 } from "../../workers/db";
-import { getLatestDigest } from "../../workers/pipeline/digest";
+import { getLatestDigest, type StoredDigest } from "../../workers/pipeline/digest";
 import { NewsCard, formatDayHeading } from "../components/NewsCard";
+import { NewsStreamSkeleton } from "../components/Skeletons";
 import { Card, EmptyState } from "../components/ui";
 import {
 	CategoryIcon,
@@ -19,6 +20,7 @@ import {
 	TopicHubMark,
 	resolveEditorialVisual,
 } from "../components/visuals";
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtNum, fmtPct, relTime, safeQuery } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
 
@@ -36,6 +38,8 @@ const CATEGORIES: Array<{ key: "all" | NewsCategory; labelKey: I18nKey }> = [
 	{ key: "paper", labelKey: "news.cat.paper" },
 ];
 
+export const headers = publicRouteHeaders;
+
 export function meta(_: Route.MetaArgs) {
 	return buildSeoMeta({
 		title: "头号前沿 · 具身智能第一站 | 具身智能资讯、消费级机器人与跨基准榜单",
@@ -44,6 +48,39 @@ export function meta(_: Route.MetaArgs) {
 		path: "/",
 		ogSubtitle: "具身智能第一站 · 热点资讯 · 消费级新品 · 跨基准榜单",
 	});
+}
+
+interface SharedHomeWidgets {
+	hotStories: HotStory[];
+	sota: LeaderboardRow[];
+	latestDigest: StoredDigest | null;
+}
+
+const HOME_SHARED_CACHE_KEY = "home:shared:v1";
+
+async function loadSharedHomeWidgets(env: Env): Promise<SharedHomeWidgets> {
+	try {
+		const cached = await env.CACHE.get(HOME_SHARED_CACHE_KEY, "json");
+		if (cached && typeof cached === "object" && "hotStories" in cached) {
+			return cached as SharedHomeWidgets;
+		}
+	} catch {
+		// fall through to D1
+	}
+	const [hotStories, leaderboard, latestDigest] = await Promise.all([
+		safeQuery(() => listHotStories(env.DB, { limit: 3 }), []),
+		safeQuery(() => listLeaderboard(env.DB, { kind: "real" }), []),
+		safeQuery(() => getLatestDigest(env), null),
+	]);
+	const payload: SharedHomeWidgets = {
+		hotStories,
+		sota: pickBalancedSota(leaderboard, 5),
+		latestDigest,
+	};
+	env.CACHE.put(HOME_SHARED_CACHE_KEY, JSON.stringify(payload), { expirationTtl: 60 }).catch(
+		() => {},
+	);
+	return payload;
 }
 
 export async function loader({ request, context }: Route.LoaderArgs) {
@@ -55,7 +92,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const parsedCat = rawCat === "all" ? "all" : (NewsCategory.safeParse(rawCat).success ? (rawCat as NewsCategory) : "all");
 	const query = url.searchParams.get("q")?.trim() ?? "";
 
-	const [newsPrimary, hotStories, leaderboard, latestDigest] = await Promise.all([
+	const [newsPrimary, shared] = await Promise.all([
 		safeQuery(
 			() =>
 				listNewsItems(db, {
@@ -66,9 +103,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 				}),
 			[],
 		),
-		safeQuery(() => listHotStories(db, { limit: 3 }), []),
-		safeQuery(() => listLeaderboard(db, { kind: "real" }), []),
-		safeQuery(() => getLatestDigest(env), null),
+		loadSharedHomeWidgets(env),
 	]);
 
 	let items = newsPrimary;
@@ -84,10 +119,15 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		query,
 		items,
 		usedFallback,
-		hotStories,
-		sota: pickBalancedSota(leaderboard, 5),
-		latestDigest,
+		hotStories: shared.hotStories,
+		sota: shared.sota,
+		latestDigest: shared.latestDigest,
 	};
+}
+
+export async function clientLoader({ request, serverLoader }: Route.ClientLoaderArgs) {
+	const url = new URL(request.url);
+	return cachedClientLoad(`home:${url.search}`, () => serverLoader(), 60_000);
 }
 
 function pickBalancedSota(rows: LeaderboardRow[], limit: number): LeaderboardRow[] {
@@ -135,8 +175,30 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 	} = loaderData;
 	const { t, lang } = useT();
 	const [searchParams] = useSearchParams();
+	const navigation = useNavigation();
 	const grouped = groupByDay(items);
 	const [leadStory, ...runnerUps] = hotStories;
+
+	// Detect in-page filter/search navigation on "/" so tabs switch optimistically
+	// and the news stream renders a crisp skeleton immediately.
+	const isFilteringStream =
+		navigation.state === "loading" && navigation.location?.pathname === "/";
+	const pendingParams = isFilteringStream
+		? new URLSearchParams(navigation.location?.search ?? "")
+		: null;
+	const activeMode = pendingParams
+		? pendingParams.get("mode") === "all"
+			? "all"
+			: "featured"
+		: mode;
+	const pendingCatRaw = pendingParams?.get("category") ?? "all";
+	const activeCategory: "all" | NewsCategory = pendingParams
+		? pendingCatRaw === "all"
+			? "all"
+			: NewsCategory.safeParse(pendingCatRaw).success
+				? (pendingCatRaw as NewsCategory)
+				: "all"
+		: (category as "all" | NewsCategory);
 
 	function buildUrl(patch: Record<string, string | null>) {
 		const next = new URLSearchParams(searchParams);
@@ -324,9 +386,11 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
 							<Link
 								to={buildUrl({ mode: "featured" })}
+								prefetch="intent"
+								preventScrollReset
 								data-hf-track="filter_mode:featured"
 								className={
-									mode === "featured"
+									activeMode === "featured"
 										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
 										: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
 								}
@@ -335,9 +399,11 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							</Link>
 							<Link
 								to={buildUrl({ mode: "all" })}
+								prefetch="intent"
+								preventScrollReset
 								data-hf-track="filter_mode:all"
 								className={
-									mode === "all"
+									activeMode === "all"
 										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
 										: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
 								}
@@ -348,11 +414,13 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
 						<div className="flex flex-wrap items-center gap-1">
 							{CATEGORIES.map((c) => {
-								const active = category === c.key;
+								const active = activeCategory === c.key;
 								return (
 									<Link
 										key={c.key}
 										to={buildUrl({ category: c.key })}
+										prefetch="intent"
+										preventScrollReset
 										data-hf-track={`filter_cat:${c.key}`}
 										className={
 											active
@@ -369,9 +437,9 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							})}
 						</div>
 
-						<Form method="get" action="/" className="ml-auto flex w-full items-center gap-2 sm:w-52">
-							{mode === "all" ? <input type="hidden" name="mode" value="all" /> : null}
-							{category !== "all" ? <input type="hidden" name="category" value={category} /> : null}
+						<Form method="get" action="/" preventScrollReset className="ml-auto flex w-full items-center gap-2 sm:w-52">
+							{activeMode === "all" ? <input type="hidden" name="mode" value="all" /> : null}
+							{activeCategory !== "all" ? <input type="hidden" name="category" value={activeCategory} /> : null}
 							<div className="relative flex-1">
 								<Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-faint" />
 								<input
@@ -385,6 +453,8 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							{query ? (
 								<Link
 									to={buildUrl({ q: null })}
+									prefetch="intent"
+									preventScrollReset
 									className="shrink-0 text-xs font-medium text-muted hover:text-ink"
 								>
 									{t("common.clear")}
@@ -393,18 +463,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						</Form>
 					</div>
 
-					{query && items.length < 2 ? (
+					{query && !isFilteringStream && items.length < 2 ? (
 						<span className="hidden" data-hf-zero-query={query} />
 					) : null}
 
-					{usedFallback ? (
+					{usedFallback && !isFilteringStream ? (
 						<p className="mb-5 rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-xs text-muted">
 							{t("news.fallbackHint")}
 						</p>
 					) : null}
 
-					{/* Day-grouped breathable news stream */}
-					{grouped.length > 0 ? (
+					{/* Day-grouped breathable news stream (or instant skeleton on tab/filter switch) */}
+					{isFilteringStream ? (
+						<NewsStreamSkeleton count={5} />
+					) : grouped.length > 0 ? (
 						<div className="space-y-8" data-hf-module="stream_HeadlineFeed">
 							{(() => {
 								let globalIdx = 0;

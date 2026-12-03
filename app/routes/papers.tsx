@@ -4,8 +4,11 @@ import { listPapers } from "../../workers/db";
 import { PageHeader, Badge, EmptyState } from "../components/ui";
 import { EntityMark } from "../components/visuals";
 import { JsonLd } from "../components/JsonLd";
+import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
+
+export const headers = publicRouteHeaders;
 
 export function meta(_: Route.MetaArgs) {
 	return [
@@ -33,6 +36,11 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 			(!embodiment || paper.embodiment === embodiment)),
 		benchmark, embodiment, benchmarks, embodiments,
 	};
+}
+
+export async function clientLoader({ request, serverLoader }: Route.ClientLoaderArgs) {
+	const url = new URL(request.url);
+	return cachedClientLoad(`papers:${url.search}`, () => serverLoader(), 90_000);
 }
 
 export default function Papers({ loaderData }: Route.ComponentProps) {
