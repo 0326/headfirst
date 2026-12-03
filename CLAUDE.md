@@ -8,7 +8,7 @@
 - **Render:** React Router v7 framework mode (`ssr: true`), Chinese default (`zh`) with full EN toggle (`app/lib/i18n.ts`).
 - **API:** Hono mounted in `workers/app.ts` for `/api/*` and `/data/*`.
 - **Storage:** D1 (structured records + `news_items`), KV (cache, cursors, daily digest, daily LLM budget counter), R2 (raw provenance snapshots).
-- **LLM:** `workers/llm/index.ts` — `LLM_PROVIDER=auto` prioritizes **DeepSeek** (`DEEPSEEK_API_KEY`, default `deepseek-chat`) with automatic failover to **Gemini** (`GEMINI_API_KEY`, default `gemini-2.5-flash`), then Anthropic, then Workers AI. Guarded by `LLM_DAILY_LIMIT` in KV.
+- **LLM:** `workers/llm/index.ts` — `LLM_PROVIDER=auto` prioritizes **DeepSeek** (`DEEPSEEK_API_KEY`, default `deepseek-chat`) with automatic failover to **Gemini** (`GEMINI_API_KEY`, default `gemini-3.5-flash-lite`), then Anthropic, then Workers AI. Guarded by `LLM_DAILY_LIMIT` in KV.
 - **Validation:** Zod. All data contracts live in `shared/schema.ts`.
 
 ## Layout

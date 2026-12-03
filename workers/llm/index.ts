@@ -5,7 +5,7 @@ import type { z } from "zod";
  *
  * Supported providers:
  * - `deepseek`: OpenAI-compatible DeepSeek API (`DEEPSEEK_API_KEY`, default `deepseek-chat`)
- * - `gemini`: Google Gemini GenerateContent API (`GEMINI_API_KEY`, default `gemini-2.5-flash`)
+ * - `gemini`: Google Gemini GenerateContent API (`GEMINI_API_KEY`, default `gemini-3.5-flash-lite`)
  * - `anthropic`: Anthropic Claude Messages API (`ANTHROPIC_API_KEY`)
  * - `workers-ai`: Cloudflare Workers AI binding (`AI`)
  * - `auto` (default): prioritizes DeepSeek → Gemini → Anthropic → Workers AI with automatic failover.
@@ -219,7 +219,7 @@ function buildDeepSeek(env: LlmEnv): DeepSeekProvider | null {
 function buildGemini(env: LlmEnv): GeminiProvider | null {
 	const apiKey = env.GEMINI_API_KEY?.trim();
 	if (!apiKey) return null;
-	return new GeminiProvider(apiKey, env.GEMINI_MODEL?.trim() || "gemini-2.5-flash");
+	return new GeminiProvider(apiKey, env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite");
 }
 
 function buildAnthropic(env: LlmEnv): AnthropicProvider | null {
@@ -300,7 +300,7 @@ export async function getLlmStatus(env: LlmEnv): Promise<{
 	const mode = env.LLM_PROVIDER?.trim().toLowerCase() || "auto";
 	const chain: string[] = [];
 	if (env.DEEPSEEK_API_KEY?.trim()) chain.push(`deepseek:${env.DEEPSEEK_MODEL || "deepseek-chat"}`);
-	if (env.GEMINI_API_KEY?.trim()) chain.push(`gemini:${env.GEMINI_MODEL || "gemini-2.5-flash"}`);
+	if (env.GEMINI_API_KEY?.trim()) chain.push(`gemini:${env.GEMINI_MODEL || "gemini-3.5-flash-lite"}`);
 	if (env.ANTHROPIC_API_KEY?.trim()) chain.push(`anthropic:${env.ANTHROPIC_MODEL || "claude-sonnet-4-20250514"}`);
 	if (env.AI) chain.push(`workers-ai:${env.WORKERS_AI_MODEL || "@cf/meta/llama-3.3-70b-instruct-fp8-fast"}`);
 

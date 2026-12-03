@@ -64,7 +64,7 @@ describe("DeepSeek & Gemini providers with priority failover", () => {
 			DEEPSEEK_API_KEY: "sk-ds-test",
 			DEEPSEEK_MODEL: "deepseek-chat",
 			GEMINI_API_KEY: "gem-test",
-			GEMINI_MODEL: "gemini-2.5-flash",
+			GEMINI_MODEL: "gemini-3.5-flash-lite",
 		} as unknown as LlmEnv);
 
 		await expect(provider.complete({ system: "sys", user: "usr" })).resolves.toBe("DeepSeek 中文输出");
@@ -94,7 +94,7 @@ describe("DeepSeek & Gemini providers with priority failover", () => {
 			LLM_PROVIDER: "auto",
 			DEEPSEEK_API_KEY: "sk-ds-test",
 			GEMINI_API_KEY: "gem-test",
-			GEMINI_MODEL: "gemini-2.5-flash",
+			GEMINI_MODEL: "gemini-3.5-flash-lite",
 		} as unknown as LlmEnv);
 
 		await expect(provider.complete({ system: "sys", user: "usr" })).resolves.toBe("Gemini fallback output");
@@ -111,12 +111,12 @@ describe("DeepSeek & Gemini providers with priority failover", () => {
 		const provider = getProvider({
 			LLM_PROVIDER: "gemini",
 			GEMINI_API_KEY: "gem-direct",
-			GEMINI_MODEL: "gemini-2.5-flash",
+			GEMINI_MODEL: "gemini-3.5-flash-lite",
 		} as unknown as LlmEnv);
 
 		await expect(provider.complete({ system: "sys", user: "usr", jsonMode: true })).resolves.toBe('{"ok":true}');
 		expect(fetchMock).toHaveBeenCalledWith(
-			"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+			"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
 			expect.objectContaining({
 				headers: expect.objectContaining({ "x-goog-api-key": "gem-direct" }),
 			}),
