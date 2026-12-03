@@ -1,8 +1,9 @@
 import { Link } from "react-router";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Brain } from "lucide-react";
 import type { Route } from "./+types/models";
 import { listModels } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
+import { EntityMark } from "../components/visuals";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
@@ -38,7 +39,11 @@ export default function Models({ loaderData }: Route.ComponentProps) {
 	const { t } = useT();
 	return (
 		<div>
-			<PageHeader title={t("md.title")} lede={t("md.lede")} />
+			<PageHeader
+				title={t("md.title")}
+				lede={t("md.lede")}
+				icon={<Brain className="h-4 w-4" />}
+			/>
 			{models.length ? (
 				<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 					{models.map((m) => {
@@ -49,22 +54,32 @@ export default function Models({ loaderData }: Route.ComponentProps) {
 								className="group flex flex-col justify-between transition-colors hover:border-border-strong"
 							>
 								<div>
-									<div className="flex items-center justify-between gap-2 text-xs text-faint">
-										<span className="truncate font-medium text-muted">{m.org ?? "—"}</span>
+									<div className="flex items-start justify-between gap-3">
+										<div className="flex min-w-0 items-center gap-3">
+											<EntityMark
+												name={m.org ?? m.name}
+												sourceKey={m.slug}
+												size="md"
+											/>
+											<div className="min-w-0">
+												<h2 className="truncate text-[17px] font-semibold tracking-tight text-ink">
+													<Link
+														to={`/models/${m.slug}`}
+														className="transition-colors group-hover:text-accent"
+													>
+														{m.name}
+													</Link>
+												</h2>
+												<div className="truncate text-xs font-medium text-muted">
+													{m.org ?? "—"}
+												</div>
+											</div>
+										</div>
 										{m.family ? <Badge tone="sim">{m.family}</Badge> : null}
 									</div>
 
-									<h2 className="mt-2 text-[17px] font-semibold tracking-tight text-ink">
-										<Link
-											to={`/models/${m.slug}`}
-											className="transition-colors group-hover:text-accent"
-										>
-											{m.name}
-										</Link>
-									</h2>
-
 									{specs.length > 0 && (
-										<dl className="mt-3 space-y-1 border-t border-border/70 pt-3 text-xs">
+										<dl className="mt-3.5 space-y-1 border-t border-border/70 pt-3 text-xs">
 											{specs.map(([k, v]) => (
 												<div key={k} className="flex items-baseline justify-between gap-3">
 													<dt className="truncate text-faint">{k}</dt>
@@ -101,7 +116,7 @@ export default function Models({ loaderData }: Route.ComponentProps) {
 					})}
 				</div>
 			) : (
-				<EmptyState>{t("md.empty")}</EmptyState>
+				<EmptyState icon={<Brain className="h-4 w-4" />}>{t("md.empty")}</EmptyState>
 			)}
 		</div>
 	);

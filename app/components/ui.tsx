@@ -79,20 +79,36 @@ export function PageHeader({
 	title,
 	lede,
 	flag,
+	icon,
 }: {
 	title: string;
 	lede?: string;
 	flag?: ReactNode;
+	icon?: ReactNode;
 }) {
 	return (
 		<header className="mb-6 border-b border-border pb-4">
-			<div className="flex flex-wrap items-center gap-2.5">
-				<h1 className="text-2xl font-semibold tracking-tight text-ink">
-					{title}
-				</h1>
-				{flag}
+			<div className="flex items-start gap-3.5">
+				{icon ? (
+					<span
+						aria-hidden="true"
+						className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-border bg-surface text-accent shadow-[0_1px_2px_rgba(15,23,42,0.04)]"
+					>
+						{icon}
+					</span>
+				) : null}
+				<div className="min-w-0 flex-1">
+					<div className="flex flex-wrap items-center gap-2.5">
+						<h1 className="text-2xl font-semibold tracking-tight text-ink">
+							{title}
+						</h1>
+						{flag}
+					</div>
+					{lede ? (
+						<p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-muted">{lede}</p>
+					) : null}
+				</div>
 			</div>
-			{lede ? <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-muted">{lede}</p> : null}
 		</header>
 	);
 }
@@ -111,9 +127,23 @@ export function Card({
 	);
 }
 
-export function EmptyState({ children }: { children: ReactNode }) {
+export function EmptyState({
+	children,
+	icon,
+}: {
+	children: ReactNode;
+	icon?: ReactNode;
+}) {
 	return (
 		<div className="rounded-xl border border-dashed border-border-strong bg-surface-soft/60 px-6 py-10 text-center text-sm text-muted">
+			{icon ? (
+				<div
+					aria-hidden="true"
+					className="mx-auto mb-2.5 flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-faint"
+				>
+					{icon}
+				</div>
+			) : null}
 			{children}
 		</div>
 	);

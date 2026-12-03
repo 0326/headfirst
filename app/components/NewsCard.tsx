@@ -1,11 +1,12 @@
 import { Link } from "react-router";
-import { ArrowUpRight, ChevronDown } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Sparkles } from "lucide-react";
 import type {
 	NewsCategory,
 	NewsItemWithRelated,
 	SourceTier,
 } from "../../shared/schema";
 import { useT, type I18nKey, type Lang } from "../lib/i18n";
+import { EntityMark } from "./visuals";
 
 const CATEGORY_KEY: Record<NewsCategory, I18nKey> = {
 	firsthand: "news.cat.firsthand",
@@ -80,16 +81,17 @@ export function NewsCard({
 
 	return (
 		<article className={containerClass} data-hf-news={item.urlHash} data-hf-slot={slot}>
-			{/* Layer 1: Quiet single-line meta */}
+			{/* Layer 1: Quiet single-line meta with compact publisher mark */}
 			<div className="flex items-center gap-2 text-xs text-faint">
-				{timeStr ? <span className="tnum">{timeStr}</span> : null}
+				<EntityMark name={item.sourceName} sourceKey={item.sourceKey} url={item.url} size="xs" />
 				<span className="font-medium text-muted">{item.sourceName}</span>
+				{timeStr ? <span className="tnum text-faint/85">{timeStr}</span> : null}
 				{item.sourceTier === "T1" ? (
 					<span className="rounded bg-real-bg px-1.5 py-0.5 text-[10px] font-semibold text-real">
 						{t(TIER_KEY.T1)}
 					</span>
 				) : null}
-				<span className="hidden text-faint/80 sm:inline">{t(CATEGORY_KEY[item.category])}</span>
+				<span className="hidden text-faint/80 sm:inline">· {t(CATEGORY_KEY[item.category])}</span>
 
 				{item.aiScore != null ? (
 					<span
@@ -139,7 +141,8 @@ export function NewsCard({
 
 				{hasAiNote ? (
 					<details className="inline-block open:w-full" data-hf-track="stream_ai_reason">
-						<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
+						<summary className="inline-flex cursor-pointer select-none items-center gap-1 text-[11px] font-medium text-accent hover:text-accent-deep">
+							<Sparkles className="h-3 w-3" aria-hidden="true" />
 							<span>{t("news.reason")}</span>
 							<ChevronDown className="h-3 w-3" />
 						</summary>

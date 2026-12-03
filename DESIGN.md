@@ -18,3 +18,9 @@ Design system contract for **头号前沿 · 具身智能第一站 (First in Emb
 - **3-layer scan discipline**: Every stream row exposes at most 3 immediate layers (`Quiet Meta` → `Bold Headline` → `2-line Clamped Summary`). Secondary commentary (`AI 点评`) and multi-source coverage timelines stay tucked in progressive `<details>` disclosures so scanning stays effortless.
 - **No card-in-card clutter**: Stream pages (`/`, `/hot`, `/digest`, `/papers`, `/glossary`) use unified `rounded-xl` containers with `1px` dividers rather than stacked boxed cards.
 - **Tailwind v4 layer hygiene & WCAG AA tokens**: All base element resets (`html, body, h1–h3, a`) live inside `@layer base` so utility color classes never lose specificity; all semantic tones (`real`, `sim`, `good`, `warn`, `accent`) adapt cleanly between Light and Dark modes.
+
+## Visual & Icon Hierarchy (`app/components/visuals.tsx`)
+- **Real-time news imagery (`NewsFocalCover`)**: Live news cover images are scraped directly from source RSS/Atom (`media:content`, `enclosure`, `<img>`) and target page `og:image`/`twitter:image` metadata (`news_items.image_url`), displayed strictly at focal anchors (`#01` Lead Story on `/` and `/hot`, plus `/news/$hash` when present) with graceful fallback if a source provides no image.
+- **Fixed category & topic photography (`EditorialCover`)**: Curated `.webp` editorial visuals (`public/images/editorial/`) are reserved for fixed site pillars (`/topics` top 3 flagship hubs and `/topics/$slug` headers).
+- **Official brand favicons vs. site icons**: External publishers, labs, models, and simulators render their official brand favicon via `EntityMark` (with monogram fallback, zero emoji). Site-owned UI controls (categories, page headers, navigation, topic forms) use `lucide-react` icons exclusively.
+- **Data micro-bars (`ScoreBar`)**: Benchmark percentages pair tabular numbers with subtle horizontal progress bars in `/leaderboards`, `/models/$slug`, and the homepage SOTA widget.

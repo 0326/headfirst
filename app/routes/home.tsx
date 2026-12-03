@@ -1,5 +1,5 @@
 import { Form, Link, useSearchParams } from "react-router";
-import { ArrowUpRight, Flame, Search } from "lucide-react";
+import { ArrowUpRight, Compass, Flame, Newspaper, Search, Trophy } from "lucide-react";
 import type { Route } from "./+types/home";
 import { NewsCategory, type NewsItemWithRelated } from "../../shared/schema";
 import {
@@ -11,6 +11,14 @@ import {
 import { getLatestDigest } from "../../workers/pipeline/digest";
 import { NewsCard, formatDayHeading } from "../components/NewsCard";
 import { Card, EmptyState } from "../components/ui";
+import {
+	CategoryIcon,
+	EntityMark,
+	NewsFocalCover,
+	ScoreBar,
+	TopicHubMark,
+	resolveEditorialVisual,
+} from "../components/visuals";
 import { fmtNum, fmtPct, relTime, safeQuery } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
 
@@ -143,6 +151,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 		return qs ? `/?${qs}` : "/";
 	}
 
+	const leadVisual = leadStory
+		? resolveEditorialVisual({
+				category: leadStory.lead.category,
+				text: [
+					leadStory.lead.titleZh,
+					leadStory.lead.rawTitle,
+					...leadStory.lead.entities,
+					...leadStory.lead.tags,
+				]
+					.filter(Boolean)
+					.join(" "),
+			})
+		: null;
+
 	return (
 		<div className="space-y-8">
 			{/* Screen-reader H1 for SEO without duplicating the visible header brand */}
@@ -150,8 +172,8 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 				{t("logo.name")} — {t("logo.slogan")}
 			</h1>
 
-			{/* Focused Editorial Spotlight: 1 Lead Story + 2 Secondary (clear visual anchor!) */}
-			{leadStory ? (
+			{/* Focused Editorial Spotlight: 1 Lead Story (with cover visual) + 2 Secondary */}
+			{leadStory && leadVisual ? (
 				<section className="overflow-hidden rounded-xl border border-border bg-surface">
 					<div className="flex items-center justify-between border-b border-border px-5 py-3">
 						<div className="flex items-center gap-1.5">
@@ -170,7 +192,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 					</div>
 
 					<div className="grid divide-y divide-border lg:grid-cols-12 lg:divide-x lg:divide-y-0">
-						{/* #1 Lead Focal Story */}
+						{/* #1 Lead Focal Story — primary visual anchor on the page */}
 						<a
 							href={leadStory.lead.url}
 							target="_blank"
@@ -183,16 +205,36 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							className="group flex flex-col justify-between p-5 transition-colors hover:bg-surface-hover sm:p-6 lg:col-span-7"
 						>
 							<div>
+								<NewsFocalCover
+									imageUrl={leadStory.lead.imageUrl}
+									alt={
+										lang === "zh"
+											? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
+											: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)
+									}
+									sourceName={leadStory.lead.sourceName}
+									fallbackVisual={leadVisual}
+									lang={lang}
+									priority
+									aspectClass="aspect-[16/9] sm:aspect-[2.35/1]"
+									className="mb-4"
+								/>
 								<div className="flex items-center gap-2 text-xs">
 									<span className="tnum rounded bg-accent-bg px-1.5 py-0.5 text-[11px] font-semibold text-accent-deep">
 										01
 									</span>
+									<EntityMark
+										name={leadStory.lead.sourceName}
+										sourceKey={leadStory.lead.sourceKey}
+										url={leadStory.lead.url}
+										size="xs"
+									/>
 									<span className="font-medium text-muted">{leadStory.lead.sourceName}</span>
 									<span className="tnum ml-auto text-[11px] font-medium text-accent">
 										+{leadStory.heatScore.toLocaleString()} {t("hot.heat")}
 									</span>
 								</div>
-								<h3 className="mt-3 text-xl font-semibold leading-snug tracking-tight text-ink transition-colors group-hover:text-accent sm:text-[22px]">
+								<h3 className="mt-2.5 text-xl font-semibold leading-snug tracking-tight text-ink transition-colors group-hover:text-accent sm:text-[22px]">
 									<span>
 										{lang === "zh"
 											? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
@@ -201,7 +243,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 									<ArrowUpRight className="ml-1 inline h-4 w-4 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
 								</h3>
 								{(lang === "zh" ? leadStory.lead.summaryZh : leadStory.lead.summaryEn) ? (
-									<p className="mt-2.5 line-clamp-2 text-sm leading-relaxed text-muted">
+									<p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">
 										{lang === "zh"
 											? (leadStory.lead.summaryZh ?? leadStory.lead.summaryEn)
 											: (leadStory.lead.summaryEn ?? leadStory.lead.summaryZh)}
@@ -209,48 +251,65 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 								) : null}
 							</div>
 							{leadStory.sourceCount > 1 ? (
-								<div className="mt-4 text-xs font-medium text-faint">
+								<div className="mt-3.5 text-xs font-medium text-faint">
 									{t("hot.sourcesCount", { n: leadStory.sourceCount })}
 								</div>
 							) : null}
 						</a>
 
-						{/* #2 & #3 Secondary Focus Stories */}
+						{/* #2 & #3 Secondary Focus Stories — crisp text + publisher marks */}
 						{runnerUps.length > 0 ? (
 							<div
-								className="divide-y divide-border lg:col-span-5"
+								className="flex flex-col divide-y divide-border lg:col-span-5"
 								data-hf-module="spotlight_runnerup"
 							>
-								{runnerUps.map((story, i) => (
-									<a
-										key={story.storyKey}
-										href={story.lead.url}
-										target="_blank"
-										rel="noreferrer"
-										data-hf-track="spotlight_runnerup"
-										data-hf-news={story.lead.urlHash}
-										data-hf-news-click={story.lead.urlHash}
-										data-hf-slot="spotlight_runnerup"
-										className="group block p-5 transition-colors hover:bg-surface-hover"
-									>
-										<div className="flex items-center gap-2 text-xs">
-											<span className="tnum font-semibold text-faint">
-												0{i + 2}
-											</span>
-											<span className="truncate font-medium text-muted">
-												{story.lead.sourceName}
-											</span>
-											<span className="tnum ml-auto text-[11px] text-faint">
-												+{story.heatScore.toLocaleString()}
-											</span>
-										</div>
-										<h3 className="mt-2 line-clamp-2 text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-accent">
-											{lang === "zh"
-												? (story.lead.titleZh ?? story.lead.rawTitle)
-												: (story.lead.titleEn ?? story.lead.rawTitle)}
-										</h3>
-									</a>
-								))}
+								{runnerUps.map((story, i) => {
+									const secSummary =
+										lang === "zh"
+											? (story.lead.summaryZh ?? story.lead.summaryEn)
+											: (story.lead.summaryEn ?? story.lead.summaryZh);
+									return (
+										<a
+											key={story.storyKey}
+											href={story.lead.url}
+											target="_blank"
+											rel="noreferrer"
+											data-hf-track="spotlight_runnerup"
+											data-hf-news={story.lead.urlHash}
+											data-hf-news-click={story.lead.urlHash}
+											data-hf-slot="spotlight_runnerup"
+											className="group flex flex-1 flex-col justify-center p-5 transition-colors hover:bg-surface-hover sm:px-6"
+										>
+											<div className="flex items-center gap-2 text-xs">
+												<span className="tnum font-semibold text-faint">
+													0{i + 2}
+												</span>
+												<EntityMark
+													name={story.lead.sourceName}
+													sourceKey={story.lead.sourceKey}
+													url={story.lead.url}
+													size="xs"
+												/>
+												<span className="truncate font-medium text-muted">
+													{story.lead.sourceName}
+												</span>
+												<span className="tnum ml-auto text-[11px] text-faint">
+													+{story.heatScore.toLocaleString()}
+												</span>
+											</div>
+											<h3 className="mt-2 line-clamp-2 text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-accent">
+												{lang === "zh"
+													? (story.lead.titleZh ?? story.lead.rawTitle)
+													: (story.lead.titleEn ?? story.lead.rawTitle)}
+											</h3>
+											{secSummary ? (
+												<p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted">
+													{secSummary}
+												</p>
+											) : null}
+										</a>
+									);
+								})}
 							</div>
 						) : null}
 					</div>
@@ -297,11 +356,14 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 										data-hf-track={`filter_cat:${c.key}`}
 										className={
 											active
-												? "rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
-												: "rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
+												? "inline-flex items-center gap-1.5 rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
+												: "inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-muted transition-colors hover:bg-surface-soft hover:text-ink"
 										}
 									>
-										{t(c.labelKey)}
+										{c.key !== "all" ? (
+											<CategoryIcon category={c.key} className="h-3 w-3 opacity-80" />
+										) : null}
+										<span>{t(c.labelKey)}</span>
 									</Link>
 								);
 							})}
@@ -375,7 +437,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							})()}
 						</div>
 					) : (
-						<EmptyState>{t("news.empty")}</EmptyState>
+						<EmptyState icon={<Search className="h-4 w-4" />}>{t("news.empty")}</EmptyState>
 					)}
 				</section>
 
@@ -384,9 +446,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 					<div data-hf-module="sidebar_sota" data-hf-track="sidebar_sota">
 						<Card className="overflow-hidden p-0">
 							<div className="flex items-center justify-between border-b border-border px-4 py-3">
-								<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
-									{t("home.sota")}
-								</h2>
+								<div className="flex items-center gap-1.5">
+									<Trophy className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
+									<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
+										{t("home.sota")}
+									</h2>
+								</div>
 								<Link
 									to="/leaderboards"
 									className="text-xs font-medium text-accent hover:text-accent-deep"
@@ -399,26 +464,38 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 									{sota.map((e) => (
 										<li
 											key={`${e.benchmarkKey}-${e.modelSlug}-${e.metric}`}
-											className="flex items-center justify-between gap-2 px-4 py-3 transition-colors hover:bg-surface-hover"
+											className="flex items-center justify-between gap-2.5 px-4 py-3 transition-colors hover:bg-surface-hover"
 										>
-											<div className="min-w-0">
-												<Link
-													to={`/models/${e.modelSlug}`}
-													className="block truncate font-semibold text-ink hover:text-accent"
-												>
-													{e.modelName}
-												</Link>
-												<span className="mt-0.5 block truncate text-[11px] text-faint">
-													{e.benchmarkName}
-												</span>
+											<div className="flex min-w-0 items-center gap-2.5">
+												<EntityMark
+													name={e.modelName}
+													sourceKey={e.modelSlug}
+													size="sm"
+												/>
+												<div className="min-w-0">
+													<Link
+														to={`/models/${e.modelSlug}`}
+														className="block truncate font-semibold text-ink hover:text-accent"
+													>
+														{e.modelName}
+													</Link>
+													<span className="mt-0.5 block truncate text-[11px] text-faint">
+														{e.benchmarkName}
+													</span>
+												</div>
 											</div>
-											<span className="tnum shrink-0 font-semibold text-ink">
-												{e.successRate != null
-													? fmtPct(e.successRate)
-													: e.score != null
-														? `${fmtNum(e.score)}${e.metric === "elo" ? " Elo" : ""}`
-														: "—"}
-											</span>
+											<div className="flex shrink-0 flex-col items-end gap-1">
+												<span className="tnum font-semibold text-ink">
+													{e.successRate != null
+														? fmtPct(e.successRate)
+														: e.score != null
+															? `${fmtNum(e.score)}${e.metric === "elo" ? " Elo" : ""}`
+															: "—"}
+												</span>
+												{e.successRate != null ? (
+													<ScoreBar value={e.successRate} tone="real" className="w-11" />
+												) : null}
+											</div>
 										</li>
 									))}
 								</ul>
@@ -431,9 +508,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 					<div data-hf-module="sidebar_digest" data-hf-track="sidebar_digest">
 						<Card className="overflow-hidden p-0">
 							<div className="flex items-center justify-between border-b border-border px-4 py-3">
-								<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
-									{t("home.dailyCard")}
-								</h2>
+								<div className="flex items-center gap-1.5">
+									<Newspaper className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
+									<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
+										{t("home.dailyCard")}
+									</h2>
+								</div>
 								<Link
 									to="/digest"
 									className="text-xs font-medium text-accent hover:text-accent-deep"
@@ -463,9 +543,12 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
 					<div className="px-1" data-hf-module="sidebar_topics" data-hf-track="sidebar_topics">
 						<div className="mb-2.5 flex items-center justify-between text-xs">
-							<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
-								{lang === "zh" ? "热门专题" : "Topics"}
-							</h2>
+							<div className="flex items-center gap-1.5">
+								<Compass className="h-3.5 w-3.5 text-faint" aria-hidden="true" />
+								<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
+									{lang === "zh" ? "热门专题" : "Topics"}
+								</h2>
+							</div>
 							<Link to="/topics" className="font-medium text-accent hover:text-accent-deep">
 								{lang === "zh" ? "全部 12 个 →" : "All 12 →"}
 							</Link>
@@ -476,9 +559,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 									key={topic.slug}
 									to={`/topics/${topic.slug}`}
 									prefetch="intent"
-									className="rounded-md border border-border bg-surface px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
+									className="inline-flex items-center gap-1.5 rounded-md border border-border bg-surface px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
 								>
-									{lang === "zh" ? topic.nameZh : topic.nameEn}
+									<TopicHubMark slug={topic.slug} name={topic.nameZh} size="xs" />
+									<span>{lang === "zh" ? topic.nameZh : topic.nameEn}</span>
 								</Link>
 							))}
 						</div>

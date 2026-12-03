@@ -1,6 +1,8 @@
+import { Database } from "lucide-react";
 import type { Route } from "./+types/datasets";
 import { listDatasets } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
+import { EntityMark } from "../components/visuals";
 import { GrowthChart } from "../components/charts";
 import { JsonLd } from "../components/JsonLd";
 import { fmtNum, fmtDate, safeQuery } from "../lib/utils";
@@ -62,7 +64,11 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 	return (
 		<div>
 			<JsonLd data={jsonLd} />
-			<PageHeader title={t("ds.title")} lede={t("ds.lede")} />
+			<PageHeader
+				title={t("ds.title")}
+				lede={t("ds.lede")}
+				icon={<Database className="h-4 w-4" />}
+			/>
 
 			{growth.length > 1 && (
 				<Card className="mb-8">
@@ -139,39 +145,52 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 							</tr>
 						</thead>
 						<tbody className="divide-y divide-border">
-							{datasets.map((d) => (
-								<tr key={d.hubId} className="transition-colors hover:bg-surface-hover">
-									<td className="px-4 py-3.5">
-										<a
-											href={`https://huggingface.co/datasets/${d.hubId}`}
-											target="_blank"
-											rel="noreferrer"
-											className="font-medium text-ink transition-colors hover:text-accent"
-										>
-											{d.name}
-										</a>
-										<div className="text-xs text-faint">{d.hubId}</div>
-										{d.metadata && (
-											<a className="text-xs text-accent hover:underline" href={d.metadata.url}>
-												{t("ds.metadata")}
-											</a>
-										)}
-									</td>
-									<td className="px-4 py-3.5">
-										{d.robotType ? <Badge>{d.robotType}</Badge> : <span className="text-faint">—</span>}
-									</td>
-									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.episodes)}</td>
-									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.fps)}</td>
-									<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.cameras)}</td>
-									<td className="tnum px-4 py-3.5 text-right font-medium text-ink">{fmtNum(d.downloads)}</td>
-									<td className="px-4 py-3.5 text-xs text-muted">{d.license ?? "—"}</td>
-								</tr>
-							))}
+							{datasets.map((d) => {
+								const owner = d.hubId.split("/")[0] || d.name;
+								return (
+									<tr key={d.hubId} className="transition-colors hover:bg-surface-hover">
+										<td className="px-4 py-3.5">
+											<div className="flex items-start gap-2.5">
+												<EntityMark
+													name={owner}
+													sourceKey={d.hubId}
+													size="sm"
+													className="mt-0.5"
+												/>
+												<div className="min-w-0">
+													<a
+														href={`https://huggingface.co/datasets/${d.hubId}`}
+														target="_blank"
+														rel="noreferrer"
+														className="font-medium text-ink transition-colors hover:text-accent"
+													>
+														{d.name}
+													</a>
+													<div className="text-xs text-faint">{d.hubId}</div>
+													{d.metadata && (
+														<a className="text-xs text-accent hover:underline" href={d.metadata.url}>
+															{t("ds.metadata")}
+														</a>
+													)}
+												</div>
+											</div>
+										</td>
+										<td className="px-4 py-3.5">
+											{d.robotType ? <Badge>{d.robotType}</Badge> : <span className="text-faint">—</span>}
+										</td>
+										<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.episodes)}</td>
+										<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.fps)}</td>
+										<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(d.cameras)}</td>
+										<td className="tnum px-4 py-3.5 text-right font-medium text-ink">{fmtNum(d.downloads)}</td>
+										<td className="px-4 py-3.5 text-xs text-muted">{d.license ?? "—"}</td>
+									</tr>
+								);
+							})}
 						</tbody>
 					</table>
 				</div>
 			) : (
-				<EmptyState>{t("ds.empty")}</EmptyState>
+				<EmptyState icon={<Database className="h-4 w-4" />}>{t("ds.empty")}</EmptyState>
 			)}
 
 			<p className="mt-4 text-xs text-faint">

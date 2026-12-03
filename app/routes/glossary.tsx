@@ -1,3 +1,4 @@
+import { BookMarked } from "lucide-react";
 import type { Route } from "./+types/glossary";
 import { GLOSSARY } from "../lib/content";
 import { PageHeader } from "../components/ui";
@@ -29,7 +30,11 @@ export default function Glossary(_: Route.ComponentProps) {
 	};
 	return (
 		<div className="max-w-3xl">
-			<PageHeader title={t("gl.title")} lede={t("gl.lede")} />
+			<PageHeader
+				title={t("gl.title")}
+				lede={t("gl.lede")}
+				icon={<BookMarked className="h-4 w-4" />}
+			/>
 			<script
 				type="application/ld+json"
 				dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

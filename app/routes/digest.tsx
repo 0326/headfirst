@@ -1,9 +1,10 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Newspaper, ShieldCheck } from "lucide-react";
 import type { Route } from "./+types/digest";
 import { listEvents, listNewsItems, listPapers } from "../../workers/db";
 import { getLatestDigest, listDigestEditions } from "../../workers/pipeline/digest";
 import { NewsCard } from "../components/NewsCard";
 import { PageHeader, Card, EmptyState, Badge, EventTitle } from "../components/ui";
+import { EntityMark } from "../components/visuals";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
@@ -46,6 +47,7 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 			<PageHeader
 				title={t("dg.title")}
 				lede={t("dg.lede")}
+				icon={<Newspaper className="h-4 w-4" />}
 				flag={
 					<div className="ml-auto flex items-center gap-3 text-xs font-medium">
 						<a href="/feed.xml" className="text-accent hover:text-accent-deep hover:underline">
@@ -62,7 +64,12 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 			{digest ? (
 				<Card className="mb-10 border-l-2 border-l-accent p-6">
 					<div className="mb-3 flex items-center gap-2.5">
-						<Badge tone="accent">{t(digest.judged ? "dg.badge" : "dg.sources")}</Badge>
+						<Badge tone="accent">
+							<span className="inline-flex items-center gap-1">
+								{digest.judged ? <ShieldCheck className="h-3 w-3" aria-hidden="true" /> : null}
+								<span>{t(digest.judged ? "dg.badge" : "dg.sources")}</span>
+							</span>
+						</Badge>
 						<span className="tnum text-xs text-faint">
 							{t("dg.generated")} {relTime(digest.generatedAt)}
 						</span>
@@ -76,7 +83,7 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 			)}
 
 			{empty ? (
-				<EmptyState>{t("dg.none")}</EmptyState>
+				<EmptyState icon={<Newspaper className="h-4 w-4" />}>{t("dg.none")}</EmptyState>
 			) : (
 				<div className="space-y-10">
 					{news.length > 0 && (
@@ -104,6 +111,7 @@ export default function Digest({ loaderData }: Route.ComponentProps) {
 										className="group px-5 py-5 transition-colors hover:bg-surface-hover sm:px-6"
 									>
 										<div className="flex items-center gap-2 text-xs text-faint">
+											<EntityMark name="arXiv" sourceKey="arxiv" size="xs" />
 											<span className="font-medium text-muted">arXiv</span>
 											<span className="tnum">{fmtDate(p.publishedAt)}</span>
 										</div>

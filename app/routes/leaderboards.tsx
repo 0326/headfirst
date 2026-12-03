@@ -1,7 +1,9 @@
 import { Link, NavLink } from "react-router";
+import { Bot, Boxes, Layers, Trophy } from "lucide-react";
 import type { Route } from "./+types/leaderboards";
 import { listLeaderboard, type LeaderboardRow } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
+import { EntityMark, ScoreBar } from "../components/visuals";
 import { SimVsRealScatter } from "../components/charts";
 import { ReportIssue } from "../components/ReportIssue";
 import { fmtPct, fmtNum } from "../lib/utils";
@@ -20,10 +22,10 @@ export function meta(_: Route.MetaArgs) {
 }
 
 const VIEWS = [
-	{ key: "real", label: "lb.view.real" },
-	{ key: "sim", label: "lb.view.sim" },
-	{ key: "aggregate", label: "lb.view.aggregate" },
-] as const satisfies ReadonlyArray<{ key: string; label: I18nKey }>;
+	{ key: "real", label: "lb.view.real", Icon: Bot },
+	{ key: "sim", label: "lb.view.sim", Icon: Boxes },
+	{ key: "aggregate", label: "lb.view.aggregate", Icon: Layers },
+] as const satisfies ReadonlyArray<{ key: string; label: I18nKey; Icon: typeof Bot }>;
 
 export async function loader({ request, context }: Route.LoaderArgs) {
 	const url = new URL(request.url);
@@ -54,25 +56,30 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 			<PageHeader
 				title={t("lb.title")}
 				lede={t("lb.lede")}
+				icon={<Trophy className="h-4 w-4" />}
 				flag={<Badge tone="warn">{t("lb.honesty")}</Badge>}
 			/>
 
 			<div className="mb-6 flex flex-wrap items-center gap-3">
 				<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
-					{VIEWS.map((v) => (
-						<NavLink
-							key={v.key}
-							to={`/leaderboards?view=${v.key}`}
-							prefetch="intent"
-							className={
-								v.key === view
-									? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
-									: "rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
-							}
-						>
-							{t(v.label)}
-						</NavLink>
-					))}
+					{VIEWS.map((v) => {
+						const Icon = v.Icon;
+						return (
+							<NavLink
+								key={v.key}
+								to={`/leaderboards?view=${v.key}`}
+								prefetch="intent"
+								className={
+									v.key === view
+										? "inline-flex items-center gap-1.5 rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
+										: "inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 font-medium text-muted transition-colors hover:text-ink"
+								}
+							>
+								<Icon className="h-3.5 w-3.5 opacity-85" aria-hidden="true" />
+								<span>{t(v.label)}</span>
+							</NavLink>
+						);
+					})}
 				</div>
 				{options.length > 0 && (
 					<form method="get" className="flex flex-wrap items-center gap-2 text-xs sm:ml-auto">
@@ -104,7 +111,7 @@ export default function Leaderboards({ loaderData }: Route.ComponentProps) {
 			{rows.length ? (
 				<LeaderboardTable rows={rows} />
 			) : (
-				<EmptyState>{t("lb.empty")}</EmptyState>
+				<EmptyState icon={<Trophy className="h-4 w-4" />}>{t("lb.empty")}</EmptyState>
 			)}
 
 			{scatter.length > 0 && (
@@ -142,8 +149,12 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 							className="transition-colors hover:bg-surface-hover"
 						>
 							<td className="px-4 py-3.5 font-medium text-ink">
-								<Link to={`/models/${r.modelSlug}`} className="transition-colors hover:text-accent">
-									{r.modelName}
+								<Link
+									to={`/models/${r.modelSlug}`}
+									className="inline-flex items-center gap-2.5 transition-colors hover:text-accent"
+								>
+									<EntityMark name={r.modelName} sourceKey={r.modelSlug} size="sm" />
+									<span>{r.modelName}</span>
 								</Link>
 							</td>
 							<td className="px-4 py-3.5">
@@ -157,9 +168,26 @@ function LeaderboardTable({ rows }: { rows: LeaderboardRow[] }) {
 									<div className="mt-1 text-xs text-warn">⚠ {r.comparabilityFlag}</div>
 								) : null}
 							</td>
-							<td className="tnum px-4 py-3.5 text-right text-muted">{fmtNum(r.rank)}</td>
+							<td className="tnum px-4 py-3.5 text-right text-muted">
+								{r.rank === 1 ? (
+									<span className="inline-flex rounded bg-accent-bg px-1.5 py-0.5 text-xs font-bold text-accent-deep">
+										#1
+									</span>
+								) : r.rank != null ? (
+									`#${fmtNum(r.rank)}`
+								) : (
+									"—"
+								)}
+							</td>
 							<td className="tnum px-4 py-3.5 text-right font-medium text-ink">
-								{fmtPct(r.successRate)}
+								<div className="inline-flex items-center justify-end gap-2">
+									<ScoreBar
+										value={r.successRate}
+										tone={r.benchmarkKind === "real" ? "real" : "sim"}
+										className="hidden w-12 sm:inline-block"
+									/>
+									<span>{fmtPct(r.successRate)}</span>
+								</div>
 							</td>
 							<td className="tnum px-4 py-3.5 text-right text-muted">
 								{fmtNum(r.score)}{r.score != null && r.metric === "elo" ? " Elo" : r.metric === "avg_len" ? " / 5" : ""}

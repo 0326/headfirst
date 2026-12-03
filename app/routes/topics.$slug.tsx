@@ -5,7 +5,13 @@ import { buildSeoMeta, SITE_ORIGIN } from "../lib/seo";
 import { listModels, listNewsForTopic } from "../../workers/db";
 import { safeQuery } from "../lib/utils";
 import { NewsCard } from "../components/NewsCard";
-import { Badge, Card, EmptyState, PageHeader } from "../components/ui";
+import { Badge, Card, EmptyState } from "../components/ui";
+import {
+	EditorialCover,
+	EntityMark,
+	TopicHubMark,
+	resolveEditorialVisual,
+} from "../components/visuals";
 import { JsonLd } from "../components/JsonLd";
 import { useT } from "../lib/i18n";
 
@@ -59,6 +65,7 @@ export default function TopicDetail({ loaderData }: Route.ComponentProps) {
 	const { topic, news, relatedModels } = loaderData;
 	const { lang } = useT();
 	const siblingTopics = TOPIC_HUBS.filter((t) => t.slug !== topic.slug).slice(0, 6);
+	const topicVisual = resolveEditorialVisual({ topicSlug: topic.slug });
 
 	const collectionLd = {
 		"@context": "https://schema.org",
@@ -121,33 +128,50 @@ export default function TopicDetail({ loaderData }: Route.ComponentProps) {
 				<span className="text-muted">{lang === "zh" ? topic.nameZh : topic.nameEn}</span>
 			</nav>
 
-			<PageHeader
-				title={lang === "zh" ? topic.nameZh : topic.nameEn}
-				lede={lang === "zh" ? topic.summaryZh : topic.summaryEn}
-				flag={
-					<Badge
-						tone={
-							topic.audience === "consumer"
-								? "good"
-								: topic.audience === "industry"
-									? "sim"
-									: "accent"
-						}
-					>
-						{topic.audience === "consumer"
-							? lang === "zh"
-								? "消费端专题"
-								: "Consumer"
-							: topic.audience === "industry"
-								? lang === "zh"
-									? "行业前沿"
-									: "Industry"
-								: lang === "zh"
-									? "消费 + 行业"
-									: "Consumer & Pro"}
-					</Badge>
-				}
-			/>
+			<header className="mb-8 overflow-hidden rounded-xl border border-border bg-surface p-5 sm:p-6">
+				<div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+					<div className="min-w-0 flex-1">
+						<div className="flex flex-wrap items-center gap-2.5">
+							<TopicHubMark slug={topic.slug} name={topic.nameZh} size="md" />
+							<h1 className="text-2xl font-semibold tracking-tight text-ink">
+								{lang === "zh" ? topic.nameZh : topic.nameEn}
+							</h1>
+							<Badge
+								tone={
+									topic.audience === "consumer"
+										? "good"
+										: topic.audience === "industry"
+											? "sim"
+											: "accent"
+								}
+							>
+								{topic.audience === "consumer"
+									? lang === "zh"
+										? "消费端专题"
+										: "Consumer"
+									: topic.audience === "industry"
+										? lang === "zh"
+											? "行业前沿"
+											: "Industry"
+										: lang === "zh"
+											? "消费 + 行业"
+											: "Consumer & Pro"}
+							</Badge>
+						</div>
+						<p className="mt-2.5 text-sm leading-relaxed text-muted">
+							{lang === "zh" ? topic.summaryZh : topic.summaryEn}
+						</p>
+					</div>
+					<EditorialCover
+						visual={topicVisual}
+						lang={lang}
+						priority
+						showBadge={false}
+						aspectClass="aspect-[16/9] sm:aspect-[16/10]"
+						className="shrink-0 sm:w-56"
+					/>
+				</div>
+			</header>
 
 			{relatedModels.length > 0 && (
 				<section className="mb-8">
@@ -159,10 +183,11 @@ export default function TopicDetail({ loaderData }: Route.ComponentProps) {
 							<Link
 								key={m.slug}
 								to={`/models/${m.slug}`}
-								className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:text-accent"
+								className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:text-accent"
 							>
-								{m.name}
-								{m.org ? <span className="ml-1.5 text-faint">· {m.org}</span> : null}
+								<EntityMark name={m.org ?? m.name} sourceKey={m.slug} size="xs" />
+								<span>{m.name}</span>
+								{m.org ? <span className="text-faint">· {m.org}</span> : null}
 							</Link>
 						))}
 					</div>
@@ -216,9 +241,10 @@ export default function TopicDetail({ loaderData }: Route.ComponentProps) {
 						<Link
 							key={s.slug}
 							to={`/topics/${s.slug}`}
-							className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
+							className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-muted transition-colors hover:border-border-strong hover:text-ink"
 						>
-							{lang === "zh" ? s.nameZh : s.nameEn}
+							<TopicHubMark slug={s.slug} name={s.nameZh} size="xs" />
+							<span>{lang === "zh" ? s.nameZh : s.nameEn}</span>
 						</Link>
 					))}
 				</div>

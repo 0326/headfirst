@@ -12,7 +12,7 @@ import {
 } from "../db";
 import type { LlmEnv } from "../llm";
 import { analyzeNewsItem } from "../llm/prompts";
-import { canonicalizeNewsUrl, hashNewsUrl } from "../sources/news";
+import { canonicalizeNewsUrl, hashNewsUrl, normalizeImageUrl } from "../sources/news";
 import { getSourceTuningMap } from "./tuner";
 
 export interface NewsEnrichSummary {
@@ -23,11 +23,65 @@ export interface NewsEnrichSummary {
 }
 
 /**
+ * Lightweight og:image / twitter:image lookup for featured articles whose RSS
+ * entry did not include a cover image. Reads only the first ~32 KB of HTML
+ * with a strict timeout so enrichment stays fast inside Workers.
+ */
+export async function fetchOgImage(articleUrl: string): Promise<string | null> {
+	try {
+		const parsed = new URL(articleUrl);
+		if (parsed.hostname === "news.google.com") return null;
+		const res = await fetch(articleUrl, {
+			headers: {
+				"User-Agent": "headfirst.tech/0.1 (+https://headfirst.tech)",
+				Accept: "text/html,application/xhtml+xml",
+			},
+			redirect: "follow",
+			signal: AbortSignal.timeout(3_000),
+		});
+		if (!res.ok) return null;
+		const ct = res.headers.get("content-type") ?? "";
+		if (!ct.toLowerCase().includes("text/html")) return null;
+
+		const reader = res.body?.getReader();
+		let headHtml = "";
+		if (reader) {
+			const decoder = new TextDecoder();
+			while (headHtml.length < 32_768) {
+				const { done, value } = await reader.read();
+				if (done) break;
+				headHtml += decoder.decode(value, { stream: true });
+				if (headHtml.includes("</head>")) break;
+			}
+			reader.cancel().catch(() => {});
+		} else {
+			headHtml = (await res.text()).slice(0, 32_768);
+		}
+
+		const patterns = [
+			/<meta[^>]+(?:property|name)=["'](?:og:image|og:image:secure_url|twitter:image|twitter:image:src)["'][^>]+content=["']([^"']+)["']/i,
+			/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|og:image:secure_url|twitter:image|twitter:image:src)["']/i,
+		];
+		for (const re of patterns) {
+			const m = headHtml.match(re);
+			if (m?.[1]) {
+				const resolved = normalizeImageUrl(m[1], res.url || articleUrl);
+				if (resolved) return resolved;
+			}
+		}
+		return null;
+	} catch {
+		return null;
+	}
+}
+
+/**
  * Process unenriched news items in D1 with DeepSeek (primary) / Gemini (fallback):
  * - Prioritizes higher-quality sources first so daily LLM budget goes to high-signal feeds
  * - Scores 0-100 objectively (`aiScore` is NEVER mutated by source penalties)
  * - Applies source-specific Bayesian `thresholdDelta` when deciding `isFeatured`
  * - Clusters against recent active stories so multi-source coverage rolls up
+ * - Resolves real source og:image for featured stories that lacked an RSS image
  */
 export async function enrichPendingNews(
 	env: LlmEnv,
@@ -100,8 +154,12 @@ export async function enrichPendingNews(
 				latestPublishedAt: item.publishedAt,
 			});
 
+			const resolvedImage =
+				item.imageUrl ?? (isFeatured ? await fetchOgImage(item.url) : null);
+
 			await applyNewsEnrichment(env.DB, item.id, {
 				category: analysis.category,
+				imageUrl: resolvedImage,
 				titleZh: analysis.titleZh.trim(),
 				summaryZh: analysis.summaryZh.trim(),
 				reasonZh: analysis.reasonZh.trim(),
@@ -168,6 +226,7 @@ export async function ingestExternalNewsItems(
 			category: raw.category ?? "industry",
 			rawTitle: raw.title,
 			rawBody: raw.body ?? null,
+			imageUrl: normalizeImageUrl(raw.imageUrl, canonicalUrl),
 			titleZh: raw.titleZh ?? null,
 			summaryZh: raw.summaryZh ?? null,
 			reasonZh: raw.reasonZh ?? null,

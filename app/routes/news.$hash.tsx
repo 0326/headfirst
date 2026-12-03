@@ -1,11 +1,12 @@
 import { data, Link } from "react-router";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Sparkles } from "lucide-react";
 import type { Route } from "./+types/news.$hash";
 import { getNewsItemByHash, listNewsItems } from "../../workers/db";
 import { buildSeoMeta, SITE_ORIGIN } from "../lib/seo";
 import { matchTopicsForText } from "../lib/topics";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { Badge, Card } from "../components/ui";
+import { EntityMark, TopicHubMark } from "../components/visuals";
 import { JsonLd } from "../components/JsonLd";
 import { useT } from "../lib/i18n";
 
@@ -113,6 +114,7 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 				data-hf-slot="detail"
 			>
 				<div className="flex flex-wrap items-center gap-2 text-xs text-faint">
+					<EntityMark name={item.sourceName} sourceKey={item.sourceKey} url={item.url} size="sm" />
 					<span className="font-medium text-ink">{item.sourceName}</span>
 					{item.sourceTier === "T1" ? <Badge tone="real">{t("news.tier.T1")}</Badge> : null}
 					<span className="tnum">{fmtDate(item.publishedAt)}</span>
@@ -131,6 +133,19 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 					<p className="mt-1.5 text-xs text-faint">{item.rawTitle}</p>
 				) : null}
 
+				{item.imageUrl ? (
+					<div className="mt-5 overflow-hidden rounded-lg border border-border/80 bg-surface-soft">
+						<img
+							src={item.imageUrl}
+							alt={title}
+							loading="eager"
+							decoding="async"
+							referrerPolicy="no-referrer"
+							className="max-h-96 w-full object-cover"
+						/>
+					</div>
+				) : null}
+
 				{summary ? (
 					<div className="mt-5 space-y-3 text-[15px] leading-7 text-ink/90">
 						<p>{summary}</p>
@@ -139,7 +154,10 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 
 				{item.reasonZh ? (
 					<div className="mt-5 rounded-lg border-l-2 border-l-accent bg-surface-soft/75 px-4 py-3 text-sm leading-relaxed text-muted">
-						<span className="font-semibold text-accent-deep">{t("news.reason")}：</span>
+						<span className="inline-flex items-center gap-1 font-semibold text-accent-deep">
+							<Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+							<span>{t("news.reason")}：</span>
+						</span>
 						{item.reasonZh}
 					</div>
 				) : null}
@@ -214,9 +232,10 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 							<Link
 								key={topic.slug}
 								to={`/topics/${topic.slug}`}
-								className="rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:text-accent"
+								className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-ink transition-colors hover:border-accent hover:text-accent"
 							>
-								{lang === "zh" ? topic.nameZh : topic.nameEn} →
+								<TopicHubMark slug={topic.slug} name={topic.nameZh} size="xs" />
+								<span>{lang === "zh" ? topic.nameZh : topic.nameEn} →</span>
 							</Link>
 						))}
 					</div>

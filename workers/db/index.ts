@@ -459,6 +459,7 @@ function rowToNewsItem(r: Record<string, unknown>): NewsItem {
 		category: ((r.category as NewsCategory) || "industry"),
 		rawTitle: r.raw_title as string,
 		rawBody: (r.raw_body as string) ?? null,
+		imageUrl: (r.image_url as string) ?? null,
 		titleZh: (r.title_zh as string) ?? null,
 		summaryZh: (r.summary_zh as string) ?? null,
 		reasonZh: (r.reason_zh as string) ?? null,
@@ -854,12 +855,13 @@ export function prepareNewsUpsert(db: D1Database, item: NewsItem): D1PreparedSta
 		.prepare(
 			`INSERT INTO news_items (
 				url_hash, url, source_key, source_name, source_tier, category,
-				raw_title, raw_body, title_zh, summary_zh, reason_zh, title_en, summary_en,
+				raw_title, raw_body, image_url, title_zh, summary_zh, reason_zh, title_en, summary_en,
 				tags_json, entities_json, ai_score, is_featured, story_key, heat_score,
 				published_at, fetched_at, enriched_at, manual_override
-			) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+			) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
 			ON CONFLICT(url_hash) DO UPDATE SET
 				raw_body = COALESCE(news_items.raw_body, excluded.raw_body),
+				image_url = COALESCE(news_items.image_url, excluded.image_url),
 				fetched_at = excluded.fetched_at,
 				title_zh = CASE WHEN news_items.manual_override = 0 AND news_items.enriched_at IS NULL THEN COALESCE(excluded.title_zh, news_items.title_zh) ELSE news_items.title_zh END,
 				summary_zh = CASE WHEN news_items.manual_override = 0 AND news_items.enriched_at IS NULL THEN COALESCE(excluded.summary_zh, news_items.summary_zh) ELSE news_items.summary_zh END,
@@ -874,6 +876,7 @@ export function prepareNewsUpsert(db: D1Database, item: NewsItem): D1PreparedSta
 			item.category,
 			item.rawTitle,
 			item.rawBody,
+			item.imageUrl ?? null,
 			item.titleZh,
 			item.summaryZh,
 			item.reasonZh,
@@ -897,6 +900,7 @@ export async function applyNewsEnrichment(
 	id: number,
 	patch: {
 		category: NewsCategory;
+		imageUrl?: string | null;
 		titleZh: string;
 		summaryZh: string;
 		reasonZh: string;
@@ -914,7 +918,7 @@ export async function applyNewsEnrichment(
 	await db
 		.prepare(
 			`UPDATE news_items
-			 SET category = ?, title_zh = ?, summary_zh = ?, reason_zh = ?,
+			 SET category = ?, image_url = COALESCE(image_url, ?), title_zh = ?, summary_zh = ?, reason_zh = ?,
 			     title_en = COALESCE(?, title_en), summary_en = COALESCE(?, summary_en),
 			     tags_json = ?, entities_json = ?, ai_score = ?, is_featured = ?,
 			     story_key = ?, heat_score = ?, enriched_at = ?
@@ -922,6 +926,7 @@ export async function applyNewsEnrichment(
 		)
 		.bind(
 			patch.category,
+			patch.imageUrl ?? null,
 			patch.titleZh,
 			patch.summaryZh,
 			patch.reasonZh,

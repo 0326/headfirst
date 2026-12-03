@@ -481,6 +481,7 @@ function parseNewsEntry(
 		childText(entry, "summary");
 	const summary = stripHtml(rawSummary);
 	const rawBody = summary ? (summary.length > 1800 ? `${summary.slice(0, 1797)}…` : summary) : null;
+	const imageUrl = extractEntryImage(entry, rawSummary, canonicalizeNewsUrl(url));
 	const rawDate =
 		childText(entry, "pubDate") ||
 		childText(entry, "published") ||
@@ -499,6 +500,7 @@ function parseNewsEntry(
 		category: inferCategory(feed.defaultCategory, combined),
 		rawTitle: title,
 		rawBody,
+		imageUrl,
 		titleZh: null,
 		summaryZh: null,
 		reasonZh: null,
@@ -515,6 +517,69 @@ function parseNewsEntry(
 		enrichedAt: null,
 		manualOverride: false,
 	};
+}
+
+const NOISE_IMAGE_RE =
+	/(?:^|[/_.-])(pixel|spacer|beacon|track|tracking|1x1|blank|avatar|gravatar|favicon|emoji|badge|shield|button|sprite|logo[-_]?small)(?:[/_.-]|$)|feedburner|doubleclick|googlesyndication|scorecardresearch/i;
+
+export function normalizeImageUrl(raw: string | null | undefined, baseUrl: string): string | null {
+	const trimmed = (raw ?? "").trim();
+	if (!trimmed || trimmed.startsWith("data:") || trimmed.startsWith("javascript:")) return null;
+	try {
+		const parsed = new URL(trimmed, baseUrl);
+		if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return null;
+		const href = parsed.toString();
+		if (href.length > 1000) return null;
+		if (NOISE_IMAGE_RE.test(href)) return null;
+		if (/\.(svg|ico)(?:$|\?)/i.test(parsed.pathname)) return null;
+		return href;
+	} catch {
+		return null;
+	}
+}
+
+export function extractEntryImage(
+	entry: Element,
+	rawHtmlSummary: string,
+	baseUrl: string,
+): string | null {
+	// 1. Media RSS tags (<media:content>, <media:thumbnail>)
+	const mediaNodes = [
+		...DomUtils.getElementsByTagName("media:content", entry.children, true),
+		...DomUtils.getElementsByTagName("media:thumbnail", entry.children, true),
+	];
+	for (const node of mediaNodes) {
+		const type = (node.attribs?.type ?? "").toLowerCase();
+		const medium = (node.attribs?.medium ?? "").toLowerCase();
+		if (type && !type.startsWith("image/") && medium && medium !== "image") continue;
+		const width = Number(node.attribs?.width ?? 0);
+		if (width > 0 && width < 160) continue;
+		const url = normalizeImageUrl(node.attribs?.url, baseUrl);
+		if (url) return url;
+	}
+
+	// 2. RSS <enclosure type="image/..." url="...">
+	for (const enc of DomUtils.getElementsByTagName("enclosure", entry.children, false)) {
+		const type = (enc.attribs?.type ?? "").toLowerCase();
+		if (type && !type.startsWith("image/")) continue;
+		const url = normalizeImageUrl(enc.attribs?.url, baseUrl);
+		if (url) return url;
+	}
+
+	// 3. First valid <img> inside HTML content / description
+	if (rawHtmlSummary && rawHtmlSummary.includes("<img")) {
+		const doc = parseDocument(rawHtmlSummary, { xmlMode: false });
+		for (const img of DomUtils.getElementsByTagName("img", doc.children, true)) {
+			const width = Number(img.attribs?.width ?? 0);
+			const height = Number(img.attribs?.height ?? 0);
+			if ((width > 0 && width < 160) || (height > 0 && height < 90)) continue;
+			const src = img.attribs?.src || img.attribs?.["data-src"] || img.attribs?.["data-original"];
+			const url = normalizeImageUrl(src, baseUrl);
+			if (url) return url;
+		}
+	}
+
+	return null;
 }
 
 function inferCategory(fallback: NewsCategory, text: string): NewsCategory {

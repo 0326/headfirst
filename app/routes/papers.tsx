@@ -1,7 +1,8 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, BookOpen } from "lucide-react";
 import type { Route } from "./+types/papers";
 import { listPapers } from "../../workers/db";
 import { PageHeader, Badge, EmptyState } from "../components/ui";
+import { EntityMark } from "../components/visuals";
 import { JsonLd } from "../components/JsonLd";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -56,7 +57,11 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 	return (
 		<div className="max-w-4xl">
 			<JsonLd data={jsonLd} />
-			<PageHeader title={t("pp.title")} lede={t("pp.lede")} />
+			<PageHeader
+				title={t("pp.title")}
+				lede={t("pp.lede")}
+				icon={<BookOpen className="h-4 w-4" />}
+			/>
 			{(benchmarks.length > 0 || embodiments.length > 0) && (
 				<form method="get" className="mb-6 flex flex-wrap items-center gap-2.5 text-xs">
 					<label className="flex items-center gap-2 text-muted">
@@ -95,8 +100,9 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 						>
 							{/* Quiet meta row */}
 							<div className="flex flex-wrap items-center gap-2 text-xs text-faint">
-								<span className="tnum">{fmtDate(p.publishedAt)}</span>
+								<EntityMark name="arXiv" sourceKey="arxiv" size="xs" />
 								<span className="font-medium text-muted">arXiv:{p.arxivId}</span>
+								<span className="tnum">{fmtDate(p.publishedAt)}</span>
 								{p.embodiment ? <Badge tone="real">{p.embodiment}</Badge> : null}
 								{p.benchmarks.slice(0, 2).map((b) => (
 									<Badge key={b} tone="sim">
@@ -127,7 +133,7 @@ export default function Papers({ loaderData }: Route.ComponentProps) {
 					))}
 				</div>
 			) : (
-				<EmptyState>{t("pp.empty")}</EmptyState>
+				<EmptyState icon={<BookOpen className="h-4 w-4" />}>{t("pp.empty")}</EmptyState>
 			)}
 		</div>
 	);

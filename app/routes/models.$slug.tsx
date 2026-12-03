@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import type { Route } from "./+types/models.$slug";
 import { getModel, listLeaderboardForModel } from "../../workers/db";
 import { PageHeader, Badge, SourceTag, EmptyState, Card } from "../components/ui";
+import { EntityMark, ScoreBar } from "../components/visuals";
 import { ReportIssue } from "../components/ReportIssue";
 import { fmtPct, fmtNum, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -34,6 +35,14 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 			<PageHeader
 				title={model.name}
 				lede={[model.org, model.family].filter(Boolean).join(" · ") || undefined}
+				icon={
+					<EntityMark
+						name={model.org ?? model.name}
+						sourceKey={model.slug}
+						size="md"
+						className="border-0"
+					/>
+				}
 			/>
 			<Link to="/models" prefetch="intent" className="mb-6 inline-block text-xs font-medium text-accent hover:text-accent-deep hover:underline">
 				{t("md.allModels")}
@@ -83,7 +92,16 @@ export default function ModelDetail({ loaderData }: Route.ComponentProps) {
 											<div className="mt-1 text-xs text-warn">⚠ {r.comparabilityFlag}</div>
 										) : null}
 									</td>
-									<td className="tnum px-4 py-3.5 text-right font-medium text-ink">{fmtPct(r.successRate)}</td>
+									<td className="tnum px-4 py-3.5 text-right font-medium text-ink">
+										<div className="inline-flex items-center justify-end gap-2">
+											<ScoreBar
+												value={r.successRate}
+												tone={r.benchmarkKind === "real" ? "real" : "sim"}
+												className="hidden w-12 sm:inline-block"
+											/>
+											<span>{fmtPct(r.successRate)}</span>
+										</div>
+									</td>
 									<td className="tnum px-4 py-3.5 text-right text-muted">
 										{fmtNum(r.score)}{r.score != null && r.metric === "elo" ? " Elo" : r.metric === "avg_len" ? " / 5" : ""}
 									</td>

@@ -1,3 +1,11 @@
+import {
+	CheckCircle2,
+	Database,
+	GitCompare,
+	MessageSquareWarning,
+	Scale,
+	ShieldCheck,
+} from "lucide-react";
 import type { Route } from "./+types/about";
 import { PageHeader } from "../components/ui";
 import { useT } from "../lib/i18n";
@@ -17,23 +25,39 @@ export default function About(_: Route.ComponentProps) {
 	const { t } = useT();
 	return (
 		<div className="prose-neutral max-w-2xl">
-			<PageHeader title={t("ab.title")} lede={t("ab.lede")} />
+			<PageHeader
+				title={t("ab.title")}
+				lede={t("ab.lede")}
+				icon={<ShieldCheck className="h-4 w-4" />}
+			/>
 			<div className="space-y-6 text-muted">
 				<section>
-					<h2 className="mb-2 text-xl text-ink">{t("ab.neutrality.h")}</h2>
-					<p>{t("ab.neutrality.p")}</p>
+					<h2 className="mb-2 flex items-center gap-2 text-xl text-ink">
+						<Scale className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+						<span>{t("ab.neutrality.h")}</span>
+					</h2>
+					<p className="leading-relaxed">{t("ab.neutrality.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">{t("ab.provenance.h")}</h2>
-					<p>{t("ab.provenance.p")}</p>
+					<h2 className="mb-2 flex items-center gap-2 text-xl text-ink">
+						<CheckCircle2 className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+						<span>{t("ab.provenance.h")}</span>
+					</h2>
+					<p className="leading-relaxed">{t("ab.provenance.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">{t("ab.comparability.h")}</h2>
-					<p>{t("ab.comparability.p")}</p>
+					<h2 className="mb-2 flex items-center gap-2 text-xl text-ink">
+						<GitCompare className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+						<span>{t("ab.comparability.h")}</span>
+					</h2>
+					<p className="leading-relaxed">{t("ab.comparability.p")}</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">{t("ab.openData.h")}</h2>
-					<p>
+					<h2 className="mb-2 flex items-center gap-2 text-xl text-ink">
+						<Database className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+						<span>{t("ab.openData.h")}</span>
+					</h2>
+					<p className="leading-relaxed">
 						{t("ab.openData.p")}{" "}
 						<a className="text-accent hover:underline" href="/api/v1/news">
 							/api/v1/news
@@ -74,8 +98,11 @@ export default function About(_: Route.ComponentProps) {
 					</p>
 				</section>
 				<section>
-					<h2 className="mb-2 text-xl text-ink">{t("ab.report.h")}</h2>
-					<p>{t("ab.report.p")}</p>
+					<h2 className="mb-2 flex items-center gap-2 text-xl text-ink">
+						<MessageSquareWarning className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+						<span>{t("ab.report.h")}</span>
+					</h2>
+					<p className="leading-relaxed">{t("ab.report.p")}</p>
 				</section>
 			</div>
 		</div>

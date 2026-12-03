@@ -1,7 +1,12 @@
-import { ArrowUpRight, ChevronDown } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Flame, Sparkles } from "lucide-react";
 import type { Route } from "./+types/hot";
 import { listHotStories } from "../../workers/db";
 import { EmptyState, PageHeader } from "../components/ui";
+import {
+	EntityMark,
+	NewsFocalCover,
+	resolveEditorialVisual,
+} from "../components/visuals";
 import { useT, type I18nKey } from "../lib/i18n";
 import { fmtDate, safeQuery } from "../lib/utils";
 import type { NewsCategory, SourceTier } from "../../shared/schema";
@@ -43,6 +48,19 @@ export default function Hot({ loaderData }: Route.ComponentProps) {
 	const { stories } = loaderData;
 	const { t, lang } = useT();
 	const [topStory, ...restStories] = stories;
+	const topVisual = topStory
+		? resolveEditorialVisual({
+				category: topStory.lead.category,
+				text: [
+					topStory.lead.titleZh,
+					topStory.lead.rawTitle,
+					...topStory.lead.entities,
+					...topStory.lead.tags,
+				]
+					.filter(Boolean)
+					.join(" "),
+			})
+		: null;
 
 	function renderStoryContent(story: (typeof stories)[number], isLead: boolean) {
 		const lead = story.lead;
@@ -59,22 +77,22 @@ export default function Hot({ loaderData }: Route.ComponentProps) {
 		return (
 			<div className="min-w-0 flex-1">
 				<div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-faint">
+					<EntityMark name={lead.sourceName} sourceKey={lead.sourceKey} url={lead.url} size="xs" />
+					<span className="font-medium text-muted">{lead.sourceName}</span>
 					<span className="tnum font-semibold text-accent">
 						+{story.heatScore.toLocaleString()} {t("hot.heat")}
 					</span>
 					{story.sourceCount > 1 ? (
 						<span className="font-medium text-muted">
-							{t("hot.sourcesCount", { n: story.sourceCount })}
+							· {t("hot.sourcesCount", { n: story.sourceCount })}
 						</span>
-					) : (
-						<span className="font-medium text-muted">{lead.sourceName}</span>
-					)}
+					) : null}
 					{lead.sourceTier === "T1" ? (
 						<span className="rounded bg-real-bg px-1.5 py-0.5 text-[10px] font-semibold text-real">
 							{t(TIER_KEY.T1)}
 						</span>
 					) : null}
-					<span className="hidden text-faint/80 sm:inline">{t(CATEGORY_KEY[lead.category])}</span>
+					<span className="hidden text-faint/80 sm:inline">· {t(CATEGORY_KEY[lead.category])}</span>
 					{story.maxScore ? (
 						<span className="tnum ml-auto text-[11px] font-medium text-faint">
 							{story.maxScore}
@@ -111,7 +129,8 @@ export default function Hot({ loaderData }: Route.ComponentProps) {
 					<div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
 						{hasAiNote ? (
 							<details className="inline-block open:w-full">
-								<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
+								<summary className="inline-flex cursor-pointer select-none items-center gap-1 text-[11px] font-medium text-accent hover:text-accent-deep">
+									<Sparkles className="h-3 w-3" aria-hidden="true" />
 									<span>{t("news.reason")}</span>
 									<ChevronDown className="h-3 w-3" />
 								</summary>
@@ -155,18 +174,48 @@ export default function Hot({ loaderData }: Route.ComponentProps) {
 
 	return (
 		<div>
-			<PageHeader title={t("hot.title")} lede={t("hot.lede")} />
+			<PageHeader
+				title={t("hot.title")}
+				lede={t("hot.lede")}
+				icon={<Flame className="h-4 w-4" />}
+			/>
 			{!topStory ? (
-				<EmptyState>{t("hot.empty")}</EmptyState>
+				<EmptyState icon={<Flame className="h-4 w-4" />}>{t("hot.empty")}</EmptyState>
 			) : (
 				<div className="space-y-6">
-					{/* #01 Featured Top Story */}
+					{/* #01 Featured Top Story — elevated with contextual editorial cover */}
 					<article className="group rounded-xl border border-border bg-surface p-5 transition-colors hover:border-border-strong sm:p-6">
-						<div className="flex items-start gap-4">
-							<div className="tnum flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent-bg text-sm font-bold text-accent-deep">
-								01
+						<div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:gap-6">
+							<div className="flex min-w-0 flex-1 items-start gap-4">
+								<div className="tnum flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent-bg text-sm font-bold text-accent-deep">
+									01
+								</div>
+								{renderStoryContent(topStory, true)}
 							</div>
-							{renderStoryContent(topStory, true)}
+							{topVisual ? (
+								<a
+									href={topStory.lead.url}
+									target="_blank"
+									rel="noreferrer"
+									tabIndex={-1}
+									aria-hidden="true"
+									className="block shrink-0 lg:w-72"
+								>
+									<NewsFocalCover
+										imageUrl={topStory.lead.imageUrl}
+										alt={
+											lang === "zh"
+												? (topStory.lead.titleZh ?? topStory.lead.rawTitle)
+												: (topStory.lead.titleEn ?? topStory.lead.rawTitle)
+										}
+										sourceName={topStory.lead.sourceName}
+										fallbackVisual={topVisual}
+										lang={lang}
+										priority
+										aspectClass="aspect-[16/9] lg:aspect-[16/10]"
+									/>
+								</a>
+							) : null}
 						</div>
 					</article>
 

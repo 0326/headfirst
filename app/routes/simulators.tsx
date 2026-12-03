@@ -1,7 +1,8 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Boxes } from "lucide-react";
 import type { Route } from "./+types/simulators";
 import { SIMULATORS } from "../lib/content";
 import { PageHeader, Badge, Card } from "../components/ui";
+import { EntityMark } from "../components/visuals";
 import { useT } from "../lib/i18n";
 
 export function meta(_: Route.MetaArgs) {
@@ -19,7 +20,11 @@ export default function Simulators(_: Route.ComponentProps) {
 	const { t } = useT();
 	return (
 		<div>
-			<PageHeader title={t("sim.title")} lede={t("sim.lede")} />
+			<PageHeader
+				title={t("sim.title")}
+				lede={t("sim.lede")}
+				icon={<Boxes className="h-4 w-4" />}
+			/>
 			<div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
 				{SIMULATORS.map((s) => (
 					<Card
@@ -27,14 +32,19 @@ export default function Simulators(_: Route.ComponentProps) {
 						className="group flex flex-col justify-between transition-colors hover:border-border-strong"
 					>
 						<div>
-							<div className="flex items-center justify-between gap-2 text-xs">
-								<span className="truncate font-medium text-muted">{s.org}</span>
+							<div className="flex items-start justify-between gap-3">
+								<div className="flex min-w-0 items-center gap-3">
+									<EntityMark name={s.org} sourceKey={s.name} url={s.url} size="md" />
+									<div className="min-w-0">
+										<h2 className="truncate text-[17px] font-semibold tracking-tight text-ink">
+											{s.name}
+										</h2>
+										<div className="truncate text-xs font-medium text-muted">{s.org}</div>
+									</div>
+								</div>
 								<Badge>{s.license}</Badge>
 							</div>
-							<h2 className="mt-2 text-[17px] font-semibold tracking-tight text-ink">
-								{s.name}
-							</h2>
-							<p className="mt-2 line-clamp-3 text-[13.5px] leading-relaxed text-muted">
+							<p className="mt-3 line-clamp-3 text-[13.5px] leading-relaxed text-muted">
 								{s.speedNote}
 							</p>
 						</div>

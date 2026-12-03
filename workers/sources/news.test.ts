@@ -188,6 +188,45 @@ describe("embodiedNewsAdapter", () => {
 			},
 		});
 	});
+
+	it("extracts real cover images from media:content or inline HTML img while filtering tracking pixels", () => {
+		const rss = `<?xml version="1.0" encoding="UTF-8"?>
+		<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+			<item>
+				<title>Figure 03 Humanoid Robot Enters Factory Trial</title>
+				<link>https://www.therobotreport.com/figure-03-trial</link>
+				<pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+				<media:content url="https://www.therobotreport.com/wp-content/uploads/figure-03.jpg" medium="image" width="1200" />
+				<description>New humanoid deployment details.</description>
+			</item>
+			<item>
+				<title>Unitree G1 Open-Source Dexterous Hand Update</title>
+				<link>https://www.therobotreport.com/unitree-g1-hand</link>
+				<pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+				<description><![CDATA[<img src="https://tracker.example.com/pixel-1x1.gif" width="1" height="1" /><img src="/uploads/g1-hand.webp" width="800" height="450" />Unitree details.]]></description>
+			</item>
+		</channel></rss>`;
+
+		const records = embodiedNewsAdapter.normalize({
+			url: "https://www.therobotreport.com/feed/",
+			body: rss,
+			fetchedAt: "2026-12-01T09:00:00Z",
+		});
+
+		expect(records).toHaveLength(2);
+		expect(records[0]).toMatchObject({
+			type: "news",
+			data: {
+				imageUrl: "https://www.therobotreport.com/wp-content/uploads/figure-03.jpg",
+			},
+		});
+		expect(records[1]).toMatchObject({
+			type: "news",
+			data: {
+				imageUrl: "https://www.therobotreport.com/uploads/g1-hand.webp",
+			},
+		});
+	});
 });
 
 describe("findDeterministicStoryMatch", () => {
