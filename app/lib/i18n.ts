@@ -1,3 +1,4 @@
+import { createContext, createElement, useContext, useState, type ReactNode } from "react";
 import { useRouteLoaderData } from "react-router";
 
 /**
@@ -307,12 +308,51 @@ interface RootData {
 	lang: Lang;
 }
 
-/** Hook: returns the active language + a typed translate function `t`. */
+interface LangContextValue {
+	lang: Lang;
+	setLang: (next: Lang) => void;
+}
+
+const LangContext = createContext<LangContextValue | null>(null);
+
+function persistLangPreference(next: Lang) {
+	if (typeof document === "undefined") return;
+	document.cookie = `lang=${next}; path=/; max-age=31536000; samesite=lax`;
+	document.documentElement.lang = next === "zh" ? "zh-CN" : "en";
+}
+
+/**
+ * Holds active UI language in client React state initialized from SSR root loader.
+ * Switching 中 / EN updates state + cookie + <html lang> in 0ms without re-fetching
+ * any loaders, and prevents prefetched/cached route payloads from reverting language.
+ */
+export function LangProvider({
+	initialLang,
+	children,
+}: {
+	initialLang: Lang;
+	children: ReactNode;
+}) {
+	const [lang, setLangState] = useState<Lang>(initialLang);
+
+	function setLang(next: Lang) {
+		if (next === lang) return;
+		setLangState(next);
+		persistLangPreference(next);
+	}
+
+	return createElement(LangContext.Provider, { value: { lang, setLang } }, children);
+}
+
+/** Hook: returns the active language, instant setter `setLang`, and typed translate function `t`. */
 export function useT(): {
 	lang: Lang;
+	setLang: (next: Lang) => void;
 	t: (key: I18nKey, params?: Record<string, string | number>) => string;
 } {
+	const ctx = useContext(LangContext);
 	const data = useRouteLoaderData("root") as RootData | undefined;
-	const lang = data?.lang ?? DEFAULT_LANG;
-	return { lang, t: (key, params) => translate(lang, key, params) };
+	const lang = ctx?.lang ?? data?.lang ?? DEFAULT_LANG;
+	const setLang = ctx?.setLang ?? persistLangPreference;
+	return { lang, setLang, t: (key, params) => translate(lang, key, params) };
 }

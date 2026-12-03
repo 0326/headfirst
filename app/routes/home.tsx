@@ -8,6 +8,7 @@ import {
 	listNewsItems,
 	type LeaderboardRow,
 } from "../../workers/db";
+import { kvCached } from "../../workers/cache";
 import { getLatestDigest, type StoredDigest } from "../../workers/pipeline/digest";
 import { NewsCard, formatDayHeading } from "../components/NewsCard";
 import { NewsStreamSkeleton } from "../components/Skeletons";
@@ -92,7 +93,7 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const parsedCat = rawCat === "all" ? "all" : (NewsCategory.safeParse(rawCat).success ? (rawCat as NewsCategory) : "all");
 	const query = url.searchParams.get("q")?.trim() ?? "";
 
-	const [newsPrimary, shared] = await Promise.all([
+	const loadNews = () =>
 		safeQuery(
 			() =>
 				listNewsItems(db, {
@@ -102,7 +103,12 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 					limit: 50,
 				}),
 			[],
-		),
+		);
+
+	const [newsPrimary, shared] = await Promise.all([
+		query
+			? loadNews()
+			: kvCached(env, `home:news:v1:${requestedMode}:${parsedCat}`, 60, loadNews),
 		loadSharedHomeWidgets(env),
 	]);
 

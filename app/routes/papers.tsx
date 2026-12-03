@@ -4,6 +4,7 @@ import { listPapers } from "../../workers/db";
 import { PageHeader, Badge, EmptyState } from "../components/ui";
 import { EntityMark } from "../components/visuals";
 import { JsonLd } from "../components/JsonLd";
+import { kvCached } from "../../workers/cache";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -25,9 +26,9 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const params = new URL(request.url).searchParams;
 	const benchmark = params.get("benchmark") ?? "";
 	const embodiment = params.get("embodiment") ?? "";
-	const papers = await safeQuery(
-		() => listPapers(context.cloudflare.env.DB, { limit: 100 }),
-		[],
+	const env = context.cloudflare.env;
+	const papers = await kvCached(env, "page:papers:v1", 120, () =>
+		safeQuery(() => listPapers(env.DB, { limit: 100 }), []),
 	);
 	const benchmarks = [...new Set(papers.flatMap((paper) => paper.benchmarks))].sort();
 	const embodiments = [...new Set(papers.flatMap((paper) => paper.embodiment ? [paper.embodiment] : []))].sort();

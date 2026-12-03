@@ -4,6 +4,7 @@ import type { Route } from "./+types/models";
 import { listModels } from "../../workers/db";
 import { PageHeader, Badge, EmptyState, Card } from "../components/ui";
 import { EntityMark } from "../components/visuals";
+import { kvCached } from "../../workers/cache";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -22,7 +23,10 @@ export function meta(_: Route.MetaArgs) {
 }
 
 export async function loader({ context }: Route.LoaderArgs) {
-	const models = await safeQuery(() => listModels(context.cloudflare.env.DB), []);
+	const env = context.cloudflare.env;
+	const models = await kvCached(env, "page:models:v1", 180, () =>
+		safeQuery(() => listModels(env.DB), []),
+	);
 	return { models };
 }
 

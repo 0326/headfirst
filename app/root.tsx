@@ -10,10 +10,11 @@ import {
 	useLocation,
 	useNavigation,
 	useRouteLoaderData,
+	type ShouldRevalidateFunctionArgs,
 } from "react-router";
 import type { Route } from "./+types/root";
 import "./app.css";
-import { getLang, useT, type I18nKey } from "./lib/i18n";
+import { DEFAULT_LANG, LangProvider, getLang, useT, type I18nKey, type Lang } from "./lib/i18n";
 import { LanguageToggle } from "./components/LanguageToggle";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { TelemetryTracker } from "./components/TelemetryTracker";
@@ -49,6 +50,15 @@ export function loader({ request }: Route.LoaderArgs) {
 	};
 }
 
+/**
+ * Skip redundant root loader re-fetches on every client navigation — language
+ * is managed instantaneously on the client via LangProvider, and canonicalPath
+ * is derived from `location.pathname` during client transitions.
+ */
+export function shouldRevalidate({ currentUrl, nextUrl }: ShouldRevalidateFunctionArgs) {
+	return currentUrl.searchParams.get("lang") !== nextUrl.searchParams.get("lang");
+}
+
 const NAV: { to: string; key: I18nKey }[] = [
 	{ to: "/", key: "nav.feed" },
 	{ to: "/hot", key: "nav.hot" },
@@ -63,11 +73,27 @@ const NAV: { to: string; key: I18nKey }[] = [
 const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem('hf_theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();`;
 
 export function Layout({ children }: { children: React.ReactNode }) {
+	const rootData = useRouteLoaderData<{ lang?: Lang; canonicalPath?: string }>("root");
+	return (
+		<LangProvider initialLang={rootData?.lang ?? DEFAULT_LANG}>
+			<DocumentShell canonicalPathFallback={rootData?.canonicalPath ?? "/"}>
+				{children}
+			</DocumentShell>
+		</LangProvider>
+	);
+}
+
+function DocumentShell({
+	children,
+	canonicalPathFallback,
+}: {
+	children: React.ReactNode;
+	canonicalPathFallback: string;
+}) {
 	const { lang } = useT();
-	const rootData = useRouteLoaderData<{ lang?: string; canonicalPath?: string }>("root");
 	const location = useLocation();
 	const navigation = useNavigation();
-	const canonicalPath = rootData?.canonicalPath ?? "/";
+	const canonicalPath = location.pathname || canonicalPathFallback;
 	const canonicalUrl = `${SITE_ORIGIN}${canonicalPath === "/" ? "" : canonicalPath}`;
 
 	const isNavigating = navigation.state !== "idle";
@@ -228,14 +254,14 @@ function BrandMark() {
 }
 
 function SiteFooter() {
-	const { t } = useT();
+	const { t, lang } = useT();
 	return (
 		<footer className="mt-16 border-t border-border bg-surface/50">
 			<div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-7 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
 				<p className="max-w-lg leading-relaxed">{t("footer.tagline")}</p>
 				<nav className="flex flex-wrap items-center gap-4 font-medium">
 					<Link to="/topics" prefetch="intent" className="transition-colors hover:text-accent">
-						专题
+						{lang === "zh" ? "专题" : "Topics"}
 					</Link>
 					<Link to="/glossary" prefetch="intent" className="transition-colors hover:text-accent">
 						{t("nav.glossary")}

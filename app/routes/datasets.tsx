@@ -7,6 +7,7 @@ import { TableSkeleton } from "../components/Skeletons";
 import { EntityMark } from "../components/visuals";
 import { GrowthChart } from "../components/charts";
 import { JsonLd } from "../components/JsonLd";
+import { kvCached } from "../../workers/cache";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtNum, fmtDate, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
@@ -29,20 +30,29 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 	const robotType = params.get("robot") ?? undefined;
 	const minimumFps = Math.max(0, Number(params.get("fps")) || 0);
 	const minimumCameras = Math.max(0, Number(params.get("cameras")) || 0);
-	const db = context.cloudflare.env.DB;
-	const datasets = await safeQuery(
-		() => listDatasets(db, { robotType, limit: 200 }),
-		[],
+	const env = context.cloudflare.env;
+	const { datasets, facets, growth } = await kvCached(
+		env,
+		`page:ds:v1:${robotType ?? "all"}`,
+		120,
+		async () => {
+			const ds = await safeQuery(() => listDatasets(env.DB, { robotType, limit: 200 }), []);
+			const all = robotType
+				? await safeQuery(() => listDatasets(env.DB, { limit: 500 }), [])
+				: ds;
+			return {
+				datasets: ds,
+				facets: robotTypeFacets(all),
+				growth: monthlyGrowth(all),
+			};
+		},
 	);
-	const all = robotType
-		? await safeQuery(() => listDatasets(db, { limit: 500 }), [])
-		: datasets;
 	return {
 		robotType: robotType ?? null,
 		datasets: datasets.filter((d) => (!minimumFps || (d.fps ?? 0) >= minimumFps) &&
 			(!minimumCameras || (d.cameras ?? 0) >= minimumCameras)),
-		facets: robotTypeFacets(all),
-		growth: monthlyGrowth(all),
+		facets,
+		growth,
 		minimumFps, minimumCameras,
 	};
 }

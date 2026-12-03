@@ -8,6 +8,7 @@ import { EntityMark } from "../components/visuals";
 import { fmtDate, relTime, safeQuery } from "../lib/utils";
 import { useT } from "../lib/i18n";
 
+import { kvCached } from "../../workers/cache";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { buildSeoMeta } from "../lib/seo";
 
@@ -25,20 +26,22 @@ export function meta(_: Route.MetaArgs) {
 
 export async function loader({ context }: Route.LoaderArgs) {
 	const env = context.cloudflare.env;
-	const [news, events, papers, digest, editions] = await Promise.all([
-		safeQuery(() => listNewsItems(env.DB, { mode: "featured", limit: 10 }), []),
-		safeQuery(() => listEvents(env.DB, 10), []),
-		safeQuery(() => listPapers(env.DB, { limit: 6 }), []),
-		safeQuery(() => getLatestDigest(env), null),
-		safeQuery(() => listDigestEditions(env), []),
-	]);
-	return {
-		news,
-		events,
-		papers,
-		digest,
-		editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt),
-	};
+	return kvCached(env, "page:digest:v1", 120, async () => {
+		const [news, events, papers, digest, editions] = await Promise.all([
+			safeQuery(() => listNewsItems(env.DB, { mode: "featured", limit: 10 }), []),
+			safeQuery(() => listEvents(env.DB, 10), []),
+			safeQuery(() => listPapers(env.DB, { limit: 6 }), []),
+			safeQuery(() => getLatestDigest(env), null),
+			safeQuery(() => listDigestEditions(env), []),
+		]);
+		return {
+			news,
+			events,
+			papers,
+			digest,
+			editions: editions.filter((edition) => edition.generatedAt !== digest?.generatedAt),
+		};
+	});
 }
 
 export async function clientLoader({ serverLoader }: Route.ClientLoaderArgs) {

@@ -35,5 +35,6 @@ export async function cachedClientLoad<T>(
 export function publicRouteHeaders(): HeadersInit {
 	return {
 		"Cache-Control": "public, max-age=30, stale-while-revalidate=300",
+		Vary: "Cookie",
 	};
 }

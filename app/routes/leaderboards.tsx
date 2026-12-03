@@ -7,6 +7,7 @@ import { TableSkeleton } from "../components/Skeletons";
 import { EntityMark, ScoreBar } from "../components/visuals";
 import { SimVsRealScatter } from "../components/charts";
 import { ReportIssue } from "../components/ReportIssue";
+import { kvCached } from "../../workers/cache";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtPct, fmtNum } from "../lib/utils";
 import { useT, type I18nKey } from "../lib/i18n";
@@ -38,16 +39,21 @@ export async function loader({ request, context }: Route.LoaderArgs) {
 		| "real"
 		| "sim"
 		| "aggregate";
-	const db = context.cloudflare.env.DB;
-	const rows = await safe(
-		() =>
-			listLeaderboard(
-				db,
-				view === "aggregate" ? {} : { kind: view === "real" ? "real" : "sim" },
+	const env = context.cloudflare.env;
+	const { rows, scatter } = await kvCached(env, `page:lb:v1:${view}`, 120, async () => {
+		const [r, s] = await Promise.all([
+			safe(
+				() =>
+					listLeaderboard(
+						env.DB,
+						view === "aggregate" ? {} : { kind: view === "real" ? "real" : "sim" },
+					),
+				[],
 			),
-		[],
-	);
-	const scatter = await safe(() => buildScatter(db), []);
+			safe(() => buildScatter(env.DB), []),
+		]);
+		return { rows: r, scatter: s };
+	});
 	const options = [...new Map(rows.map((row) => [row.benchmarkKey, row.benchmarkName]))];
 	return { view, rows: benchmark ? rows.filter((row) => row.benchmarkKey === benchmark) : rows, scatter, options, benchmark };
 }
