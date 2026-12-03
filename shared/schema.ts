@@ -147,9 +147,17 @@ export const TIER_THRESHOLDS: Record<SourceTier, number> = {
 	T2: 74,
 };
 
-export function computeFeatured(tier: SourceTier, score: number | null): boolean {
+export function computeFeatured(
+	tier: SourceTier,
+	score: number | null,
+	thresholdDelta = 0,
+): boolean {
 	if (score == null) return false;
-	return score >= TIER_THRESHOLDS[tier];
+	const clampedDelta =
+		tier === "T1"
+			? Math.min(0, Math.max(-4, Math.trunc(thresholdDelta)))
+			: Math.min(8, Math.max(-4, Math.trunc(thresholdDelta)));
+	return score >= TIER_THRESHOLDS[tier] + clampedDelta;
 }
 
 export function computeStoryHeat(opts: {
@@ -157,6 +165,7 @@ export function computeStoryHeat(opts: {
 	t1Count: number;
 	maxScore: number;
 	latestPublishedAt: string;
+	uniqueClicks48h?: number;
 	nowMs?: number;
 }): number {
 	const publishedMs = Date.parse(opts.latestPublishedAt);
@@ -164,10 +173,15 @@ export function computeStoryHeat(opts: {
 	const hoursAgo = Number.isFinite(publishedMs)
 		? Math.max(0, (nowMs - publishedMs) / 3_600_000)
 		: 48;
+	const clickBoost = Math.min(
+		260,
+		Math.round(55 * Math.log1p(Math.max(0, opts.uniqueClicks48h ?? 0))),
+	);
 	const raw =
 		Math.max(1, opts.distinctSources) * 240 +
 		opts.t1Count * 280 +
-		Math.max(0, opts.maxScore) * 12;
+		Math.max(0, opts.maxScore) * 12 +
+		clickBoost;
 	const decay = Math.exp(-hoursAgo / 36);
 	return Math.round(raw * decay);
 }

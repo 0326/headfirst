@@ -7,6 +7,7 @@ import type {
 	SourceTier,
 } from "../../shared/schema";
 import type { RawDoc, SourceAdapter } from "./index";
+import { loadRuntimeNewsFeeds, recordFeedFetchOutcomes } from "../pipeline/tuner";
 
 export interface EmbodiedFeedSpec {
 	key: string;
@@ -315,7 +316,7 @@ export const EMBODIED_NEWS_FEEDS: readonly EmbodiedFeedSpec[] = [
 	},
 ];
 
-const EMBODIED_RE =
+export const EMBODIED_RE =
 	/\b(robot(?:ic|ics)?|embodied|physical\s+ai|vla|vision[- ]language[- ]action|humanoid|manipulation|dexterous|lerobot|gr00t|isaac(?:\s+(?:sim|lab))?|cosmos|sim[- ]to[- ]real|teleop\w*|world\s+model|unitree|figure\s*(?:0\d|ai)?|physical\s+intelligence|agibot|1x\s+neo|boston\s+dynamics|agility|optimus|bimanual|locomotion|actuator|end[- ]effector|exoskeleton|exosuit|robot\s+vacuum|roborock|dreame|ecovacs|roomba|home\s+robot|companion\s+robot|robot\s+dog|quadruped|delivery\s+robot|surgical\s+robot|lawn\s+mower\s+robot|pool\s+robot|robotic\s+arm)\b|具身|人形机器人|机器狗|四足机器人|灵巧手|机械臂|外骨骼|扫地机器人|家用机器人|陪伴机器人|服务机器人|割草机器人|泳池机器人|配送机器人|手术机器人|智能机器人|机器人|宇树|智元|优必选|银河通用|星动纪元|众擎|松延动力|傅利叶|乐聚|逐际动力|魔法原子|波士顿动力|石头科技|追觅|科沃斯/i;
 
 const CONSUMER_RE =
@@ -358,9 +359,10 @@ export const embodiedNewsAdapter: SourceAdapter = {
 	key: "embodied-news",
 	cadence: "hourly",
 
-	async fetchRaw(): Promise<RawDoc[]> {
+	async fetchRaw(env?: Env): Promise<RawDoc[]> {
+		const feeds = await loadRuntimeNewsFeeds(env?.DB);
 		const results = await Promise.allSettled(
-			EMBODIED_NEWS_FEEDS.map(async (feed): Promise<RawDoc> => {
+			feeds.map(async (feed): Promise<RawDoc> => {
 				const res = await fetch(feed.url, {
 					headers: {
 						"User-Agent": "headfirst.tech/2.0 (+https://headfirst.tech)",
@@ -380,10 +382,21 @@ export const embodiedNewsAdapter: SourceAdapter = {
 
 		const docs: RawDoc[] = [];
 		const errors: string[] = [];
-		for (const result of results) {
-			if (result.status === "fulfilled") docs.push(result.value);
-			else errors.push(result.reason instanceof Error ? result.reason.message : String(result.reason));
+		const outcomes: Array<{ key: string; ok: boolean; statusText: string }> = [];
+		for (let i = 0; i < results.length; i++) {
+			const result = results[i];
+			const feed = feeds[i];
+			if (result.status === "fulfilled") {
+				docs.push(result.value);
+				outcomes.push({ key: feed.key, ok: true, statusText: "ok" });
+			} else {
+				const msg = result.reason instanceof Error ? result.reason.message : String(result.reason);
+				errors.push(msg);
+				outcomes.push({ key: feed.key, ok: false, statusText: msg });
+			}
 		}
+		await recordFeedFetchOutcomes(env?.DB, outcomes);
+
 		if (!docs.length && errors.length) {
 			throw new Error(`Embodied news feeds unavailable: ${errors.join("; ")}`);
 		}

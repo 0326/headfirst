@@ -179,7 +179,7 @@ export default function TopicDetail({ loaderData }: Route.ComponentProps) {
 				{news.length > 0 ? (
 					<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
 						{news.map((item) => (
-							<NewsCard key={item.urlHash} item={item} variant="stream" />
+							<NewsCard key={item.urlHash} item={item} variant="stream" slot="topic" />
 						))}
 					</div>
 				) : (

@@ -93,6 +93,9 @@ export default function Hot({ loaderData }: Route.ComponentProps) {
 						href={lead.url}
 						target="_blank"
 						rel="noreferrer"
+						data-hf-news-click={lead.urlHash}
+						data-hf-slot={isLead ? "hot_lead" : "hot_rest"}
+						data-hf-track={isLead ? "hot_lead" : "hot_rest"}
 						className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
 					>
 						<span>{title}</span>

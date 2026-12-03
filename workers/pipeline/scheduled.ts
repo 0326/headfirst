@@ -4,13 +4,17 @@ import { enrichPendingNews } from "./news";
 import { notifyDailyBriefing } from "./notify";
 import { submitIndexNow, type IndexNowEnv } from "./indexnow";
 import { submitBaiduPush, type BaiduPushEnv } from "./baidu";
+import { pruneOldTelemetryDedup } from "./telemetry";
+import { runDailyBayesianSourceTuning } from "./tuner";
+import { runSourceDiscoveryRadar } from "./radar";
 import { listNewsItems } from "../db";
 
 /**
  * Cron entry. wrangler.json schedules two crons:
  *   "0 * * * *" (hourly) -> embodied news feeds + fast sources + batch AI editorial enrichment
  *   "0 6 * * *" (daily)  -> heavy sources (HF datasets, arXiv, leaderboards)
- *                           + enrich pending news + regenerate daily briefing + optional webhook push.
+ *                           + enrich pending news + Bayesian source tuning + Source Discovery Radar
+ *                           + regenerate daily briefing + optional webhook push.
  */
 export async function handleScheduled(
 	event: ScheduledController,
@@ -24,6 +28,20 @@ export async function handleScheduled(
 	});
 	console.info({ event: "ingestion.completed", bucket, summary, newsEnrich });
 	if (bucket === "daily") {
+		await pruneOldTelemetryDedup(env.DB).catch((err) =>
+			console.warn("telemetry dedup prune failed", err),
+		);
+		const [tuning, radar] = await Promise.all([
+			runDailyBayesianSourceTuning(env.DB).catch((err) => {
+				console.error("bayesian source tuning failed", err);
+				return null;
+			}),
+			runSourceDiscoveryRadar(env.DB).catch((err) => {
+				console.error("source discovery radar failed", err);
+				return null;
+			}),
+		]);
+		console.info({ event: "intelligence.loop.completed", tuning, radar });
 		await generateDigest(env).catch((err) =>
 			console.error("digest generation failed", err),
 		);

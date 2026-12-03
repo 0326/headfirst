@@ -709,6 +709,25 @@ export async function listHotStories(
 		groups.set(key, list);
 	}
 
+	const cutoff48hDay = new Date(Date.now() - 2 * 86_400_000).toISOString().slice(0, 10);
+	const clicksByHash = new Map<string, number>();
+	try {
+		const clickRes = await db
+			.prepare(
+				`SELECT url_hash, SUM(unique_clicks) AS clk
+				 FROM news_engagement_daily
+				 WHERE day >= ?
+				 GROUP BY url_hash`,
+			)
+			.bind(cutoff48hDay)
+			.all();
+		for (const r of clickRes.results) {
+			clicksByHash.set(String(r.url_hash), Number(r.clk ?? 0));
+		}
+	} catch {
+		// Graceful no-op before migration 0005 or in unit test mocks
+	}
+
 	const nowMs = Date.now();
 	const stories: HotStory[] = [];
 	for (const [storyKey, group] of groups) {
@@ -723,6 +742,10 @@ export async function listHotStories(
 		const distinctSources = new Set(group.map((g) => g.sourceName)).size;
 		const t1Count = group.filter((g) => g.sourceTier === "T1").length;
 		const maxScore = Math.max(...group.map((g) => g.aiScore ?? 58));
+		const uniqueClicks48h = group.reduce(
+			(sum, g) => sum + (clicksByHash.get(g.urlHash) ?? 0),
+			0,
+		);
 		const latestPublishedAt = group.reduce(
 			(latest, g) => (g.publishedAt > latest ? g.publishedAt : latest),
 			lead.publishedAt,
@@ -732,6 +755,7 @@ export async function listHotStories(
 			t1Count,
 			maxScore,
 			latestPublishedAt,
+			uniqueClicks48h,
 			nowMs,
 		});
 		stories.push({

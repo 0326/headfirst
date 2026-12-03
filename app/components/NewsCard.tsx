@@ -54,9 +54,11 @@ export function formatDayHeading(dayIso: string, lang: Lang): string {
 export function NewsCard({
 	item,
 	variant = "stream",
+	slot = "stream_rest",
 }: {
 	item: NewsItemWithRelated;
 	variant?: "stream" | "card";
+	slot?: string;
 }) {
 	const { t, lang } = useT();
 	const title =
@@ -77,7 +79,7 @@ export function NewsCard({
 			: "group px-5 py-5 transition-colors hover:bg-surface-hover sm:px-6 sm:py-5.5";
 
 	return (
-		<article className={containerClass}>
+		<article className={containerClass} data-hf-news={item.urlHash} data-hf-slot={slot}>
 			{/* Layer 1: Quiet single-line meta */}
 			<div className="flex items-center gap-2 text-xs text-faint">
 				{timeStr ? <span className="tnum">{timeStr}</span> : null}
@@ -108,6 +110,8 @@ export function NewsCard({
 					href={item.url}
 					target="_blank"
 					rel="noreferrer"
+					data-hf-news-click={item.urlHash}
+					data-hf-track="stream_headline"
 					className="inline-flex items-baseline gap-1 transition-colors group-hover:text-accent"
 				>
 					<span>{title}</span>
@@ -134,7 +138,7 @@ export function NewsCard({
 				))}
 
 				{hasAiNote ? (
-					<details className="inline-block open:w-full">
+					<details className="inline-block open:w-full" data-hf-track="stream_ai_reason">
 						<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-accent hover:text-accent-deep">
 							<span>{t("news.reason")}</span>
 							<ChevronDown className="h-3 w-3" />
@@ -146,7 +150,7 @@ export function NewsCard({
 				) : null}
 
 				{item.relatedCount > 0 ? (
-					<details className="inline-block open:w-full">
+					<details className="inline-block open:w-full" data-hf-track="stream_more_sources">
 						<summary className="inline-flex cursor-pointer select-none items-center gap-0.5 text-[11px] font-medium text-muted hover:text-accent">
 							<span>{t("news.moreCoverage", { n: item.relatedCount })}</span>
 							<ChevronDown className="h-3 w-3" />
@@ -175,6 +179,8 @@ export function NewsCard({
 				<Link
 					to={`/news/${item.urlHash}`}
 					prefetch="intent"
+					data-hf-news-click={item.urlHash}
+					data-hf-track="stream_brief"
 					className="ml-auto text-[11px] font-medium text-faint transition-colors hover:text-accent"
 				>
 					{lang === "zh" ? "解读 →" : "Brief →"}

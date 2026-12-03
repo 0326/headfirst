@@ -107,7 +107,11 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 				<span>{lang === "zh" ? "返回具身精选流" : "Back to Feed"}</span>
 			</Link>
 
-			<article className="rounded-xl border border-border bg-surface p-6 sm:p-7">
+			<article
+				className="rounded-xl border border-border bg-surface p-6 sm:p-7"
+				data-hf-news={item.urlHash}
+				data-hf-slot="detail"
+			>
 				<div className="flex flex-wrap items-center gap-2 text-xs text-faint">
 					<span className="font-medium text-ink">{item.sourceName}</span>
 					{item.sourceTier === "T1" ? <Badge tone="real">{t("news.tier.T1")}</Badge> : null}
@@ -163,6 +167,9 @@ export default function NewsDetail({ loaderData }: Route.ComponentProps) {
 						href={item.url}
 						target="_blank"
 						rel="noreferrer"
+						data-hf-news-click={item.urlHash}
+						data-hf-slot="detail"
+						data-hf-track="detail_original_cta"
 						className="inline-flex items-center gap-1 rounded-lg bg-ink px-4 py-2 text-xs font-semibold text-canvas transition-opacity hover:opacity-90"
 					>
 						<span>{lang === "zh" ? "阅读原文" : "Read Original"}</span>
