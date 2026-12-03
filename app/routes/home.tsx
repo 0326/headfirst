@@ -162,6 +162,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						</div>
 						<Link
 							to="/hot"
+							data-hf-track="spotlight_more"
 							className="text-xs font-medium text-accent transition-colors hover:text-accent-deep"
 						>
 							{t("hot.fullBoard")}
@@ -174,6 +175,11 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							href={leadStory.lead.url}
 							target="_blank"
 							rel="noreferrer"
+							data-hf-module="spotlight_lead"
+							data-hf-track="spotlight_lead"
+							data-hf-news={leadStory.lead.urlHash}
+							data-hf-news-click={leadStory.lead.urlHash}
+							data-hf-slot="spotlight_lead"
 							className="group flex flex-col justify-between p-5 transition-colors hover:bg-surface-hover sm:p-6 lg:col-span-7"
 						>
 							<div>
@@ -211,13 +217,20 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
 						{/* #2 & #3 Secondary Focus Stories */}
 						{runnerUps.length > 0 ? (
-							<div className="divide-y divide-border lg:col-span-5">
+							<div
+								className="divide-y divide-border lg:col-span-5"
+								data-hf-module="spotlight_runnerup"
+							>
 								{runnerUps.map((story, i) => (
 									<a
 										key={story.storyKey}
 										href={story.lead.url}
 										target="_blank"
 										rel="noreferrer"
+										data-hf-track="spotlight_runnerup"
+										data-hf-news={story.lead.urlHash}
+										data-hf-news-click={story.lead.urlHash}
+										data-hf-slot="spotlight_runnerup"
 										className="group block p-5 transition-colors hover:bg-surface-hover"
 									>
 										<div className="flex items-center gap-2 text-xs">
@@ -252,6 +265,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						<div className="inline-flex rounded-lg border border-border bg-surface p-0.5 text-xs">
 							<Link
 								to={buildUrl({ mode: "featured" })}
+								data-hf-track="filter_mode:featured"
 								className={
 									mode === "featured"
 										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
@@ -262,6 +276,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 							</Link>
 							<Link
 								to={buildUrl({ mode: "all" })}
+								data-hf-track="filter_mode:all"
 								className={
 									mode === "all"
 										? "rounded-md bg-ink px-3 py-1.5 font-semibold text-canvas transition-colors"
@@ -279,6 +294,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 									<Link
 										key={c.key}
 										to={buildUrl({ category: c.key })}
+										data-hf-track={`filter_cat:${c.key}`}
 										className={
 											active
 												? "rounded-md bg-accent-bg px-2.5 py-1.5 text-xs font-semibold text-accent-deep"
@@ -315,6 +331,10 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 						</Form>
 					</div>
 
+					{query && items.length < 2 ? (
+						<span className="hidden" data-hf-zero-query={query} />
+					) : null}
+
 					{usedFallback ? (
 						<p className="mb-5 rounded-lg border border-border bg-surface-soft px-3.5 py-2 text-xs text-muted">
 							{t("news.fallbackHint")}
@@ -323,109 +343,125 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
 					{/* Day-grouped breathable news stream */}
 					{grouped.length > 0 ? (
-						<div className="space-y-8">
-							{grouped.map((group) => (
-								<div key={group.day}>
-									<div className="mb-2.5 flex items-center gap-2">
-										<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
-											{formatDayHeading(group.day, lang)}
-										</h2>
-										<span className="tnum text-[11px] text-faint/80">
-											{group.items.length}
-										</span>
+						<div className="space-y-8" data-hf-module="stream_HeadlineFeed">
+							{(() => {
+								let globalIdx = 0;
+								return grouped.map((group) => (
+									<div key={group.day}>
+										<div className="mb-2.5 flex items-center gap-2">
+											<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
+												{formatDayHeading(group.day, lang)}
+											</h2>
+											<span className="tnum text-[11px] text-faint/80">
+												{group.items.length}
+											</span>
+										</div>
+										<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
+											{group.items.map((item) => {
+												const slot = globalIdx < 5 ? "stream_top5" : "stream_rest";
+												globalIdx++;
+												return (
+													<NewsCard
+														key={item.urlHash}
+														item={item}
+														variant="stream"
+														slot={slot}
+													/>
+												);
+											})}
+										</div>
 									</div>
-									<div className="divide-y divide-border overflow-hidden rounded-xl border border-border bg-surface">
-										{group.items.map((item) => (
-											<NewsCard key={item.urlHash} item={item} variant="stream" />
-										))}
-									</div>
-								</div>
-							))}
+								));
+							})()}
 						</div>
 					) : (
 						<EmptyState>{t("news.empty")}</EmptyState>
 					)}
 				</section>
 
-				{/* Minimal 2-widget sidebar: SOTA + Daily Briefing only */}
+				{/* Minimal sidebar: SOTA + Daily Briefing + Topics */}
 				<aside className="space-y-5">
-					<Card className="overflow-hidden p-0">
-						<div className="flex items-center justify-between border-b border-border px-4 py-3">
-							<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
-								{t("home.sota")}
-							</h2>
-							<Link
-								to="/leaderboards"
-								className="text-xs font-medium text-accent hover:text-accent-deep"
-							>
-								{t("home.sotaMore")}
-							</Link>
-						</div>
-						{sota.length > 0 ? (
-							<ul className="divide-y divide-border text-xs">
-								{sota.map((e) => (
-									<li
-										key={`${e.benchmarkKey}-${e.modelSlug}-${e.metric}`}
-										className="flex items-center justify-between gap-2 px-4 py-3 transition-colors hover:bg-surface-hover"
-									>
-										<div className="min-w-0">
-											<Link
-												to={`/models/${e.modelSlug}`}
-												className="block truncate font-semibold text-ink hover:text-accent"
-											>
-												{e.modelName}
-											</Link>
-											<span className="mt-0.5 block truncate text-[11px] text-faint">
-												{e.benchmarkName}
+					<div data-hf-module="sidebar_sota" data-hf-track="sidebar_sota">
+						<Card className="overflow-hidden p-0">
+							<div className="flex items-center justify-between border-b border-border px-4 py-3">
+								<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
+									{t("home.sota")}
+								</h2>
+								<Link
+									to="/leaderboards"
+									className="text-xs font-medium text-accent hover:text-accent-deep"
+								>
+									{t("home.sotaMore")}
+								</Link>
+							</div>
+							{sota.length > 0 ? (
+								<ul className="divide-y divide-border text-xs">
+									{sota.map((e) => (
+										<li
+											key={`${e.benchmarkKey}-${e.modelSlug}-${e.metric}`}
+											className="flex items-center justify-between gap-2 px-4 py-3 transition-colors hover:bg-surface-hover"
+										>
+											<div className="min-w-0">
+												<Link
+													to={`/models/${e.modelSlug}`}
+													className="block truncate font-semibold text-ink hover:text-accent"
+												>
+													{e.modelName}
+												</Link>
+												<span className="mt-0.5 block truncate text-[11px] text-faint">
+													{e.benchmarkName}
+												</span>
+											</div>
+											<span className="tnum shrink-0 font-semibold text-ink">
+												{e.successRate != null
+													? fmtPct(e.successRate)
+													: e.score != null
+														? `${fmtNum(e.score)}${e.metric === "elo" ? " Elo" : ""}`
+														: "—"}
 											</span>
-										</div>
-										<span className="tnum shrink-0 font-semibold text-ink">
-											{e.successRate != null
-												? fmtPct(e.successRate)
-												: e.score != null
-													? `${fmtNum(e.score)}${e.metric === "elo" ? " Elo" : ""}`
-													: "—"}
-										</span>
-									</li>
-								))}
-							</ul>
-						) : (
-							<p className="p-4 text-xs text-faint">{t("home.empty.sota")}</p>
-						)}
-					</Card>
-
-					<Card className="overflow-hidden p-0">
-						<div className="flex items-center justify-between border-b border-border px-4 py-3">
-							<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
-								{t("home.dailyCard")}
-							</h2>
-							<Link
-								to="/digest"
-								className="text-xs font-medium text-accent hover:text-accent-deep"
-							>
-								{t("home.dailyMore")}
-							</Link>
-						</div>
-						<div className="p-4">
-							{latestDigest ? (
-								<>
-									<p className="line-clamp-4 whitespace-pre-line text-xs leading-relaxed text-muted">
-										{lang === "zh" && latestDigest.textZh ? latestDigest.textZh : latestDigest.text}
-									</p>
-									<div className="mt-3 flex items-center justify-between text-[11px] text-faint">
-										<span className="tnum">{relTime(latestDigest.generatedAt)}</span>
-										<a href="/feed.xml" className="font-medium text-accent hover:underline">
-											RSS
-										</a>
-									</div>
-								</>
+										</li>
+									))}
+								</ul>
 							) : (
-								<p className="text-xs text-faint">{t("dg.none")}</p>
+								<p className="p-4 text-xs text-faint">{t("home.empty.sota")}</p>
 							)}
-						</div>
-					</Card>
+						</Card>
+					</div>
 
-					<div className="px-1">
+					<div data-hf-module="sidebar_digest" data-hf-track="sidebar_digest">
+						<Card className="overflow-hidden p-0">
+							<div className="flex items-center justify-between border-b border-border px-4 py-3">
+								<h2 className="font-sans text-xs font-semibold tracking-wide text-ink">
+									{t("home.dailyCard")}
+								</h2>
+								<Link
+									to="/digest"
+									className="text-xs font-medium text-accent hover:text-accent-deep"
+								>
+									{t("home.dailyMore")}
+								</Link>
+							</div>
+							<div className="p-4">
+								{latestDigest ? (
+									<>
+										<p className="line-clamp-4 whitespace-pre-line text-xs leading-relaxed text-muted">
+											{lang === "zh" && latestDigest.textZh ? latestDigest.textZh : latestDigest.text}
+										</p>
+										<div className="mt-3 flex items-center justify-between text-[11px] text-faint">
+											<span className="tnum">{relTime(latestDigest.generatedAt)}</span>
+											<a href="/feed.xml" className="font-medium text-accent hover:underline">
+												RSS
+											</a>
+										</div>
+									</>
+								) : (
+									<p className="text-xs text-faint">{t("dg.none")}</p>
+								)}
+							</div>
+						</Card>
+					</div>
+
+					<div className="px-1" data-hf-module="sidebar_topics" data-hf-track="sidebar_topics">
 						<div className="mb-2.5 flex items-center justify-between text-xs">
 							<h2 className="font-sans text-xs font-semibold tracking-wide text-faint">
 								{lang === "zh" ? "热门专题" : "Topics"}

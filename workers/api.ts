@@ -6,6 +6,7 @@ import { z } from "zod";
 import {
 	ExternalNewsPushItem,
 	NewsCategory,
+	SourceTier,
 } from "../shared/schema";
 import {
 	countAll,
@@ -30,6 +31,14 @@ import { runIngestion } from "./pipeline/ingest";
 import { generateDigest, getLatestDigest } from "./pipeline/digest";
 import { enrichPendingNews, ingestExternalNewsItems } from "./pipeline/news";
 import { notifyDailyBriefing, type NotifyEnv } from "./pipeline/notify";
+import { ingestTelemetryBatch, TelemetryBatchPayload } from "./pipeline/telemetry";
+import { patchSourceRegistry, runDailyBayesianSourceTuning } from "./pipeline/tuner";
+import {
+	dismissSourceCandidate,
+	promoteSourceCandidate,
+	runSourceDiscoveryRadar,
+} from "./pipeline/radar";
+import { buildIntelligenceSnapshot } from "./pipeline/intelligence";
 import { ADAPTERS } from "./sources";
 
 /**
@@ -43,6 +52,7 @@ type ApiEnv = {
 		AccessEnv & {
 			ADMIN_TOKEN?: string;
 			INGEST_TOKEN?: string;
+			TELEMETRY_SALT?: string;
 		};
 };
 
@@ -285,6 +295,102 @@ api.get("/api/admin/status", requireAdmin, async (c) => {
 		lastRunAt: lastRuns[index] ?? null,
 	}));
 	return c.json({ counts, openIssues, latestDigest, sources, newsStats, llm });
+});
+
+// ---- Self-Evolving Intelligence Loop APIs (Telemetry, Bayesian Tuner & Radar) ----
+
+api.post(
+	"/api/v1/telemetry",
+	bodyLimit({
+		maxSize: 16_000,
+		onError: (c) => c.json({ error: "Telemetry payload too large" }, 413),
+	}),
+	async (c) => {
+		const rawText = await c.req.text().catch(() => "");
+		let json: unknown = null;
+		try {
+			json = rawText ? JSON.parse(rawText) : null;
+		} catch {
+			return c.json({ error: "Invalid JSON" }, 400);
+		}
+		const parsed = TelemetryBatchPayload.safeParse(json);
+		if (!parsed.success) {
+			return c.json({ error: "Invalid telemetry batch" }, 400);
+		}
+		try {
+			const res = await ingestTelemetryBatch(c.env.DB, c.req.raw, parsed.data.events, {
+				salt: c.env.TELEMETRY_SALT || "hf-edge-v1",
+			});
+			return c.json({ ok: true, ...res }, 202);
+		} catch (err) {
+			console.warn("telemetry ingest skipped", err);
+			return c.json({ ok: false }, 202);
+		}
+	},
+);
+
+// Headless read-only snapshot for the dedicated GitHub Actions Intelligence Loop reporter (protected by INGEST_TOKEN)
+api.get("/api/ingest/intelligence-report", requireIngest, async (c) => {
+	const snapshot = await buildIntelligenceSnapshot(c.env.DB);
+	return c.json(snapshot);
+});
+
+api.get("/api/admin/intelligence", requireAdmin, async (c) => {
+	const snapshot = await buildIntelligenceSnapshot(c.env.DB);
+	return c.json(snapshot);
+});
+
+api.post("/api/admin/intelligence/run", requireAdmin, async (c) => {
+	const [tuning, radar] = await Promise.all([
+		runDailyBayesianSourceTuning(c.env.DB),
+		runSourceDiscoveryRadar(c.env.DB),
+	]);
+	return c.json({ ok: true, tuning, radar });
+});
+
+const sourcePatchSchema = z.object({
+	status: z.enum(["active", "throttled", "paused"]).optional(),
+	thresholdDelta: z.number().int().min(-4).max(8).optional(),
+	lockedByAdmin: z.boolean().optional(),
+	sourceTier: SourceTier.optional(),
+});
+
+api.patch("/api/admin/sources/:key", requireAdmin, async (c) => {
+	const key = c.req.param("key").trim();
+	if (!key || key.length > 80) return c.json({ error: "Invalid source key" }, 400);
+	const parsed = sourcePatchSchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) return c.json({ error: "Invalid source patch payload" }, 400);
+	const source = await patchSourceRegistry(c.env.DB, key, parsed.data);
+	if (!source) return c.json({ error: "Source not found" }, 404);
+	return c.json({ ok: true, source });
+});
+
+const promoteCandidateSchema = z.object({
+	candidateKey: z.string().trim().min(1).max(120),
+	feedUrl: z.string().url().optional(),
+	displayName: z.string().trim().min(1).max(60).optional(),
+	tier: SourceTier.optional(),
+	category: NewsCategory.optional(),
+	requireKeyword: z.boolean().optional(),
+});
+
+api.post("/api/admin/radar/promote", requireAdmin, async (c) => {
+	const parsed = promoteCandidateSchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) return c.json({ error: "Invalid candidate promotion payload" }, 400);
+	const res = await promoteSourceCandidate(c.env.DB, parsed.data.candidateKey, parsed.data);
+	if (!res.ok) return c.json({ error: res.error || "Failed to promote candidate" }, 400);
+	return c.json({ ok: true, sourceKey: res.sourceKey });
+});
+
+const dismissCandidateSchema = z.object({
+	candidateKey: z.string().trim().min(1).max(120),
+});
+
+api.post("/api/admin/radar/dismiss", requireAdmin, async (c) => {
+	const parsed = dismissCandidateSchema.safeParse(await c.req.json().catch(() => null));
+	if (!parsed.success) return c.json({ error: "Invalid candidate key" }, 400);
+	await dismissSourceCandidate(c.env.DB, parsed.data.candidateKey);
+	return c.json({ ok: true });
 });
 
 // Community QC: anyone can flag a wrong row (free quality control).

@@ -13,6 +13,7 @@ import "./app.css";
 import { getLang, useT, type I18nKey } from "./lib/i18n";
 import { LanguageToggle } from "./components/LanguageToggle";
 import { ThemeToggle } from "./components/ThemeToggle";
+import { TelemetryTracker } from "./components/TelemetryTracker";
 
 const GITHUB_URL = "https://github.com/0326/headfirst";
 
@@ -249,7 +250,12 @@ function GitHubMark() {
 }
 
 export default function App() {
-	return <Outlet />;
+	return (
+		<>
+			<TelemetryTracker />
+			<Outlet />
+		</>
+	);
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

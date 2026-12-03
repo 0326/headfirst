@@ -13,6 +13,7 @@ import {
 import type { LlmEnv } from "../llm";
 import { analyzeNewsItem } from "../llm/prompts";
 import { canonicalizeNewsUrl, hashNewsUrl } from "../sources/news";
+import { getSourceTuningMap } from "./tuner";
 
 export interface NewsEnrichSummary {
 	processed: number;
@@ -23,22 +24,39 @@ export interface NewsEnrichSummary {
 
 /**
  * Process unenriched news items in D1 with DeepSeek (primary) / Gemini (fallback):
- * - Scores 0-100 on Embodied AI signal vs noise
- * - Generates Chinese headline, answer-first summary, and recommendation reason
+ * - Prioritizes higher-quality sources first so daily LLM budget goes to high-signal feeds
+ * - Scores 0-100 objectively (`aiScore` is NEVER mutated by source penalties)
+ * - Applies source-specific Bayesian `thresholdDelta` when deciding `isFeatured`
  * - Clusters against recent active stories so multi-source coverage rolls up
  */
 export async function enrichPendingNews(
 	env: LlmEnv,
 	limit = 10,
 ): Promise<NewsEnrichSummary> {
-	const pending = await listUnenrichedNews(env.DB, limit);
+	const [rawPending, tuningMap] = await Promise.all([
+		listUnenrichedNews(env.DB, Math.min(limit * 2, 48)),
+		getSourceTuningMap(env.DB),
+	]);
 	const summary: NewsEnrichSummary = {
 		processed: 0,
 		featured: 0,
 		clustered: 0,
 		failed: 0,
 	};
-	if (pending.length === 0) return summary;
+	if (rawPending.length === 0) return summary;
+
+	// Sort within tier priority by learned Bayesian qualityScore so scarce LLM budget serves best sources first
+	const pending = [...rawPending]
+		.sort((a, b) => {
+			const tierOrder = (t: string) => (t === "T1" ? 3 : t === "T1_5" ? 2 : 1);
+			const td = tierOrder(b.sourceTier) - tierOrder(a.sourceTier);
+			if (td !== 0) return td;
+			const qa = tuningMap.get(a.sourceKey)?.qualityScore ?? 68;
+			const qb = tuningMap.get(b.sourceKey)?.qualityScore ?? 68;
+			if (qb !== qa) return qb - qa;
+			return b.publishedAt.localeCompare(a.publishedAt);
+		})
+		.slice(0, limit);
 
 	const candidates = await listRecentStoryCandidates(env.DB, 72);
 	const candidateKeys = new Set(candidates.map((c) => c.storyKey));
@@ -63,7 +81,8 @@ export async function enrichPendingNews(
 			}
 
 			const score = analysis.relevant ? analysis.score : Math.min(analysis.score, 25);
-			const isFeatured = analysis.relevant && computeFeatured(item.sourceTier, score);
+			const delta = tuningMap.get(item.sourceKey)?.thresholdDelta ?? 0;
+			const isFeatured = analysis.relevant && computeFeatured(item.sourceTier, score, delta);
 			const llmMatched =
 				analysis.matchedStoryKey && candidateKeys.has(analysis.matchedStoryKey)
 					? analysis.matchedStoryKey
