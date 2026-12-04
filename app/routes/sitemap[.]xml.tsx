@@ -1,4 +1,5 @@
 import type { Route } from "./+types/sitemap[.]xml";
+import { SITE_ORIGIN } from "../lib/seo";
 import { listModels, listNewsItems } from "../../workers/db";
 import { TOPIC_HUBS } from "../lib/topics";
 import { safeQuery } from "../lib/utils";
@@ -22,8 +23,8 @@ const xmlEscape = (value: string) =>
 		({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[ch] ?? ch,
 	);
 
-export async function loader({ request, context }: Route.LoaderArgs) {
-	const origin = new URL(request.url).origin;
+export async function loader({ context }: Route.LoaderArgs) {
+	const origin = SITE_ORIGIN;
 	const now = new Date().toISOString().slice(0, 10);
 	const db = context.cloudflare.env.DB;
 	const [models, featuredNews] = await Promise.all([

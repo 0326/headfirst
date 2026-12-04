@@ -1,4 +1,5 @@
 import { createRequestHandler } from "react-router";
+import { publicRedirectTarget } from "../app/lib/seo";
 import { api } from "./api";
 import { handleScheduled } from "./pipeline/scheduled";
 
@@ -27,6 +28,8 @@ export default {
 		) {
 			return api.fetch(request, env, ctx);
 		}
+		const target = publicRedirectTarget(request.url, request.method);
+		if (target) return Response.redirect(target, 308);
 		return requestHandler(request, { cloudflare: { env, ctx } });
 	},
 

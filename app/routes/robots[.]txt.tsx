@@ -1,7 +1,7 @@
-import type { Route } from "./+types/robots[.]txt";
+import { SITE_ORIGIN } from "../lib/seo";
 
-export function loader({ request }: Route.LoaderArgs) {
-	const origin = new URL(request.url).origin;
+export function loader() {
+	const origin = SITE_ORIGIN;
 	const body = [
 		"# 头号前沿 (headfirst.tech) — Search & AI Crawler Policy",
 		"# GEO / LLM Index: " + origin + "/llms.txt",

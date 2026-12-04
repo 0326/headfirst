@@ -41,19 +41,17 @@ export const links: Route.LinksFunction = () => [
 	},
 ];
 
-import { resolveCanonicalPath, SITE_ORIGIN } from "./lib/seo";
+import { publicPageUrls, SITE_ORIGIN } from "./lib/seo";
 
 export function loader({ request }: Route.LoaderArgs) {
 	return {
 		lang: getLang(request),
-		canonicalPath: resolveCanonicalPath(request.url),
 	};
 }
 
 /**
  * Skip redundant root loader re-fetches on every client navigation — language
- * is managed instantaneously on the client via LangProvider, and canonicalPath
- * is derived from `location.pathname` during client transitions.
+ * is managed instantaneously on the client via LangProvider.
  */
 export function shouldRevalidate({ currentUrl, nextUrl }: ShouldRevalidateFunctionArgs) {
 	return currentUrl.searchParams.get("lang") !== nextUrl.searchParams.get("lang");
@@ -73,28 +71,21 @@ const NAV: { to: string; key: I18nKey }[] = [
 const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem('hf_theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();`;
 
 export function Layout({ children }: { children: React.ReactNode }) {
-	const rootData = useRouteLoaderData<{ lang?: Lang; canonicalPath?: string }>("root");
+	const rootData = useRouteLoaderData<{ lang?: Lang }>("root");
 	return (
 		<LangProvider initialLang={rootData?.lang ?? DEFAULT_LANG}>
-			<DocumentShell canonicalPathFallback={rootData?.canonicalPath ?? "/"}>
+			<DocumentShell>
 				{children}
 			</DocumentShell>
 		</LangProvider>
 	);
 }
 
-function DocumentShell({
-	children,
-	canonicalPathFallback,
-}: {
-	children: React.ReactNode;
-	canonicalPathFallback: string;
-}) {
+function DocumentShell({ children }: { children: React.ReactNode }) {
 	const { lang } = useT();
 	const location = useLocation();
 	const navigation = useNavigation();
-	const canonicalPath = location.pathname || canonicalPathFallback;
-	const canonicalUrl = `${SITE_ORIGIN}${canonicalPath === "/" ? "" : canonicalPath}`;
+	const { canonical, primary, english } = publicPageUrls(location.pathname, location.search);
 
 	const isNavigating = navigation.state !== "idle";
 	const nextPathname = navigation.location?.pathname;
@@ -108,11 +99,12 @@ function DocumentShell({
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<link rel="icon" href="/favicon.ico" sizes="32x32 48x48" />
 				<meta name="baidu-site-verification" content="codeva-vk5UaeKZko" />
-				<link rel="canonical" href={canonicalUrl} />
-				<link rel="alternate" hrefLang="zh-CN" href={canonicalUrl} />
-				<link rel="alternate" hrefLang="en" href={`${canonicalUrl}?lang=en`} />
-				<link rel="alternate" hrefLang="x-default" href={canonicalUrl} />
+				<link rel="canonical" href={canonical} />
+				<link rel="alternate" hrefLang="zh-CN" href={primary} />
+				<link rel="alternate" hrefLang="en" href={english} />
+				<link rel="alternate" hrefLang="x-default" href={primary} />
 				<script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
 				<Meta />
 				<Links />

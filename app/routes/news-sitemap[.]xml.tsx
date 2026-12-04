@@ -1,4 +1,5 @@
 import type { Route } from "./+types/news-sitemap[.]xml";
+import { SITE_ORIGIN } from "../lib/seo";
 import { listNewsItems } from "../../workers/db";
 import { safeQuery } from "../lib/utils";
 
@@ -11,8 +12,8 @@ const xmlEscape = (value: string) =>
  * Standards-compliant Google News Sitemap for recent curated embodied-AI briefings
  * published within the last 72 hours (Google News prioritizes <= 48h).
  */
-export async function loader({ request, context }: Route.LoaderArgs) {
-	const origin = new URL(request.url).origin;
+export async function loader({ context }: Route.LoaderArgs) {
+	const origin = SITE_ORIGIN;
 	const items = await safeQuery(
 		() => listNewsItems(context.cloudflare.env.DB, { mode: "featured", limit: 60 }),
 		[],

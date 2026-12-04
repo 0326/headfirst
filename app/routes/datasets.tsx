@@ -78,13 +78,9 @@ export default function Datasets({ loaderData }: Route.ComponentProps) {
 		itemListElement: datasets.slice(0, 50).map((d, i) => ({
 			"@type": "ListItem",
 			position: i + 1,
-			item: {
-				"@type": "Dataset",
-				name: d.name,
-				url: `https://huggingface.co/datasets/${d.hubId}`,
-				license: d.license ?? undefined,
-				dateModified: d.updatedAt,
-			},
+			// This is a directory linking to third-party datasets, not a dataset landing page.
+			name: d.name,
+			url: `https://huggingface.co/datasets/${d.hubId}`,
 		})),
 	};
 	const { t } = useT();
