@@ -536,18 +536,20 @@ export async function listNewsItems(
 	// Fetch sibling coverage for any story_keys present in this page so we can render "另外 N 家也报道了".
 	const storyKeys = [...new Set(items.map((i) => i.storyKey).filter((k): k is string => Boolean(k)))];
 	const siblingsByStory = new Map<string, NewsItem[]>();
-	if (storyKeys.length > 0) {
-		const placeholders = storyKeys.map(() => "?").join(",");
+	// D1 allows at most 100 bound parameters per statement. A sitemap or
+	// feed can pull up to 250 candidates, including more than 100 stories.
+	for (let offset = 0; offset < storyKeys.length; offset += 100) {
+		const batch = storyKeys.slice(offset, offset + 100);
+		const placeholders = batch.map(() => "?").join(",");
 		const sibRes = await db
 			.prepare(`SELECT * FROM news_items WHERE story_key IN (${placeholders}) ORDER BY published_at DESC`)
-			.bind(...storyKeys)
+			.bind(...batch)
 			.all();
 		for (const row of sibRes.results) {
 			const item = rowToNewsItem(row);
-			if (!item.storyKey) continue;
-			const bucket = siblingsByStory.get(item.storyKey) ?? [];
-			bucket.push(item);
-			siblingsByStory.set(item.storyKey, bucket);
+			const group = siblingsByStory.get(item.storyKey) ?? [];
+			group.push(item);
+			siblingsByStory.set(item.storyKey, group);
 		}
 	}
 
