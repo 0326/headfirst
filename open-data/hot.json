@@ -2,582 +2,580 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-02-nvidia-rev-lebaredian-1a6x9s2_",
-      "heatScore": 1098,
+      "storyKey": "st-2026-12-03-小鹏-何小鹏-12b8aoh_",
+      "heatScore": 1330,
       "sourceCount": 2,
-      "t1Count": 1,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-02T01:21:38.000Z",
-      "lead": {
-        "id": 1014,
-        "urlHash": "u_tj8fid_1gdhtyf",
-        "url": "https://www.ithome.com/1/035/426.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "model",
-        "rawTitle": "机器人上岗倒计时：英伟达物理 AI 新进展，看 5 次示范就能上手、成功率高达 95%",
-        "rawBody": "IT之家 12 月 2 日消息，美国东部时间 12 月 1 日在华盛顿特区举行的 GTC 大会上，英伟达物理人工智能仿真副总裁雷夫 · 勒巴雷迪安（Rev Lebaredian）表示，过去几波技术浪潮以数字化为主，下一波浪潮将是物理化的。勒巴雷迪安表示，超级智能的运行离不开能源，大规模生产也需要大规模的基础设施作支撑。过去一年，美国在相关基础设施领域的投资已超过 6,000 亿美元（IT之家注：现汇率约合 4.01 万亿元人民币），相当于 2025 年美国 GDP 增长的四分之一，预计将创造 550 万个新增就业岗位。他介绍，半导体制造厂、系统组装工厂，以及负责设计和运营这两类工厂的自动化工厂，目前正在美国同步推进建设，预计将带来 30 万个制造业岗位。英伟达部分最先进的芯片，已经在亚利桑那州投入生产。勒巴雷迪安还指出，计算技术带来的生产力提升，过去主要惠及知识型员工。未来，机器人有望把这一红利带到价值约 100 万亿美元（现汇率约合 667.74 万亿元人民币）的实体产业。目前，美国制造业有 380 万个职位空缺，建筑业也有 30 万个缺口，人机协作将成为破解用工难题的重要途径。在技术成果方面，勒巴雷迪安在会上发布了三项新成果：一组面向人形机器人和导航的全新开放模型、一款获得安全认证的机器人芯片，以及一款与 Agile Robots 合作打造的研究型人形机器人。在开放模型中，GR00T 2 专为人形机器人设计。机器人只需观看五次演示，就能把任务成功率提升到 95%，大幅缩短了学习新技能所需的时间。Alpamayo 2 Edge 是面向机器人和车辆的导航模型，让机器在复杂环境中也能更准确地感知路况，并自主规划行进路线。在硬件方面，IGX Thor 机器人芯片已通过 TÜV Rheinland 的安全认证，为机器人在工厂等人机共处的场景中安全运行提供了保障。与 Agile Robots 合作打造的研究型人形机器人 Agile ONE SN，则将于 2027 年初面世，为科研机构和开发者探索人形机器人应用提供了新的平台。",
-        "titleZh": "英伟达发布GR00T 2：人形机器人看5次示范即可上手，成功率95%",
-        "summaryZh": "在华盛顿特区GTC大会上，英伟达发布面向人形机器人的开放模型GR00T 2，机器人只需观看五次演示就能把任务成功率提升到95%。同时发布导航模型Alpamayo 2 Edge、通过TÜV莱茵安全认证的IGX Thor机器人芯片，以及与Agile Robots合作、2027年初面世的研究型人形机器人Agile ONE SN。",
-        "reasonZh": "GR00T 2的少样本学习指标和IGX Thor的安全认证，为机器人从业者评估人形机器人快速技能泛化与工厂人机共处落地提供了直接参考。",
-        "titleEn": "NVIDIA Unveils GR00T 2: Humanoid Robots Hit 95% Success After Five Demonstrations",
-        "summaryEn": "At GTC Washington, NVIDIA released GR00T 2, an open model for humanoid robots that reaches 95% task success after watching just five demonstrations. It also unveiled the Alpamayo 2 Edge navigation model, the TÜV Rheinland-certified IGX Thor robotics chip, and Agile ONE SN, a research humanoid built with Agile Robots due in early 2027.",
-        "tags": [
-          "人形机器人",
-          "VLA",
-          "机器人芯片",
-          "开源模型"
-        ],
-        "entities": [
-          "NVIDIA",
-          "GR00T 2",
-          "IGX Thor",
-          "Agile Robots"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-02-nvidia-rev-lebaredian-1a6x9s2_",
-        "heatScore": 1398,
-        "publishedAt": "2026-12-02T01:21:38.000Z",
-        "fetchedAt": "2026-12-02T06:00:21.235Z",
-        "enrichedAt": "2026-12-02T03:01:31.422Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 1014,
-          "url": "https://www.ithome.com/1/035/426.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "英伟达发布GR00T 2：人形机器人看5次示范即可上手，成功率95%",
-          "rawTitle": "机器人上岗倒计时：英伟达物理 AI 新进展，看 5 次示范就能上手、成功率高达 95%",
-          "aiScore": 82,
-          "publishedAt": "2026-12-02T01:21:38.000Z"
-        },
-        {
-          "id": 885,
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "英伟达GTC发布人形机器人开源模型与安全认证芯片",
-          "rawTitle": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-          "aiScore": 78,
-          "publishedAt": "2026-12-02T01:19:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-02-小米-xiaomi-robotics-u1-hqujnz_n",
-      "heatScore": 1042,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 88,
-      "latestPublishedAt": "2026-12-02T10:10:04.000Z",
-      "lead": {
-        "id": 1677,
-        "urlHash": "u_hqujnz_nzycqf",
-        "url": "https://www.ithome.com/1/035/837.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "model",
-        "rawTitle": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
-        "rawBody": "IT之家 12 月 2 日消息，小米今日发布 Xiaomi-Robotics-U1：面向具身智能，将基于机器人状态的多视角场景生成，与基于指令的通用多视角编辑统一在同一个模型中。官方表示，作为具身领域首个通用多视角生成与编辑模型，Xiaomi-Robotics-U1 支持迁移、替换、添加、移除、移动五类操作，让一句自然语言指令，同时作用于机器人的头部与双腕观测。据介绍，从生成、编辑到真机学习，Xiaomi-Robotics-U1 带来三项核心进展：一个模型，统一多视角生成与编辑。 输入机器人本体状态与场景描述，可以生成对应的多视角初始观测；输入已有观测与编辑指令，可以同步改变多个视角中的场景内容。指令遵循与多视角一致性，受测模型中得分最高。 小米在开源具身数据集基础上自建了一个多视角编辑评测集，并引入了包括 Nano Banana 2.1 和 GPT-Image-2.5-Sunburst 在内的 9 个最新的开闭源通用编辑模型作为基线进行测试。Xiaomi-Robotics-U1 在总分、指令遵循和多视角一致性三项上均取得了最高分。五项真机任务，验证编辑数据的训练价值。 在每项仅有 1—8 小时真实示范的小样本设置下，使用 Xiaomi-Robotics-U1 编辑数据训练 Xiaomi-Robotics-1 视觉语言动作模型（VLA），未见环境中的五个任务平均任务成功率从 11.1% 提升至 82.2%，增加 71.1 个百分点。对于只有一小时数据的调味瓶收纳和水果装袋任务，经过 Xiaomi-Robotics-U1 编辑后的数据进行训练，Xiaomi-Robotics-1 的成功率从 0% 提升至 88.9%。▲ Xiaomi-Robotics-U1 将状态条件场景生成、五类多视角编辑与真机数据增广连接起来，大幅提升真机策略的 OOD 性能在多视角编辑中，Xiaomi-Robotics-U1 直接接收多路 RGB 观测与自然语言指令，覆盖五类操作：迁移（Transfer）：改变颜色、材质或光照。替换（Replace）：替换前景物体、工作区或背景。添加（Add）：在指定位置加入新物体，并保持跨视角的空间关系。移除（Remove）：删除指定物体，并处理相应的遮挡与背景变化。移动（Move）：按指令平移或旋转物体，在各个视角中同步更新布局。测试数据如下：▲ 五项任务均在 1 个原分布场景和 3 个未见组合场景中测试，每个场景、每种策略各运行 3 次，共 120 次真机试验。表中 OOD 为未见桌布、干扰物与光照组合，每项任务、每种策略合计 9 次；完整成功要求完成全部任务阶段IT之家附相关链接：项目主页：https://robotics.xiaomi.com/xiaomi-robotics-u1.html技术报告：https://arxiv.org/pdf/2612.01730代码仓库：https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1模型权重：Hugging Face：https://huggingface.co/collections/XiaomiRobotics/xiaomi-robotics-u1Model Scope：https://modelscope.cn/collections/XiaomiRobotics/Xiaomi-Robotics-U1",
-        "titleZh": "小米发布首个通用具身多视角生成与编辑模型Xiaomi-Robotics-U1",
-        "summaryZh": "小米推出Xiaomi-Robotics-U1，将机器人状态驱动的多视角场景生成与自然语言指令编辑统一在同一模型中，支持迁移、替换、添加、移除、移动五类操作。在仅1至8小时真实示范的小样本设置下，用其编辑数据训练Xiaomi-Robotics-1 VLA，未见环境五任务平均成功率从11.1%升至82.2%。",
-        "reasonZh": "对具身智能研究者而言，这是少见的开源多视角数据增广模型，直接给出真机OOD成功率提升的量化证据，值得复现与接入现有VLA训练流程。",
-        "titleEn": "Xiaomi Releases Xiaomi-Robotics-U1, First General Embodied Multi-View Generation and Editing Model",
-        "summaryEn": "Xiaomi unveiled Xiaomi-Robotics-U1, unifying robot-state-conditioned multi-view scene generation and instruction-based multi-view editing in one model, supporting transfer, replace, add, remove and move operations. Trained on its edited data with only 1-8 hours of real demonstrations, the Xiaomi-Robotics-1 VLA raised average success on five unseen tasks from 11.1% to 82.2%.",
-        "tags": [
-          "VLA",
-          "多视角生成",
-          "数据增广",
-          "开源"
-        ],
-        "entities": [
-          "小米",
-          "Xiaomi-Robotics-U1",
-          "Xiaomi-Robotics-1"
-        ],
-        "aiScore": 88,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-02-小米-xiaomi-robotics-u1-hqujnz_n",
-        "heatScore": 1266,
-        "publishedAt": "2026-12-02T10:10:04.000Z",
-        "fetchedAt": "2026-12-02T14:00:21.699Z",
-        "enrichedAt": "2026-12-02T11:01:27.136Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 1677,
-          "url": "https://www.ithome.com/1/035/837.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小米发布首个通用具身多视角生成与编辑模型Xiaomi-Robotics-U1",
-          "rawTitle": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
-          "aiScore": 88,
-          "publishedAt": "2026-12-02T10:10:04.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-02-工业和信息化部-1hiozum_",
-      "heatScore": 994,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-02T15:02:44.000Z",
-      "lead": {
-        "id": 2035,
-        "urlHash": "u_1hiozum_f25uds",
-        "url": "https://www.ithome.com/1/036/037.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
-        "rawBody": "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。IT之家获悉，本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算法、人机交互、社会公平、责任追溯等伦理设计规范，划定研发、生产、运营、监管、回收各方管理框架，规范数据隐私全流程管控，落实知情授权、私密场景自动防护、生物特征加密存储、数据限时清理、报废整机数据不可逆销毁等强制条款，明确人机交互硬性边界，要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能、禁止诱导用户产生情感依赖，要求设备绑定唯一不可篡改编码等。此外，还同时将公开征求《人形机器人电气安全要求》《人形机器人机械安全要求》等 8 项强制性国家标准制修订计划项目意见。公示时间为 12 月 3 日至 9 日。",
-        "titleZh": "工信部拟制定人形机器人伦理强制国标：开机须持续提示身份、限制过度情感陪伴",
-        "summaryZh": "工信部12月2日公示《人形机器人伦理设计要求》强制性国家标准制修订计划，拟覆盖数据隐私、人机交互、责任追溯等全生命周期伦理底线。标准要求开机持续提示机器人身份、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能，并禁止诱导情感依赖。",
-        "reasonZh": "这是国内人形机器人伦理领域首个强制性国标信号，从业者需提前对照数据销毁、身份提示与情感交互条款调整产品设计。",
-        "titleEn": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
-        "summaryEn": "IT之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。IT之家获悉，本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算…",
-        "tags": [
-          "人形机器人",
-          "政策标准",
-          "伦理治理",
-          "数据隐私"
-        ],
-        "entities": [
-          "工业和信息化部"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-02-工业和信息化部-1hiozum_",
-        "heatScore": 1051,
-        "publishedAt": "2026-12-02T15:02:44.000Z",
-        "fetchedAt": "2026-12-02T18:00:22.904Z",
-        "enrichedAt": "2026-12-02T16:01:37.093Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 2035,
-          "url": "https://www.ithome.com/1/036/037.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "工信部拟制定人形机器人伦理强制国标：开机须持续提示身份、限制过度情感陪伴",
-          "rawTitle": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
-          "aiScore": 70,
-          "publishedAt": "2026-12-02T15:02:44.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-02-realsense-cognex-1alz0yh_",
-      "heatScore": 961,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 72,
-      "latestPublishedAt": "2026-12-02T13:00:33.000Z",
-      "lead": {
-        "id": 1901,
-        "urlHash": "u_1alz0yh_1ipx0ia",
-        "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "RealSense left one big company. Why is it joining another?",
-        "rawBody": "When RealSense spun out of Intel in July 2025, one of the benefits was getting to make its own decisions. The depth-camera team had spent years inside a chipmaker whose biggest bets were elsewhere. As an independent company, RealSense could set its own priorities and move at the pace of its robotics customers. Less than 17 months later, RealSense has a corporate parent again. Cognex today closed its roughly $500 million cash acquisition of RealSense, bringing the maker of 3D depth cameras into an established industrial machine vision business. The deal raises a question that would have sounded familiar at the time of the spinout. How much freedom will RealSense have to run its own business? Nadav Orbach, founder and CEO of RealSense, acknowledged the irony in an interview with The Robot Report. He said the team had nearly been shut down at Intel before persuading the company to let it spin out. What mattered, in his view, was where RealSense fit among its parent’s priorities. “At Intel, back in the day, we were a rounding error,” Orbach said. He added that RealSense gives Cognex a way into robotic perception, a market it had been watching for years. RealSense abandons IPO plans Orbach said RealSense had been preparing for a possible IPO in 2028. The company had begun work on audited financials, turned profitable in 2026, and expected to generate more than $90 million in revenue for the year, he said in November. That was above the $80 million to $90 million range Cognex gave when it announced the acquisition in September. “The plan was to go all the way to IPO,” Orbach said. He said RealSense hadn’t put itself up for sale and that Cognex approached it. Before agreeing to sell, he spent time with Cognex president and CEO Matthew Moschner and his team in Massachusetts,…",
-        "titleZh": "Cognex以约5亿美元现金收购RealSense，深度相机团队再归大公司",
-        "summaryZh": "3D深度相机制造商RealSense在2025年7月从英特尔分拆独立后，如今被工业机器视觉公司Cognex以约5亿美元现金收购完成交割。创始人兼CEO Nadav Orbach表示公司原计划2028年IPO、2026年已实现盈利且年收入预计超9000万美元，此次是Cognex主动接洽。",
-        "reasonZh": "对机器人从业者而言，深度相机核心供应商从独立公司再度并入工业视觉巨头，可能影响产品路线与供货策略，值得关注后续整合动向。",
-        "titleEn": "Cognex closes roughly $500M cash acquisition of RealSense",
-        "summaryEn": "RealSense, the 3D depth-camera maker that spun out of Intel in July 2025, has been acquired by industrial machine-vision company Cognex in a roughly $500 million cash deal. CEO Nadav Orbach said the company had planned a 2028 IPO, turned profitable in 2026 and expected over $90 million in revenue this year, and that Cognex approached it.",
-        "tags": [
-          "深度相机",
-          "机器视觉",
-          "收购",
-          "行业动态"
-        ],
-        "entities": [
-          "RealSense",
-          "Cognex",
-          "Intel",
-          "Nadav Orbach"
-        ],
-        "aiScore": 72,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-02-realsense-cognex-1alz0yh_",
-        "heatScore": 1073,
-        "publishedAt": "2026-12-02T13:00:33.000Z",
-        "fetchedAt": "2026-12-02T18:00:21.237Z",
-        "enrichedAt": "2026-12-02T14:01:23.013Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 1901,
-          "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": "Cognex以约5亿美元现金收购RealSense，深度相机团队再归大公司",
-          "rawTitle": "RealSense left one big company. Why is it joining another?",
-          "aiScore": 72,
-          "publishedAt": "2026-12-02T13:00:33.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-02-高通-cristiano-amon-tkjco4_a",
-      "heatScore": 927,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-02T12:31:26.000Z",
-      "lead": {
-        "id": 1826,
-        "urlHash": "u_tkjco4_aq0czi",
-        "url": "https://www.ithome.com/1/035/977.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片",
-        "rawBody": "IT之家 12 月 2 日消息，Qualcomm（高通）总裁兼首席执行官 Cristiano Amon（克里斯蒂亚诺・安蒙）近日在出席瑞银大会时确认，这家企业将在（明年）MWC 发布采用 HBC 架构的小尺寸芯片。安蒙称这款待发布的芯片在其手中会显得相当之小。其集成了 HBC 单元和主机 CPU，可作为智能手机或平板电脑的协处理器，也能服务于机器人和工业领域应用。HBC 是一种分离式架构，由 HBC 堆栈、主 SoC、连接两者的标准 2D 有机基板互连组成。HBC 堆栈底部是近内存加速器单元，其上则以 TSV（硅通孔）技术堆叠 LPDDR DRAM Die。IT之家了解到，HBC 实现了 0.33pJ / bit 的能效，较高通投资者日宣传水平改进 50%；HBC 启动初期的良率已达到 52%；高通考虑对外授权 HBC 技术，支持客户构建自定义芯片解决方案。此外，克里斯蒂亚诺・安蒙还称高通即将推出数据中心 CPU 飞龙 C1000 的 RISC-V 指令集版本。现有的 Dragonfly C1000 基于 Arm 指令集。相关阅读：《高通骁龙芯片将整合 HBC 架构：手机本地运行 AI 更快、更省电》",
-        "titleZh": "高通预告MWC发布HBC架构小尺寸芯片，可作机器人协处理器",
-        "summaryZh": "高通CEO安蒙确认将在明年MWC发布采用HBC分离式架构的小尺寸芯片，集成HBC单元与主机CPU，可作为手机或平板协处理器，也能服务机器人和工业领域。该架构能效达0.33pJ/bit，较高通投资者日宣传水平提升50%，初期良率52%，高通还考虑对外授权。",
-        "reasonZh": "对机器人硬件从业者而言，这是一条值得关注的芯片架构动向，HBC的低功耗近内存加速方案未来可能影响机器人端侧算力设计。",
-        "titleEn": "高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片",
-        "summaryEn": "IT之家 12 月 2 日消息，Qualcomm（高通）总裁兼首席执行官 Cristiano Amon（克里斯蒂亚诺・安蒙）近日在出席瑞银大会时确认，这家企业将在（明年）MWC 发布采用 HBC 架构的小尺寸芯片。安蒙称这款待发布的芯片在其手中会显得相当之小。其集成了 HBC 单元和主机 CPU，可作为智能手机或平板电脑的协处理器，也能服务于机器人和工业领域应用。HBC 是一种分离式架构，由 HBC 堆栈、主 SoC、连接两者的标准 2D 有机基板互连组成。HBC 堆栈底部是近内存加速器单元，其上则以 TSV…",
-        "tags": [
-          "芯片",
-          "HBC架构",
-          "高通",
-          "机器人硬件"
-        ],
-        "entities": [
-          "高通",
-          "Cristiano Amon",
-          "HBC",
-          "Dragonfly C1000"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-02-高通-cristiano-amon-tkjco4_a",
-        "heatScore": 1065,
-        "publishedAt": "2026-12-02T12:31:26.000Z",
-        "fetchedAt": "2026-12-02T18:00:22.904Z",
-        "enrichedAt": "2026-12-02T13:01:19.514Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 1826,
-          "url": "https://www.ithome.com/1/035/977.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "高通预告MWC发布HBC架构小尺寸芯片，可作机器人协处理器",
-          "rawTitle": "高通安蒙预告：将在 MWC 发布采用 HBC 架构的小尺寸芯片",
-          "aiScore": 70,
-          "publishedAt": "2026-12-02T12:31:26.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "u_i46pze_1i8az0e",
-      "heatScore": 924,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-02T17:34:07.000Z",
-      "lead": {
-        "id": 2175,
-        "urlHash": "u_i46pze_1i8az0e",
-        "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Enchanted Tools enters liquidation, seeks buyer",
-        "rawBody": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it seeks a buyer. Enchanted Tools said several strategic investors had shown strong commitment to the funding round, but the company was unable to close it. The notice did not identify the investors or say how much the company had sought to raise. Enchanted Tools closed a €15 million ($16.3M) seed round in February 2022, according to Crunchbase. Enchanted Tools has opened a call for bids to buy the company, with submissions due Dec. 11. It said it is looking for a buyer that can take over and develop its team, technology, and products. The company also said it had prospective customers ready to deploy Mirokaï after successful trials. It did not name those customers or say how many robots they planned to deploy. The liquidation comes less than six months after Enchanted Tools unveiled a new generation of Mirokaï. The robot paired an animated face and two arms with a rolling spherical base. Enchanted Tools designed it to greet and assist people in settings such as hospitals, hotels, airports, and stores. Mirokaï balanced on a single rolling sphere, allowing it to move in any direction without turning first. An early commercial example of this approach came in 2012, when Bossa Nova Robotics introduced mObi at RoboBusiness, an event now produced by The Robot Report. mObi used technology pioneered by Carnegie Mellon University roboticist Ralph Hollis in his Ballbot. Enchanted Tools applied the same principle to a service robot designed to greet and assist people in hospitals, hotels, airports, and stores. The June redesign tu…",
-        "titleZh": null,
-        "summaryZh": null,
-        "reasonZh": null,
-        "titleEn": "Enchanted Tools enters liquidation, seeks buyer",
-        "summaryEn": "Enchanted Tools, the French startup behind the Mirokaï service robot, said today it has entered judicial liquidation after failing to secure the funding it needed to keep operating. The company said operations will continue through mid-December while it see…",
-        "tags": [],
-        "entities": [],
-        "aiScore": null,
-        "isFeatured": false,
-        "storyKey": null,
-        "heatScore": 0,
-        "publishedAt": "2026-12-02T17:34:07.000Z",
-        "fetchedAt": "2026-12-02T18:00:21.237Z",
-        "enrichedAt": null,
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 2175,
-          "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": null,
-          "rawTitle": "Enchanted Tools enters liquidation, seeks buyer",
-          "aiScore": null,
-          "publishedAt": "2026-12-02T17:34:07.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-01-cnbc-ev:253",
-      "heatScore": 901,
-      "sourceCount": 4,
       "t1Count": 0,
       "maxScore": 78,
-      "latestPublishedAt": "2026-12-01T15:14:39.000Z",
+      "latestPublishedAt": "2026-12-04T00:24:25.000Z",
       "lead": {
-        "id": 220,
-        "urlHash": "ev:253",
-        "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-        "sourceKey": "community-hot",
-        "sourceName": "Community Pulse",
+        "id": 3195,
+        "urlHash": "u_12b8aoh_ptbx6j",
+        "url": "https://www.ithome.com/1/036/263.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "China restricts exports of humanoid robots – and underlying tech",
-        "rawBody": "3 points on Hacker News",
-        "titleZh": "中国限制人形机器人及底层技术出口，引发行业关注",
-        "summaryZh": "据CNBC报道，中国已对人形机器人及其底层技术实施出口限制。该消息在Hacker News引发讨论，涉及机器人本体与相关核心技术的跨境流动。",
-        "reasonZh": "对从业者而言，出口管制可能影响人形机器人供应链、海外合作与产品出海节奏，需关注后续细则。",
-        "titleEn": "China restricts exports of humanoid robots and underlying tech",
-        "summaryEn": "CNBC reports that China has imposed export restrictions on humanoid robots and their underlying technologies, drawing discussion on Hacker News.",
+        "rawTitle": "何小鹏：小鹏人形机器人定价将超 30 万元，利润率可能在 50% 左右",
+        "rawBody": "IT之家 12 月 3 日消息，据财联社 12 月 3 日报道，小鹏集团董事长兼 CEO 何小鹏最新表示，小鹏的人形机器人定价将超过 30 万元人民币（4.5 万美元），其利润率可能在 50% 左右。何小鹏预测，未来 3 至 5 年，小鹏人形机器人业务的利润有望超过汽车业务。按目前生产计划，约 98% 的机器人将供外部商业合作伙伴使用；门店导购、博物馆导览等服务场景现阶段更具经济性，未来可逐步拓展至工业应用。IT之家注意到，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中曾谈到了小鹏机器人。他表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上，机器人产品 IRON 已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。此外，产品设计已兼顾海外多语言、安全、隐私合规要求，将先在国内交付，再拓展海外市场。在 2026 广州车展期间，小鹏 IRON 人形机器人亲自主持了小鹏的发布会。何小鹏表示，这可能是历史上第一次由机器人在车展进行新车发布。小鹏 IRON 机器人在 2026 广州车展首次上岗，多台机器人在现场接待、导购、导览，用户可以直接和 IRON 近距离互动。目前，小鹏 IRON 正在进入上市准备的最后阶段，计划 2027 年 1 月进入硬件量产，2027 年第二季度正式对外发布。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/11/c437f932-b7aa-4ae9-97c3-1a2b60e59e38.jpg",
+        "titleZh": "何小鹏：小鹏人形机器人定价超30万元，利润率约50%",
+        "summaryZh": "何小鹏透露小鹏人形机器人定价将超过30万元人民币，利润率可能在50%左右，并预测未来3至5年该业务利润有望超过汽车业务。约98%的机器人将供外部商业合作伙伴使用，先落地门店导购、博物馆导览等场景，计划2027年1月硬件量产、第二季度正式发布。",
+        "reasonZh": "这是头部车企首次公开人形机器人的定价区间与盈利预期，为从业者判断人形机器人商业化节奏和成本结构提供了直接参考。",
+        "titleEn": "何小鹏：小鹏人形机器人定价将超 30 万元，利润率可能在 50% 左右",
+        "summaryEn": "IT之家 12 月 3 日消息，据财联社 12 月 3 日报道，小鹏集团董事长兼 CEO 何小鹏最新表示，小鹏的人形机器人定价将超过 30 万元人民币（4.5 万美元），其利润率可能在 50% 左右。何小鹏预测，未来 3 至 5 年，小鹏人形机器人业务的利润有望超过汽车业务。按目前生产计划，约 98% 的机器人将供外部商业合作伙伴使用；门店导购、博物馆导览等服务场景现阶段更具经济性，未来可逐步拓展至工业应用。IT之家注意到，小鹏集团董事长、CEO 何小鹏在 2026 广州车展期间的活动中曾谈到了小鹏机器人。他…",
         "tags": [
           "人形机器人",
-          "出口管制",
-          "行业动态"
+          "商业落地",
+          "定价",
+          "小鹏"
         ],
         "entities": [
-          "CNBC"
+          "小鹏",
+          "何小鹏",
+          "IRON"
         ],
         "aiScore": 78,
         "isFeatured": true,
-        "storyKey": "st-2026-12-01-cnbc-ev:253",
-        "heatScore": 974,
-        "publishedAt": "2026-12-01T15:14:39.000Z",
-        "fetchedAt": "2026-12-01T15:14:39.000Z",
-        "enrichedAt": "2026-12-01T22:01:02.720Z",
+        "storyKey": "st-2026-12-03-小鹏-何小鹏-12b8aoh_",
+        "heatScore": 1172,
+        "publishedAt": "2026-12-03T06:54:41.000Z",
+        "fetchedAt": "2026-12-03T10:00:21.711Z",
+        "enrichedAt": "2026-12-03T07:01:30.674Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 220,
-          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-          "sourceName": "Community Pulse",
+          "id": 3195,
+          "url": "https://www.ithome.com/1/036/263.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "中国限制人形机器人及底层技术出口，引发行业关注",
-          "rawTitle": "China restricts exports of humanoid robots – and underlying tech",
+          "titleZh": "何小鹏：小鹏人形机器人定价超30万元，利润率约50%",
+          "rawTitle": "何小鹏：小鹏人形机器人定价将超 30 万元，利润率可能在 50% 左右",
           "aiScore": 78,
-          "publishedAt": "2026-12-01T15:14:39.000Z"
+          "publishedAt": "2026-12-03T06:54:41.000Z"
         },
         {
-          "id": 490,
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
-          "sourceName": "Ars Technica",
+          "id": 4533,
+          "url": "https://www.ifanr.com/1698418",
+          "sourceName": "爱范儿",
           "sourceTier": "T2",
-          "titleZh": "中国拟年底前限制机器人及一体化关节出口，特斯拉Optimus供应链承压",
-          "rawTitle": "China’s new export rules may block US access to robotics hardware",
-          "aiScore": 78,
-          "publishedAt": "2026-11-30T22:07:30.000Z"
-        },
-        {
-          "id": 162,
-          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-          "sourceName": "Robotics RSS",
-          "sourceTier": "T2",
-          "titleZh": "中国对部分机器人及核心部件实施出口管制，全球供应链或受扰动",
-          "rawTitle": "China imposes export controls on robotics",
-          "aiScore": 78,
-          "publishedAt": "2026-11-30T21:04:29.000Z"
-        },
-        {
-          "id": 251,
-          "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": "中国对高性能机器人及灵巧手实施出口管制，12月29日生效",
-          "rawTitle": "China imposes export controls on robotics",
-          "aiScore": 78,
-          "publishedAt": "2026-11-30T21:04:29.000Z"
+          "titleZh": "何小鹏预计人形机器人IRON售价超30万元",
+          "rawTitle": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+          "aiScore": 76,
+          "publishedAt": "2026-12-04T00:24:25.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-02-nvidia-aerial-sense-1v7l69v_",
-      "heatScore": 848,
+      "storyKey": "st-2026-12-04-agility-robotics-digit-dwvaj1_1",
+      "heatScore": 1302,
+      "sourceCount": 2,
+      "t1Count": 0,
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-03T23:39:37.000Z",
+      "lead": {
+        "id": 4463,
+        "urlHash": "u_14jwzjn_kyudfk",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+        "rawBody": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digit humanoid robot into an autonomous aircraft inspection system, marking a significant expansion of humanoid robotics into military maintenance and logistics. The 18-month project will bring together aerial robots, quadruped robots and humanoid robots at the Warner Robins […]",
+        "imageUrl": null,
+        "titleZh": "Asylon获美空军数百万美元合同，将Agility人形机器人Digit用于飞机检测",
+        "summaryZh": "美国空军授予Asylon Robotics数百万美元合同，把Agility Robotics的Digit人形机器人整合进自主飞机检测系统。这个为期18个月的项目将在Warner Robins汇集空中机器人、四足机器人和人形机器人，是人形机器人进入军事维护与后勤领域的重要扩展。",
+        "reasonZh": "对从业者而言，这是人形机器人从工厂走向军方维护场景的落地信号，可观察多形态机器人协同检测的工程路径与商业化节奏。",
+        "titleEn": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility's humanoid robot into aircraft inspections",
+        "summaryEn": "Asylon Robotics has been awarded a multi-million-dollar US Air Force contract to integrate Agility Robotics' Digit humanoid into an autonomous aircraft inspection system. The 18-month project will combine aerial, quadruped and humanoid robots at Warner Robins, extending humanoid robotics into military maintenance and logistics.",
+        "tags": [
+          "人形机器人",
+          "军事落地",
+          "飞机检测",
+          "多机器人协同"
+        ],
+        "entities": [
+          "Asylon Robotics",
+          "Agility Robotics",
+          "Digit",
+          "U.S. Air Force"
+        ],
+        "aiScore": 78,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-04-agility-robotics-digit-dwvaj1_1",
+        "heatScore": 1402,
+        "publishedAt": "2026-12-03T23:39:37.000Z",
+        "fetchedAt": "2026-12-04T02:00:23.120Z",
+        "enrichedAt": "2026-12-04T00:01:41.467Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4463,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Asylon获美空军数百万美元合同，将Agility人形机器人Digit用于飞机检测",
+          "rawTitle": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+          "aiScore": 78,
+          "publishedAt": "2026-12-03T23:39:37.000Z"
+        },
+        {
+          "id": 4438,
+          "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections",
+          "sourceName": "The Robot Report",
+          "sourceTier": "T2",
+          "titleZh": "Agility人形机器人Digit将进驻美空军基地执行飞机检测",
+          "rawTitle": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+          "aiScore": 76,
+          "publishedAt": "2026-12-03T22:58:50.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-04-counterpoint-research-智元-18e91h0_",
+      "heatScore": 1033,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
-      "latestPublishedAt": "2026-12-02T06:59:50.000Z",
+      "latestPublishedAt": "2026-12-03T22:45:39.000Z",
       "lead": {
-        "id": 1433,
-        "urlHash": "u_1v7l69v_twit1p",
-        "url": "https://www.ithome.com/1/035/208.htm",
+        "id": 4470,
+        "urlHash": "u_18e91h0_ictwjc",
+        "url": "https://www.ithome.com/1/036/682.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "砍掉昂贵雷达硬件！英伟达推出 Aerial Sense，用现有 5G 信号就能实现空间感知",
-        "rawBody": "IT之家 12 月 1 日消息，美国当地时间 12 月 1 日在华盛顿召开的 GTC 活动中，英伟达发布全新开源技术组合 NVIDIA Aerial Sense。该技术无需额外部署专用雷达硬件，可利用 5G 及未来 6G 通信信号，对物体进行检测、追踪和定位，推动无线网络从连接工具向实体人工智能感知平台演进。IT之家援引博文介绍，Aerial Sense 整合了无线数据接入、GPU 加速信号处理和人工智能感知算法，可将 AI 无线接入网基础设施转化为高保真感知平台。该组合包含软件、开发者工具、数据集及示例应用，帮助开发者构建和评估无线感知服务。在技术能力上，Aerial Sense 采用包括神经网络动目标指示（Neural MTI）在内的人工智能方法，用于识别和追踪移动目标。英伟达估算，相较于未经加速的通信感知一体化方法，其目标检测准确率最高可达到后者的 1.4 倍。该技术提供用户设备感知、分布式单元感知、多模态感知及无线单元感知四类开发入口，可融合射频信号与摄像头、红外等数据，支持开发者面向不同场景构建应用。英伟达表示，相关能力有望应用于政府运营、机器人导航和体育场馆体验等领域。业内认为，通信感知一体化是 5G 向 6G 演进的重要方向之一。若通信基站与终端信号能够在承载通信业务的同时承担部分感知功能，运营商或可在不大规模新增专用雷达设备的条件下，拓展交通监测、环境感知、智能安防及低空经济等应用场景。",
-        "titleZh": "英伟达开源Aerial Sense：用5G信号实现空间感知，无需专用雷达",
-        "summaryZh": "英伟达发布开源技术组合Aerial Sense，利用现有5G及未来6G通信信号对物体进行检测、追踪和定位，无需额外部署专用雷达硬件。官方称其神经网络动目标指示方法的目标检测准确率最高可达未加速通信感知一体化方案的1.4倍。",
-        "reasonZh": "对机器人从业者而言，这提供了一条复用通信基础设施做环境感知的开源新路径，可关注其数据集与开发入口在导航场景的落地潜力。",
-        "titleEn": "NVIDIA Open-Sources Aerial Sense for 5G-Based Spatial Sensing Without Dedicated Radar",
-        "summaryEn": "NVIDIA released Aerial Sense, an open-source stack that uses existing 5G and future 6G signals to detect, track and localize objects without dedicated radar hardware. NVIDIA estimates its Neural MTI approach can reach up to 1.4x the detection accuracy of unaccelerated integrated sensing and communication methods.",
+        "category": "industry",
+        "rawTitle": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
+        "rawBody": "IT之家 12 月 4 日消息，全球人形机器人市场在 2026 年第三季度延续扩张态势。根据 Counterpoint Research 人形机器人追踪数据，该季度全球人形机器人出货量突破 16000 台，带动 2026 年全年累计出货量超过 38000 台。驱动市场增长的动力正在发生转变：面向公园、门店、公共场所在线服务消费者的部署场景，贡献了本轮绝大部分增量。2026 年第三季度，智元 以 28.8% 的出货份额位居全球第一，正在加速服务与导览类场景的落地部署，其在长隆主题公园的部署规模预计到年底将扩展至约 1000 台；同时智元 G 系列通过与龙旗科技、均胜电子等企业合作，在工业场景中持续推进，承担上下料、装配等工位工作，生产率贡献稳步提升。宇树科技以 26.1% 的份额位列第二，G1 系列是其当前核心出货主力，在科研、教育与开发者社群中拥有显著的先发优势，但商业服务类客户占比低于行业同行，需求仍以小批量采购、用于娱乐与研究目的的客户为主。优必选是本季度排名变动最显著的厂商，以 19.8% 的份额升至第三，新晋仿生系列助力交付规模提升，该系列主打服务应用场景，覆盖前台接待、导览讲解、展会展示与公共互动等方向，拟人化外观与自然交互能力形成了工业级功能平台不具备的商业价值。U1 系列与主要面向汽车、3C 制造领域的 Walker S 系列形成互补，公司已将 2026 年 Walker S 系列的出货指引上调至 5000 台。银河通用以 5.0% 的份额位列第四，零售类部署规模持续扩大，其无人零售业态「银河太空舱」正在全国范围拓展，与美团合作的智慧药店项目已从试点阶段转入门店日常运营。零售是人形机器人落地要求极高的首发市场，SKU 周转频率与全天候运营要求会暴露实验室基准测试无法覆盖的可靠性短板，银河通用的技术路线是将自研的 AstraBrain 系统与门店运营深度绑定，基于真实交易数据持续迭代，同时逐步向工业应用方向延伸。Booster Robotics 以 5.3% 的份额首次进入全球出货量前五，其出货基本盘来自开发者、教育与竞技机器人市场，亲民的定价与开放可编程特性为其带来了持续的机构客户复购订单。本季度出货排名前五的厂商合计占据 85.0% 的市场份额，与 2026 年上半年 86% 的集中度水平基本持平。Counterpoint Research 副总监 Ethan Qi 评论应用趋势时表示，服务与导览类场景是本轮出货增长的核心来源，主题公园、文旅景点、零售药店、接待导览等领域已经出现明确的规模化部署；智能制造、仓储物流类场景仍处于概念验证阶段的部署推进，预计 2027 年上半年将在物流企业、消费电子与汽车供应链领域出现更明显的增长。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/1be42273-f2cc-4a0f-a57f-203c10438d72.png",
+        "titleZh": "Counterpoint：Q3全球人形机器人出货破1.6万台，智元份额28.8%居首",
+        "summaryZh": "Counterpoint数据显示，2026年第三季度全球人形机器人出货量突破16000台，全年累计超38000台，公园、门店等面向消费者的服务场景贡献了主要增量。智元以28.8%份额居首，宇树26.1%次之，优必选凭仿生系列升至19.8%第三。",
+        "reasonZh": "这份出货份额与场景分布数据，可帮助从业者判断人形机器人商业化重心正从科研教育转向服务导览与零售落地。",
+        "titleEn": "Counterpoint: Global Humanoid Robot Shipments Top 16,000 in Q3, AgiBot Leads with 28.8% Share",
+        "summaryEn": "Counterpoint data shows global humanoid robot shipments exceeded 16,000 units in Q3 2026, with full-year cumulative shipments surpassing 38,000; consumer-facing service scenarios such as parks and stores drove most of the growth. AgiBot led with a 28.8% share, Unitree followed at 26.1%, and UBTECH rose to third at 19.8% on its bionic series.",
         "tags": [
-          "开源",
-          "通信感知一体化",
-          "空间感知",
-          "英伟达"
+          "人形机器人",
+          "行业数据",
+          "出货量",
+          "商业落地"
         ],
         "entities": [
-          "NVIDIA",
-          "Aerial Sense",
-          "Neural MTI"
+          "Counterpoint Research",
+          "智元",
+          "宇树科技",
+          "优必选"
         ],
         "aiScore": 76,
         "isFeatured": true,
-        "storyKey": "st-2026-12-02-nvidia-aerial-sense-1v7l69v_",
-        "heatScore": 1120,
-        "publishedAt": "2026-12-02T06:59:50.000Z",
-        "fetchedAt": "2026-12-02T10:00:21.021Z",
-        "enrichedAt": "2026-12-02T08:01:27.666Z",
+        "storyKey": "st-2026-12-04-counterpoint-research-智元-18e91h0_",
+        "heatScore": 1112,
+        "publishedAt": "2026-12-03T22:45:39.000Z",
+        "fetchedAt": "2026-12-04T02:00:22.522Z",
+        "enrichedAt": "2026-12-04T00:01:47.416Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 1433,
-          "url": "https://www.ithome.com/1/035/208.htm",
+          "id": 4470,
+          "url": "https://www.ithome.com/1/036/682.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "英伟达开源Aerial Sense：用5G信号实现空间感知，无需专用雷达",
-          "rawTitle": "砍掉昂贵雷达硬件！英伟达推出 Aerial Sense，用现有 5G 信号就能实现空间感知",
+          "titleZh": "Counterpoint：Q3全球人形机器人出货破1.6万台，智元份额28.8%居首",
+          "rawTitle": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
           "aiScore": 76,
-          "publishedAt": "2026-12-02T06:59:50.000Z"
+          "publishedAt": "2026-12-03T22:45:39.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-02-三星电子-三星sdi-160959o_",
-      "heatScore": 828,
+      "storyKey": "st-2026-12-03-pia-automation-siemens-1nwef9j_",
+      "heatScore": 1022,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-03T22:21:17.000Z",
+      "lead": {
+        "id": 4392,
+        "urlHash": "u_1nwef9j_hydcea",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "PIA Automation and Siemens test humanoid robot on live production line",
+        "rawBody": "PIA Automation is working with Siemens to test AI-powered humanoid robotics under real-world manufacturing conditions at the German industrial technology giant’s Amberg plant, with the aim of achieving full industrial readiness in the first half of 2027. The joint proof-of-concept project involves integrating PIA Automation’s I-Bot 2.0 humanoid robot into an existing production line to […]",
+        "imageUrl": null,
+        "titleZh": "PIA Automation与西门子将I-Bot 2.0人形机器人接入真实产线测试",
+        "summaryZh": "PIA Automation与西门子在西门子安贝格工厂开展概念验证，把I-Bot 2.0人形机器人集成到现有生产线中，在真实制造条件下测试AI人形机器人。双方目标是在2027年上半年实现完全工业就绪。",
+        "reasonZh": "这是人形机器人进入真实产线验证的落地案例，对关注工业部署节奏与集成难点的从业者有参考价值。",
+        "titleEn": "PIA Automation and Siemens test humanoid robot on live production line",
+        "summaryEn": "PIA Automation is working with Siemens to test its I-Bot 2.0 humanoid robot on an existing production line at Siemens' Amberg plant, aiming for full industrial readiness in the first half of 2027.",
+        "tags": [
+          "人形机器人",
+          "工业落地",
+          "产线测试"
+        ],
+        "entities": [
+          "PIA Automation",
+          "Siemens",
+          "I-Bot 2.0"
+        ],
+        "aiScore": 76,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-03-pia-automation-siemens-1nwef9j_",
+        "heatScore": 1131,
+        "publishedAt": "2026-12-03T22:21:17.000Z",
+        "fetchedAt": "2026-12-03T23:00:23.299Z",
+        "enrichedAt": "2026-12-03T23:01:23.031Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4392,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "PIA Automation与西门子将I-Bot 2.0人形机器人接入真实产线测试",
+          "rawTitle": "PIA Automation and Siemens test humanoid robot on live production line",
+          "aiScore": 76,
+          "publishedAt": "2026-12-03T22:21:17.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-04-minimal-bot-1p8gsbb_",
+      "heatScore": 979,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 68,
-      "latestPublishedAt": "2026-12-02T09:16:00.000Z",
+      "latestPublishedAt": "2026-12-03T23:56:13.000Z",
       "lead": {
-        "id": 1600,
-        "urlHash": "u_160959o_qaa55k",
-        "url": "https://www.ithome.com/1/035/803.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
+        "id": 4461,
+        "urlHash": "u_1p8gsbb_geddjv",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/minimal-launches-autonomous-delivery-vehicle-built-in-london-and-trained-on-uk-national-ai-supercomputer/108022",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
-        "rawBody": "IT之家 12 月 2 日消息，据韩媒 The Elec 今天报道，业内人士透露，三星电子计划明年推出的人形机器人将采用双电池组设计，电芯将由三星 SDI 提供。IT之家从原报道了解到，该机器人或将使用 2170 圆柱电池，直径为 21 毫米，高度为 70 毫米，每组电池约包含 40 颗电芯。单颗电芯容量为 5000mAh，每组电池的能量约为 700 至 800Wh。安装两组电池后，机器人的总电池容量预计将达到 1.4 至 1.6kWh。考虑到该人形机器人的续航时间约为 2 至 4 小时，采用双电池组设计，应该能够较好地胜任长时间工作需求。如果附近设有充电站，更换电池大约需要 10 分钟。三星 SDI 生产的电芯主要面向电动工具和无线吸尘器等产品。其中，50S 型号适用于高功率应用。据悉，三星 SDI 未来还计划采用无极耳结构。",
-        "titleZh": "三星人形机器人传采用双电池组设计，续航2至4小时",
-        "summaryZh": "韩媒The Elec称，三星计划明年推出的人形机器人将采用两组三星SDI提供的2170圆柱电芯电池，总容量约1.4至1.6kWh，续航约2至4小时。双电池组设计支持约10分钟快速换电，以应对长时间作业需求。",
-        "reasonZh": "这是三星人形机器人电池方案的早期供应链消息，对关注人形机器人续航与换电设计的从业者有参考价值，但尚未获官方确认。",
-        "titleEn": "Samsung's humanoid robot reportedly to use dual battery packs with 2-4 hour runtime",
-        "summaryEn": "Korean media The Elec reports that Samsung's planned humanoid robot will use two battery packs built from Samsung SDI 2170 cylindrical cells, totaling roughly 1.4-1.6 kWh for about 2-4 hours of runtime. The dual-pack design allows a battery swap in about 10 minutes.",
+        "category": "industry",
+        "rawTitle": "Minimal launches autonomous delivery vehicle built in London and trained on UK national AI supercomputer",
+        "rawBody": "Minimal, a London-based physical AI technology company, has launched Bot, a compact autonomous electric delivery vehicle designed to operate on public roads rather than sidewalks. Designed and manufactured at the company’s factory in Park Royal, West London, Bot is scheduled to begin on-road trials in the second quarter of 2027, with commercial rollouts planned for […]",
+        "imageUrl": null,
+        "titleZh": "伦敦公司Minimal发布公路自动驾驶配送车Bot，2027年二季度路测",
+        "summaryZh": "伦敦物理AI公司Minimal推出紧凑型纯电自动驾驶配送车Bot，设计用于公共道路而非人行道，在伦敦西区Park Royal工厂设计制造。该车基于英国国家AI超算训练，计划2027年二季度启动道路测试，随后推进商业化部署。",
+        "reasonZh": "对从业者而言，这是一条欧洲本土自动驾驶配送车从制造到超算训练的落地进展，可关注其公路路权路线与2027年路测节点。",
+        "titleEn": "Minimal launches autonomous delivery vehicle built in London and trained on UK national AI supercomputer",
+        "summaryEn": "London-based physical AI company Minimal has launched Bot, a compact autonomous electric delivery vehicle designed for public roads rather than sidewalks, built at its Park Royal factory in West London. Trained on the UK national AI supercomputer, Bot is scheduled to begin on-road trials in Q2 2027 ahead of commercial rollouts.",
         "tags": [
-          "人形机器人",
-          "电池",
-          "三星",
-          "供应链"
+          "自动驾驶",
+          "配送车",
+          "商业落地"
         ],
         "entities": [
-          "三星电子",
-          "三星SDI",
-          "The Elec"
+          "Minimal",
+          "Bot"
         ],
         "aiScore": 68,
         "isFeatured": false,
-        "storyKey": "st-2026-12-02-三星电子-三星sdi-160959o_",
-        "heatScore": 1034,
-        "publishedAt": "2026-12-02T09:16:00.000Z",
-        "fetchedAt": "2026-12-02T13:00:21.143Z",
-        "enrichedAt": "2026-12-02T10:01:27.189Z",
+        "storyKey": "st-2026-12-04-minimal-bot-1p8gsbb_",
+        "heatScore": 1053,
+        "publishedAt": "2026-12-03T23:56:13.000Z",
+        "fetchedAt": "2026-12-04T02:00:23.120Z",
+        "enrichedAt": "2026-12-04T00:01:35.452Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 1600,
-          "url": "https://www.ithome.com/1/035/803.htm",
-          "sourceName": "IT之家",
+          "id": 4461,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/minimal-launches-autonomous-delivery-vehicle-built-in-london-and-trained-on-uk-national-ai-supercomputer/108022",
+          "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "三星人形机器人传采用双电池组设计，续航2至4小时",
-          "rawTitle": "消息称三星人形机器人将采用双电池组设计，续航 2-4 小时",
+          "titleZh": "伦敦公司Minimal发布公路自动驾驶配送车Bot，2027年二季度路测",
+          "rawTitle": "Minimal launches autonomous delivery vehicle built in London and trained on UK national AI supercomputer",
           "aiScore": 68,
-          "publishedAt": "2026-12-02T09:16:00.000Z"
+          "publishedAt": "2026-12-03T23:56:13.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-02-nvidia-kari-briski-19i3ioj_",
-      "heatScore": 793,
+      "storyKey": "st-2026-12-03-boston-dynamics-stretch-u1galu_1",
+      "heatScore": 937,
       "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-01T23:13:57.000Z",
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-03T19:13:02.000Z",
       "lead": {
-        "id": 729,
-        "urlHash": "u_19i3ioj_161jhw4",
-        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
-        "sourceKey": "nvidia-blog",
-        "sourceName": "NVIDIA Robotics",
-        "sourceTier": "T1",
+        "id": 4177,
+        "urlHash": "u_u1galu_1rwxbb5",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-        "rawBody": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.” That raises a question for every organization, Briski said: “Who owns that intelligence behind the software?” The publishers of the 2,000 most-downloaded open models on Hugging Face are “all over the place, coming from everywhere. They’re everybody,” she said, calling out researchers, startups, model optimizers, enterprises and individuals running local intelligence. NVIDIA partners across industries are using open models for: protein design for drug discovery, optimizing logistics for national security, saving languages from extinction, designing silicon faster, forecasting weather and more. Read All NVIDIA GTC Washington, D.C., Announcements NVIDIA Provides Open Models Across Domains NVIDIA treats open models like its CUDA-X libraries, Briski said, releasing datasets, training recipes and frameworks along with weights. The company’s open families span Earth-2 for physics, Alpamayo for autonomous vehicles, GR00T for robotics, BioNeMo for biology and Cosmos for world simulation. In particular, Briski highlighted the new BioNeMo RFD4-Proteina protein design model and announced NVIDIA Nemotron 4 for long-running coding and enterprise agents, starting with Nemotron 4 Super in early 2027. Open Models Enable Custom Super Intelligence “The power of open models is that the intelligence isn’t fixed,” Briski said. Post-training is where the model can learn a user’s speci…",
-        "titleZh": "英伟达Kari Briski：开放模型正推动软件开发根本性转变",
-        "summaryZh": "英伟达开放模型与软件副总裁Kari Briski在GTC华盛顿站指出，软件开发正从编写逻辑指令转向能推理、思考和行动的软件。她提到GR00T机器人模型、Cosmos世界模拟等开放模型家族，并预告Nemotron 4 Super将于2027年初推出。",
-        "reasonZh": "对机器人从业者而言，这条消息确认英伟达GR00T等开放模型路线持续投入，但缺少具体技术细节与时间表，参考价值偏行业方向判断。",
-        "titleEn": "NVIDIA's Kari Briski: Open Models Are Driving a 'Fundamental Shift in Developing and Building Software'",
-        "summaryEn": "NVIDIA VP Kari Briski said at GTC Washington, D.C. that software development is shifting from programmed logic to software that reasons and acts toward goals. She highlighted open model families including GR00T for robotics and Cosmos for world simulation, and announced Nemotron 4 Super for early 2027.",
+        "rawTitle": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes",
+        "rawBody": "Boston Dynamics says its Stretch warehouse robots have autonomously unloaded more than 50 million boxes across commercial customer sites, marking a major milestone in the adoption of logistics automation. The company’s global fleet of Stretch robots is now unloading approximately 800,000 cases a week, with installations across North America and Europe. Customers include DHL, Gap, […]",
+        "imageUrl": null,
+        "titleZh": "波士顿动力Stretch机器人自主卸货突破5000万箱",
+        "summaryZh": "波士顿动力宣布其Stretch仓储机器人已在商业客户站点自主卸载超5000万个箱子，全球机队每周约处理80万件货物。客户包括DHL、Gap等，部署覆盖北美和欧洲。",
+        "reasonZh": "这是仓储物流自动化规模化落地的关键数据点，为评估移动操作机器人的真实商业价值提供参考。",
+        "titleEn": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes",
+        "summaryEn": "Boston Dynamics announced its Stretch warehouse robots have autonomously unloaded over 50 million boxes at commercial customer sites, with the global fleet now handling roughly 800,000 cases per week across North America and Europe.",
         "tags": [
-          "开放模型",
-          "英伟达",
-          "GR00T",
-          "行业动态"
+          "仓储机器人",
+          "物流自动化",
+          "商业落地"
         ],
         "entities": [
-          "NVIDIA",
-          "Kari Briski",
-          "GR00T",
-          "Cosmos"
+          "Boston Dynamics",
+          "Stretch",
+          "DHL",
+          "Gap"
         ],
-        "aiScore": 68,
+        "aiScore": 76,
         "isFeatured": true,
-        "storyKey": "st-2026-12-02-nvidia-kari-briski-19i3ioj_",
-        "heatScore": 1307,
-        "publishedAt": "2026-12-01T23:13:57.000Z",
-        "fetchedAt": "2026-12-02T18:00:21.179Z",
-        "enrichedAt": "2026-12-02T00:01:29.958Z",
+        "storyKey": "st-2026-12-03-boston-dynamics-stretch-u1galu_1",
+        "heatScore": 1126,
+        "publishedAt": "2026-12-03T19:13:02.000Z",
+        "fetchedAt": "2026-12-03T22:00:22.950Z",
+        "enrichedAt": "2026-12-03T20:01:28.876Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 729,
-          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "英伟达Kari Briski：开放模型正推动软件开发根本性转变",
-          "rawTitle": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+          "id": 4177,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "波士顿动力Stretch机器人自主卸货突破5000万箱",
+          "rawTitle": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes",
+          "aiScore": 76,
+          "publishedAt": "2026-12-03T19:13:02.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-04-unbox-robotics-budde-group-u4dp48_j",
+      "heatScore": 917,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-04T00:08:32.000Z",
+      "lead": {
+        "id": 4536,
+        "urlHash": "u_u4dp48_jy3qa4",
+        "url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
+        "rawBody": "Unbox Robotics, an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe. The partnership combines Unbox Robotics’ modular robotic sortation technology with Budde Group’s nearly 75 years of experience in logistics automation and systems integration. Europe is […]",
+        "imageUrl": null,
+        "titleZh": "Unbox Robotics与Budde Group合作，借模块化分拣机器人拓展欧洲仓储市场",
+        "summaryZh": "印度仓储机器人公司Unbox Robotics与德国物流技术企业Budde Group达成战略合作，将其模块化机器人分拣系统与后者近75年的物流自动化集成经验结合，共同开拓欧洲市场。",
+        "reasonZh": "对从业者而言，这是印度仓储机器人方案商借欧洲本土集成商渠道落地的典型出海路径，可关注其模块化分拣方案在欧洲仓储场景的适配进展。",
+        "titleEn": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
+        "summaryEn": "India-based Unbox Robotics has formed a strategic partnership with German intralogistics firm Budde Group to expand its modular robotic sortation systems across Europe, combining its technology with Budde's nearly 75 years of logistics automation and systems integration experience.",
+        "tags": [
+          "仓储机器人",
+          "商业落地",
+          "分拣系统",
+          "出海"
+        ],
+        "entities": [
+          "Unbox Robotics",
+          "Budde Group"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-04-unbox-robotics-budde-group-u4dp48_j",
+        "heatScore": 960,
+        "publishedAt": "2026-12-04T00:08:32.000Z",
+        "fetchedAt": "2026-12-04T02:00:23.120Z",
+        "enrichedAt": "2026-12-04T01:01:24.291Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4536,
+          "url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Unbox Robotics与Budde Group合作，借模块化分拣机器人拓展欧洲仓储市场",
+          "rawTitle": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
+          "aiScore": 62,
+          "publishedAt": "2026-12-04T00:08:32.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-04-applied-impact-robotics-chrysalix-venture-capital-",
+      "heatScore": 907,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-03T23:44:28.000Z",
+      "lead": {
+        "id": 4462,
+        "urlHash": "u_94levr_18av2o8",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
+        "rawBody": "Applied Impact Robotics has raised $5 million in Series A funding to advance the development and commercialization of a robot designed to inspect crude oil storage tanks without interrupting operations or requiring workers to enter the tanks. The funding round was led by Chrysalix Venture Capital, with participation from new investor Cottonwood Technology Fund, alongside […]",
+        "imageUrl": null,
+        "titleZh": "Applied Impact Robotics获500万美元A轮融资，推进储油罐检测机器人商业化",
+        "summaryZh": "Applied Impact Robotics完成500万美元A轮融资，由Chrysalix Venture Capital领投，Cottonwood Technology Fund参投。资金将用于推进一款储油罐检测机器人的开发与商业化，该机器人可在不中断运营、无需人员进罐的情况下完成原油储罐检测。",
+        "reasonZh": "对从业者而言，这是特种检测机器人细分赛道的一笔早期融资，可作为工业巡检机器人商业化路径的参考案例。",
+        "titleEn": "Applied Impact Robotics raises $5M Series A to commercialize oil tank inspection robot",
+        "summaryEn": "Applied Impact Robotics has raised $5 million in Series A funding led by Chrysalix Venture Capital, with Cottonwood Technology Fund participating. The funding will advance development and commercialization of a robot that inspects crude oil storage tanks without interrupting operations or requiring workers to enter the tanks.",
+        "tags": [
+          "工业机器人",
+          "检测机器人",
+          "融资",
+          "商业化"
+        ],
+        "entities": [
+          "Applied Impact Robotics",
+          "Chrysalix Venture Capital",
+          "Cottonwood Technology Fund"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-04-applied-impact-robotics-chrysalix-venture-capital-",
+        "heatScore": 976,
+        "publishedAt": "2026-12-03T23:44:28.000Z",
+        "fetchedAt": "2026-12-04T02:00:23.120Z",
+        "enrichedAt": "2026-12-04T00:01:37.981Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4462,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Applied Impact Robotics获500万美元A轮融资，推进储油罐检测机器人商业化",
+          "rawTitle": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
+          "aiScore": 62,
+          "publishedAt": "2026-12-03T23:44:28.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-03-lg-cloid-16j50v8_",
+      "heatScore": 893,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-03T17:29:09.000Z",
+      "lead": {
+        "id": 4033,
+        "urlHash": "u_16j50v8_e5vzdu",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
+        "rawBody": "LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence. The company will introduce the robot during its LG World Premiere press conference on January 5, ahead of the official […]",
+        "imageUrl": null,
+        "titleZh": "LG将于CES 2027发布双足人形机器人CLOiD",
+        "summaryZh": "LG电子宣布将在2027年CES展会上推出双足版CLOiD人形机器人，进一步加码机器人与物理AI领域。该机器人将于1月5日的LG全球发布会亮相。",
+        "reasonZh": "对从业者而言，这是LG从家电巨头向人形机器人本体延伸的重要信号，可关注其双足形态与物理AI路线。",
+        "titleEn": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
+        "summaryEn": "LG Electronics will unveil a bipedal version of its CLOiD humanoid robot at CES 2027, expanding its push into robotics and physical AI. The robot debuts at the LG World Premiere on January 5.",
+        "tags": [
+          "人形机器人",
+          "双足机器人",
+          "CES",
+          "物理AI"
+        ],
+        "entities": [
+          "LG",
+          "CLOiD",
+          "CES 2027"
+        ],
+        "aiScore": 76,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-03-lg-cloid-16j50v8_",
+        "heatScore": 1135,
+        "publishedAt": "2026-12-03T17:29:09.000Z",
+        "fetchedAt": "2026-12-03T22:00:22.950Z",
+        "enrichedAt": "2026-12-03T18:01:14.589Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4033,
+          "url": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "LG将于CES 2027发布双足人形机器人CLOiD",
+          "rawTitle": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
+          "aiScore": 76,
+          "publishedAt": "2026-12-03T17:29:09.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-03-e-con-systems-darsi-ultra-zaht5b_2",
+      "heatScore": 883,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-03T20:12:30.000Z",
+      "lead": {
+        "id": 4224,
+        "urlHash": "u_zaht5b_2imyok",
+        "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform",
+        "sourceKey": "therobotreport",
+        "sourceName": "The Robot Report",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+        "rawBody": "e-con Systems Darsi Ultra compute platform. | Source: e-con Systems e-con Systems, a developer of embedded vision solutions, will launch the Darsi Ultra, its high-performance Edge AI compute platform powered by NVIDIA Jetson Thor, at CES 2027. “Darsi Ultra is our most ambitious Darsi platform yet, built for the demands of high-end physical AI in the real world. A robot has to perceive the world by combining multiple camera data, other sensor data, and decide how to act in real time. With Ultra, we are bringing the huge compute power of NVIDIA Jetson Thor T5000, supporting up to 16 simultaneous GMSL camera streams, 10G Holoscan camera capability, and our TintE FPGA-based image processing, all on one rugged platform. We’ve brought those pieces together so our customers can spend less engineering time on integration and more on getting their machines into the field. At CES, we’ll put Darsi Ultra to work in a live mobility demo so customers can see what that level of multi-camera processing looks like in action,” said Ashok Babu, the president of e-con Systems. Building on over two decades of embedded vision experience, e-con Systems said it will present its application-focused demos and product displays at CES. These cover physical AI, humanoids, mobility, intelligent transportation systems (ITS), robotics, and drones. Technical details for the Darsi Ultra Darsi Ultra is the latest addition to e-con’s Darsi series, following Darsi Pro, an edge AI compute platform powered by NVIDIA Jetson Orin NX. The Darsi Ultra extends the product lineup to address the higher AI computing and multi-camera processing requirements of real-time AI vision applications. These include humanoids, physical AI, and industrial automation. The platform supports integration with e-con’s 10G Holosc…",
+        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/Darsi-Ultra-Launching-in-CES-2027-featured.jpg",
+        "titleZh": "e-con Systems发布Darsi Ultra边缘AI计算平台，搭载英伟达Jetson Thor",
+        "summaryZh": "e-con Systems将在CES 2027发布Darsi Ultra边缘AI计算平台，基于英伟达Jetson Thor T5000，支持最多16路GMSL摄像头同时输入与10G Holoscan相机能力。平台面向人形机器人、物理AI与工业自动化等实时多摄像头视觉场景，并将在展会现场进行移动性演示。",
+        "reasonZh": "对机器人工程师而言，这是一款可减少多相机集成工作量的 rugged 计算平台选型参考，但具体算力与价格尚未公布。",
+        "titleEn": "e-con Systems launches Darsi Ultra edge AI compute platform",
+        "summaryEn": "e-con Systems will launch Darsi Ultra, an edge AI compute platform powered by NVIDIA Jetson Thor T5000, supporting up to 16 simultaneous GMSL camera streams and 10G Holoscan camera capability, targeting humanoids, physical AI and industrial automation.",
+        "tags": [
+          "边缘计算",
+          "英伟达Jetson",
+          "机器视觉",
+          "硬件平台"
+        ],
+        "entities": [
+          "e-con Systems",
+          "Darsi Ultra",
+          "NVIDIA Jetson Thor"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-03-e-con-systems-darsi-ultra-zaht5b_2",
+        "heatScore": 1032,
+        "publishedAt": "2026-12-03T20:12:30.000Z",
+        "fetchedAt": "2026-12-04T02:00:21.806Z",
+        "enrichedAt": "2026-12-03T21:01:23.918Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 4224,
+          "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform",
+          "sourceName": "The Robot Report",
+          "sourceTier": "T2",
+          "titleZh": "e-con Systems发布Darsi Ultra边缘AI计算平台，搭载英伟达Jetson Thor",
+          "rawTitle": "e-con Systems launches the Darsi Ultra edge AI compute platform",
           "aiScore": 68,
-          "publishedAt": "2026-12-01T23:13:57.000Z"
+          "publishedAt": "2026-12-03T20:12:30.000Z"
         }
       ]
     }
