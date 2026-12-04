@@ -25,7 +25,7 @@ export function buildSeoMeta({
 	ogSubtitle,
 }: SeoMetaInput) {
 	const cleanPath = path.startsWith("/") ? path : `/${path}`;
-	const canonicalUrl = `${SITE_ORIGIN}${cleanPath === "/" ? "" : cleanPath}`;
+	const canonicalUrl = publicPageUrls(cleanPath).primary;
 	const ogParams = new URLSearchParams({ title: title.replace(/\s*\|\s*头号前沿.*$/, "").slice(0, 64) });
 	if (ogSubtitle) ogParams.set("subtitle", ogSubtitle.slice(0, 80));
 	const ogImage = `${SITE_ORIGIN}/og.svg?${ogParams.toString()}`;
@@ -54,13 +54,24 @@ export function buildSeoMeta({
 	return tags;
 }
 
-/** Build a clean canonical URL from a request URL (stripping noisy filter/search query params). */
-export function resolveCanonicalPath(requestUrl: string): string {
-	try {
-		const u = new URL(requestUrl);
-		const p = u.pathname.length > 1 && u.pathname.endsWith("/") ? u.pathname.slice(0, -1) : u.pathname;
-		return p || "/";
-	} catch {
-		return "/";
-	}
+/** Keep only the language of the public document, not its filters or tracking parameters. */
+export function publicPageUrls(pathname: string, search = "") {
+	const path = pathname.replace(/\/+$/, "") || "/";
+	const primary = SITE_ORIGIN + path;
+	const english = primary + "?lang=en";
+	return {
+		primary,
+		english,
+		canonical: new URLSearchParams(search).get("lang") === "en" ? english : primary,
+	};
+}
+
+/** Consolidate public URL aliases without redirecting previews or losing query parameters. */
+export function publicRedirectTarget(requestUrl: string, method: string): string | null {
+	if (method !== "GET" && method !== "HEAD") return null;
+	const url = new URL(requestUrl);
+	if (url.host !== "headfirst.tech" && url.host !== "www.headfirst.tech") return null;
+	const pathname = url.pathname.replace(/\/+$/, "") || "/";
+	if (url.origin === SITE_ORIGIN && url.pathname === pathname) return null;
+	return SITE_ORIGIN + pathname + url.search;
 }
