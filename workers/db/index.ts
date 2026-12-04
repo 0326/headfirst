@@ -547,6 +547,7 @@ export async function listNewsItems(
 			.all();
 		for (const row of sibRes.results) {
 			const item = rowToNewsItem(row);
+			if (!item.storyKey) continue;
 			const group = siblingsByStory.get(item.storyKey) ?? [];
 			group.push(item);
 			siblingsByStory.set(item.storyKey, group);
