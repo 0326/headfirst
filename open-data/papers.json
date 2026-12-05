@@ -1,7 +1,375 @@
 {
   "license": "CC-BY-4.0",
-  "count": 72,
+  "count": 98,
   "papers": [
+    {
+      "arxivId": "2612.06319",
+      "title": "Learning to Learn Experiential Knowledge",
+      "abstract": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
+      "summaryTwoSentence": "The paper proposes NoteTaker, a notebook model trained in two stages (SFT on teacher-generated notebook updates, then RL on short task streams with causal accumulated reward) to learn a memory update policy that converts earlier task trajectories into reusable free-form text knowledge. On 40-task streams from AppWorld, ALFWorld, and MiniGrid with Qwen3.5-9B solving tasks, the trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses and larger notebook models, with gains transferring to held-out tools, environments, other task models, longer streams, and other benchmarks.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [
+        "AppWorld",
+        "ALFWorld",
+        "MiniGrid"
+      ],
+      "publishedAt": "2026-12-03T18:59:55Z",
+      "classifiedAt": "2026-12-04T06:00:26.378Z"
+    },
+    {
+      "arxivId": "2612.06312",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "abstract": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+      "summaryTwoSentence": "The paper introduces WDDQ, a computationally efficient training recipe for a Minecraft world model that combines a highly compressed autoencoder latent space, a high-fidelity causal diffusion decoder, and an architecture pairing an efficient masked predictor with a diffusion model generating latent frames conditional on predictor outputs. Trained from scratch in under 50 GPU hours without distilling pretrained visual encoders, overfitting to specific scenes, or using privileged 3D position or geometry information, the model outperforms existing open-source models.",
+      "embodiment": null,
+      "tasks": [
+        "minecraft world modeling"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:59:23Z",
+      "classifiedAt": "2026-12-04T06:00:28.017Z"
+    },
+    {
+      "arxivId": "2612.06308",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.",
+      "summaryTwoSentence": "The paper proposes WAIT features, a set of hypothesis-driven introspective features (World Sensitivity, Attention-Attribution Agreement, Internal Coordination, Temporal Consistency) derived from internal VLA signals like attention weights, value vectors, and hidden states to predict failures. Using episode-level outcome labels to learn temporal patterns over these features, the models predict failures earlier and more accurately than existing methods across three policy families and two LIBERO-based task settings, generalizing to unseen tasks.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [
+        "LIBERO"
+      ],
+      "publishedAt": "2026-12-03T18:59:09Z",
+      "classifiedAt": "2026-12-05T06:00:32.774Z"
+    },
+    {
+      "arxivId": "2612.06306",
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression. Our novel stochastic tempered geodesic projection unifies denoising and sampling. To zero-shot generalize to unseen hands, we train only a lightweight adapter using kinematic correspondences, requiring no target-hand interaction data. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control.",
+      "summaryTwoSentence": "DexNDF introduces a cross-embodiment, object-aware geometric neural distance field that models dexterous hand configuration spaces from sparse demonstrations, representing revolute joints on a product of circles via TorusHand. It learns a shared conditional energy-based field with score direction supervision and stochastic tempered geodesic projection, and zero-shot generalizes to unseen hands through a lightweight adapter trained only on kinematic correspondences.",
+      "embodiment": null,
+      "tasks": [
+        "pose denoising",
+        "pose generation",
+        "dexterous grasping",
+        "RL-based imitation learning",
+        "model predictive control"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:59:04Z",
+      "classifiedAt": "2026-12-05T06:00:35.813Z"
+    },
+    {
+      "arxivId": "2612.06301",
+      "title": "Agentic Policies: A Tutorial",
+      "abstract": "General-purpose policies are a goal of modern robotics. One route is to train ever-larger robot foundation models on as much robot data as possible, as internet-scale data did for language models. But robot data is scarcer and more expensive than language and vision data. Agentic policies take a different route: they pair an off-the-shelf language or vision-language model with a harness that the designer builds to connect the model to the robot. The model is never trained on the robot or task. Instead, it uses its common-sense reasoning in a closed loop: it decides what to sense or how to move, observes the result, and decides again. This tutorial guides designers who want to build their own agentic policies. We first formalize an agentic policy and the loop it runs. We then identify what the designer must provide: the model, and a harness made of the tools, the prompt, and the runtime. Each component comes with step-by-step code for a minimal implementation on a simulated Push-T task, listed in the manuscript and provided online in interactive form, so readers can build and test their own agentic policy. We then outline three central challenges for more complex agentic policies: (1) grounding the model in the physical world, (2) learning over time without retraining the model, and (3) improving the safety of these black-box systems. For each challenge we show where the agentic policy falls short, extend our Push-T code, and lay out the design decisions and the tensions that remain unresolved. We conclude with next steps for designers, including an interactive website where they can apply agentic policies to simulated robot arms. The accompanying website is available at https://agenticpolicies.org.",
+      "summaryTwoSentence": "This tutorial formalizes agentic policies that pair an off-the-shelf language or vision-language model with a designer-built harness of tools, prompt, and runtime, without training the model on the robot or task. It provides step-by-step code for a minimal implementation on a simulated Push-T task and outlines three central challenges: grounding the model in the physical world, learning over time without retraining, and improving safety.",
+      "embodiment": null,
+      "tasks": [
+        "Push-T"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:58:38Z",
+      "classifiedAt": "2026-12-04T06:00:31.812Z"
+    },
+    {
+      "arxivId": "2612.06298",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "abstract": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame $320\\times512$ video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
+      "summaryTwoSentence": "DDMD-V is the first one-step distillation framework for uniform discrete diffusion video generation, extending on-policy distribution matching with spatiotemporal adversarial regularization in the FSQ embedding space. Distilled from URSA-1.7B, the student Mei generates a 49-frame 320x512 video of 33,280 discrete tokens in a single forward pass, achieving a VBench Total of 82.25 versus 81.75 for the 50-step teacher while cutting NFEs from 100 to one.",
+      "embodiment": null,
+      "tasks": [
+        "video generation"
+      ],
+      "benchmarks": [
+        "VBench"
+      ],
+      "publishedAt": "2026-12-03T18:57:07Z",
+      "classifiedAt": "2026-12-04T06:00:33.028Z"
+    },
+    {
+      "arxivId": "2612.06297",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "abstract": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocentric multi-human videos; (2) raw human demonstrations entangle orientation changes due to navigation with spontaneous head turns; and (3) human-robot differences in physical and safety constraints prevent naive retargeting from humans to robots. RoboLINE addresses these challenges by grounding 3D entity-aware visual perception with spatial audio to forecast gaze toward active speakers as timed Look controls, decoupling speaker orientation from navigation, and adapting learned human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting. Across unseen and zero-shot scenes, RoboLINE achieves state-of-the-art collision-free arrival, path efficiency, and timely orientation toward active speakers, streaming 10 FPS perception with &lt;100 ms gaze forecasting and 0.45 s per 2 s action chunk on a single GPU.",
+      "summaryTwoSentence": "RoboLINE is a multimodal framework that learns interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window, using egocentric multi-human videos. It grounds 3D entity-aware visual perception with spatial audio to forecast gaze as timed Look controls, decouples speaker orientation from navigation, and adapts human motion into safe humanoid actions via real-to-sim reinforcement learning and retargeting.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "interaction-aware navigation",
+        "social navigation",
+        "gaze forecasting toward active speakers"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:57:03Z",
+      "classifiedAt": "2026-12-04T06:00:34.828Z"
+    },
+    {
+      "arxivId": "2612.06289",
+      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+      "abstract": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can clash in another, while larger modules mask these local clashes in the whole-model gradient. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework with zero inference overhead. On the forward pass, a constrained controller jointly schedules task probabilities and per-task noise distributions without degrading individual tasks. On the backward pass, module-wise gradient gating and task-routed LoRA damp conflicting trunk updates and isolate task-specific adaptations only where modules clash. Across $\\pi_{0.5}$, ABC-DiT, and 5B XR-1, SuGA closes 51%-95% of the simulation specialist gap on conflicting skills and gains up to 12.8 points over joint fine-tuning under visual randomization with zero added parameters. On physical bimanual robots, SuGA raises success from 20.0% to 55.0% on $\\pi_{0.5}$ and from 55.0% to 66.7% on XR-1, where it outperforms single-task specialists on every task.",
+      "summaryTwoSentence": "SuGA is an online post-training framework for multi-task robot learning that aligns gradients by scheduling task probabilities and per-task noise distributions on the forward pass and applying module-wise gradient gating with task-routed LoRA on the backward pass. It closes 51%-95% of the simulation specialist gap on conflicting skills and improves physical bimanual robot success from 20.0% to 55.0% on π0.5 and 55.0% to 66.7% on XR-1.",
+      "embodiment": "bimanual",
+      "tasks": [
+        "contact-rich manipulation",
+        "multi-task manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:55:48Z",
+      "classifiedAt": "2026-12-05T06:00:37.970Z"
+    },
+    {
+      "arxivId": "2612.06272",
+      "title": "Gait Synthesis for Bioinspired Soft Slender Robotic Locomotion",
+      "abstract": "Soft slender mobile robots locomote through distributed body deformation and interaction with environment, yet conventional rod formulations do not explicitly relate these deformations to the resulting whole-body rigid motion. We develop a planar Lagrange--Poincare--Cosserat (LPC) formulation that separates locked rigid motion from internal deformation and reconstructs a locomotion-oriented pose on SE(2). Using this representation, we formulate constrained gait synthesis over periodic tendon-tension inputs and employ a novel Cross-Entropy Method (CEM) with persistent feasible memory. Forward and turning gaits are demonstrated on a four-section tendon-driven rod, and the optimization method is evaluated against standard, feasibility-first CEM, and Covariance Matrix Adaptation.",
+      "summaryTwoSentence": "The paper develops a planar Lagrange-Poincare-Cosserat formulation that separates locked rigid motion from internal deformation to reconstruct a locomotion-oriented SE(2) pose for soft slender robots. It formulates constrained gait synthesis over periodic tendon-tension inputs and uses a novel Cross-Entropy Method with persistent feasible memory, demonstrating forward and turning gaits on a four-section tendon-driven rod and comparing against standard CEM, feasibility-first CEM, and CMA.",
+      "embodiment": null,
+      "tasks": [
+        "gait synthesis",
+        "forward locomotion",
+        "turning locomotion"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:51:22Z",
+      "classifiedAt": "2026-12-04T06:00:36.908Z"
+    },
+    {
+      "arxivId": "2612.06259",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "abstract": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a training-free path from prompt to fabrication, in which added parts are optimized under simulated loads, 3D printed, and deployed on hardware. We demonstrate L2D on 15 tasks across five robot families, with two tasks on real hardware. Real and simulation results are available on our project website.",
+      "summaryTwoSentence": "The paper presents Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller with manufacturable parts. It demonstrates L2D on 15 tasks across five robot families, including two tasks on real hardware.",
+      "embodiment": "multi",
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:46:26Z",
+      "classifiedAt": "2026-12-04T06:00:37.932Z"
+    },
+    {
+      "arxivId": "2612.06252",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "summaryTwoSentence": "The paper introduces Agentic Data Curation, a fully autonomous paradigm where coding agents iteratively write, train, evaluate, and refine demonstration-generating code to close the teacher-student performance gap in imitation learning. Across 25 tasks on nine benchmarks, average policy success on eleven single tasks rises from 34.5% with published data and recipes to 98.0%, with some simulation-trained policies transferring zero-shot to real robots.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:43:37Z",
+      "classifiedAt": "2026-12-04T06:00:39.035Z"
+    },
+    {
+      "arxivId": "2612.06251",
+      "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+      "abstract": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both training and inference. We additionally use the LIBERO-Spatial benchmark to study where narrow glimpses struggle. Code is available at https://github.com/ijay-narang/GlimpseBC.",
+      "summaryTwoSentence": "The paper introduces GlimpseBC, a behavioral cloning algorithm that jointly learns where to look and what to do from offline global-view trajectories using a differentiable crop during training and a hard crop at inference. On RoboMimic and Push-T it is competitive with full-frame policies while reducing computational cost, and LIBERO-Spatial is used to study where narrow glimpses struggle.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [
+        "RoboMimic",
+        "Push-T",
+        "LIBERO-Spatial"
+      ],
+      "publishedAt": "2026-12-03T18:43:32Z",
+      "classifiedAt": "2026-12-04T06:00:40.362Z"
+    },
+    {
+      "arxivId": "2612.06237",
+      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+      "abstract": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and samples contribute equally to the answer accuracy. We propose QAPT, a question-aware PT pipeline that allocates samples with emphasis on the regions and path components that are most relevant to the question. We first introduce a relevance module that predicts the significance of each pixel and path component to the question, and a budget module that predicts the sampling budget. We allocate the samples according to the question relevance. After that, our renderings allow for a fine-tuned sample-aware VLM that ignores regions without useful samples to answer the question more efficiently and accurately. In evaluations on our controlled synthetic VQA dataset, QAPT achieves higher VLM accuracy than rendering and VLM acceleration baselines, using only 0.8 samples per pixel per frame on average. QAPT enables PT with VLM in the loop at an interactive frame rate ($\\sim$10 frames per second) on an NVIDIA RTX 4090 GPU, with $\\sim$+20/54 p.p. success rates and $\\sim$1.6-2.8$\\times$ end-to-end speedup, compared to other rendering baselines in two agentic scenarios.",
+      "summaryTwoSentence": "QAPT is a question-aware path-tracing pipeline that predicts per-pixel and per-path-component relevance to a VLM's question and allocates sampling budget accordingly, paired with a fine-tuned sample-aware VLM that ignores regions lacking useful samples. On a controlled synthetic VQA dataset it achieves higher VLM accuracy than rendering and VLM acceleration baselines at 0.8 samples per pixel per frame, enabling interactive ~10 FPS path tracing with VLM in the loop and ~+20/54 p.p. success rates with ~1.6-2.8x end-to-end speedup in two agentic scenarios.",
+      "embodiment": null,
+      "tasks": [
+        "visual question answering",
+        "agentic scenarios"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:36:23Z",
+      "classifiedAt": "2026-12-04T06:00:42.657Z"
+    },
+    {
+      "arxivId": "2612.06236",
+      "title": "Compensating for Time Delay in Risk-Sensitive Teleoperation",
+      "abstract": "Teleoperated robots are subject to bidirectional network delay: the operator's downlink observations and uplink commands reach their destinations late. This work posits that operators compensate for the downlink delay by forming an uncertain belief about the undelayed state and choosing a risk-sensitive action for that state. The robot must then compensate for the uplink delay by using a human model to predict the operator's undelayed action. Because the state is uncertain, every operator action is a decision under risk. Human models that assume a (noisy-)rational operator or require substantial prior data do not account for the operator's risk preferences, which can lead to robot execution that is misaligned with the operator. This paper extends Risk-Sensitive Theory of Mind (RS-ToM) to continuous state and action spaces and uses it to compensate for the uplink delay in line with the operator's risk preferences. A finite set of Soft Actor-Critic policies, each conditioned on a point in a space of Cumulative Prospect Theory parameters, is mixed at runtime to predict actions across a continuous spectrum of risk-sensitive behavior, and a confidence-gated shared control strategy fuses this prediction with the delayed command. Simulated experiments show that Bayesian linear regression (Bayes-LR) is the most accurate approach to mixing the policies. In a between-subjects study, N = 14 participants teleoperated a TurtleBot 4 while either an RS-ToM or a risk-neutral partner compensated for the delay. Compared with the risk-neutral partner, the RS-ToM partner agreed more closely with operator commands, was perceived as more aligned with their risk preferences, was viewed as more trustworthy, and built trust over time, without degrading task performance.",
+      "summaryTwoSentence": "The paper extends Risk-Sensitive Theory of Mind to continuous state and action spaces to compensate for uplink delay in teleoperation by mixing Soft Actor-Critic policies conditioned on Cumulative Prospect Theory parameters, with Bayesian linear regression found most accurate for policy mixing. A user study with N=14 participants teleoperating a TurtleBot 4 showed the RS-ToM partner agreed more closely with operator commands, was perceived as more aligned with risk preferences, and was viewed as more trustworthy than a risk-neutral partner without degrading task performance.",
+      "embodiment": "turtlebot 4",
+      "tasks": [
+        "teleoperation with bidirectional network delay compensation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:36:20Z",
+      "classifiedAt": "2026-12-04T06:00:44.019Z"
+    },
+    {
+      "arxivId": "2612.06223",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "summaryTwoSentence": "The paper derives empirical scaling laws for the LeVJEPA video JEPA model across encoders of 5.5M to 1.01B parameters pretrained on roughly 170,000 hours of video, showing that test loss correlates strongly with downstream performance on image recognition, video understanding, and robotic manipulation. It further fits a scaling law over one nominal pass of mostly fresh data, finding LeVJEPA is data efficient and that compute-optimal allocation favors model size over data, with optimal fresh-data size growing nearly as the square root of model size.",
+      "embodiment": null,
+      "tasks": [
+        "image recognition",
+        "video understanding",
+        "robotic manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:29:31Z",
+      "classifiedAt": "2026-12-04T06:00:45.315Z"
+    },
+    {
+      "arxivId": "2612.06219",
+      "title": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
+      "abstract": "After a large-scale disaster such as an earthquake or fire, responders must locate survivors across areas that are too dangerous to search directly or too large to search quickly. Robotic systems could provide this capability at scale, yet full-system development and evaluation in large-scale disaster environments are challenging because realistic physical trials are dangerous and difficult to reproduce. We present DisasterWorld, a benchmark for multi-target survivor search by a team of robots during the initial response phase. It provides procedurally generated scenes crossing 2 localities (urban and suburban), 4 disaster types (hurricane, tornado, fire, earthquake), and 3 damage levels, each paired with 5 sampled survivor configurations, for 120 released environments in total. Additional survivor configurations can be generated on demand without rebuilding the underlying scene. Scenes include physics-settled debris with active collision geometry and evidence-informed survivor locations, together with exact ground truth for survivors and damaged structures. By enabling repeatable multi-target search missions under a fixed mission budget across this range of settings, DisasterWorld evaluates complete autonomy systems using time-sensitive measures of survivor discovery and path efficiency.",
+      "summaryTwoSentence": "DisasterWorld is a benchmark for multi-target survivor search by a team of robots during the immediate post-disaster response phase, offering 120 procedurally generated environments spanning urban and suburban localities, four disaster types, and three damage levels. It enables repeatable multi-target search missions under a fixed mission budget to evaluate complete autonomy systems using time-sensitive measures of survivor discovery and path efficiency.",
+      "embodiment": null,
+      "tasks": [
+        "multi-target survivor search",
+        "multi-robot search"
+      ],
+      "benchmarks": [
+        "DisasterWorld"
+      ],
+      "publishedAt": "2026-12-03T18:27:34Z",
+      "classifiedAt": "2026-12-04T06:00:46.335Z"
+    },
+    {
+      "arxivId": "2612.06199",
+      "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+      "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.",
+      "summaryTwoSentence": "Toccata learns a generalist dexterous hand-object tracking policy using world-model gradients, where an object-conditioned world model smooths contact to provide informative gradients before and during contact, supplemented by signed-distance guidance. Experiments show model gradients align with the simulator across contact phases, achieving higher success than PPO with up to 28x less compute and 72x faster fine-tuning, while swapping in PPO on the same world model loses 19 percentage points.",
+      "embodiment": null,
+      "tasks": [
+        "dexterous hand-object tracking"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:17:04Z",
+      "classifiedAt": "2026-12-05T06:00:40.473Z"
+    },
+    {
+      "arxivId": "2612.06185",
+      "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+      "abstract": "Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embodiments. Grounding shared world-action representations therefore requires establishing comparable motion semantics while accounting for embodiment-related differences in visual dynamics. We present WAX, a world-action model that grounds shared action representations in task-space motion and dynamics learning in visual context. For action grounding, a staged training procedure first learns shared end-effector motion from human and robot data, then introduces embodiment-specific joint supervision during adaptation while retaining task-space supervision. For dynamics grounding, a compact visual context representation conditions future video prediction on motion trends and embodiment-related motion patterns. Directed video-to-action attention further makes predicted future features available for action generation. We train WAX on about 10,000 hours of human data and only 250 hours of robot data. Evaluations on diverse benchmarks demonstrate its effectiveness across gripper and dexterous-hand manipulation. Comprehensive ablations demonstrate the benefits of grounding dynamics learning in visual context and action representations in shared task-space motion, and validate the staged training design.",
+      "summaryTwoSentence": "WAX is a world-action model that grounds shared action representations in task-space motion and dynamics learning in visual context to enable cross-embodiment robot learning. It uses staged training to first learn shared end-effector motion from human and robot data, then adds embodiment-specific joint supervision, and is trained on about 10,000 hours of human data and 250 hours of robot data.",
+      "embodiment": null,
+      "tasks": [
+        "gripper manipulation",
+        "dexterous-hand manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T18:10:25Z",
+      "classifiedAt": "2026-12-05T06:00:42.534Z"
+    },
+    {
+      "arxivId": "2612.06159",
+      "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+      "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.",
+      "summaryTwoSentence": "RoboMo is a condition-driven framework that uses a latent-space conditional diffusion model with modality-specific text and music representations to generate long-horizon whole-body humanoid motions. A motion-tracking-policy-guided differentiable robot world model performs dynamical rollouts and backpropagates tracking errors to steer generated motions toward dynamically feasible regions.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "whole-body motion generation",
+        "whole-body motion control",
+        "text-driven motion generation",
+        "music-driven dance generation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T17:45:35Z",
+      "classifiedAt": "2026-12-04T06:00:50.050Z"
+    },
+    {
+      "arxivId": "2612.06153",
+      "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+      "abstract": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots.",
+      "summaryTwoSentence": "The paper proposes Self-Imagination Post-Training (SIP), which aligns a World Action Model's imagination to action by supervising the world model with futures it imagined during successful rollouts, using a binary success label and its native flow-matching objective while keeping the action expert frozen. SIP is evaluated on simulation benchmarks and real-world scenarios, achieving high task success, generalization across perturbations, and reliable deployment on real robots.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T17:43:30Z",
+      "classifiedAt": "2026-12-04T06:00:50.966Z"
+    },
+    {
+      "arxivId": "2612.06147",
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "abstract": "A deployed generalist robot policy continually produces rollouts that can be used to improve its performance. The key question is how to train on these rollouts when they mix successes and failures. Imitating only the successful rollouts gives limited gain because they reflect behavior the policy already performs, whereas failed rollouts reveal where the policy still needs to improve. Existing post-training methods typically use the failures through learned value models or quality scores, yet these estimates are noisy and judge each rollout in isolation. We introduce LoopEngine, a recursive post-training framework that efficiently improves a generalist policy from both its successful and failed rollouts using only binary task results. LoopEngine first imitates successful rollouts and then learns from failed rollouts by comparing each task result with those of the other rollouts in its group. This comparison also includes the previous round, so it can still give feedback when all current results are identical. The updated policy is redeployed to collect the next round. We evaluate LoopEngine across simulation benchmarks and real-world settings, where it consistently improves policy performance and enables effective post-training across both single-task and multitask manipulation settings.",
+      "summaryTwoSentence": "LoopEngine is a recursive post-training framework that improves a generalist robot policy from both successful and failed deployment rollouts using only binary task results. It imitates successes, then learns from failures by comparing each task result with others in its group and the previous round, redeploying the updated policy to collect the next round.",
+      "embodiment": null,
+      "tasks": [
+        "manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T17:41:07Z",
+      "classifiedAt": "2026-12-05T06:00:44.889Z"
+    },
+    {
+      "arxivId": "2612.06124",
+      "title": "PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation",
+      "abstract": "Simulation-ready articulated assets require more than visible surfaces: part decomposition, kinematic structure, and physical properties must all be inferred from a single partial view. We observe that an object's structure can be specified far more coarsely than its geometry, and propose PlanSimArt, which first plans an articulated object and then decodes its geometry under that plan. A multimodal large language model produces an explicit structural plan, comprising part semantics, 3D part layouts, image-space part grounding, joint parameters, and physical attributes. A query-based decoder aggregates contextual representations from the full multimodal conversation with dense image features, enabling parallel prediction of whole-object geometry codes. Since an accurate plan can become a shortcut that allows the geometry decoder to bypass visual evidence, we introduce structural-context corruption during training and supervise decoded shapes with input silhouettes, keeping geometry grounded in visual evidence. The planned layout and decoded shape then condition part synthesis and kinematic assembly, yielding assets directly exportable to URDF and MJCF. On 1,310 objects from PhysXNet and PhysX-Mobility, PlanSimArt achieves the best geometric fidelity and 3D part-layout accuracy among existing methods while remaining competitive in physical-attribute prediction, with roughly $5\\times$ less training compute and a $20\\times$ faster structured-prediction stage than the strongest prior approach. Its image-space grounding further enables a fully automatic pipeline with negligible loss in quality, and the generated assets support robotic manipulation in reconstructed scenes.",
+      "summaryTwoSentence": "PlanSimArt uses a multimodal large language model to produce an explicit structural plan (part semantics, 3D layouts, image-space grounding, joint parameters, physical attributes) and then decodes whole-object geometry conditioned on that plan, with structural-context corruption and silhouette supervision to keep shapes grounded in visual evidence. On 1,310 objects from PhysXNet and PhysX-Mobility it achieves the best geometric fidelity and 3D part-layout accuracy with about 5x less training compute and a 20x faster structured-prediction stage, and the generated URDF/MJCF assets support robotic manipulation in reconstructed scenes.",
+      "embodiment": null,
+      "tasks": [
+        "articulated asset generation",
+        "simulation-ready asset generation",
+        "robotic manipulation"
+      ],
+      "benchmarks": [
+        "PhysXNet",
+        "PhysX-Mobility"
+      ],
+      "publishedAt": "2026-12-03T17:31:07Z",
+      "classifiedAt": "2026-12-04T06:00:53.779Z"
+    },
+    {
+      "arxivId": "2612.06111",
+      "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+      "abstract": "Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. Existing approaches struggle in this sparse setting: motion blending degrades when clips are misaligned, procedural gait generators are tailored to specific morphologies, and adversarial imitation learning suffers from style degradation under unseen velocity commands. We introduce StyleWarp, a two-stage framework that achieves fine-grained velocity control across diverse robot morphologies while preserving artistic style. First, an encoder-decoder gait model, trained jointly with a learned phase warp, aligns a sparse set of gait cycles and their contact timings to synthesize kinematic references across continuous velocity commands. Second, a reinforcement learning (RL) policy conditioned on the model's latent code learns to track these references in simulation. In simulated experiments with three morphologically diverse robots, our method produces more plausible references and more accurate velocity tracking than motion blending and adversarial imitation learning. We then demonstrate the resulting policies on all three robots in the real world. Finally, we show that our method enables stylized, velocity-controllable locomotion on a simulated humanoid from only a few gait cycles of the 100STYLE dataset.",
+      "summaryTwoSentence": "StyleWarp is a two-stage framework that first trains an encoder-decoder gait model with a learned phase warp to align sparse gait cycles and synthesize kinematic references across continuous velocity commands, then trains an RL policy conditioned on the model's latent code to track those references in simulation. Experiments with three morphologically diverse robots show more plausible references and more accurate velocity tracking than motion blending and adversarial imitation learning, with policies demonstrated in the real world and stylized velocity-controllable locomotion on a simulated humanoid from a few 100STYLE gait cycles.",
+      "embodiment": "multi",
+      "tasks": [
+        "velocity-controllable stylized locomotion"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T17:25:39Z",
+      "classifiedAt": "2026-12-04T06:00:55.762Z"
+    },
+    {
+      "arxivId": "2612.06105",
+      "title": "DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation",
+      "abstract": "Agentic coding has made 3D modeling increasingly interactive, yet existing modeling agents rely primarily on procedural scripts and struggle to represent intricate free-form geometry. We present \\method, a hybrid agentic 3D modeling framework that integrates native 3D generation as a first-class primitive alongside procedural modeling, linking high-level visual reasoning with geometry-aware manipulation through three components. First, a whole-to-part visual planner uses whole-object multi-view images as shared context to guide multi-view part completion. The resulting part images condition native 3D generation, promoting spatial and geometric consistency across independently generated 3D components. Second, agent-accessible geometric tools operate directly on generated meshes: contact-region alignment estimates rigid placement from rendered surface correspondences, while as-rigid-as-possible (ARAP) deformation resolves residual interpenetrations and surface mismatches. Third, an agentic orchestrator coordinates hybrid part selection, typed assembly relations, and rendered feedback, supported by dependency-aware execution and a four-step distilled native generator to curb per-part inference cost. Across a diverse benchmark, \\method outperforms both 3D-code agents and recent part-level generation models in geometric quality, aesthetics, and alignment with the input image.",
+      "summaryTwoSentence": "DuetCrafter is a hybrid agentic 3D modeling framework that combines native 3D generation with procedural modeling, using a whole-to-part visual planner, agent-accessible geometric tools for contact-region alignment and ARAP deformation, and an agentic orchestrator for hybrid part selection and assembly. Across a diverse benchmark, it outperforms 3D-code agents and recent part-level generation models in geometric quality, aesthetics, and alignment with the input image.",
+      "embodiment": null,
+      "tasks": [
+        "3D modeling",
+        "mesh generation",
+        "part-level 3D generation",
+        "mesh assembly"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03T17:22:03Z",
+      "classifiedAt": "2026-12-04T06:00:56.827Z"
+    },
+    {
+      "arxivId": "2612.06044",
+      "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
+      "abstract": "Tactile sensing is crucial for contact-rich manipulation, yet conventional approaches rely on dedicated tactile encoders and explicit visuotactile fusion, often coupling policies to sensor-specific representations. We introduce SeeingTouch, a tactile-to-visual grounding framework that makes touch directly observable in the robot's visual environment. SeeingTouch converts heterogeneous tactile measurements into a canonical contact representation and renders them on a physical RGB display mounted on the gripper, allowing a vision-based policy to perceive touch through its cameras without dedicated tactile encoders or fusion modules. To encourage contact-aware visual representations, we further introduce action-conditioned predictive learning with tactile supervision, used exclusively during training without additional inference overhead. Across 1,400 real-world trials, SeeingTouch achieves 52.5% average success on six contact-rich tasks, increasing to 68.3% with predictive learning, compared with 49.2% for the strongest pretrained tactile-encoder baseline, while deploying only 14.9M versus 102.6M parameters. On two unseen tactile sensors, SeeingTouch-WAM achieves 65.0% average success without policy fine-tuning, compared with 7.5-21.3% for tactile-encoder baselines. These results highlight physical tactile-to-visual grounding as a lightweight and transferable alternative to conventional visuotactile fusion.",
+      "summaryTwoSentence": "SeeingTouch grounds touch in vision by converting heterogeneous tactile measurements into a canonical contact representation rendered on an RGB display on the gripper, so a vision-based policy perceives touch through its cameras without dedicated tactile encoders or fusion modules. Across 1,400 real-world trials on six contact-rich tasks it reaches 52.5% average success (68.3% with action-conditioned predictive learning) versus 49.2% for the strongest pretrained tactile-encoder baseline while using only 14.9M parameters, and achieves 65.0% on two unseen tactile sensors without policy fine-tuning.",
+      "embodiment": null,
+      "tasks": [
+        "contact-rich manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-03",
+      "classifiedAt": "2026-12-05T06:00:47.209Z"
+    },
+    {
+      "arxivId": "2612.05971",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "abstract": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast visual outcomes, and output precise actions. In this work, we introduce Next-WAM, an any-to-any World-Action Model that unifies these capabilities within a single multimodal framework. Built upon a Mixture-of-Transformers (MoT) architecture, our model consists of understanding, generation, and action experts with disjoint parameters and structured joint attention. It fuses modality-specific encodings while enabling cross-modal information exchange. Powered by this design, Next-WAM consumes visual history, produces subtask text as control guidance, predicts future observations, and outputs continuous action chunks. Notably, by masking future-image latents from the action attention stream, Next-WAM leverages visual prediction to supervise control representations, without needing to generate future images at action inference time. Trained without extra embodied pretraining, Next-WAM attains 98.4\\% success on LIBERO and 72.5\\% on LIBERO-Plus, outperforming Fast-WAM by 0.8\\% and 21.0\\%, respectively. Real-robot experiments further validate Next-WAM's capacity to reason from task instructions for manipulation. Source code and checkpoints will be made public.",
+      "summaryTwoSentence": "Next-WAM is an any-to-any World-Action Model built on a Mixture-of-Transformers architecture with understanding, generation, and action experts that consumes visual history, produces subtask text, predicts future observations, and outputs continuous action chunks. Trained without extra embodied pretraining, it attains 98.4% success on LIBERO and 72.5% on LIBERO-Plus, and real-robot experiments validate its instruction-driven manipulation capability.",
+      "embodiment": null,
+      "tasks": [
+        "robotic manipulation"
+      ],
+      "benchmarks": [
+        "LIBERO",
+        "LIBERO-Plus"
+      ],
+      "publishedAt": "2026-12-03",
+      "classifiedAt": "2026-12-05T06:00:49.800Z"
+    },
     {
       "arxivId": "2612.04362",
       "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
