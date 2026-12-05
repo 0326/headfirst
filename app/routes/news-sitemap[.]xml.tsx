@@ -10,7 +10,7 @@ const xmlEscape = (value: string) =>
 
 /**
  * Standards-compliant Google News Sitemap for recent curated embodied-AI briefings
- * published within the last 72 hours (Google News prioritizes <= 48h).
+ * published within the last two days. An empty sitemap is valid.
  */
 export async function loader({ context }: Route.LoaderArgs) {
 	const origin = SITE_ORIGIN;
@@ -19,14 +19,14 @@ export async function loader({ context }: Route.LoaderArgs) {
 		[],
 	);
 
-	const cutoffMs = Date.now() - 72 * 3_600_000;
+	const now = Date.now();
+	const cutoffMs = now - 48 * 3_600_000;
 	const recent = items.filter((item) => {
 		const ms = Date.parse(item.publishedAt);
-		return Number.isFinite(ms) && ms >= cutoffMs;
+		return ms >= cutoffMs && ms <= now;
 	});
-	const list = recent.length > 0 ? recent : items.slice(0, 20);
 
-	const entries = list
+	const entries = recent
 		.map((item) => {
 			const title = item.titleZh ?? item.rawTitle;
 			const loc = `${origin}/news/${encodeURIComponent(item.urlHash)}`;
@@ -39,7 +39,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 	return new Response(xml, {
 		headers: {
 			"Content-Type": "application/xml; charset=utf-8",
-			"Cache-Control": "public, max-age=900",
+			"Cache-Control": "public, max-age=300",
 		},
 	});
 }

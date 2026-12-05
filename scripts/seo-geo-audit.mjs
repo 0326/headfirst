@@ -6,6 +6,8 @@
  * and optionally push fresh URLs to IndexNow.
  */
 
+import { auditNewsDiscovery, sitemapLocations } from "./seo-news-audit.mjs";
+
 const ORIGIN = process.env.SITE_ORIGIN || "https://headfirst.tech";
 const INDEXNOW_KEY = (process.env.INDEXNOW_KEY || "").trim();
 const BAIDU_PUSH_URL = (process.env.BAIDU_PUSH_URL || "").trim();
@@ -68,13 +70,15 @@ async function main() {
 	let newsSitemapCount = 0;
 	let llmsFullBytes = 0;
 	const machineRows = [];
+	const machineBodies = new Map();
 
 	for (const path of MACHINE_ENDPOINTS) {
 		try {
 			const r = await probe(path);
 			let detail = `${r.bytes} B`;
+			if (r.status === 200) machineBodies.set(path, r.body);
 			if (path === "/sitemap.xml") {
-				sitemapUrls = [...r.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+				sitemapUrls = sitemapLocations(r.body);
 				detail = `${sitemapUrls.length} URLs`;
 				if (sitemapUrls.length < 20) failures.push(`/sitemap.xml only has ${sitemapUrls.length} URLs`);
 			} else if (path === "/news-sitemap.xml") {
@@ -96,6 +100,19 @@ async function main() {
 			failures.push(`${path}: ${err.message}`);
 			machineRows.push(`| \`${path}\` | ERR | — | ${err.message} |`);
 		}
+	}
+
+	let mainNewsCount = null;
+	const discoveryPaths = ["/sitemap.xml", "/news-sitemap.xml", "/feed.xml"];
+	if (discoveryPaths.every((path) => machineBodies.has(path))) {
+		const check = auditNewsDiscovery({
+			sitemap: machineBodies.get("/sitemap.xml"),
+			newsSitemap: machineBodies.get("/news-sitemap.xml"),
+			feed: machineBodies.get("/feed.xml"),
+			origin: ORIGIN,
+		});
+		mainNewsCount = check.mainNews;
+		failures.push(...check.failures);
 	}
 
 	let indexNowStatus = "skipped (INDEXNOW_KEY not set)";
@@ -151,7 +168,7 @@ async function main() {
 		`### SEO & GEO Daily Telemetry — ${day}`,
 		"",
 		`- **Status**: ${failures.length === 0 ? "PASS (all checks healthy)" : `ALERT (${failures.length} issues)`}`,
-		`- **Sitemap Coverage**: ${sitemapUrls.length} indexable URLs (\`news-sitemap.xml\`: ${newsSitemapCount} recent briefings)`,
+		`- **Sitemap Coverage**: ${sitemapUrls.length} indexable URLs (${mainNewsCount ?? "unknown"} news in main sitemap; \`news-sitemap.xml\`: ${newsSitemapCount} recent briefings)`,
 		`- **GEO Live Snapshot (\`/llms-full.txt\`)**: ${llmsFullBytes} bytes`,
 		`- **IndexNow Push**: ${indexNowStatus}`,
 		`- **Baidu API Push**: ${baiduStatus}`,
