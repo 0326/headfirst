@@ -37,7 +37,7 @@ ${topicLines}
 - Featured News RSS: ${origin}/feed.xml
 - Daily Briefing RSS: ${origin}/digest.rss
 - Main XML Sitemap: ${origin}/sitemap.xml
-- Google News Sitemap (72h): ${origin}/news-sitemap.xml
+- Google News Sitemap (48h): ${origin}/news-sitemap.xml
 - Open Data Index (CC-BY-4.0): ${origin}/data/index.json
 `;
 	return new Response(body, {
