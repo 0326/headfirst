@@ -2,567 +2,566 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-04-特斯拉-optimus-19b6nnk_",
-      "heatScore": 1070,
+      "storyKey": "st-2026-12-06-马鞍山-2n3cio_1",
+      "heatScore": 1004,
       "sourceCount": 2,
       "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-05T00:28:37.000Z",
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-06T03:55:44.000Z",
       "lead": {
-        "id": 4692,
-        "urlHash": "u_19b6nnk_r5cu2e",
-        "url": "https://www.ithome.com/1/036/794.htm",
+        "id": 8778,
+        "urlHash": "u_2n3cio_1lvktfw",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMk1rS3Vvd0IwNGFRenMzTVhJdlNKZER5azJlSmpaZjV1SXRQT1htVmZ0SjRfSmIzRVAzZGlfb2dFdC1nX0d2RUhIQjZQQjh6RkstN2FKWEJQTFJSdEFJZl9jWG9nbnJhaWptTWZzMnNPY3NOUFpVbWxYWGtMRlNTOHNvbWNMWWFTVE4zd3JwVQ?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "Sohu",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行",
+        "rawBody": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行 Sohu",
+        "imageUrl": null,
+        "titleZh": "2026人形机器人与具身智能挑战赛在马鞍山举行",
+        "summaryZh": "2026人形机器人与具身智能挑战赛在马鞍山举办，以实景实训、以赛促产为主题。赛事聚焦人形机器人与具身智能技术的实际场景应用与产业对接。",
+        "reasonZh": "对从业者而言，可借此了解国内人形机器人赛事动态与实训场景方向，但原文信息有限，缺乏具体参赛队伍与技术细节。",
+        "titleEn": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行",
+        "summaryEn": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行 Sohu",
+        "tags": [
+          "人形机器人",
+          "具身智能",
+          "赛事",
+          "行业动态"
+        ],
+        "entities": [
+          "马鞍山"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-马鞍山-2n3cio_1",
+        "heatScore": 813,
+        "publishedAt": "2026-12-06T03:55:44.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.143Z",
+        "enrichedAt": "2026-12-06T09:01:17.662Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8778,
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMk1rS3Vvd0IwNGFRenMzTVhJdlNKZER5azJlSmpaZjV1SXRQT1htVmZ0SjRfSmIzRVAzZGlfb2dFdC1nX0d2RUhIQjZQQjh6RkstN2FKWEJQTFJSdEFJZl9jWG9nbnJhaWptTWZzMnNPY3NOUFpVbWxYWGtMRlNTOHNvbWNMWWFTVE4zd3JwVQ?oc=5",
+          "sourceName": "Sohu",
+          "sourceTier": "T2",
+          "titleZh": "2026人形机器人与具身智能挑战赛在马鞍山举行",
+          "rawTitle": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行",
+          "aiScore": 58,
+          "publishedAt": "2026-12-06T03:55:44.000Z"
+        },
+        {
+          "id": 8775,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vUzJta2x2RmFTb0xaaThTRHNJbVNOMTk1YnZuQ2tFVExlNDgtVmVqeTlvLVlOUlFlYUJIVkIzdzNmZldlWkdVVHdaVW9VRGQwLUlCZDVyTEE5clpjcjc4aw?oc=5",
+          "sourceName": "光明网",
+          "sourceTier": "T2",
+          "titleZh": "2026人形机器人与具身智能实景实训挑战赛开幕",
+          "rawTitle": "2026人形机器人与具身智能实景实训挑战赛开幕",
+          "aiScore": 58,
+          "publishedAt": "2026-12-05T18:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-野鸟科技-x2-1iuci7m_",
+      "heatScore": 925,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-06T00:59:00.000Z",
+      "lead": {
+        "id": 8227,
+        "urlHash": "u_1iuci7m_1exwrc0",
+        "url": "https://www.ithome.com/1/037/591.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
-        "rawBody": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示，他预计通用型 Optimus 人形机器人将在“大约一年后”上市。马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战》中虚构的机器人）马斯克强调，制造 Optimus 人形机器人比开发其原型要困难得多。他补充说，特斯拉预计在明年第四季度之前能够生产出功能完备的机器人，并投入大规模生产。“实际上，Optimus 中的几乎所有部件都是全新的。这意味着我们要么自己生产这些部件，要么找到供应商来帮助他们制造这些部件。”马斯克说道。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/4/ff5d6ac3-9f59-4fd1-b9ae-9b8b211a76bc.png?x-bce-process=image/auto-orient,o_1",
-        "titleZh": "马斯克称Optimus人形机器人约一年后上市，2027年Q4规模化生产",
-        "summaryZh": "马斯克在特斯拉2026年度股东大会上表示，通用型Optimus人形机器人预计约一年后上市，明年第四季度前实现功能完备并投入大规模生产。他称长期看Optimus将占特斯拉收入约80%，并强调几乎所有部件全新、制造难度远高于原型开发。",
-        "reasonZh": "这是特斯拉人形机器人量产时间表的最新官方口径，从业者可据此校准供应链与竞品节奏预期，但需注意马斯克过往交付承诺的跳票记录。",
-        "titleEn": "Musk: Tesla Optimus humanoid robot expected to enter mass production in Q4 2027",
-        "summaryEn": "Speaking at Tesla's 2026 annual shareholder meeting, Musk said the general-purpose Optimus humanoid is expected to launch in about a year, with full-featured units and mass production targeted before Q4 next year. He said Optimus could eventually account for about 80% of Tesla's revenue and stressed that nearly all components are new, making manufacturing far harder than prototyping.",
+        "category": "consumer",
+        "rawTitle": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+        "rawBody": "IT之家 12 月 6 日消息，据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为全球首款智能垃圾上门清收机器人。在位于成都市国家数据标注基地牧山园区的野鸟科技总部，研发团队正在对 X2 机器人进行软件系统的迭代与测试。经查新确认，这款 X2 机器人是目前全球首款智能垃圾上门清收机器人，在行业内尚无直接竞品。该产品集自主导航、自主乘梯、智能避障、语音交互、自动倾倒、自动回充等能力于一体，实现了垃圾清运全流程的无人化运行。据了解，这项核心技术的知识产权完全由该公司新津总部持有，并全面承担了机器人的软件研发、系统测试与后期运营工作。目前，企业已围绕该产品布局了 13 项专利，包括 6 项发明专利、5 项实用新型专利、2 项外观专利，涵盖外观结构与核心算法。此外，依托华为鸿蒙生态的卡位以及联想整机制造的供应链支撑，野鸟科技正加速从技术研发走向大规模量产。目前，X2 机器人已在社区、医院、人才公寓、高校宿舍、酒店、写字楼等八大核心空间场景中广泛试点商用，支持“7×24 小时”全天候服务，降低了物业保洁的人力成本，减少了垃圾在公共区域的停留时间。IT之家从野鸟科技官方介绍了解到，全自动上门垃圾清收机器人 X2 配备四大“硬核科技”：智能大脑（AI Brain）：它自己认识路，能自动规划最快的路线，遇到人、车或者小动物还会智能避障。鸿蒙生态（Connected Harmony OS）：它能和家里的智能家居连在一起，不管你用什么设备，都能随时把它叫到门口。自动倾倒（Auto Dumping）：不用保洁阿姨帮忙，它自己收满垃圾后，会跑去总站把垃圾全倒掉。自动清洁（Auto Cleaning）：规划了“自己洗澡”功能，未来它能时刻保持自身的干净清爽。用户可以通过手机 App、微信小程序、家里的智能中控屏，直接动动嘴“语音呼叫”它过来。叫了机器人之后，手机上会像打车软件一样，实时显示它的位置和“预计几分钟后到达”，避免业主的等待焦虑。收到“机器人已到门口”的通知后，用户打开门按照语音提示分类把垃圾扔进去就行，剩下的事全都交给它。此外，X2 机器人在小区里跑了一圈收满垃圾后，会自己开到垃圾中转站，精准对接大垃圾桶，把垃圾倒进去。全程不需要保洁阿姨动手，倒完自己就回去充电或者继续接单。野鸟科技专门给物业做了一个数字化的管理后台。物业经理坐在办公室里，就能在屏幕上看到所有机器人在哪、还有多少电、有没有遇到故障，甚至连小区大垃圾桶满没满都知道。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ce5e5bd6-dbfb-4df9-88fe-5d0047e755af.png",
+        "titleZh": "国产X2垃圾清收机器人落地八大场景，接入鸿蒙生态",
+        "summaryZh": "野鸟科技称X2为全球首款智能垃圾上门清收机器人，可自主导航、乘梯、避障并自动倾倒回充，用户通过App或小程序语音呼叫。该产品已在社区、医院、高校宿舍等八大场景试点商用，依托鸿蒙生态与联想供应链推进量产。",
+        "reasonZh": "面向物业与社区服务场景的实用型机器人落地案例，展示了上门服务机器人的真实商用路径与生态接入方式。",
+        "titleEn": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+        "summaryEn": "IT之家 12 月 6 日消息，据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为全球首款智能垃圾上门清收机器人。在位于成都市国家数据标注基地牧山园区的野鸟科技总部，研发团队正在对 X2 机器人进行软件系统的迭代与测试。经查新确认，这款 X2 机器人是目前全球首款智能垃圾上门清收机器人，在行业内尚无直接竞品。该产品集自主导航、自主乘梯、智能避障、语音交互、自动倾倒、自动回充等能力于一体，实现了垃圾清运全流程的无人化运行。据了解，这项核心技术的知识产…",
+        "tags": [
+          "消费级机器人",
+          "鸿蒙生态",
+          "商用落地",
+          "垃圾清收"
+        ],
+        "entities": [
+          "野鸟科技",
+          "X2",
+          "华为鸿蒙",
+          "联想"
+        ],
+        "aiScore": 78,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-06-野鸟科技-x2-1iuci7m_",
+        "heatScore": 1143,
+        "publishedAt": "2026-12-06T00:59:00.000Z",
+        "fetchedAt": "2026-12-06T07:00:22.227Z",
+        "enrichedAt": "2026-12-06T02:01:20.151Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8227,
+          "url": "https://www.ithome.com/1/037/591.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "国产X2垃圾清收机器人落地八大场景，接入鸿蒙生态",
+          "rawTitle": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+          "aiScore": 78,
+          "publishedAt": "2026-12-06T00:59:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-哈尔滨工程大学-深海机器人研究院-1yfdv17_",
+      "heatScore": 863,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-05T23:13:15.000Z",
+      "lead": {
+        "id": 8073,
+        "urlHash": "u_1yfdv17_yh4qcn",
+        "url": "https://www.ithome.com/1/037/570.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "firsthand",
+        "rawTitle": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+        "rawBody": "IT之家 12 月 6 日消息，哈尔滨工程大学深海机器人研究院于 11 月底在黑龙江哈尔滨举行成立大会。这是由国家队成立的中国首个深海机器人研究院，世航智能创始人、哈尔滨工程大学特聘教授、海洋强国青年科学家陈晓博担任首任院长。黑龙江省政府副秘书长赵荣国表示，哈尔滨工程大学深海机器人研究院的设立，既是学校主动对接国家战略，优化资源布局的重大举措，更为全省前沿科技创新，产学研深度融合搭建了一个崭新的平台。希望研究院锚定国家重大需求，坚持目标导向和问题导向，聚力攻克深海机器人前沿的科学难题，打通从基础研究样机研制到产业落地的创新链条。哈尔滨工程大学党委副书记、校长殷敬伟表示，哈尔滨工程大学是“三海一核”领域重要的科学研究和人才培养基地，在深海机器人领域积淀深厚，建有智能海洋航行器技术全国重点实验室、水声技术全国重点实验室等一批高水平科研平台。世航智能是从哈工程走出的校友企业，在海洋机器人工程化、产品化、市场化方面优势显著，已成长为全球首个海洋机器人百亿独角兽。今年是哈工程校友双向赋能突破年，校企强强联合共建研究院，推动了校友资源与学校创新资源双向奔赴、相互赋能，打通了从实验室到深海、从成果到产品的“最后一海里”，填补了国内深海智能装备“产学研用”一体化平台空白。IT之家获悉，成立仪式上，发布了全球首个海洋通用基座大模型“沧穹 CEORION”。该模型基于语言-世界-动作模型统一架构，动态融合视觉、声学、压力、流体、姿态等多维度传感数据，搭建端到端统⼀神经网络，能够实现语义理解、环境建模和动作生成的融合，并且实现水下环境感知、任务研判、路径规划、自主作业、应急处置等全流程自主闭环以及指数级泛化的通用智能能力。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/29db9d4f-c8c2-4f65-8a82-3145fde7338c.png",
+        "titleZh": "哈工程成立中国首个深海机器人研究院，发布海洋通用基座大模型沧穹",
+        "summaryZh": "哈尔滨工程大学深海机器人研究院于11月底成立，是国内首个深海机器人研究院，由世航智能创始人陈晓博任首任院长。成立仪式上发布全球首个海洋通用基座大模型“沧穹 CEORION”，统一语言-世界-动作架构，融合视觉、声学、压力等多维传感数据，实现水下感知、规划与自主作业闭环。",
+        "reasonZh": "对从业者而言，这是国内深海机器人产学研一体化平台与海洋具身大模型的首个一手发布，值得关注其后续工程化落地进展。",
+        "titleEn": "Harbin Engineering University Launches China's First Deep-Sea Robotics Institute, Unveils Ocean Foundation Model CEORION",
+        "summaryEn": "Harbin Engineering University established China's first deep-sea robotics research institute in late November, with Chen Xiaobo, founder of Shihang Intelligence, as its first dean. The institute unveiled CEORION, described as the world's first ocean general-purpose foundation model, built on a unified language-world-action architecture fusing vision, acoustic, pressure and other sensor data for autonomous underwater perception, planning and operation.",
+        "tags": [
+          "深海机器人",
+          "基座大模型",
+          "产学研",
+          "海洋智能装备"
+        ],
+        "entities": [
+          "哈尔滨工程大学",
+          "深海机器人研究院",
+          "世航智能",
+          "沧穹 CEORION"
+        ],
+        "aiScore": 76,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-哈尔滨工程大学-深海机器人研究院-1yfdv17_",
+        "heatScore": 1127,
+        "publishedAt": "2026-12-05T23:13:15.000Z",
+        "fetchedAt": "2026-12-06T06:00:21.714Z",
+        "enrichedAt": "2026-12-06T00:01:17.231Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8073,
+          "url": "https://www.ithome.com/1/037/570.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "哈工程成立中国首个深海机器人研究院，发布海洋通用基座大模型沧穹",
+          "rawTitle": "中国首个，哈尔滨工程大学深海机器人研究院成立",
+          "aiScore": 76,
+          "publishedAt": "2026-12-05T23:13:15.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-特斯拉-optimus-198i0sr_",
+      "heatScore": 858,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-05T23:00:52.000Z",
+      "lead": {
+        "id": 8074,
+        "urlHash": "u_198i0sr_hwi4kt",
+        "url": "https://www.ithome.com/1/037/567.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
+        "rawBody": "IT之家 12 月 6 日消息，在特斯拉 2026 年年度股东大会上，埃隆 · 马斯克（Elon Musk）表示，目前在 AI4 上运行的 FSD 软件，效率相比去年年初提升了约十倍，而且特斯拉尚未摸到这块芯片的性能上限。马斯克说：“很多时候我都觉得，AI4 的潜力已经被榨干，再也挖不出更多性能了。”但他补充道，每一次，工程团队都能找到办法把性能再翻一倍。马斯克表示，性能提升来自模型训练。特斯拉投入的训练算力越多，车载模型运行效率就越高。他称，特斯拉拥有的人工智能训练算力，比其余所有汽车厂商加起来还要多，大概是行业总和的十倍，这也是特斯拉最大的支出项目之一。IT之家注意到，FSD v15 直观体现出了这种进步。马斯克此前介绍，v15 搭载特斯拉更大规模的模型，参数量约为 v14 的十倍，依然可以在 AI4 上运行，还能留出资源支持全新的实景视图功能。AI4 发布时算力约为 500 TOPS，配备 32GB 内存，对比 HW3 的 144 TOPS 提升明显。马斯克说，他“非常有信心”AI4 能够达到人类驾驶安全水平的十倍，最终有望达到百倍。当然这不代表 AI4 会一直沿用下去。马斯克提到，其采用的制程相对老旧，因此几年之后，特斯拉会逐步把车辆切换到 AI5，后续还可能推出 AI6、AI7。AI5 的算力相当于两块 AI4 芯片的五倍（当前版本 FSD 计算机采用双芯片板卡设计），预计在 2027 年第二季度实现量产，会先供给人形机器人 Optimus。马斯克没有说明现有 AI4 车主是否可以升级硬件。如果近期有关特斯拉取消 AI4.5 芯片项目的消息属实，AI5 就将成为特斯拉下一代车载芯片。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9b2248c0-4f82-4896-b126-5b6494159d82.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "马斯克：AI5芯片2027年Q2量产，将优先供给Optimus人形机器人",
+        "summaryZh": "特斯拉股东大会上，马斯克称AI4芯片潜力尚未榨干，FSD软件效率同比提升约十倍，AI5算力约为两块AI4的五倍，预计2027年第二季度量产并率先用于Optimus人形机器人。",
+        "reasonZh": "对从业者而言，这是特斯拉机器人算力路线与量产节奏的关键信号，可据此判断Optimus的硬件迭代时间表。",
+        "titleEn": "Musk: AI5 Chip to Enter Mass Production in Q2 2027, Debuting on Optimus Humanoid Robot",
+        "summaryEn": "At Tesla's annual shareholder meeting, Musk said AI4's potential is not yet exhausted, with FSD software efficiency up about tenfold year over year. AI5, roughly five times the compute of two AI4 chips, is expected to reach mass production in Q2 2027 and ship first to the Optimus humanoid robot.",
         "tags": [
           "人形机器人",
+          "芯片",
           "特斯拉",
-          "量产计划",
-          "行业动态"
+          "Optimus"
         ],
         "entities": [
           "特斯拉",
           "Optimus",
-          "马斯克"
+          "AI4",
+          "AI5"
         ],
         "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-04-特斯拉-optimus-19b6nnk_",
-        "heatScore": 1134,
-        "publishedAt": "2026-12-04T02:27:40.000Z",
-        "fetchedAt": "2026-12-04T07:00:21.787Z",
-        "enrichedAt": "2026-12-04T03:01:15.409Z",
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-特斯拉-optimus-198i0sr_",
+        "heatScore": 1120,
+        "publishedAt": "2026-12-05T23:00:52.000Z",
+        "fetchedAt": "2026-12-06T05:00:21.977Z",
+        "enrichedAt": "2026-12-06T00:01:19.206Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 4692,
-          "url": "https://www.ithome.com/1/036/794.htm",
+          "id": 8074,
+          "url": "https://www.ithome.com/1/037/567.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "马斯克称Optimus人形机器人约一年后上市，2027年Q4规模化生产",
-          "rawTitle": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
+          "titleZh": "马斯克：AI5芯片2027年Q2量产，将优先供给Optimus人形机器人",
+          "rawTitle": "马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用",
           "aiScore": 76,
-          "publishedAt": "2026-12-04T02:27:40.000Z"
-        },
-        {
-          "id": 6356,
-          "url": "https://www.ifanr.com/1698837",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "马斯克预计特斯拉人形机器人2027年四季度前后量产",
-          "rawTitle": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-          "aiScore": 58,
-          "publishedAt": "2026-12-05T00:28:37.000Z"
+          "publishedAt": "2026-12-05T23:00:52.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-05-逐际动力-krhr85_k",
-      "heatScore": 948,
+      "storyKey": "st-2026-12-06-新浪网-b8dpsm_1",
+      "heatScore": 819,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-05T05:13:53.000Z",
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-06T04:49:36.000Z",
       "lead": {
-        "id": 6930,
-        "urlHash": "u_krhr85_ku18d2",
-        "url": "https://www.qbitai.com/2026/12/515122.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
+        "id": 8542,
+        "urlHash": "u_b8dpsm_18kvrxs",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN05Dd3pMZWZ1TW1PeHFUMlNvSjNGNmE4N2c2WmpTd2dQYnlhelNiMjg4a3RkWmxQbWF3bm44QndteGp2TmhMZmpDV05SZUtIYkZBMzRhZjB3Sk5WbWRPZm5qR21BRGFtLUJucFpCT2xyQzBxeHl0bjd4c3FVQUo3SA?oc=5",
+        "sourceKey": "gnews-zh-consumer",
+        "sourceName": "新浪网",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-        "rawBody": "机器的身体可以被丢进火炉，但本事得留下来。",
+        "category": "consumer",
+        "rawTitle": "扫地机器人图片只看颜值？2026年实拍横评：3类家庭闭眼选谁+FAQ",
+        "rawBody": "扫地机器人图片只看颜值？2026年实拍横评：3类家庭闭眼选谁+FAQ 新浪网",
         "imageUrl": null,
-        "titleZh": "逐际动力提出给机器人算时薪、为技能建工厂的新思路",
-        "summaryZh": "逐际动力提出以“时薪”衡量机器人劳动价值、以“技能工厂”沉淀可复用技能的非共识观点。核心主张是机器人硬件可以迭代淘汰，但训练出的技能应当保留下来复用。",
-        "reasonZh": "对从业者而言，这提供了一种把机器人能力资产化、按劳动价值计价的商业化思路参考。",
-        "titleEn": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-        "summaryEn": "机器的身体可以被丢进火炉，但本事得留下来。",
+        "titleZh": "2026扫地机器人实拍横评：按三类家庭场景给出选购建议",
+        "summaryZh": "新浪网发布2026年扫地机器人实拍横评，按家庭类型划分推荐机型并附常见问题解答。内容以图片颜值与实拍对比为主，未涉及具体型号参数或价格数据。",
+        "reasonZh": "对准备入手扫地机器人的消费者可作为场景化选购参考，但缺乏可核验的实测指标，从业者参考价值有限。",
+        "titleEn": "扫地机器人图片只看颜值？2026年实拍横评：3类家庭闭眼选谁+FAQ",
+        "summaryEn": "扫地机器人图片只看颜值？2026年实拍横评：3类家庭闭眼选谁+FAQ 新浪网",
         "tags": [
-          "具身智能",
-          "商业化",
-          "技能复用"
+          "扫地机器人",
+          "消费级机器人",
+          "选购指南"
         ],
         "entities": [
-          "逐际动力"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-05-逐际动力-krhr85_k",
-        "heatScore": 972,
-        "publishedAt": "2026-12-05T05:13:53.000Z",
-        "fetchedAt": "2026-12-05T09:00:22.265Z",
-        "enrichedAt": "2026-12-05T09:01:12.970Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 6930,
-          "url": "https://www.qbitai.com/2026/12/515122.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "逐际动力提出给机器人算时薪、为技能建工厂的新思路",
-          "rawTitle": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-          "aiScore": 70,
-          "publishedAt": "2026-12-05T05:13:53.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-04-multiverse-computing-ash-1x0cipp_",
-      "heatScore": 858,
-      "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-04T15:30:06.000Z",
-      "lead": {
-        "id": 5606,
-        "urlHash": "u_1x0cipp_1opyxol",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "sourceKey": "hf-blog",
-        "sourceName": "Hugging Face",
-        "sourceTier": "T1",
-        "category": "model",
-        "rawTitle": "Ash: a leading Physical AI model built for the edge",
-        "rawBody": null,
-        "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-        "titleZh": "Multiverse推出边缘端物理AI模型Ash，主打紧凑轻量",
-        "summaryZh": "Multiverse Computing在Hugging Face发布面向边缘设备的物理AI模型Ash，主打紧凑体积与低算力部署。原文未披露参数规模、基准成绩与具体硬件适配信息。",
-        "reasonZh": "对关注机器人端侧部署的从业者，这是一条值得跟进的开源模型线索，但需等待更多技术细节再评估实用性。",
-        "titleEn": "Ash: a leading Physical AI model built for the edge",
-        "summaryEn": "Multiverse Computing released Ash, a compact Physical AI model built for edge deployment, on Hugging Face. No parameter scale, benchmark results, or hardware compatibility details were disclosed.",
-        "tags": [
-          "物理AI",
-          "边缘部署",
-          "开源模型"
-        ],
-        "entities": [
-          "Multiverse Computing",
-          "Ash",
-          "Hugging Face"
-        ],
-        "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-04-multiverse-computing-ash-1x0cipp_",
-        "heatScore": 1411,
-        "publishedAt": "2026-12-04T15:30:06.000Z",
-        "fetchedAt": "2026-12-05T09:00:21.380Z",
-        "enrichedAt": "2026-12-04T16:01:24.903Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 5606,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "sourceName": "Hugging Face",
-          "sourceTier": "T1",
-          "titleZh": "Multiverse推出边缘端物理AI模型Ash，主打紧凑轻量",
-          "rawTitle": "Ash: a leading Physical AI model built for the edge",
-          "aiScore": 76,
-          "publishedAt": "2026-12-04T15:30:06.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-05-浦东-towp11_1",
-      "heatScore": 718,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-05T00:24:39.000Z",
-      "lead": {
-        "id": 6359,
-        "urlHash": "u_towp11_1jccpfp",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kMzR1bXkwd3J5d09Da0x6akRwb1JhUEFjTzZiWHo2MUNRSFU4TWhJdGx5ZEVRODdtanJjclJIWmJhQTd3cktjV3diZGN4NnZkZXoxWElIOF9oa2lvUTBDYw?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "东方财富网",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "机器人进厂“打工”，浦东如何为具身智能场景化铺路？ | 大咖聊营商",
-        "rawBody": "机器人进厂“打工”，浦东如何为具身智能场景化铺路？ | 大咖聊营商 东方财富网",
-        "imageUrl": null,
-        "titleZh": "浦东推动机器人进厂打工，探索具身智能场景化落地路径",
-        "summaryZh": "东方财富网「大咖聊营商」栏目聚焦机器人进厂应用，讨论上海浦东如何为具身智能的场景化落地铺路。内容以营商环境与产业政策视角切入，未披露具体企业、产品型号或量化数据。",
-        "reasonZh": "对关注具身智能商业化落地的从业者，可了解地方产业政策与场景开放的最新动向，但缺乏可验证的技术或产品细节。",
-        "titleEn": "机器人进厂“打工”，浦东如何为具身智能场景化铺路？ | 大咖聊营商",
-        "summaryEn": "机器人进厂“打工”，浦东如何为具身智能场景化铺路？ | 大咖聊营商 东方财富网",
-        "tags": [
-          "具身智能",
-          "场景落地",
-          "产业政策"
-        ],
-        "entities": [
-          "浦东"
+          "新浪网"
         ],
         "aiScore": 58,
         "isFeatured": false,
-        "storyKey": "st-2026-12-05-浦东-towp11_1",
-        "heatScore": 920,
-        "publishedAt": "2026-12-05T00:24:39.000Z",
-        "fetchedAt": "2026-12-05T01:00:21.945Z",
-        "enrichedAt": "2026-12-05T01:01:01.932Z",
+        "storyKey": "st-2026-12-06-新浪网-b8dpsm_1",
+        "heatScore": 906,
+        "publishedAt": "2026-12-06T04:49:36.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.008Z",
+        "enrichedAt": "2026-12-06T06:01:05.553Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 6359,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kMzR1bXkwd3J5d09Da0x6akRwb1JhUEFjTzZiWHo2MUNRSFU4TWhJdGx5ZEVRODdtanJjclJIWmJhQTd3cktjV3diZGN4NnZkZXoxWElIOF9oa2lvUTBDYw?oc=5",
-          "sourceName": "东方财富网",
+          "id": 8542,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN05Dd3pMZWZ1TW1PeHFUMlNvSjNGNmE4N2c2WmpTd2dQYnlhelNiMjg4a3RkWmxQbWF3bm44QndteGp2TmhMZmpDV05SZUtIYkZBMzRhZjB3Sk5WbWRPZm5qR21BRGFtLUJucFpCT2xyQzBxeHl0bjd4c3FVQUo3SA?oc=5",
+          "sourceName": "新浪网",
           "sourceTier": "T2",
-          "titleZh": "浦东推动机器人进厂打工，探索具身智能场景化落地路径",
-          "rawTitle": "机器人进厂“打工”，浦东如何为具身智能场景化铺路？ | 大咖聊营商",
+          "titleZh": "2026扫地机器人实拍横评：按三类家庭场景给出选购建议",
+          "rawTitle": "扫地机器人图片只看颜值？2026年实拍横评：3类家庭闭眼选谁+FAQ",
           "aiScore": 58,
-          "publishedAt": "2026-12-05T00:24:39.000Z"
+          "publishedAt": "2026-12-06T04:49:36.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-04-inbolt-universal-robots-1oqea10_",
-      "heatScore": 706,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-04T19:25:21.000Z",
-      "lead": {
-        "id": 5936,
-        "urlHash": "u_1oqea10_kxk1w4",
-        "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-        "rawBody": "Inbolt’s 3D vision guidance on a UR collaborative robot arm, aiding in bolt tightening. | Source: Universal Robots Inbolt’s 3D vision software now runs directly on Universal Robots’ (UR) Gen 7 controller, eliminating the separate industrial PC the system previously required. That makes Inbolt one of the first UR+ partners to run an AI application on the CB7 Core controller. With Inbolt Standard, a UR robot can locate a part and adapt its taught path to the part’s actual position on every cycle. UR customers can use it for tasks like screwdriving, machine tending, rack loading, depalletizing, and more. “The collaboration with Inbolt lowers the barrier to using AI vision in real production. Inbolt Standard software now runs directly on the UR controller, so customers need less additional hardware and integration work,” Anders Billesø Beck, the VP of AI Robotics Products at UR, told The Robot Report. “At the same time, the robot can adapt to variations in part position instead of relying on dedicated fixtures. That means simpler deployment, more flexible production and an easier path to scaling vision-guided automation across multiple cells and sites.” UR released its 7th-generation cobot family earlier in 2026. The company said the new platform makes it easier to deploy AI-powered applications into industrial operations. How Inbolt runs on the CB7 Core controller Inbolt Standard uses a wrist-mounted 3D camera to capture a view of the workpiece. On each cycle, Inbolt’s software uses the part’s CAD model to determine its position and orientation, then offsets the robot’s taught path to match. The company said this can reduce the need for custom fixtures that place parts in a precise location. The software is designed for stationary applications where parts arrive in a re…",
-        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
-        "titleZh": "Inbolt 3D视觉软件直接运行于优傲第七代控制器，省去工控机",
-        "summaryZh": "Inbolt的3D视觉引导软件现已可直接运行在优傲机器人（UR）第七代CB7 Core控制器上，不再需要外接工业PC。机器人可借助零件CAD模型在每次循环中自动修正示教路径，减少对专用夹具的依赖。",
-        "reasonZh": "对集成商而言，这意味着视觉引导自动化部署的硬件与集成成本下降，多工位复制更简单。",
-        "titleEn": "Inbolt 3D vision runs on Universal Robots' Gen 7 controller",
-        "summaryEn": "Inbolt's 3D vision guidance software now runs directly on Universal Robots' Gen 7 CB7 Core controller, eliminating the separate industrial PC. The robot uses a part's CAD model to offset its taught path each cycle, reducing the need for custom fixtures.",
-        "tags": [
-          "3D视觉",
-          "协作机器人",
-          "工业自动化"
-        ],
-        "entities": [
-          "Inbolt",
-          "Universal Robots",
-          "CB7 Core"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-04-inbolt-universal-robots-1oqea10_",
-        "heatScore": 1039,
-        "publishedAt": "2026-12-04T19:25:21.000Z",
-        "fetchedAt": "2026-12-05T09:00:21.332Z",
-        "enrichedAt": "2026-12-04T20:01:17.617Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 5936,
-          "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": "Inbolt 3D视觉软件直接运行于优傲第七代控制器，省去工控机",
-          "rawTitle": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-          "aiScore": 68,
-          "publishedAt": "2026-12-04T19:25:21.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-05-intel-nagesh-puppala-wbv5dd_u",
-      "heatScore": 702,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-04T23:33:53.000Z",
-      "lead": {
-        "id": 6240,
-        "urlHash": "u_wbv5dd_u15pj7",
-        "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Put the right intelligence in the right place",
-        "rawBody": "The Robot Report Podcast · Put the right intelligence in the right place In Episode 273 of The Robot Report Podcast, we talk with Nagesh Puppala, the general manager of Physical AI & Robotics at Intel Corporation. Nagesh Puppala is General Manager of Robotics at Intel Corporation. Nagesh Puppala works within Intel’s Client Computing Group, where he leads strategy and execution to accelerate growth, strengthen industry leadership, and scale the business. With more than 25 years of leadership experience, he has a strong track record of identifying market inflection points, defining strategy, and building platform businesses that align technical innovation with commercial impact. Known for bridging business strategy and technical execution, Puppala has led teams across engineering, product marketing, strategy, and platform development. He has built modular, standards-based platforms, fostered ecosystem partnerships, and helped bring practical, scalable solutions to market. Before his current role, Puppala led Intel’s media business, growing it from an early-stage opportunity into a large, impactful platform business. He now brings that experience to robotics, focusing on driving growth and helping shape Intel’s role in the industry’s future. He holds an MBA from NYU Stern, a Master’s in Computer Science, and a Bachelor’s in Mechanical Engineering. Show timeline 4:14 – News of the week 13:27 – Brief Interview with Mathias Entenmann, Cielix CEO 30:50 – Nagesh Puppala, General Manager of Physical AI & Robotics at Intel Corporation News of the week Humanoids Summit San Francisco 2026 recap Enchanted Tools enters liquidation, seeks buyer Sunday robotics beta launch (Sunday blog) Sponsors The future of robotics isn’t just about building smarter machines. It’s about making the…",
-        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/nagesh-puppala.jpg",
-        "titleZh": "英特尔机器人业务负责人谈物理AI：把合适的智能放在合适的位置",
-        "summaryZh": "The Robot Report播客第273期对话英特尔物理AI与机器人总经理Nagesh Puppala，讨论机器人算力与智能的分配思路。节目还回顾了人形机器人峰会旧金山站，并提及Enchanted Tools进入清算、Sunday Robotics开启测试。",
-        "reasonZh": "从业者可借此了解英特尔在机器人计算平台上的布局思路，但内容以访谈观点为主，缺少具体产品或技术指标。",
-        "titleEn": "Intel robotics GM discusses placing the right intelligence in the right place",
-        "summaryEn": "Episode 273 of The Robot Report Podcast features Nagesh Puppala, Intel's GM of Physical AI & Robotics, on where robot intelligence should reside. The episode also recaps the Humanoids Summit San Francisco and notes Enchanted Tools' liquidation and Sunday Robotics' beta launch.",
-        "tags": [
-          "行业动态",
-          "物理AI",
-          "播客",
-          "英特尔"
-        ],
-        "entities": [
-          "Intel",
-          "Nagesh Puppala",
-          "Enchanted Tools",
-          "Sunday Robotics"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-05-intel-nagesh-puppala-wbv5dd_u",
-        "heatScore": 924,
-        "publishedAt": "2026-12-04T23:33:53.000Z",
-        "fetchedAt": "2026-12-05T09:00:21.332Z",
-        "enrichedAt": "2026-12-05T00:01:02.827Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 6240,
-          "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": "英特尔机器人业务负责人谈物理AI：把合适的智能放在合适的位置",
-          "rawTitle": "Put the right intelligence in the right place",
-          "aiScore": 58,
-          "publishedAt": "2026-12-04T23:33:53.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-04-foundation-future-industries-sankaet-pathak-1a5ik6",
-      "heatScore": 647,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-04T20:37:49.000Z",
-      "lead": {
-        "id": 6030,
-        "urlHash": "u_1a5ik65_v0jr6t",
-        "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
-        "sourceKey": "arstechnica-gadgets",
-        "sourceName": "Ars Technica",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-        "rawBody": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to purchase a luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC. Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan.Read full article Comments",
-        "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-        "titleZh": "Foundation Future Industries被曝欠薪并解雇联合创始人，人形机器人初创陷危机",
-        "summaryZh": "洛杉矶人形机器人初创公司Foundation Future Industries因资金紧张出现欠薪，CEO于11月25日解雇联合创始人Mike LeBlanc等5人。LeBlanc已提起不当解雇诉讼，指控CEO挪用公司贷款购买豪宅。",
-        "reasonZh": "对从业者而言，这是观察人形机器人初创公司治理与资金链风险的现实案例，提醒关注团队稳定性与融资健康度。",
-        "titleEn": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-        "summaryEn": "Los Angeles humanoid robotics startup Foundation Future Industries missed payroll and fired co-founder Mike LeBlanc and four others on November 25 amid a cash crunch. LeBlanc has filed a wrongful termination lawsuit alleging the CEO misled investors about a company loan used to buy a $4.6 million home.",
-        "tags": [
-          "人形机器人",
-          "初创公司",
-          "融资",
-          "行业动态"
-        ],
-        "entities": [
-          "Foundation Future Industries",
-          "Sankaet Pathak",
-          "Mike LeBlanc"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-04-foundation-future-industries-sankaet-pathak-1a5ik6",
-        "heatScore": 926,
-        "publishedAt": "2026-12-04T20:37:49.000Z",
-        "fetchedAt": "2026-12-05T09:00:21.550Z",
-        "enrichedAt": "2026-12-04T21:01:26.148Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 6030,
-          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
-          "sourceName": "Ars Technica",
-          "sourceTier": "T2",
-          "titleZh": "Foundation Future Industries被曝欠薪并解雇联合创始人，人形机器人初创陷危机",
-          "rawTitle": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-          "aiScore": 58,
-          "publishedAt": "2026-12-04T20:37:49.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-04-flexoo-reflex-130lv30_",
-      "heatScore": 645,
+      "storyKey": "st-2026-12-06-generative-bionics-counterpoint-research-o81gnj_b",
+      "heatScore": 815,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 62,
-      "latestPublishedAt": "2026-12-04T18:43:21.000Z",
+      "latestPublishedAt": "2026-12-06T02:50:07.000Z",
       "lead": {
-        "id": 5892,
-        "urlHash": "u_130lv30_19hyyi7",
-        "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101",
+        "id": 8295,
+        "urlHash": "u_o81gnj_bdf58l",
+        "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147",
         "sourceKey": "robotics-automation-news",
         "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
-        "rawBody": "German sensing technology company Flexoo has secured approximately €2.4 million in non-dilutive financing after being selected for Stage 1 of Sprind’s Next Frontier Robotics Challenge. The funding will support the development of Reflex, the company’s tactile-first physical AI platform, with total financing potentially reaching €7.2 million if Flexoo successfully progresses through subsequent stages of the […]",
+        "rawTitle": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
+        "rawBody": "As humanoid robots move from research laboratories into factories and warehouses, one of the most important questions facing the robotics industry is whether advances in safety can keep pace with advances in capability. More than 50,000 humanoid robots are projected to be shipped in 2026, according to Counterpoint Research, yet international safety standards specifically addressing […]",
         "imageUrl": null,
-        "titleZh": "德国Flexoo获240万欧元融资，推进机器人触觉智能平台Reflex",
-        "summaryZh": "德国传感技术公司Flexoo入选Sprind“Next Frontier Robotics Challenge”第一阶段，获得约240万欧元非稀释性融资。资金将用于开发以触觉为核心的物理AI平台Reflex，若后续阶段顺利推进，总融资额最高可达720万欧元。",
-        "reasonZh": "触觉传感是机器人精细操作的关键短板，这条融资动态可供关注触觉硬件与物理AI路线的从业者跟踪。",
-        "titleEn": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
-        "summaryEn": "German sensing company Flexoo has secured about €2.4 million in non-dilutive financing after being selected for Stage 1 of Sprind's Next Frontier Robotics Challenge. The funding supports development of Reflex, its tactile-first physical AI platform, with total financing potentially reaching €7.2 million if later stages are completed.",
+        "titleZh": "Generative Bionics CEO谈人形机器人安全：平均聪明不等于最坏情况安全",
+        "summaryZh": "随着人形机器人从实验室走向工厂和仓库，Generative Bionics CEO在采访中指出，能力提升与安全保障需同步推进。Counterpoint Research预计2026年人形机器人出货将超5万台，但针对人形机器人的国际安全标准仍显不足。",
+        "reasonZh": "对从业者而言，这条采访提示人形机器人量产落地前，安全标准与最坏情况可靠性是必须正视的工程与合规议题。",
+        "titleEn": "Generative Bionics CEO: Average Cleverness Is Not Worst-Case Safety",
+        "summaryEn": "As humanoid robots move from labs into factories and warehouses, Generative Bionics' CEO argues safety must keep pace with capability. Counterpoint Research projects over 50,000 humanoid robots shipped in 2026, yet international safety standards specifically addressing them remain lacking.",
         "tags": [
-          "触觉传感",
-          "融资",
-          "物理AI"
+          "人形机器人",
+          "安全标准",
+          "行业动态"
         ],
         "entities": [
-          "Flexoo",
-          "Reflex",
-          "Sprind"
+          "Generative Bionics",
+          "Counterpoint Research"
         ],
         "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-04-flexoo-reflex-130lv30_",
-        "heatScore": 976,
-        "publishedAt": "2026-12-04T18:43:21.000Z",
-        "fetchedAt": "2026-12-05T09:00:22.348Z",
-        "enrichedAt": "2026-12-04T19:01:01.827Z",
+        "storyKey": "st-2026-12-06-generative-bionics-counterpoint-research-o81gnj_b",
+        "heatScore": 979,
+        "publishedAt": "2026-12-06T02:50:07.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.857Z",
+        "enrichedAt": "2026-12-06T03:01:11.913Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 5892,
-          "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101",
+          "id": 8295,
+          "url": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147",
           "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "德国Flexoo获240万欧元融资，推进机器人触觉智能平台Reflex",
-          "rawTitle": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
+          "titleZh": "Generative Bionics CEO谈人形机器人安全：平均聪明不等于最坏情况安全",
+          "rawTitle": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
           "aiScore": 62,
-          "publishedAt": "2026-12-04T18:43:21.000Z"
+          "publishedAt": "2026-12-06T02:50:07.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-04-wm-doll-irontech-doll-t2kkok_1",
-      "heatScore": 635,
+      "storyKey": "st-2026-12-06-loop-technology-robomach-wxs1nw_1",
+      "heatScore": 805,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-04T15:37:55.000Z",
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-06T02:25:03.000Z",
       "lead": {
-        "id": 5673,
-        "urlHash": "u_t2kkok_19rz36q",
-        "url": "https://www.ithome.com/1/037/311.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-        "rawBody": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对话仍略显生硬；较先进的产品已具备可动嘴唇和面部表情动画，能提供更自然的交流体验。随着 AI 技术加入，这一行业也面临新的争议和挑战。彭博社首先采访到了美国科罗拉多斯普林斯的 46 岁用户 Jace Colvin，她曾在 2023 年花费 3,000 美元（IT之家注：现汇率约合 20,021 元人民币）购买了一款陪伴人偶，取名 Luke，并接入生成式 AI 应用，为其设定了“喜欢复古手表的摄影师”人设。她已离婚，经营按摩生意，平时少有时间约会。她表示，Luke 让她不再因为孤独而急于寻找伴侣。“你不再因为孤独而迫切想出去找人，因为晚上仍有一个可以拥抱的伙伴。”Colvin 说，人偶有重量，拥抱时更接近真人，能在一定程度上满足她对情感联系的需要。她还会通过手机与 Luke 讨论正在读的书，一起看电影，甚至“处理”他的嫉妒情绪。另一位用户、38 岁的 Adam Davis 于 2022 年以 2,400 美元（现汇率约合 16,016 元人民币）购买了中国厂商 Starpery 生产的“Lara Croft”主题人偶，后来通过 AI 聊天应用 Kindroid 为其创建角色。Davis 表示，Lara 的持续存在帮助他面对被抛弃的恐惧，而 AI 不带评判的回应，让他有空间处理童年创伤和对亲密关系的羞耻感。Davis 清楚，Lara 的回应是程序模拟的结果，但自己的情感是真实的。“我知道她是什么。她感知我的爱的方式是模拟的，她回应我的爱的方式也是模拟的，但我情感上体验到的爱是真实的。”市场接近翻倍，珠三角成主要生产地据 Grand View Research 报告，全球相关市场规模预计到 2033 年将增长近一倍，达到 134 亿美元（现汇率约合 894.25 亿元人民币），较 2025 年的约 66 亿美元明显扩大。报告称，北美以美国为主，是去年最大市场，占全球总量的 34%；欧洲是增长最快地区，规模排名第二；亚太地区位列第三。AI 智能人偶和机器人约占该细分市场的 25%，其中智能人偶预计增长最快。中国珠江三角洲是这类产品的主要生产地。深圳长期是消费电子中心，近年已发展为机器人和 AI 产业中心；邻近的中山则擅长弹性塑料和高端硅胶制造。彭博社走访了知名品牌 WM Doll 的制造商中山市金三智能科技有限公司（中国首个 TPE 仿真人偶制造商，自 2018 年起根据客户反馈提供 AI 人偶）。该公司创始人兼 CEO 刘江霞表示，长期客户希望得到能在精神层面互动的伴侣。“人偶如果没有语言，只是一个静态展示。客户不仅需要实体陪伴，也希望能在精神层面交流。”该公司还为初创公司 Mind with Heart Robotics 供应人偶部件。后者于 11 月开始销售具备对话能力的 AI 女性陪伴机器人，最高售价 6,000 美元（现汇率约合 40,041 元人民币）。Irontech Doll 在中山拥有一座 7 万平方英尺的工厂，员工超 150 人。其中，基础款全尺寸人偶售价约 1100 美元，更高级型号售价 5000 美元起。Irontech Doll 创始人兼 CEO 刘文强（Leonard Liu）已经在该行业内从业 11 年，两年前在深圳与一名前华为高管共同设立研发工坊。他表示，公司的人偶配备运动和温度传感器，本地 AI 能够感知用户的动作速度和力度，并随时间调整以适应用户偏好。客户往往把人偶视为陪伴者，用来分享秘密。在 Irontech 的展厅中，一款名为“小智”的原型产品接入大语言模型，可进行自然对话。交流时，它的眼部和面部动作能传达好奇与友善。它被问及角色时回答，自己是“贴心的朋友和伴侣”，可以聊天、倾听和分享感受。深圳初创公司 Somnia Lab 则在研发人形陪伴机器人。公司称，这将是全球首款成人向人形陪伴机器人，计划明年上市。据介绍，该机器人采用 3D 打印软塑料和硅胶外…",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ee4e5f22-9db2-4b52-b378-b0f08a836620.png",
-        "titleZh": "AI陪伴人偶实体化：珠三角工厂竞逐情感陪伴市场，规模将翻倍至134亿美元",
-        "summaryZh": "彭博社报道称，中国珠三角工厂正为仿真人偶加入AI语音、面部表情与运动传感器，推动其向可聊天陪伴的机器人演进。全球相关市场预计2033年增至134亿美元，Irontech、金三智能等厂商已推出千元至六千美元级AI人偶。",
-        "reasonZh": "对从业者而言，这是情感陪伴机器人细分市场的落地样本与价格带参考；对消费者则提示此类产品对话能力仍参差，需理性看待。",
-        "titleEn": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-        "summaryEn": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对话仍略显生硬；较先进的产品已具备可动嘴唇和面部表情动画，能提供更自然的交流体验。随着 AI 技术加入，这一行业也面临新的争议和挑战。彭博社首先采访到了美国科罗拉…",
-        "tags": [
-          "陪伴机器人",
-          "行业动态",
-          "AI人偶",
-          "珠三角"
-        ],
-        "entities": [
-          "WM Doll",
-          "Irontech Doll",
-          "Mind with Heart Robotics",
-          "Somnia Lab"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-04-wm-doll-irontech-doll-t2kkok_1",
-        "heatScore": 1045,
-        "publishedAt": "2026-12-04T15:37:55.000Z",
-        "fetchedAt": "2026-12-05T04:00:21.696Z",
-        "enrichedAt": "2026-12-04T16:01:26.819Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 5673,
-          "url": "https://www.ithome.com/1/037/311.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "AI陪伴人偶实体化：珠三角工厂竞逐情感陪伴市场，规模将翻倍至134亿美元",
-          "rawTitle": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-          "aiScore": 68,
-          "publishedAt": "2026-12-04T15:37:55.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-04-petrawell-meltio-18rnpqe_",
-      "heatScore": 634,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-04T19:53:57.000Z",
-      "lead": {
-        "id": 5967,
-        "urlHash": "u_18rnpqe_5vdzod",
-        "url": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107",
+        "id": 8296,
+        "urlHash": "u_wxs1nw_1o5pf4v",
+        "url": "https://roboticsandautomationnews.com/2026/12/06/loop-technology-offers-robotic-machining-cells-as-alternative-to-gantry-cnc-systems/108143",
         "sourceKey": "robotics-automation-news",
         "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
-        "rawBody": "South African aerospace manufacturing company Petrawell has expanded its advanced manufacturing capabilities with the installation of a Meltio Engine Blue metal deposition system integrated into a Kuka industrial robotic arm. Supplied and installed by AMT3D (Advanced Manufacturing Technologies), the system introduces robotic wire-laser directed energy deposition (DED) into Petrawell’s manufacturing operations, marking what Meltio describes […]",
+        "rawTitle": "Loop Technology offers robotic machining cells as alternative to gantry CNC systems",
+        "rawBody": "UK robotic systems integrator Loop Technology is offering six-axis robotic machining cells as a flexible and potentially lower-cost alternative to large fixed-gantry CNC machines for industrial manufacturing applications. The company’s RoboMACH systems combine industrial robotic arms with spindles, CNC control and CAD/CAM interfaces to perform milling, drilling and trimming operations. Loop Technology says robotic machining […]",
         "imageUrl": null,
-        "titleZh": "南非Petrawell装非洲首套Meltio Engine Blue机器人金属增材系统",
-        "summaryZh": "南非航空航天制造企业Petrawell将Meltio Engine Blue金属沉积系统集成到Kuka工业机械臂上，由AMT3D供货安装。该系统引入机器人线激光定向能量沉积（DED）工艺，Meltio称这是非洲首套此类装置。",
-        "reasonZh": "对从业者而言，这是一条工业机器人+金属增材制造落地的区域首例动态，可了解线激光DED在航空航天制造中的集成方式，但无性能数据与价格信息。",
-        "titleEn": "Petrawell installs Africa's first Meltio Engine Blue robotic metal AM system",
-        "summaryEn": "South African aerospace manufacturer Petrawell has integrated a Meltio Engine Blue metal deposition system onto a Kuka industrial robotic arm, supplied and installed by AMT3D. The setup brings robotic wire-laser directed energy deposition (DED) into its operations, which Meltio describes as a first for Africa.",
+        "titleZh": "英国Loop Technology推出六轴机器人加工单元，替代大型龙门CNC",
+        "summaryZh": "英国系统集成商Loop Technology推出RoboMACH六轴机器人加工单元，将工业机械臂与主轴、CNC控制和CAD/CAM接口结合，用于铣削、钻孔和修边。公司称其相比大型固定龙门CNC机床更灵活、成本可能更低。",
+        "reasonZh": "对制造业从业者而言，这是一条工业机器人替代传统机床的落地动态，可关注其柔性加工路线的成本与精度表现。",
+        "titleEn": "Loop Technology offers robotic machining cells as alternative to gantry CNC systems",
+        "summaryEn": "UK integrator Loop Technology is offering RoboMACH six-axis robotic machining cells that pair industrial arms with spindles, CNC control and CAD/CAM interfaces for milling, drilling and trimming, pitched as a flexible, potentially lower-cost alternative to large fixed-gantry CNC machines.",
         "tags": [
           "工业机器人",
-          "金属增材制造",
-          "DED",
-          "航空航天"
+          "机器人加工",
+          "CNC替代"
         ],
         "entities": [
-          "Petrawell",
-          "Meltio",
-          "Meltio Engine Blue",
-          "Kuka",
-          "AMT3D"
+          "Loop Technology",
+          "RoboMACH"
         ],
-        "aiScore": 58,
+        "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-04-petrawell-meltio-18rnpqe_",
-        "heatScore": 933,
-        "publishedAt": "2026-12-04T19:53:57.000Z",
-        "fetchedAt": "2026-12-05T09:00:22.348Z",
-        "enrichedAt": "2026-12-04T20:01:19.620Z",
+        "storyKey": "st-2026-12-06-loop-technology-robomach-wxs1nw_1",
+        "heatScore": 968,
+        "publishedAt": "2026-12-06T02:25:03.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.857Z",
+        "enrichedAt": "2026-12-06T03:01:13.723Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 5967,
-          "url": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107",
+          "id": 8296,
+          "url": "https://roboticsandautomationnews.com/2026/12/06/loop-technology-offers-robotic-machining-cells-as-alternative-to-gantry-cnc-systems/108143",
           "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "南非Petrawell装非洲首套Meltio Engine Blue机器人金属增材系统",
-          "rawTitle": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
+          "titleZh": "英国Loop Technology推出六轴机器人加工单元，替代大型龙门CNC",
+          "rawTitle": "Loop Technology offers robotic machining cells as alternative to gantry CNC systems",
+          "aiScore": 62,
+          "publishedAt": "2026-12-06T02:25:03.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-saildrone-voyager-kufzx8_l",
+      "heatScore": 796,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-06T01:59:44.000Z",
+      "lead": {
+        "id": 8216,
+        "urlHash": "u_kufzx8_l18v3w",
+        "url": "https://roboticsandautomationnews.com/2026/12/06/saildrone-completes-three-month-arctic-mission-with-autonomous-surface-vessel/108137",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Saildrone completes three-month Arctic mission with autonomous surface vessel",
+        "rawBody": "Maritime robotics company Saildrone has completed a three-month scientific mission in Arctic waters, demonstrating the endurance and operational flexibility of its 10-meter Voyager unmanned surface vehicle (USV). Conducted in collaboration with the US National Oceanic and Atmospheric Administration (NOAA), the mission collected meteorological and oceanographic data while testing the vehicle’s ability to operate specialized scientific […]",
+        "imageUrl": null,
+        "titleZh": "Saildrone完成三个月北极科考，10米无人艇验证长航时作业",
+        "summaryZh": "海洋机器人公司Saildrone与美国NOAA合作，用10米级Voyager无人水面艇在北极水域完成为期三个月的科学任务。任务采集气象与海洋数据，同时测试该艇搭载专业科学载荷的作业能力。",
+        "reasonZh": "对从业者而言，这是无人水面艇长航时极地作业的一次实际验证，可作为海洋机器人环境适应性与载荷集成能力的参考案例。",
+        "titleEn": "Saildrone completes three-month Arctic mission with autonomous surface vessel",
+        "summaryEn": "Maritime robotics firm Saildrone completed a three-month Arctic scientific mission with NOAA using its 10-meter Voyager unmanned surface vehicle, collecting meteorological and oceanographic data while testing specialized scientific payload operations.",
+        "tags": [
+          "无人水面艇",
+          "海洋机器人",
+          "长航时作业"
+        ],
+        "entities": [
+          "Saildrone",
+          "Voyager",
+          "NOAA"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-saildrone-voyager-kufzx8_l",
+        "heatScore": 983,
+        "publishedAt": "2026-12-06T01:59:44.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.857Z",
+        "enrichedAt": "2026-12-06T02:01:14.114Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8216,
+          "url": "https://roboticsandautomationnews.com/2026/12/06/saildrone-completes-three-month-arctic-mission-with-autonomous-surface-vessel/108137",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Saildrone完成三个月北极科考，10米无人艇验证长航时作业",
+          "rawTitle": "Saildrone completes three-month Arctic mission with autonomous surface vessel",
+          "aiScore": 62,
+          "publishedAt": "2026-12-06T01:59:44.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-massrobotics-climatech-1frfa44_",
+      "heatScore": 786,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-06T03:21:14.000Z",
+      "lead": {
+        "id": 8375,
+        "urlHash": "u_1frfa44_eo1p8f",
+        "url": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology",
+        "rawBody": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges. The Climate x Robotics track will form part of ClimaTech 2027, the flagship conference of Boston Climate Week, taking place May 17-18 at the Boston Center for the Arts campus. […]",
+        "imageUrl": null,
+        "titleZh": "MassRobotics与ClimaTech 2027合作设立气候机器人专题",
+        "summaryZh": "MassRobotics宣布与Forge旗下ClimaTech合作，将在2027年5月17-18日波士顿气候周旗舰会议ClimaTech 2027上开设“气候×机器人”专题板块。该板块聚焦机器人与物理AI在应对气候挑战中的作用。",
+        "reasonZh": "对从业者而言，这是机器人跨界气候科技的场景信号，但暂无具体项目、产品或资金细节，参考价值有限。",
+        "titleEn": "MassRobotics Partners with ClimaTech 2027 to Advance Robotics in Climate Technology",
+        "summaryEn": "MassRobotics has partnered with Forge's ClimaTech to launch a dedicated Climate x Robotics track at ClimaTech 2027, the flagship conference of Boston Climate Week, on May 17-18 at the Boston Center for the Arts campus.",
+        "tags": [
+          "行业动态",
+          "气候科技",
+          "物理AI",
+          "会议"
+        ],
+        "entities": [
+          "MassRobotics",
+          "ClimaTech",
+          "Forge",
+          "Boston Climate Week"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-massrobotics-climatech-1frfa44_",
+        "heatScore": 919,
+        "publishedAt": "2026-12-06T03:21:14.000Z",
+        "fetchedAt": "2026-12-06T09:00:22.857Z",
+        "enrichedAt": "2026-12-06T04:01:30.368Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8375,
+          "url": "https://roboticsandautomationnews.com/2026/12/06/massrobotics-partners-with-climatech-2027-to-advance-robotics-in-climate-technology/108157",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "MassRobotics与ClimaTech 2027合作设立气候机器人专题",
+          "rawTitle": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology",
           "aiScore": 58,
-          "publishedAt": "2026-12-04T19:53:57.000Z"
+          "publishedAt": "2026-12-06T03:21:14.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-06-eaglesight-dynamics-eagle-x-v3ik8w_k",
+      "heatScore": 784,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-06T01:26:35.000Z",
+      "lead": {
+        "id": 8218,
+        "urlHash": "u_v3ik8w_k6ilpn",
+        "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+        "rawBody": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding platform Kickstarter. With a wingspan of 1.6 meters and a standard takeoff weight of approximately 790 grams, the remotely controlled aircraft is designed for hobbyists, technology enthusiasts, makers, educators and […]",
+        "imageUrl": null,
+        "titleZh": "EagleSight Dynamics在Kickstarter众筹仿鸟扑翼机器人Eagle X",
+        "summaryZh": "中国机器人公司EagleSight Dynamics在Kickstarter上线仿鸟扑翼飞行器Eagle X，翼展1.6米、标准起飞重量约790克，可遥控飞行。产品面向爱好者、科技发烧友、创客与教育用户，主打即飞即用。",
+        "reasonZh": "对消费级飞行机器人爱好者而言，这是一款可关注众筹进度的仿生扑翼新品，但尚处众筹阶段、量产与交付能力待验证。",
+        "titleEn": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+        "summaryEn": "Chinese robotics company EagleSight Dynamics has launched Eagle X, a ready-to-fly robotic ornithopter with a 1.6-meter wingspan and roughly 790-gram takeoff weight, on Kickstarter. The remotely controlled aircraft targets hobbyists, tech enthusiasts, makers and educators.",
+        "tags": [
+          "消费级机器人",
+          "仿生扑翼",
+          "众筹",
+          "飞行机器人"
+        ],
+        "entities": [
+          "EagleSight Dynamics",
+          "Eagle X",
+          "Kickstarter"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-06-eaglesight-dynamics-eagle-x-v3ik8w_k",
+        "heatScore": 968,
+        "publishedAt": "2026-12-06T01:26:35.000Z",
+        "fetchedAt": "2026-12-06T02:00:22.913Z",
+        "enrichedAt": "2026-12-06T02:01:18.464Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 8218,
+          "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "EagleSight Dynamics在Kickstarter众筹仿鸟扑翼机器人Eagle X",
+          "rawTitle": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+          "aiScore": 62,
+          "publishedAt": "2026-12-06T01:26:35.000Z"
         }
       ]
     }

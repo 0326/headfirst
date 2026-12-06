@@ -34,21 +34,21 @@
       "arxivId": "2612.06308",
       "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
       "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across three policy families and two LIBERO-based task settings, our models predict failures earlier and more accurately than existing methods and generalize to unseen tasks.",
-      "summaryTwoSentence": "The paper proposes WAIT features, a set of hypothesis-driven introspective features (World Sensitivity, Attention-Attribution Agreement, Internal Coordination, Temporal Consistency) derived from internal VLA signals like attention weights, value vectors, and hidden states to predict failures. Using episode-level outcome labels to learn temporal patterns over these features, the models predict failures earlier and more accurately than existing methods across three policy families and two LIBERO-based task settings, generalizing to unseen tasks.",
+      "summaryTwoSentence": "The paper introduces WAIT features, a set of hypothesis-driven introspective features (World Sensitivity, Attention-Attribution Agreement, Internal Coordination, Temporal Consistency) that capture relationships among internal VLA signals such as attention weights, value vectors, and hidden states. Using episode-level outcome labels, temporal models over these features predict VLA failures earlier and more accurately than existing methods across three policy families and two LIBERO-based task settings, generalizing to unseen tasks.",
       "embodiment": null,
       "tasks": [],
       "benchmarks": [
         "LIBERO"
       ],
       "publishedAt": "2026-12-03T18:59:09Z",
-      "classifiedAt": "2026-12-05T06:00:32.774Z"
+      "classifiedAt": "2026-12-06T06:00:28.511Z"
     },
     {
       "arxivId": "2612.06306",
       "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
       "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemannian score, yielding a score direction supervision alongside distance regression. Our novel stochastic tempered geodesic projection unifies denoising and sampling. To zero-shot generalize to unseen hands, we train only a lightweight adapter using kinematic correspondences, requiring no target-hand interaction data. Over six training embodiments and one unseen hand, we demonstrate improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control.",
-      "summaryTwoSentence": "DexNDF introduces a cross-embodiment, object-aware geometric neural distance field that models dexterous hand configuration spaces from sparse demonstrations, representing revolute joints on a product of circles via TorusHand. It learns a shared conditional energy-based field with score direction supervision and stochastic tempered geodesic projection, and zero-shot generalizes to unseen hands through a lightweight adapter trained only on kinematic correspondences.",
-      "embodiment": null,
+      "summaryTwoSentence": "DexNDF introduces a cross-embodiment, object-aware geometric neural distance field that models dexterous hand configuration spaces from sparse demonstrations, using TorusHand joint representations, embodiment-specific embeddings, and an energy-based formulation linking distance-field gradients to the Riemannian score. It demonstrates improved denoising and manipulation performance across pose denoising, pose generation, dexterous grasping, RL-based imitation learning, and model predictive control over six training embodiments and one unseen hand.",
+      "embodiment": "multi",
       "tasks": [
         "pose denoising",
         "pose generation",
@@ -58,7 +58,7 @@
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03T18:59:04Z",
-      "classifiedAt": "2026-12-05T06:00:35.813Z"
+      "classifiedAt": "2026-12-06T06:00:31.077Z"
     },
     {
       "arxivId": "2612.06301",
@@ -111,11 +111,11 @@
       "embodiment": "bimanual",
       "tasks": [
         "contact-rich manipulation",
-        "multi-task manipulation"
+        "multi-task robot learning"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03T18:55:48Z",
-      "classifiedAt": "2026-12-05T06:00:37.970Z"
+      "classifiedAt": "2026-12-06T06:00:32.883Z"
     },
     {
       "arxivId": "2612.06272",
@@ -231,14 +231,14 @@
       "arxivId": "2612.06199",
       "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
       "abstract": "Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned world model that moves objects only through predicted contact wrenches, plus signed-distance guidance before contact. We further introduce a phase-resolved gradient diagnostic and a randomized-dynamics evaluation on 1,944 trajectories. Experiments show model gradients aligned with the simulator in every contact phase, higher success than PPO with up to 28x less compute, 72x faster fine-tuning, and the potential for zero-shot generalization, which improves with more data. Finally, swapping these gradients for PPO on the same world model loses 19 percentage points.",
-      "summaryTwoSentence": "Toccata learns a generalist dexterous hand-object tracking policy using world-model gradients, where an object-conditioned world model smooths contact to provide informative gradients before and during contact, supplemented by signed-distance guidance. Experiments show model gradients align with the simulator across contact phases, achieving higher success than PPO with up to 28x less compute and 72x faster fine-tuning, while swapping in PPO on the same world model loses 19 percentage points.",
+      "summaryTwoSentence": "Toccata learns a generalist dexterous hand-object tracking policy using world-model gradients instead of reinforcement learning, with an object-conditioned world model that moves objects only through predicted contact wrenches plus signed-distance guidance before contact. Experiments show model gradients align with the simulator across contact phases, achieving higher success than PPO with up to 28x less compute and 72x faster fine-tuning, while swapping in PPO on the same world model loses 19 percentage points.",
       "embodiment": null,
       "tasks": [
         "dexterous hand-object tracking"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03T18:17:04Z",
-      "classifiedAt": "2026-12-05T06:00:40.473Z"
+      "classifiedAt": "2026-12-06T06:00:34.669Z"
     },
     {
       "arxivId": "2612.06185",
@@ -252,7 +252,7 @@
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03T18:10:25Z",
-      "classifiedAt": "2026-12-05T06:00:42.534Z"
+      "classifiedAt": "2026-12-06T06:00:36.584Z"
     },
     {
       "arxivId": "2612.06159",
@@ -285,14 +285,14 @@
       "arxivId": "2612.06147",
       "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
       "abstract": "A deployed generalist robot policy continually produces rollouts that can be used to improve its performance. The key question is how to train on these rollouts when they mix successes and failures. Imitating only the successful rollouts gives limited gain because they reflect behavior the policy already performs, whereas failed rollouts reveal where the policy still needs to improve. Existing post-training methods typically use the failures through learned value models or quality scores, yet these estimates are noisy and judge each rollout in isolation. We introduce LoopEngine, a recursive post-training framework that efficiently improves a generalist policy from both its successful and failed rollouts using only binary task results. LoopEngine first imitates successful rollouts and then learns from failed rollouts by comparing each task result with those of the other rollouts in its group. This comparison also includes the previous round, so it can still give feedback when all current results are identical. The updated policy is redeployed to collect the next round. We evaluate LoopEngine across simulation benchmarks and real-world settings, where it consistently improves policy performance and enables effective post-training across both single-task and multitask manipulation settings.",
-      "summaryTwoSentence": "LoopEngine is a recursive post-training framework that improves a generalist robot policy from both successful and failed deployment rollouts using only binary task results. It imitates successes, then learns from failures by comparing each task result with others in its group and the previous round, redeploying the updated policy to collect the next round.",
+      "summaryTwoSentence": "LoopEngine is a recursive post-training framework that improves a generalist robot policy from both successful and failed deployment rollouts using only binary task results. It imitates successes, then learns from failures by comparing each task result with other rollouts in its group and with the previous round, redeploying the updated policy to collect the next round.",
       "embodiment": null,
       "tasks": [
         "manipulation"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03T17:41:07Z",
-      "classifiedAt": "2026-12-05T06:00:44.889Z"
+      "classifiedAt": "2026-12-06T06:00:38.454Z"
     },
     {
       "arxivId": "2612.06124",
@@ -345,20 +345,20 @@
       "arxivId": "2612.06044",
       "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
       "abstract": "Tactile sensing is crucial for contact-rich manipulation, yet conventional approaches rely on dedicated tactile encoders and explicit visuotactile fusion, often coupling policies to sensor-specific representations. We introduce SeeingTouch, a tactile-to-visual grounding framework that makes touch directly observable in the robot's visual environment. SeeingTouch converts heterogeneous tactile measurements into a canonical contact representation and renders them on a physical RGB display mounted on the gripper, allowing a vision-based policy to perceive touch through its cameras without dedicated tactile encoders or fusion modules. To encourage contact-aware visual representations, we further introduce action-conditioned predictive learning with tactile supervision, used exclusively during training without additional inference overhead. Across 1,400 real-world trials, SeeingTouch achieves 52.5% average success on six contact-rich tasks, increasing to 68.3% with predictive learning, compared with 49.2% for the strongest pretrained tactile-encoder baseline, while deploying only 14.9M versus 102.6M parameters. On two unseen tactile sensors, SeeingTouch-WAM achieves 65.0% average success without policy fine-tuning, compared with 7.5-21.3% for tactile-encoder baselines. These results highlight physical tactile-to-visual grounding as a lightweight and transferable alternative to conventional visuotactile fusion.",
-      "summaryTwoSentence": "SeeingTouch grounds touch in vision by converting heterogeneous tactile measurements into a canonical contact representation rendered on an RGB display on the gripper, so a vision-based policy perceives touch through its cameras without dedicated tactile encoders or fusion modules. Across 1,400 real-world trials on six contact-rich tasks it reaches 52.5% average success (68.3% with action-conditioned predictive learning) versus 49.2% for the strongest pretrained tactile-encoder baseline while using only 14.9M parameters, and achieves 65.0% on two unseen tactile sensors without policy fine-tuning.",
+      "summaryTwoSentence": "SeeingTouch grounds touch in vision by converting heterogeneous tactile measurements into a canonical contact representation rendered on an RGB display on the gripper, letting a vision-based policy perceive touch without dedicated tactile encoders or fusion modules. Across 1,400 real-world trials on six contact-rich tasks it reaches 52.5% average success (68.3% with action-conditioned predictive learning) versus 49.2% for the strongest tactile-encoder baseline while using 14.9M vs 102.6M parameters, and transfers to two unseen tactile sensors at 65.0% without fine-tuning.",
       "embodiment": null,
       "tasks": [
         "contact-rich manipulation"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-03",
-      "classifiedAt": "2026-12-05T06:00:47.209Z"
+      "classifiedAt": "2026-12-06T06:00:40.505Z"
     },
     {
       "arxivId": "2612.05971",
       "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
       "abstract": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively. Nevertheless, both paradigms struggle to jointly reason over task intent, forecast visual outcomes, and output precise actions. In this work, we introduce Next-WAM, an any-to-any World-Action Model that unifies these capabilities within a single multimodal framework. Built upon a Mixture-of-Transformers (MoT) architecture, our model consists of understanding, generation, and action experts with disjoint parameters and structured joint attention. It fuses modality-specific encodings while enabling cross-modal information exchange. Powered by this design, Next-WAM consumes visual history, produces subtask text as control guidance, predicts future observations, and outputs continuous action chunks. Notably, by masking future-image latents from the action attention stream, Next-WAM leverages visual prediction to supervise control representations, without needing to generate future images at action inference time. Trained without extra embodied pretraining, Next-WAM attains 98.4\\% success on LIBERO and 72.5\\% on LIBERO-Plus, outperforming Fast-WAM by 0.8\\% and 21.0\\%, respectively. Real-robot experiments further validate Next-WAM's capacity to reason from task instructions for manipulation. Source code and checkpoints will be made public.",
-      "summaryTwoSentence": "Next-WAM is an any-to-any World-Action Model built on a Mixture-of-Transformers architecture with understanding, generation, and action experts that consumes visual history, produces subtask text, predicts future observations, and outputs continuous action chunks. Trained without extra embodied pretraining, it attains 98.4% success on LIBERO and 72.5% on LIBERO-Plus, and real-robot experiments validate its instruction-driven manipulation capability.",
+      "summaryTwoSentence": "Next-WAM is an any-to-any World-Action Model built on a Mixture-of-Transformers architecture with understanding, generation, and action experts that consumes visual history, produces subtask text, predicts future observations, and outputs continuous action chunks. Trained without extra embodied pretraining, it attains 98.4% success on LIBERO and 72.5% on LIBERO-Plus, and real-robot experiments validate its instruction-conditioned manipulation.",
       "embodiment": null,
       "tasks": [
         "robotic manipulation"
@@ -368,7 +368,7 @@
         "LIBERO-Plus"
       ],
       "publishedAt": "2026-12-03",
-      "classifiedAt": "2026-12-05T06:00:49.800Z"
+      "classifiedAt": "2026-12-06T06:00:42.310Z"
     },
     {
       "arxivId": "2612.04362",
