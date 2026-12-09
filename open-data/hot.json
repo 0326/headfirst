@@ -2,598 +2,598 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-07-spirit-ai-spirit-v1-8-15wxice_",
-      "heatScore": 1347,
+      "storyKey": "st-2026-12-09-苹果-homeview-n2k10j_1",
+      "heatScore": 1249,
       "sourceCount": 2,
       "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-08T09:33:37.000Z",
-      "lead": {
-        "id": 12664,
-        "urlHash": "u_1d686ry_yovq72",
-        "url": "https://www.ithome.com/1/038/765.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "千寻智能开源具身基础模型 Spirit v1.8：预训练 500 小时性能超上代 5000 小时版本",
-        "rawBody": "IT之家 12 月 8 日消息，千寻智能今日宣布开源新一代具身基础模型 Spirit v1.8。该模型通过协同优化数据质量、多样性与训练配比，改善 Scaling 学习曲线，让数据增长更有效地转化为机器人操作能力。千寻智能表示，该模型在 500 小时数据预训练的情况下，动作预测误差已低于使用 5,000 小时数据训练的 Spirit v1.5。在真实家庭环境中，每项任务提供 100 条示范并进行统一微调后，单个模型能够完成制作沙拉、清理台面、电脑充电等六类复杂操作。同时，该模型将 Scaling 曲线本身作为优化目标，从数据质量、多样性与训练配比三个方面协同改进：通过高精度采集、数据对齐与自动化质检，提高示范的可靠性；通过模型评测发现能力短板，指导补充采集；再根据训练反馈优化不同来源数据的配比，让互补经验得到充分学习。在统一评测设置下，相较 Spirit v1.5，Spirit v1.8 的 Scaling 指数绝对值提高约 25%，动作预测误差随预训练数据规模扩大而下降得更快。目前，该模型搭配 Moz 1 机器人可执行制作沙拉、清理台面、电脑充电、制作咖啡、冰箱取饮料及清洁沙发等六类任务。参考：技术报告：https://www.spirit-ai.com/research/spirit-v1-8GitHub：https://github.com/Spirit-AI-Tech/spirit-v1.8",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/2b408c51-ceea-4e4a-9dec-67189cf8aae3.png",
-        "titleZh": "千寻智能开源Spirit v1.8：500小时预训练误差低于上代5000小时",
-        "summaryZh": "千寻智能开源具身基础模型Spirit v1.8，通过优化数据质量、多样性与训练配比，仅用500小时预训练数据，动作预测误差就低于上代用5000小时训练的Spirit v1.5。搭配Moz 1机器人，单模型可完成制作沙拉、清理台面、电脑充电等六类家庭任务。",
-        "reasonZh": "对具身智能研究者而言，这是数据效率与Scaling曲线优化的可复现开源参考，直接关系到训练成本与真机落地效率。",
-        "titleEn": "Spirit AI Open-Sources Spirit v1.8 Embodied Foundation Model",
-        "summaryEn": "Spirit AI has open-sourced Spirit v1.8, an embodied foundation model that achieves lower action-prediction error with 500 hours of pretraining than its predecessor Spirit v1.5 trained on 5,000 hours. Paired with the Moz 1 robot, a single model handles six household tasks including salad making and counter cleaning.",
-        "tags": [
-          "具身基础模型",
-          "开源",
-          "数据效率",
-          "家庭操作"
-        ],
-        "entities": [
-          "千寻智能",
-          "Spirit v1.8",
-          "Spirit v1.5",
-          "Moz 1"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-07-spirit-ai-spirit-v1-8-15wxice_",
-        "heatScore": 1445,
-        "publishedAt": "2026-12-08T09:33:37.000Z",
-        "fetchedAt": "2026-12-08T12:00:22.096Z",
-        "enrichedAt": "2026-12-08T10:01:40.805Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 12664,
-          "url": "https://www.ithome.com/1/038/765.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "千寻智能开源Spirit v1.8：500小时预训练误差低于上代5000小时",
-          "rawTitle": "千寻智能开源具身基础模型 Spirit v1.8：预训练 500 小时性能超上代 5000 小时版本",
-          "aiScore": 82,
-          "publishedAt": "2026-12-08T09:33:37.000Z"
-        },
-        {
-          "id": 11510,
-          "url": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "Spirit AI开源Spirit v1.8具身模型，提升训练数据效率",
-          "rawTitle": "Spirit AI releases open-source model to improve robot learning efficiency",
-          "aiScore": 76,
-          "publishedAt": "2026-12-07T18:05:37.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-07-nvidia-nemotron-cascade-51ox5f_1",
-      "heatScore": 1152,
-      "sourceCount": 2,
-      "t1Count": 1,
       "maxScore": 76,
-      "latestPublishedAt": "2026-12-07T23:09:47.000Z",
+      "latestPublishedAt": "2026-12-09T10:00:03.000Z",
       "lead": {
-        "id": 11789,
-        "urlHash": "u_51ox5f_1hxfkei",
-        "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-        "sourceKey": "nvidia-blog",
-        "sourceName": "NVIDIA Robotics",
-        "sourceTier": "T1",
-        "category": "opensource",
-        "rawTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-        "rawBody": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade, a family of open reasoning models. In physical AI, NVIDIA is presenting tools and datasets that tackle one of the field’s most stubborn problems: a shortage of real-world training data. At the same time, open models give researchers a foundation to advance navigation, manipulation and safety testing. Researchers will also present STRATA, an open model that lets scientists simulate the planet’s atmosphere with unprecedented energy efficiency. Beyond these highlights, NVIDIA researchers are presenting more than 150 papers, talks and workshops at the conference, featuring projects that span medical research, efficient reasoning, 3D vision and world models. Faster, Safer Agents The award-winning Nemotron-Cascade paper demonstrates a new way of training models one domain at a time, rather than blending all domains together in a single run, which make tuning harder. The research showed models rarely lost skills from earlier stages and could even improve on them using a cascading approach. The 14-billion-parameter model outperforms its teacher, DeepSeek-R1-0528, on coding b…",
-        "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
-        "titleZh": "NVIDIA在NeurIPS开放Nemotron等模型，并发布物理AI数据工具",
-        "summaryZh": "NVIDIA在NeurIPS开放Nemotron-Cascade推理模型系列，并展示面向智能体的Nemotron-Labs-Sigma文本生成演示。物理AI方向，NVIDIA发布用于缓解真实训练数据短缺的工具与数据集，覆盖导航、操作与安全测试。",
-        "reasonZh": "对具身智能研究者而言，NVIDIA开放模型与物理AI数据工具可直接用于导航、操作策略训练与安全评测，降低数据采集门槛。",
-        "titleEn": "NVIDIA Opens Nemotron Models and Physical AI Tools at NeurIPS",
-        "summaryEn": "NVIDIA released open Nemotron-Cascade reasoning models and demoed Nemotron-Labs-Sigma for agents at NeurIPS. For physical AI, it presented tools and datasets aimed at easing the shortage of real-world training data for navigation, manipulation and safety testing.",
+        "id": 14476,
+        "urlHash": "u_1eajix_5gb0n",
+        "url": "https://www.ifanr.com/1699948",
+        "sourceKey": "ifanr",
+        "sourceName": "爱范儿",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+        "rawBody": "Siri 可能要长「手」了。 据彭博社记者 Mark Gurman 最新爆料，苹果正在研发一款搭载机械臂的 HomeView。这款设备可以转动屏幕、调整朝向，还能跟随用户的位置移动。 苹果计划争取在 2027 年底前推出，甚至讨论过在明年 6 月的 WWDC 上提前展示。 图｜机械臂版 HomeView 概念，AI 生成，仅示意 这款设备内部代号为 J595，是现款 HomeView 的高阶版本。它将配备一块约 9 英寸的长方形屏幕，通过一条细长的机械臂实现上下、左右移动，底座还支持 360 度旋转。 用户可以手动调整屏幕的位置，设备也能够主动转向正在说话的人。 价格方面，苹果考虑过将它定在数百美元至 1000 美元之间。作为参考，现款 HomeView 的售价为 299 美元。 图｜早期苹果机械臂智能屏概念图 / ゴリミー 苹果希望它成为一个全天候的家庭 AI 助手，除了提供信息、播放媒体，还能参与日常对话。机械臂也能为 FaceTime 带来新的体验，例如主动调整屏幕角度，让通话另一端的人看到房间里的环境。 如果你也有看过皮克斯的电影，应该对开头那盏会动的台灯颇有印象。它叫 Luxo Jr.，没有眼睛也没有嘴巴，光靠灯头转来转去、灯身一起一伏，就能演活好奇、专注甚至有点调皮的情绪。 图｜皮克斯电影片头中的 Luxo Jr. / [Tenor](https://tenor.com/view/pixar-logo-gif-15917096523978383406) 这次，苹果也想让 HomeView 学会类似的动作。只不过，它要转动的是一整块屏幕。 给 Siri 一个「身体」 今年 10 月，随着第一代 HomeView 正式亮相，Gurman 就曾披露苹果正在开发这一高阶版本。 这次，新爆料带来了更明确的时间表：苹果正在争取 2027 年底前推出产品，营销团队也已经按照明年发布的计划进行准备，内部甚至讨论过在 WWDC 上提前展示。 图｜现款 HomeView / Chris Welch、Bloomberg 研发方面，爆料称苹果已经解决了机械臂运动时的噪声问题，正在推进内部代号为 FlashPalazzo 的操作系统开发，测试设备运行着 iOS 28 的一个变体。 硬件研发取得进展，剩下的软件难题则主要集中在 AI 模型的选择上。 图｜苹果 ELEGNT 研究中的机器人动作设计示意 / arXiv:2501.12493 回顾过去，苹果在 AI 上的进展一直不算顺利。新版 Siri 从 2024 年首次展示，到经历跳票、调整技术架构，再到 2026 年开始逐步推出，来来回回折腾了两年多时间。 如今，机械臂版 HomeView 又遇到了 AI 模型尚未定型的问题。 图｜HomeView 上的 Siri AI 界面 / Apple 苹果急着给 HomeView 装上「一双手」，背后其实是想改变 AI 与家庭成员之间的交互关系。 现款 HomeView 已经可以识别最多 6 名家庭成员，根据不同的人切换个性化主页，也能控制智能灯、温控器等设备，播放音乐、展示照片、提供食谱，甚至进行 FaceTime 视频通话。 图｜HomeView 可识别家庭成员并切换个人主页 / Apple 不过，这些交互大多仍然围绕一块固定的屏幕展开。 机械臂加入之后，HomeView 就有了新的表达方式：它可以转向正在说话的人，在交流时调整自己的朝向，也可以通过动作让用户感受到设备正在回应自己。 图｜现款 HomeView 可用手调整屏幕俯仰角度 / Apple、爱范儿 这让它逐渐摆脱传统智能屏幕的定位。过去，人需要走到设备前面，通过触摸或语音向它发出指令；现在，苹果希望设备也能通过动作参与交流，让 AI 在家庭空间里拥有更明确的存在感。 图｜厨房里的现款 HomeView / Apple 话又说回来，在「给 AI 找个身体」这件事上，苹果甚至算是后来者。蔚来车上的 NOMI，就是一个比较典型的例子。 当用户上车时，它会主动转向用户；有人在车内呼唤它时，它也会转过头来回应。 从这个角度看，NOMI 的转头、注视和表情并不只是装饰。这些细节让原本只有声音输入和语音输出的交互，多了一层直观的视觉反馈，也让人与 AI 的交流有了更具体的对象。 图｜NOMI 在乘客上…",
+        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/hv-1.jpg",
+        "titleZh": "苹果机械臂版HomeView拟2027年底推出，9英寸屏可360度旋转",
+        "summaryZh": "彭博社爆料苹果正研发代号J595的机械臂版HomeView，配备约9英寸屏幕，可上下左右移动并360度旋转，能主动转向说话的人。苹果争取2027年底前推出，定价或在数百至1000美元之间，但AI模型选型尚未定型。",
+        "reasonZh": "对关注家用机器人形态的消费者和从业者而言，这是苹果把AI助手具身化的明确信号，但软件短板意味着落地仍有变数。",
+        "titleEn": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+        "summaryEn": "Siri 可能要长「手」了。 据彭博社记者 Mark Gurman 最新爆料，苹果正在研发一款搭载机械臂的 HomeView。这款设备可以转动屏幕、调整朝向，还能跟随用户的位置移动。 苹果计划争取在 2027 年底前推出，甚至讨论过在明年 6 月的 WWDC 上提前展示。 图｜机械臂版 HomeView 概念，AI 生成，仅示意 这款设备内部代号为 J595，是现款 HomeView 的高阶版本。它将配备一块约 9 英寸的长方形屏幕，通过一条细长的机械臂实现上下、左右移动，底座还支持 360 度旋转。 用户可…",
         "tags": [
-          "开源模型",
-          "物理AI",
-          "训练数据",
-          "NeurIPS"
+          "消费级机器人",
+          "家用AI助手",
+          "苹果",
+          "机械臂"
         ],
         "entities": [
-          "NVIDIA",
-          "Nemotron-Cascade",
-          "Nemotron-Labs-Sigma",
-          "NeurIPS"
+          "苹果",
+          "HomeView",
+          "J595",
+          "Mark Gurman"
         ],
         "aiScore": 76,
         "isFeatured": true,
-        "storyKey": "st-2026-12-07-nvidia-nemotron-cascade-51ox5f_1",
-        "heatScore": 1398,
-        "publishedAt": "2026-12-07T22:09:17.000Z",
-        "fetchedAt": "2026-12-08T12:00:21.580Z",
-        "enrichedAt": "2026-12-07T23:01:08.404Z",
+        "storyKey": "st-2026-12-09-苹果-homeview-n2k10j_1",
+        "heatScore": 1391,
+        "publishedAt": "2026-12-09T10:00:03.000Z",
+        "fetchedAt": "2026-12-09T13:00:23.058Z",
+        "enrichedAt": "2026-12-09T10:01:29.417Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 11789,
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "NVIDIA在NeurIPS开放Nemotron等模型，并发布物理AI数据工具",
-          "rawTitle": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+          "id": 14476,
+          "url": "https://www.ifanr.com/1699948",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "苹果机械臂版HomeView拟2027年底推出，9英寸屏可360度旋转",
+          "rawTitle": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
           "aiScore": 76,
-          "publishedAt": "2026-12-07T22:09:17.000Z"
+          "publishedAt": "2026-12-09T10:00:03.000Z"
         },
         {
-          "id": 11919,
-          "url": "https://www.ithome.com/1/038/313.htm",
-          "sourceName": "IT之家",
+          "id": 13756,
+          "url": "https://www.ifanr.com/1699752",
+          "sourceName": "爱范儿",
           "sourceTier": "T2",
-          "titleZh": "英伟达在NeurIPS发布GR00T 2等开放模型，Nemotron-Cascade获最佳论文",
-          "rawTitle": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花",
+          "titleZh": "苹果计划明年推出机械臂版HomeView，9英寸屏可360度旋转",
+          "rawTitle": "早报｜曝苹果明年推机械臂版HomeView/卢伟冰回应小米18定价：做不到4999起/Nano Banana 3发布，生图进入「图层时代」",
           "aiScore": 76,
-          "publishedAt": "2026-12-07T23:09:47.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-08-脑虎科技-华山医院-11d2sug_",
-      "heatScore": 1115,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-08T09:11:55.000Z",
-      "lead": {
-        "id": 12665,
-        "urlHash": "u_11d2sug_13xq3r6",
-        "url": "https://www.ithome.com/1/038/738.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "全球首款：脑虎科技“三全”言语脑机接口启动 GCP 注册临床，全植入内置电池、无线充电",
-        "rawBody": "IT之家 12 月 8 日消息，脑虎科技今日宣布，该公司自主研发的“植入式脑机接口言语功能代偿系统”，即“全植入、全无线、全功能”(“三全”）言语脑机接口，在复旦大学附属华山医院正式启动 GCP 注册临床试验。本次试验由复旦大学附属华山医院毛颖教授团队主导，联合上海、江西、江苏、天津等地医院共同开展。该系统主要面向脑卒中等疾病所致的严重言语功能障碍患者，是全球首款面向该类患者开展注册临床试验的植入式言语脑机接口。“三全”言语脑机接口采用内置电池的全植入式设计，支持无线数据传输与无线充电。继 2026 年 7 月“三全”运动脑机接口启动 GCP 注册临床后，脑虎科技在运动与语言两大功能代偿方向均迈入注册临床阶段，为覆盖更广泛的患者人群、实现规模化临床应用奠定基础。针对因构音障碍而无法正常说话的患者，言语脑机接口通过采集患者主动尝试说话时产生的构音相关神经信号，将其解码为语言输出，实现言语功能代偿。脑虎科技构建了由构音意图识别、音节与声调解码、语言模型辅助处理组成的多层次算法体系。构音意图识别模型用于检测患者主动尝试构音的起始时刻；音节与声调解码模型从神经信号中提取汉语发音相关信息；语言模型则结合上下文信息，对解码结果进行候选筛选与纠错。2024 年底，脑虎科技联合复旦大学附属华山医院，在全球范围内首次实现实时汉语言解码与语句合成。受试者经 9 天训练，全谱汉语音节的纯神经解码准确率达 71.2%，单音节解码延时低至 65 毫秒，实时语句解码输出速率达 49.6 字 / 分钟，并成功驱动数字分身与 AI 大模型进行实时对话。随着算法的持续迭代，全谱汉语音节纯神经解码准确率达 93.4%，团队进一步集成了基于脑电信号的发音事件检测算法，在无需大语言模型辅助解码的情况下，最新阶段性研究中的实时汉语解码准确率跃升至 94.7%，解码速率达 112 字 / 分钟。在此基础上，团队已成功实现上海、福州两地受试者的跨地域实时对话，将脑机接口的言语功能代偿从个体表达拓展至双人远程交流场景。此次 GCP 注册临床试验将系统评价产品的安全性与有效性，为后续医疗器械注册申报积累临床证据。脑虎科技表示，严重言语功能障碍可由脑卒中、肌萎缩侧索硬化症（渐冻症）等多种疾病引起。据相关数据估算，我国渐冻症患者约有 5 万，而脑卒中所致严重言语功能障碍患者约有 800 万。其中，对于因严重构音障碍而难以正常说话的患者而言，现有康复手段仍存在一定局限，重建沟通能力、回归社会生活是尚未得到充分满足的临床刚需。IT之家从脑虎科技官方获悉，围绕患者长期植入与使用需求，“三全”言语脑机接口延续了“不伤脑、不烧脑、易推广”的设计理念。针对语言相关脑区的神经活动特征，系统通过优化超薄柔性电极的皮层贴敷位置与覆盖范围，在满足神经信号采集和解码需求的同时，避免穿刺脑实质以“不伤脑”保障长期植入的安全性；通过分体式设计，将电池等主要发热模块布置于胸部皮下，使热源远离脑组织，以“不烧脑”提升长期使用的可靠性；借鉴成熟的脑深部电刺激（DBS）手术经验，探索无需专用手术机器人的植入路径，以“易推广”为临床标准化创造条件。基于这一内部架构，系统在外部形态上实现了全植入式设计。体表无任何经皮连接线，依托内置电池与无线能量传输技术，患者在日常生活中彻底摆脱了体外设备的物理牵绊。这种“无束缚”的形态，不仅保障了系统运行的可靠，更让重症患者能在居家、出行等真实场景中，自由开展语言交流。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/20879d3f-6cb9-42e7-8f2c-95c043df4cd0.png",
-        "titleZh": "脑虎科技“三全”言语脑机接口启动GCP注册临床，全植入无线充电",
-        "summaryZh": "脑虎科技全植入、全无线、全功能的言语脑机接口在华山医院启动GCP注册临床试验，面向脑卒中等所致严重言语障碍患者，为全球首款该类产品进入注册临床。系统内置电池、无线充电，最新阶段性研究中实时汉语解码准确率达94.7%、速率112字/分钟。",
-        "reasonZh": "对从业者而言，这是国内侵入式言语脑机接口首次进入注册临床路径，其“不伤脑、不烧脑、易推广”的工程取舍与解码指标值得跟踪。",
-        "titleEn": "全球首款：脑虎科技“三全”言语脑机接口启动 GCP 注册临床，全植入内置电池、无线充电",
-        "summaryEn": "IT之家 12 月 8 日消息，脑虎科技今日宣布，该公司自主研发的“植入式脑机接口言语功能代偿系统”，即“全植入、全无线、全功能”(“三全”）言语脑机接口，在复旦大学附属华山医院正式启动 GCP 注册临床试验。本次试验由复旦大学附属华山医院毛颖教授团队主导，联合上海、江西、江苏、天津等地医院共同开展。该系统主要面向脑卒中等疾病所致的严重言语功能障碍患者，是全球首款面向该类患者开展注册临床试验的植入式言语脑机接口。“三全”言语脑机接口采用内置电池的全植入式设计，支持无线数据传输与无线充电。继 2026 年 7 …",
-        "tags": [
-          "脑机接口",
-          "言语解码",
-          "临床试验",
-          "医疗机器人"
-        ],
-        "entities": [
-          "脑虎科技",
-          "华山医院",
-          "三全言语脑机接口"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-08-脑虎科技-华山医院-11d2sug_",
-        "heatScore": 1196,
-        "publishedAt": "2026-12-08T09:11:55.000Z",
-        "fetchedAt": "2026-12-08T12:00:22.096Z",
-        "enrichedAt": "2026-12-08T10:01:43.833Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 12665,
-          "url": "https://www.ithome.com/1/038/738.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "脑虎科技“三全”言语脑机接口启动GCP注册临床，全植入无线充电",
-          "rawTitle": "全球首款：脑虎科技“三全”言语脑机接口启动 GCP 注册临床，全植入内置电池、无线充电",
-          "aiScore": 82,
-          "publishedAt": "2026-12-08T09:11:55.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-07-amd-robotec-ai-dd2l6b_g",
-      "heatScore": 1042,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-08T02:08:22.000Z",
-      "lead": {
-        "id": 12144,
-        "urlHash": "u_7xz4mp_1d6y3vr",
-        "url": "https://www.ithome.com/1/038/386.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "AMD 收购机器人仿真技术企业 Robotec.ai",
-        "rawBody": "IT之家 12 月 8 日消息，AMD 当地时间 7 日宣布收购总部位于波兰华沙的 Robotec.ai。这家企业在机器人和自动驾驶车辆仿真领域拥有深厚的专业知识，拥有端到端的仿真工具堆栈。随着人工智能逐渐应用于物理世界，开发可靠的机器人和自主系统需要在复杂多变的环境中进行广泛的测试。仿真技术使开发人员能够在部署前评估运行条件、识别潜在故障、改进系统。AMD 表示此举将扩展其物理 AI 能力，并加速在 AMD 硬件上开发和部署机器人和自主系统。通过吸收 Robotec.ai 的仿真专业知识，AMD 可以简化仿真工作流程，降低集成复杂性，并帮助客户更快地将机器人和自主系统推向市场。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/e55dba46-e34e-4c00-9439-f4adf4babfd3.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "AMD收购波兰仿真公司Robotec.ai，加码物理AI与机器人开发",
-        "summaryZh": "AMD宣布收购总部位于华沙的Robotec.ai，后者在机器人和自动驾驶仿真领域拥有端到端工具堆栈。AMD称此举将扩展其物理AI能力，简化仿真工作流程，帮助客户更快将机器人推向市场。",
-        "reasonZh": "对从业者而言，芯片厂商补齐仿真工具链意味着机器人开发测试环节可能更贴近AMD硬件生态，值得关注后续工具集成与算力方案。",
-        "titleEn": "AMD Acquires Robot Simulation Firm Robotec.ai",
-        "summaryEn": "AMD announced the acquisition of Warsaw-based Robotec.ai, which offers an end-to-end simulation tool stack for robots and autonomous vehicles. AMD said the move expands its physical AI capabilities and aims to simplify simulation workflows for faster deployment.",
-        "tags": [
-          "行业动态",
-          "仿真",
-          "物理AI",
-          "AMD"
-        ],
-        "entities": [
-          "AMD",
-          "Robotec.ai"
-        ],
-        "aiScore": 76,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-07-amd-robotec-ai-dd2l6b_g",
-        "heatScore": 1358,
-        "publishedAt": "2026-12-08T02:08:22.000Z",
-        "fetchedAt": "2026-12-08T07:00:22.230Z",
-        "enrichedAt": "2026-12-08T03:01:48.874Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 12144,
-          "url": "https://www.ithome.com/1/038/386.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "AMD收购波兰仿真公司Robotec.ai，加码物理AI与机器人开发",
-          "rawTitle": "AMD 收购机器人仿真技术企业 Robotec.ai",
-          "aiScore": 76,
-          "publishedAt": "2026-12-08T02:08:22.000Z"
+          "publishedAt": "2026-12-09T00:13:05.000Z"
         },
         {
-          "id": 11814,
-          "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
-          "sourceName": "The Robot Report",
+          "id": 13688,
+          "url": "https://www.ithome.com/1/038/959.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "AMD收购机器人仿真公司Robotec.ai，交易金额未披露",
-          "rawTitle": "AMD acquires robotics simulation developer Robotec.ai",
+          "titleZh": "苹果计划2027年推出带机械臂的HomeView桌面机器人，定价或达1000美元",
+          "rawTitle": "彭博：苹果计划 2027 年推出带机械臂的高端 HomeView，有望 WWDC 亮相",
           "aiScore": 76,
-          "publishedAt": "2026-12-07T22:08:42.000Z"
+          "publishedAt": "2026-12-08T23:14:26.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-08-亚马逊-rivr-xnb3xk_1",
-      "heatScore": 973,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-08T09:37:02.000Z",
-      "lead": {
-        "id": 12663,
-        "urlHash": "u_xnb3xk_1db81vs",
-        "url": "https://www.ithome.com/1/038/767.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
-        "rawBody": "IT之家 12 月 8 日消息，亚马逊今日发文称，正在得克萨斯州奥斯汀测试一款能够爬楼梯、跨越台阶的四足轮式配送机器人。这款机器人可以从亚马逊配送车驶出，将包裹运送至客户家门口。不过，项目目前仍处于早期测试阶段，机器人运行需要工作人员密切监控和操控。据亚马逊介绍，此次测试规模较小，由其配送服务合作伙伴参与开展。测试期间，亚马逊工作人员担任“安全大使”，负责监控机器人运行情况。网上此前流传的视频显示，一台蓝色亚马逊机器人从配送车后门驶出，随后穿过住宅车道和草坪，越过树根并爬上台阶，将包裹送到住宅门前。视频中，一名身穿安全背心的工作人员使用手持控制器引导机器人。亚马逊表示，机器人可以在司机处理附近其他配送任务时独立承担一处投递，也可以负责将包裹从车辆送到客户门口，让司机留在车内整理后续配送任务。公司希望借此提升配送安全，并改善司机和客户的配送体验。不过，亚马逊强调，让机器人适应人行道、楼梯、天气变化及其他复杂户外环境仍面临重大技术挑战，相关技术需要多年持续开发。目前测试区域客户获得的配送体验与以往没有明显区别，亚马逊现行隐私政策继续适用。不希望使用机器人配送的客户可以联系客服选择退出。这款机器人可以从亚马逊配送车驶出，将包裹运送至客户家门口。不过，项目目前仍处于早期测试阶段，机器人运行需要工作人员密切监控和操控。亚马逊表示，此次测试规模较小，由其配送服务合作伙伴（DSP）参与开展。测试期间，亚马逊工作人员担任“安全大使”（Safety Ambassadors），负责监控机器人运行并确保测试安全。亚马逊介绍了两种可能的工作模式：当司机需要在附近处理多处配送任务时，机器人可以负责其中一处投递；或者由机器人将包裹送到客户门口，司机则留在配送车内整理下一处配送所需的包裹。亚马逊认为，这种人机协作方式有望提升配送安全，并改善司机和客户的整体配送体验。不过，亚马逊强调，让机器人适应人行道、楼梯、天气变化以及其他复杂户外环境仍面临重大技术挑战，相关技术需要多年持续开发。目前测试区域客户获得的配送体验与以往没有区别，亚马逊现行隐私政策继续适用。不希望使用机器人配送的客户可以联系客服选择退出。此次测试与亚马逊今年 3 月收购瑞士机器人初创公司 Rivr 有关。Rivr 是一家由苏黎世联邦理工学院孵化的机器人企业，专注于配送过程中的“最后 100 码”，即从配送车辆到客户家门口的最后一段路程。亚马逊收购该公司后，开始研究如何将相关机器人融入现有配送体系，协助司机完成包裹搬运和投递。Rivr 机器人的设计特点是将方形货舱安装在四条带关节的机械腿上，每条腿末端均配备车轮，因此既能在平坦路面滚动，也能通过机械腿跨越路缘、台阶等障碍物。此次在奥斯汀现身的蓝色机器人带有亚马逊标志，其机械结构与 Rivr 此前展示的白色、银色原型机高度相似。事实上，Rivr 此前已经在奥斯汀开展过配送试点。2025 年，该公司与包裹配送企业 Veho 合作测试机器人，当时每天由一台机器人执行配送任务，并由一名 Rivr 员工随行。2024 年，仍名为 Swiss-Mile 的 Rivr 完成 2,200 万美元（IT之家注：现汇率约合 1.47 亿元人民币）种子轮融资，由杰夫・贝索斯旗下的 Bezos Expeditions 和红杉中国共同领投，亚马逊产业创新基金也参与了投资。这并非亚马逊首次尝试配送机器人。2019 年，亚马逊推出六轮人行道配送机器人 Scout，并在美国华盛顿州斯诺霍米什县等地开展测试。2022 年，亚马逊终止 Scout 的实地测试，理由是该项目的部分内容未能满足客户需求。与 Scout 沿人行道路线行驶不同，Rivr 机器人随配送车一同出行，主要负责从车辆到客户家门口的最后一段路程，并与配送司机协同工作。亚马逊尚未承诺这一项目会长期推进，并表示类似探索有时能够带来可进一步推广的技术突破，有时则会证明其他方案更加有效。目前，亚马逊没有公布参与测试的机器人数量，也没有说明机器人能够在多大程度上自主运行。从此前流传的视频来看，至少在相关配送过程中，仍有工作人员通过手持控制器进行操控。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/dd31c444-413b-4353-a837-1eb792820957.jpg",
-        "titleZh": "亚马逊在奥斯汀测试四足轮式爬楼梯配送机器人",
-        "summaryZh": "亚马逊在得州奥斯汀小规模测试一款四足轮式机器人，可从配送车驶出、跨越台阶把包裹送到家门口，目前仍需工作人员手持控制器密切监控。该机器人源自其今年收购的瑞士公司Rivr，亚马逊称适应楼梯与复杂户外环境仍需多年开发。",
-        "reasonZh": "对从业者而言，这是头部电商对「最后100码」轮腿机器人路线的真实场景验证，也提示当前自主化程度仍有限。",
-        "titleEn": "Amazon tests stair-climbing wheeled-legged delivery robot in Austin",
-        "summaryEn": "Amazon is running a small-scale test in Austin, Texas, of a four-legged wheeled delivery robot that exits its van and climbs steps to bring packages to doorsteps, still closely supervised by staff with handheld controllers. The robot stems from Amazon's acquisition of Swiss startup Rivr, and the company says adapting to stairs and complex outdoor environments will take years.",
-        "tags": [
-          "配送机器人",
-          "轮腿机器人",
-          "亚马逊",
-          "商业落地"
-        ],
-        "entities": [
-          "亚马逊",
-          "Rivr",
-          "Scout",
-          "奥斯汀"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-08-亚马逊-rivr-xnb3xk_1",
-        "heatScore": 1044,
-        "publishedAt": "2026-12-08T09:37:02.000Z",
-        "fetchedAt": "2026-12-08T12:00:22.096Z",
-        "enrichedAt": "2026-12-08T10:01:37.665Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 12663,
-          "url": "https://www.ithome.com/1/038/767.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "亚马逊在奥斯汀测试四足轮式爬楼梯配送机器人",
-          "rawTitle": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
-          "aiScore": 68,
-          "publishedAt": "2026-12-08T09:37:02.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-08-马斯克-特斯拉-1kdj9ug_",
-      "heatScore": 866,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-08T09:46:42.000Z",
-      "lead": {
-        "id": 12662,
-        "urlHash": "u_1kdj9ug_1lauah6",
-        "url": "https://www.ithome.com/1/038/774.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
-        "rawBody": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元（IT之家注：现汇率约合 6.68 万亿元人民币），也不意味着他的银行账户中真的有 1 万亿美元现金。马斯克指出，个人财富很大程度上取决于企业估值和所持股份的市场价值。如果集中出售大量股份，还可能对相关公司的股价造成影响，因此账面财富与实际可支配现金并不是同一概念。谈到财富带来的生活差异时，马斯克认为，未来自己能够拥有、而普通人无法获得的商品和服务将越来越少。他以智能手机和电子游戏为例称，自己已经很难买到明显优于普通消费者所使用的手机，也无法获得比其他玩家更高级的游戏体验。马斯克将这一趋势与人工智能及机器人技术的发展联系起来。他此前提出，AI 和自动化技术有望大幅降低商品生产及服务提供成本，并在未来 5 至 10 年推动社会进入他所称的“全民超高收入”阶段。他还预测，未来 10 至 15 年全球可能出现数十亿台机器人。不过，马斯克也承认，实体经济的转型速度会慢于软件领域。与处理数字信息相比，制造产品、改造生产设施以及让机器人参与现实世界的工作，需要克服更多技术和工程难题。对于外界对其生活状态的想象，马斯克表示，很少有人在真正了解他的日常生活后，仍然愿意成为他。他称，同时管理多家公司意味着长期承担巨大压力和责任，自己几乎所有清醒时间都在工作。马斯克此次谈话还涉及人工智能、机器人和未来社会财富分配等议题。他认为，随着自动化技术持续发展，未来社会的商品和服务供给可能发生显著变化，但实体经济实现全面转型仍需要时间。相关阅读：《“最好吃的早餐”：马斯克盛赞塔可钟早餐“令人上瘾”，但因会吃胖忍痛忌口》《马斯克预测 2028 年载人登月，未来 5~6 年内星舰将登陆火星》《马斯克：比特币暂时安全，距离被 AI 破解还很远》《马斯克提出自动驾驶 Airstream 房车构想，后者主动接洽特斯拉》《SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命》",
-        "imageUrl": null,
-        "titleZh": "马斯克回应万亿美元身家：AI与机器人将缩小消费差距",
-        "summaryZh": "马斯克在采访中表示，外界估算的万亿美元身家主要来自特斯拉、SpaceX等公司股份，并非可支配现金。他认为AI和机器人将大幅降低商品与服务成本，未来10至15年全球可能出现数十亿台机器人，但实体经济转型会慢于软件。",
-        "reasonZh": "这是马斯克对AI与机器人长期社会影响的宏观表态，无具体产品或数据，从业者可作趋势参考，消费者不必据此做购买判断。",
-        "titleEn": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
-        "summaryEn": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 …",
-        "tags": [
-          "人形机器人",
-          "AI",
-          "行业观点"
-        ],
-        "entities": [
-          "马斯克",
-          "特斯拉",
-          "SpaceX",
-          "Optimus"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-08-马斯克-特斯拉-1kdj9ug_",
-        "heatScore": 930,
-        "publishedAt": "2026-12-08T09:46:42.000Z",
-        "fetchedAt": "2026-12-08T12:00:22.096Z",
-        "enrichedAt": "2026-12-08T10:01:32.777Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 12662,
-          "url": "https://www.ithome.com/1/038/774.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "马斯克回应万亿美元身家：AI与机器人将缩小消费差距",
-          "rawTitle": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
-          "aiScore": 58,
-          "publishedAt": "2026-12-08T09:46:42.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-08-雷军-清华系灵巧手-1y2rqr5_",
-      "heatScore": 839,
+      "storyKey": "st-2026-12-09-达显身手机器人-顺为资本-1h4o2k5_",
+      "heatScore": 1022,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
-      "latestPublishedAt": "2026-12-08T01:09:29.000Z",
+      "latestPublishedAt": "2026-12-09T09:35:07.000Z",
       "lead": {
-        "id": 12137,
-        "urlHash": "u_1y2rqr5_14mrcmd",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXcxTldTQVMxYlBIMUxoa2d2anNMR054RThXQVk3ODI4eVlITDJqdXF1OE5URTdwTVctME05dUJfaDk5YU1nbmdCWjhKUy1ycmwzZ3luUS1vdHlyU1lRYzZWOXBoQ1d4LXZNTkJfakVIbnBBVkVzY29RUnYyUG5DaGRKMTFITncySlRNTA?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "Sohu",
+        "id": 14482,
+        "urlHash": "u_1h4o2k5_1o598w9",
+        "url": "https://www.ithome.com/1/039/336.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "清华系灵巧手，半年被雷军三次下注",
-        "rawBody": "清华系灵巧手，半年被雷军三次下注 Sohu",
-        "imageUrl": null,
-        "titleZh": "清华系灵巧手公司半年内获雷军三次投资",
-        "summaryZh": "搜狐报道，一家清华系背景的灵巧手企业半年内被雷军连续下注三次，显示资本对机器人末端执行器赛道的持续看好。具体公司名称、融资金额与轮次原文未明确披露。",
-        "reasonZh": "对从业者而言，雷军系资本密集加注灵巧手，是判断该细分赛道融资热度与产业走向的参考信号。",
-        "titleEn": "清华系灵巧手，半年被雷军三次下注",
-        "summaryEn": "清华系灵巧手，半年被雷军三次下注 Sohu",
+        "rawTitle": "灵巧手公司达显身手机器人完成数亿元人民币融资",
+        "rawBody": "IT之家 12 月 9 日消息，据界面新闻今天报道，灵巧手公司达显身手机器人已于近日完成数亿元人民币融资。本轮由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核心技术研发、产品可靠性提升，以及制造交付能力建设。IT之家查询互联网公开资料获悉，达显身手是一家成立于 2026 年 5 月的北京机器人初创公司，专注于高自由度五指“灵巧手”及具身智能末端执行方案。该公司团队以清华硕博团队为骨干，创始人方晨曦曾有科创板汽车电子 Tier1 上市公司 12 年从业经历。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/c78531c6-5bfa-4002-83c1-f9778242d624.png",
+        "titleZh": "灵巧手公司达显身手机器人完成数亿元融资，顺为资本持续加注",
+        "summaryZh": "北京初创公司达显身手机器人近日完成数亿元人民币融资，由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核心技术研发、产品可靠性提升与制造交付能力建设，公司专注高自由度五指灵巧手及具身智能末端执行方案。",
+        "reasonZh": "灵巧手是具身智能落地的关键硬件环节，这笔融资反映资本对末端执行器赛道的持续看好，从业者可关注其清华背景团队的产品化与交付进展。",
+        "titleEn": "灵巧手公司达显身手机器人完成数亿元人民币融资",
+        "summaryEn": "IT之家 12 月 9 日消息，据界面新闻今天报道，灵巧手公司达显身手机器人已于近日完成数亿元人民币融资。本轮由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核心技术研发、产品可靠性提升，以及制造交付能力建设。IT之家查询互联网公开资料获悉，达显身手是一家成立于 2026 年 5 月的北京机器人初创公司，专注于高自由度五指“灵巧手”及具身智能末端执行方案。该公司团队以清华硕博团队为骨干，创始人方晨曦曾有科创板汽车电子 Tier1 上市公司 12 年从业经历。",
         "tags": [
           "灵巧手",
           "融资",
-          "行业动态"
+          "具身智能",
+          "末端执行器"
         ],
         "entities": [
-          "雷军",
-          "清华系灵巧手"
+          "达显身手机器人",
+          "顺为资本",
+          "中关村资本",
+          "慧目资本"
         ],
         "aiScore": 76,
         "isFeatured": false,
-        "storyKey": "st-2026-12-08-雷军-清华系灵巧手-1y2rqr5_",
-        "heatScore": 1094,
-        "publishedAt": "2026-12-08T01:09:29.000Z",
-        "fetchedAt": "2026-12-08T03:00:22.199Z",
-        "enrichedAt": "2026-12-08T03:01:28.369Z",
+        "storyKey": "st-2026-12-09-达显身手机器人-顺为资本-1h4o2k5_",
+        "heatScore": 1138,
+        "publishedAt": "2026-12-09T09:35:07.000Z",
+        "fetchedAt": "2026-12-09T12:00:22.432Z",
+        "enrichedAt": "2026-12-09T10:01:36.421Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 12137,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXcxTldTQVMxYlBIMUxoa2d2anNMR054RThXQVk3ODI4eVlITDJqdXF1OE5URTdwTVctME05dUJfaDk5YU1nbmdCWjhKUy1ycmwzZ3luUS1vdHlyU1lRYzZWOXBoQ1d4LXZNTkJfakVIbnBBVkVzY29RUnYyUG5DaGRKMTFITncySlRNTA?oc=5",
-          "sourceName": "Sohu",
+          "id": 14482,
+          "url": "https://www.ithome.com/1/039/336.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "清华系灵巧手公司半年内获雷军三次投资",
-          "rawTitle": "清华系灵巧手，半年被雷军三次下注",
+          "titleZh": "灵巧手公司达显身手机器人完成数亿元融资，顺为资本持续加注",
+          "rawTitle": "灵巧手公司达显身手机器人完成数亿元人民币融资",
           "aiScore": 76,
-          "publishedAt": "2026-12-08T01:09:29.000Z"
+          "publishedAt": "2026-12-09T09:35:07.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-08-nvidia-rev-lebaredian-ceqb38_3",
-      "heatScore": 837,
+      "storyKey": "st-2026-12-09-abb-robotics-meltio-1o7u46n_",
+      "heatScore": 988,
       "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-07T23:05:46.000Z",
-      "lead": {
-        "id": 11874,
-        "urlHash": "u_ceqb38_3s9k2m",
-        "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
-        "sourceKey": "nvidia-blog",
-        "sourceName": "NVIDIA Robotics",
-        "sourceTier": "T1",
-        "category": "industry",
-        "rawTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-        "rawBody": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But all of that still requires what every prior step forward in the U.S. economy has needed — a skilled workforce. NVIDIA’s Vice President of Physical AI Simulation Rev Lebaredian led a discussion Wednesday, Dec. 2, at GTC Washington, D.C., about reindustrializing the U.S. with representatives from four of NVIDIA’s leading suppliers: Amkor, Corning, Micron Technology and Rockwell Automation. From all of their vantage points, the wave of investment bringing manufacturing capacity back to the U.S. is a huge opportunity for communities nationwide. Read All NVIDIA GTC Washington, D.C., News “Unlike the previous few decades, where the frontier of technology was mostly software, and mostly knowledge-based work, this one actually has a physical manifestation, which creates a great opportunity for us to build out manufacturing and these physical industries back in the United States,” Lebaredian said. “But not with the old techniques. We’re going to use the super intelligence that we’re manufacturing to reindustrialize and do it much better.” Doing it much better means leaning on the insights, automations and reimagining of processes that accelerated computing is enabling. It’s more possible today than ever to manufacture goods in the U.S. at scale, said Jordan Reynolds, senior vice president of lifecycle services at Rockwell Automation. “We have the ability to automate complex manufacturing processes that were never before auto…",
-        "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg",
-        "titleZh": "NVIDIA与四大供应商GTC座谈美国再工业化与制造业回流",
-        "summaryZh": "在GTC华盛顿特区活动上，NVIDIA物理AI仿真副总裁Rev Lebaredian与Amkor、康宁、美光、罗克韦尔自动化代表讨论美国制造业回流。与会者认为本轮技术浪潮具备物理实体形态，可借助仿真与自动化重建本土制造能力。",
-        "reasonZh": "对从业者而言，这条消息反映NVIDIA在物理AI与工业仿真方向的生态站位，但缺少具体产品、数字或落地时间表，参考价值偏行业风向。",
-        "titleEn": "NVIDIA and Suppliers Discuss Reindustrializing US Manufacturing at GTC DC",
-        "summaryEn": "At GTC Washington, D.C., NVIDIA's Rev Lebaredian joined Amkor, Corning, Micron and Rockwell Automation to discuss reshoring U.S. manufacturing. Panelists said this tech wave has a physical form, enabling simulation- and automation-driven rebuilding of domestic production.",
-        "tags": [
-          "物理AI",
-          "工业仿真",
-          "制造业回流",
-          "行业动态"
-        ],
-        "entities": [
-          "NVIDIA",
-          "Rev Lebaredian",
-          "Rockwell Automation",
-          "Micron Technology"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-08-nvidia-rev-lebaredian-ceqb38_3",
-        "heatScore": 1185,
-        "publishedAt": "2026-12-07T23:05:46.000Z",
-        "fetchedAt": "2026-12-08T12:00:21.580Z",
-        "enrichedAt": "2026-12-08T00:01:24.988Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 11874,
-          "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "NVIDIA与四大供应商GTC座谈美国再工业化与制造业回流",
-          "rawTitle": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-          "aiScore": 58,
-          "publishedAt": "2026-12-07T23:05:46.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-08-中证网-k9e17m_1",
-      "heatScore": 835,
-      "sourceCount": 2,
       "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-08T00:14:00.000Z",
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-09T11:30:48.000Z",
       "lead": {
-        "id": 12132,
-        "urlHash": "u_k9e17m_1xtvahy",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QRkdxcmVFMFpNRl9NWlJ3MkFSSGxjRjZfMjlOUFVvaEJNZjFUaE9FRkYyMjdWVHFyV195RGJIZGN6bFZsVEFJZWEzV1Z4bWZUX3g0bW1uTnFVS29JNmk1TDZ6bjROYmhBTi00RnE3Wm5XdXRJOHlaYw?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "中证网",
+        "id": 14621,
+        "urlHash": "u_1o7u46n_qbfd7a",
+        "url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "物理AI加速落地 具身智能闯进真实场景",
-        "rawBody": "物理AI加速落地 具身智能闯进真实场景 中证网",
+        "rawTitle": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+        "rawBody": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio Robot Cell can cut production time for many parts from three days to as little as three hours, reducing […]",
         "imageUrl": null,
-        "titleZh": "物理AI加速落地，具身智能从实验室闯进真实场景",
-        "summaryZh": "中证网报道称，物理AI正加速走向落地，具身智能开始进入真实应用场景。文章为行业趋势综述，未披露具体公司、产品或量化数据。",
-        "reasonZh": "适合从业者快速把握具身智能商业化节奏的宏观判断，但缺乏一手细节，需结合具体厂商动态交叉验证。",
-        "titleEn": "物理AI加速落地 具身智能闯进真实场景",
-        "summaryEn": "物理AI加速落地 具身智能闯进真实场景 中证网",
+        "titleZh": "ABB与Meltio合作在美推出金属3D打印机器人单元，零件生产从3天缩至3小时",
+        "summaryZh": "ABB机器人与Meltio扩大合作，推出在美国组装的Meltio Robot Cell，将工业机器人与金属3D打印结合，帮助美国制造商现场生产和修复金属零件。双方称该单元可将许多零件的生产时间从三天缩短至最快三小时。",
+        "reasonZh": "对制造业从业者而言，这是机器人+增材制造现场按需生产落地的具体案例，可参考其产线部署与降本思路。",
+        "titleEn": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+        "summaryEn": "ABB Robotics and Meltio are expanding their partnership with a US-assembled robot cell that combines industrial robotics and metal 3D printing, claiming it can cut production time for many parts from three days to as little as three hours.",
         "tags": [
-          "具身智能",
-          "物理AI",
-          "行业动态"
+          "工业机器人",
+          "金属3D打印",
+          "增材制造",
+          "商业落地"
         ],
         "entities": [
-          "中证网"
+          "ABB Robotics",
+          "Meltio",
+          "Meltio Robot Cell"
         ],
-        "aiScore": 58,
+        "aiScore": 68,
         "isFeatured": false,
-        "storyKey": "st-2026-12-08-中证网-k9e17m_1",
-        "heatScore": 866,
-        "publishedAt": "2026-12-08T00:14:00.000Z",
-        "fetchedAt": "2026-12-08T07:00:22.118Z",
-        "enrichedAt": "2026-12-08T03:01:30.671Z",
+        "storyKey": "st-2026-12-09-abb-robotics-meltio-1o7u46n_",
+        "heatScore": 1041,
+        "publishedAt": "2026-12-09T11:30:48.000Z",
+        "fetchedAt": "2026-12-09T13:00:23.060Z",
+        "enrichedAt": "2026-12-09T12:01:29.667Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 12132,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QRkdxcmVFMFpNRl9NWlJ3MkFSSGxjRjZfMjlOUFVvaEJNZjFUaE9FRkYyMjdWVHFyV195RGJIZGN6bFZsVEFJZWEzV1Z4bWZUX3g0bW1uTnFVS29JNmk1TDZ6bjROYmhBTi00RnE3Wm5XdXRJOHlaYw?oc=5",
-          "sourceName": "中证网",
+          "id": 14621,
+          "url": "https://roboticsandautomationnews.com/2026/12/09/abb-robotics-and-meltio-bring-on-demand-metal-parts-production-to-us-factories/108352",
+          "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "物理AI加速落地，具身智能从实验室闯进真实场景",
-          "rawTitle": "物理AI加速落地 具身智能闯进真实场景",
-          "aiScore": 58,
-          "publishedAt": "2026-12-08T00:14:00.000Z"
-        },
-        {
-          "id": 12136,
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XanBJWWpqcy1wSXBKbTJXY3ZvQ1VkcHdvSVBPY2FpX056V19QNVhJRjd3dGlLS2lIekdsck9lY1BqSXNQbTVSWWdPZklUYVFOLVk0?oc=5",
-          "sourceName": "大河财立方",
-          "sourceTier": "T2",
-          "titleZh": "物理AI加速落地，具身智能从实验室闯进真实场景",
-          "rawTitle": "物理AI加速落地 具身智能闯进真实场景",
-          "aiScore": 58,
-          "publishedAt": "2026-12-07T23:16:49.000Z"
+          "titleZh": "ABB与Meltio合作在美推出金属3D打印机器人单元，零件生产从3天缩至3小时",
+          "rawTitle": "ABB Robotics and Meltio bring on-demand metal parts production to US factories",
+          "aiScore": 68,
+          "publishedAt": "2026-12-09T11:30:48.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-08-零一创投-邹洋-1l4u70a_",
-      "heatScore": 830,
+      "storyKey": "st-2026-12-09-银河通用-王鹤-4un7b_qp",
+      "heatScore": 976,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-09T11:02:42.000Z",
+      "lead": {
+        "id": 14633,
+        "urlHash": "u_4un7b_qpvwpr",
+        "url": "https://www.ithome.com/1/039/459.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
+        "rawBody": "IT之家 12 月 9 日消息，银河通用机器人生态大会今日在北京举办。据新浪科技报道，银河通用创始人兼首席技术官王鹤表示，人形机器人的产业链条会像手机之于“果链”一样，形成一条“银河通用链”，向上汇集传感器、电机等上游供应商，向下连接各类应用场景方和二次开发者。与数字智能最大的不同在于落地方式。王鹤指出，数字智能下载一个 App、打开一个对话窗口就能用；人形机器人的能力却必须依附物理身体，“肉身地进入到场景里头”，应对真实物理环境和要操作的物品。这意味着它不可能像软件一样一键交付，只能“机器人运过来再部署”。王鹤坦言，银河通用有模型，但作为机器人设计制造和模型开发厂商，“我不可能雇佣上万人、几十万人去进入到每一个应用场景里头部署我们的机器人”。解法是把部署能力交给客户和二次开发者。他介绍，银河通用都主打 Agent 能力，让客户自己完成“干活、舞蹈排控、交互”的全流程。客户买回机器人后，不需要银河通用专门派工程师对接，就能自己用好。“我们希望拥抱更广阔的二次开发群体，不管是开发机器人用于文娱表演、接待，还是用于严肃的工业交互，未来这些都能让更多人‘傻瓜式’开发、千万人都可部署。”王鹤还预测，2028 年具身智能将迎来属于自己的“ChatGPT 时刻”，届时银河通用人形机器人的自主部署量将达到 1 万台，到 2030 年这一数字有望升至几十万台。对于“ChatGPT 时刻”人形机器人是否还需要大量数据，王鹤进一步表示，“不是说我们不需要数据了，而是我们的模型已经吸收了足量的数据。”他类比当下的大模型，即问它什么问题，并不需要再单独给这个领域的专门数据做训练，它就能回答，只是能力有强有弱。具身大模型同理，通用能力足够之后，“你让它干一点事，它可能都能干”，但效率未必达到人的水平。IT之家注：“ChatGPT 时刻”是近年来科技圈和投资圈广泛流行的一个比喻，如今用来描述某项新技术突然有了重大突破，并跳脱出垂直圈层、在短时间内进入大众视野，让普通人直观感受到这项技术的实际价值。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/1/a3026c0d-8997-446c-a008-e76cc5eb911b.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "银河通用王鹤：要做机器人界“果链”，部署交给二次开发者",
+        "summaryZh": "银河通用创始人王鹤在生态大会上提出，人形机器人将形成类似“果链”的产业链，上游汇集传感器、电机供应商，下游连接场景方与二次开发者。他表示银河通用提供模型与Agent能力，由客户自行完成部署与开发，并预测2028年迎来具身智能“ChatGPT时刻”、自主部署量达1万台。",
+        "reasonZh": "这条消息透露了头部人形机器人公司的生态与商业化路线选择，对关注落地模式和二次开发生态的从业者有参考价值，但暂无具体产品与价格信息。",
+        "titleEn": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
+        "summaryEn": "IT之家 12 月 9 日消息，银河通用机器人生态大会今日在北京举办。据新浪科技报道，银河通用创始人兼首席技术官王鹤表示，人形机器人的产业链条会像手机之于“果链”一样，形成一条“银河通用链”，向上汇集传感器、电机等上游供应商，向下连接各类应用场景方和二次开发者。与数字智能最大的不同在于落地方式。王鹤指出，数字智能下载一个 App、打开一个对话窗口就能用；人形机器人的能力却必须依附物理身体，“肉身地进入到场景里头”，应对真实物理环境和要操作的物品。这意味着它不可能像软件一样一键交付，只能“机器人运过来再部署”。…",
+        "tags": [
+          "人形机器人",
+          "商业落地",
+          "二次开发",
+          "行业动态"
+        ],
+        "entities": [
+          "银河通用",
+          "王鹤"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-09-银河通用-王鹤-4un7b_qp",
+        "heatScore": 1028,
+        "publishedAt": "2026-12-09T11:02:42.000Z",
+        "fetchedAt": "2026-12-09T13:00:22.299Z",
+        "enrichedAt": "2026-12-09T12:01:37.810Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 14633,
+          "url": "https://www.ithome.com/1/039/459.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "银河通用王鹤：要做机器人界“果链”，部署交给二次开发者",
+          "rawTitle": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
+          "aiScore": 68,
+          "publishedAt": "2026-12-09T11:02:42.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-09-小鹏-图灵ai芯片-j85cuc_8",
+      "heatScore": 947,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 62,
-      "latestPublishedAt": "2026-12-08T06:26:00.000Z",
+      "latestPublishedAt": "2026-12-09T12:30:57.000Z",
       "lead": {
-        "id": 12442,
-        "urlHash": "u_1l4u70a_g30gw",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbG1tR2hQYXZNM3YwOFR2NHF0anNYWnN1NDFFR1Y1NGNmVkUyLVhZOFBlQlpVSlVVeEN3TGc2eUN6a19fYWpLUXhHMXZsU0lWaHdYVzk1QnowcEZPTmxSYkVpaUpSbE51QnlBNHlkU25sbkZ5clZ6X25ZMml0SEQ2LWFXZ1FxdDRRaVJGZHFvWQ?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "21财经",
+        "id": 14709,
+        "urlHash": "u_j85cuc_8dx4tg",
+        "url": "https://www.ithome.com/1/039/502.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "对话零一创投邹洋：具身智能的下一场战争，拼的不是机器人",
-        "rawBody": "对话零一创投邹洋：具身智能的下一场战争，拼的不是机器人 21财经",
-        "imageUrl": null,
-        "titleZh": "零一创投邹洋：具身智能下一战拼的不是机器人本体",
-        "summaryZh": "零一创投邹洋在对话中判断，具身智能的下一阶段竞争焦点不在机器人硬件本身，而在于其他能力维度。文章从投资视角梳理了行业竞争重心的转移方向。",
-        "reasonZh": "为从业者提供投资人视角的行业判断，有助于理解具身智能竞争要素正从本体硬件向其他环节迁移。",
-        "titleEn": "对话零一创投邹洋：具身智能的下一场战争，拼的不是机器人",
-        "summaryEn": "对话零一创投邹洋：具身智能的下一场战争，拼的不是机器人 21财经",
+        "rawTitle": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+        "rawBody": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证。得益于提前规划与合规准备，目前图灵芯片的生产与供应链一切正常，支撑我们的交付量逆势高速增长，为更多车主带来持续升级的智能体验。《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。另据IT之家今日早些时候报道，理想汽车首席技术官谢炎在社交媒体上发文称，理想汽车自研芯片马赫 M100 早在一年前就已获得美国商务部的 CCATS 分类认证，目前每月均正常生产和出货，整个生命周期内计划生产超过 200 万颗。此外，理想汽车下一代自研芯片马赫 M200 也已获得 CCATS 认证。本月初，小鹏汽车总裁顾宏地（Brian Gu）在接受 CNBC 采访时表示，小鹏目前卖出的每一台汽车，都搭载自家自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。小鹏正计划把为自研整车配套开发的技术，拓展成覆盖芯片、机器人、自动驾驶的多元化业务。相关阅读：《小鹏总裁顾宏地：在售车型全部搭载自研图灵芯片，计划对外向车企、机器人厂商供应该芯片》《理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/a9f3ba42-3063-4fc4-b581-35ddfac2b35f.png?x-bce-process=image/format,f_auto",
+        "titleZh": "小鹏回应BIS新规：图灵T100与T200芯片均已获CCATS认证，供应链正常",
+        "summaryZh": "小鹏集团副总裁于涛回应BIS新规影响，称图灵AI芯片T100及下一代T200均已获BIS的CCATS分类认证，生产与供应链一切正常。此前有报道称台积电、三星暂停部分中国客户先进制程车规芯片项目。",
+        "reasonZh": "对关注自研车规芯片与机器人芯片供应链的从业者，这条回应提供了合规认证与供货状态的一手口径，可作为判断国产芯片外部限制风险的参考。",
+        "titleEn": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
+        "summaryEn": "IT之家 12 月 9 日消息，小鹏集团副总裁于涛（微博昵称 @托马斯电火车）今日发文回应了 BIS 新规对于小鹏的影响：图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。小鹏率先建立了行业领先的芯片研发设计能力，不仅在芯片设计阶段就充分考虑了合规要求，并且能够根据监管规则动态调整。我们早在一年多前就推进了相关申请，这一代小鹏图灵芯片 T100 以及下一代芯片 T200 都已经获得了 BIS 的 CCATS 分类认证。得益于提前规划与合规准备，目前图灵…",
         "tags": [
-          "具身智能",
-          "投资",
-          "行业观点"
+          "车规芯片",
+          "供应链",
+          "合规认证"
         ],
         "entities": [
-          "零一创投",
-          "邹洋"
+          "小鹏",
+          "图灵AI芯片",
+          "T100",
+          "T200"
         ],
         "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-08-零一创投-邹洋-1l4u70a_",
-        "heatScore": 968,
-        "publishedAt": "2026-12-08T06:26:00.000Z",
-        "fetchedAt": "2026-12-08T07:00:22.118Z",
-        "enrichedAt": "2026-12-08T07:01:30.701Z",
+        "storyKey": "st-2026-12-09-小鹏-图灵ai芯片-j85cuc_8",
+        "heatScore": 970,
+        "publishedAt": "2026-12-09T12:30:57.000Z",
+        "fetchedAt": "2026-12-09T13:00:22.299Z",
+        "enrichedAt": "2026-12-09T13:01:20.416Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 12442,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbG1tR2hQYXZNM3YwOFR2NHF0anNYWnN1NDFFR1Y1NGNmVkUyLVhZOFBlQlpVSlVVeEN3TGc2eUN6a19fYWpLUXhHMXZsU0lWaHdYVzk1QnowcEZPTmxSYkVpaUpSbE51QnlBNHlkU25sbkZ5clZ6X25ZMml0SEQ2LWFXZ1FxdDRRaVJGZHFvWQ?oc=5",
-          "sourceName": "21财经",
+          "id": 14709,
+          "url": "https://www.ithome.com/1/039/502.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "零一创投邹洋：具身智能下一战拼的不是机器人本体",
-          "rawTitle": "对话零一创投邹洋：具身智能的下一场战争，拼的不是机器人",
+          "titleZh": "小鹏回应BIS新规：图灵T100与T200芯片均已获CCATS认证，供应链正常",
+          "rawTitle": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
           "aiScore": 62,
-          "publishedAt": "2026-12-08T06:26:00.000Z"
+          "publishedAt": "2026-12-09T12:30:57.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-09-reflection-robotics-cota-capital-dsiq0k_1",
+      "heatScore": 933,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-09T12:00:00.000Z",
+      "lead": {
+        "id": 14604,
+        "urlHash": "u_dsiq0k_1t0g6qz",
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+        "sourceKey": "techcrunch-robotics",
+        "sourceName": "TechCrunch Robotics",
+        "sourceTier": "T2",
+        "category": "model",
+        "rawTitle": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+        "rawBody": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+        "imageUrl": null,
+        "titleZh": "Reflection Robotics研发可快速教学的精密操作模型，瞄准电子制造",
+        "summaryZh": "Reflection Robotics今年7月完成1200万美元种子轮融资，由Cota Capital与Fusion Fund联合领投。团队正训练一个可被快速教会执行精密任务的深度学习模型，目标切入电子制造场景。",
+        "reasonZh": "对从业者而言，这条消息提示电子精密装配正成为具身模型的新落地切口，但模型细节与实测数据尚未公开，参考价值偏早期信号。",
+        "titleEn": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
+        "summaryEn": "Reflection Robotics closed a $12 million seed round in July co-led by Cota Capital and Fusion Fund, and is training a deep-learning model that can be quickly taught precise tasks, targeting electronics manufacturing.",
+        "tags": [
+          "具身模型",
+          "电子制造",
+          "融资"
+        ],
+        "entities": [
+          "Reflection Robotics",
+          "Cota Capital",
+          "Fusion Fund"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-09-reflection-robotics-cota-capital-dsiq0k_1",
+        "heatScore": 983,
+        "publishedAt": "2026-12-09T12:00:00.000Z",
+        "fetchedAt": "2026-12-09T13:00:21.632Z",
+        "enrichedAt": "2026-12-09T12:01:27.179Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 14604,
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+          "sourceName": "TechCrunch Robotics",
+          "sourceTier": "T2",
+          "titleZh": "Reflection Robotics研发可快速教学的精密操作模型，瞄准电子制造",
+          "rawTitle": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "aiScore": 62,
+          "publishedAt": "2026-12-09T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-09-logic-美国国防后勤局-1ff9tuh_",
+      "heatScore": 917,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-09T11:20:35.000Z",
+      "lead": {
+        "id": 14622,
+        "urlHash": "u_1ff9tuh_g2o8qg",
+        "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Logic wins $1 million defense logistics contract for warehouse robotics",
+        "rawBody": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology. The 12-month Phase II Small Business Innovation Research effort builds on capabilities demonstrated during an earlier Phase I program. The company says work is already under way. The contract […]",
+        "imageUrl": null,
+        "titleZh": "Logic获美国国防后勤局约100万美元合同，测试自主仓储机器人技术",
+        "summaryZh": "美国国防后勤局授予Logic约100万美元合同，用于开发和测试其自主仓储与库存管理技术。这是为期12个月的SBIR二期项目，建立在前期一期已验证能力的基础上，公司称工作已启动。",
+        "reasonZh": "对从业者而言，这是仓储自主机器人切入国防后勤场景的一个小型但明确的落地信号，可关注后续测试进展与规模化可能。",
+        "titleEn": "Logic wins $1 million defense logistics contract for warehouse robotics",
+        "summaryEn": "The US Defense Logistics Agency awarded Logic an approximately $1 million contract to develop and test its autonomous warehouse and inventory management technology. The 12-month SBIR Phase II effort builds on capabilities demonstrated in an earlier Phase I program, and the company says work is already under way.",
+        "tags": [
+          "仓储机器人",
+          "国防后勤",
+          "SBIR",
+          "商业落地"
+        ],
+        "entities": [
+          "Logic",
+          "美国国防后勤局"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-09-logic-美国国防后勤局-1ff9tuh_",
+        "heatScore": 966,
+        "publishedAt": "2026-12-09T11:20:35.000Z",
+        "fetchedAt": "2026-12-09T13:00:23.060Z",
+        "enrichedAt": "2026-12-09T12:01:32.471Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 14622,
+          "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Logic获美国国防后勤局约100万美元合同，测试自主仓储机器人技术",
+          "rawTitle": "Logic wins $1 million defense logistics contract for warehouse robotics",
+          "aiScore": 62,
+          "publishedAt": "2026-12-09T11:20:35.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-09-newcastle-university-robohub-1pckgc3_",
+      "heatScore": 903,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-09T10:49:26.000Z",
+      "lead": {
+        "id": 14513,
+        "urlHash": "u_1pckgc3_sws55d",
+        "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs",
+        "sourceKey": "robohub",
+        "sourceName": "Robohub",
+        "sourceTier": "T1_5",
+        "category": "paper",
+        "rawTitle": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+        "rawBody": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is one of the goals of human movement augmentation, a new and growing area of research that aims to extend human capabilities beyond their natural limits. Within this field, researchers are developing and studying artificial limbs that can be added to the human body. These are known as supernumerary robotic limbs, or SRLs. Current SRLs are largely experimental, but in the future wearable robotic limbs could help in a range of areas. They could have an impact in manufacturing, healthcare, space, music, arts, gaming and rehabilitation. Unlike prostheses, SRLs increase the overall capacity of the human body, rather than restoring the capacity of a missing limb. If you’re familiar with the Marvel universe, think of Doctor Octopus – his mechanical arms are fictional examples of this type of technology. In the real world, scientists have created extra arms a little like Doc Ock’s (but benign) as well as additional legs and fingers. These extra limbs don’t look or behave like actual human arms or legs. They’re combinations of rigid materials, motors and actuators – mechanical devices that produce force. They can be worn like a backpack or watch. So far, they tend to be controlled using another body part, most often the foot. By using pedals or shoes fitted with sensors, a person can generate forces or make movements with their feet that are then translated into movements of a robotic limb. Recent research has also investigated using the muscles around th…",
+        "imageUrl": "https://robohub.org/wp-content/uploads/2026/11/roboticassistance-1024x505.jpeg",
+        "titleZh": "纽卡斯尔学者综述超数机器人肢体：可穿戴额外手臂靠脚部控制",
+        "summaryZh": "Robohub刊文介绍人体运动增强研究中的超数机器人肢体（SRL），这类可穿戴的额外手臂、腿或手指由刚性材料与电机组成，目前多以脚部踏板或传感鞋控制。文章指出其与假肢不同，目标是扩展人体能力而非替代缺失肢体，现阶段仍以实验为主。",
+        "reasonZh": "对关注外骨骼与人机增强的从业者，这是一份厘清SRL概念边界与控制方式的入门综述，但无新品或数据突破。",
+        "titleEn": "Researchers Are Developing Wearable Robotic Limbs",
+        "summaryEn": "Robohub outlines supernumerary robotic limbs (SRLs), wearable extra arms, legs or fingers built from rigid materials and actuators and typically controlled via foot pedals or sensor-equipped shoes. Unlike prostheses, they aim to extend rather than restore human capability, and remain largely experimental.",
+        "tags": [
+          "可穿戴机器人",
+          "超数肢体",
+          "人机增强"
+        ],
+        "entities": [
+          "Newcastle University",
+          "Robohub"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-09-newcastle-university-robohub-1pckgc3_",
+        "heatScore": 979,
+        "publishedAt": "2026-12-09T10:49:26.000Z",
+        "fetchedAt": "2026-12-09T13:00:23.202Z",
+        "enrichedAt": "2026-12-09T11:01:31.365Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 14513,
+          "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs",
+          "sourceName": "Robohub",
+          "sourceTier": "T1_5",
+          "titleZh": "纽卡斯尔学者综述超数机器人肢体：可穿戴额外手臂靠脚部控制",
+          "rawTitle": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+          "aiScore": 62,
+          "publishedAt": "2026-12-09T10:49:26.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-08-天翼电信终端公司-优必选-17xp8rt_",
+      "heatScore": 879,
+      "sourceCount": 3,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-08T15:38:00.000Z",
+      "lead": {
+        "id": 13169,
+        "urlHash": "u_1lmnzbx_fp6wn7",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OeGJDdDFkS1hxbFlLeWdpSkUxSTk3SXlBcFZQMk4tWWx0WG1Fakk3NXl6V2w2TmVBeDROWGRXWTB1ek1fLXRURWZ2ODMwNjlNSWRpTXlYWlY?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "驱动之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "机器人营业员上岗！优必选联合中国电信发布小优：计划进驻数万家营业厅",
+        "rawBody": "机器人营业员上岗！优必选联合中国电信发布小优：计划进驻数万家营业厅 驱动之家",
+        "imageUrl": null,
+        "titleZh": "优必选联合中国电信发布机器人营业员小优，计划进驻数万家营业厅",
+        "summaryZh": "优必选与中国电信合作推出人形机器人营业员“小优”，将在电信营业厅承担接待导购等服务工作。双方计划将这一形态推广至数万家营业厅，探索人形机器人在零售服务场景的规模化落地。",
+        "reasonZh": "这是人形机器人从展示走向营业厅服务岗位的规模化商业落地案例，从业者可关注其部署节奏与真实场景运营效果。",
+        "titleEn": "UBTech and China Telecom Launch Robot Clerk Xiaoyou for Tens of Thousands of Stores",
+        "summaryEn": "UBTech and China Telecom unveiled the humanoid robot clerk Xiaoyou, which will handle reception and service tasks in telecom stores, with plans to deploy across tens of thousands of outlets.",
+        "tags": [
+          "人形机器人",
+          "商业落地",
+          "服务机器人"
+        ],
+        "entities": [
+          "优必选",
+          "中国电信",
+          "小优"
+        ],
+        "aiScore": 76,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-08-天翼电信终端公司-优必选-17xp8rt_",
+        "heatScore": 1339,
+        "publishedAt": "2026-12-08T15:38:00.000Z",
+        "fetchedAt": "2026-12-08T21:00:22.042Z",
+        "enrichedAt": "2026-12-08T17:01:16.619Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 13169,
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OeGJDdDFkS1hxbFlLeWdpSkUxSTk3SXlBcFZQMk4tWWx0WG1Fakk3NXl6V2w2TmVBeDROWGRXWTB1ek1fLXRURWZ2ODMwNjlNSWRpTXlYWlY?oc=5",
+          "sourceName": "驱动之家",
+          "sourceTier": "T2",
+          "titleZh": "优必选联合中国电信发布机器人营业员小优，计划进驻数万家营业厅",
+          "rawTitle": "机器人营业员上岗！优必选联合中国电信发布小优：计划进驻数万家营业厅",
+          "aiScore": 76,
+          "publishedAt": "2026-12-08T15:38:00.000Z"
+        },
+        {
+          "id": 13031,
+          "url": "https://www.ithome.com/1/038/935.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "天翼联合优必选发布人形机器人营业员“小优”，计划拓展数万家电信营业厅",
+          "rawTitle": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+          "aiScore": 76,
+          "publishedAt": "2026-12-08T14:53:53.000Z"
+        },
+        {
+          "id": 13461,
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uLUtHV1FTcnh1NEFxTEhVajZlaE50aHBqeXF5NEtheE43VGZHQTUzY0d4Rks4TlBMRG50ZXpnVkZuZnpnQXNIOUZaQ2J2OFlDLXFDS0twV3o0QWhjQzl3dnBB?oc=5",
+          "sourceName": "观点网",
+          "sourceTier": "T2",
+          "titleZh": "天翼电信终端联合优必选发布超仿生人形机器人营业员“小优”",
+          "rawTitle": "天翼电信终端公司联合优必选发布超仿生人形机器人营业员“小优”",
+          "aiScore": 76,
+          "publishedAt": "2026-12-08T14:17:16.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-09-ai智能充电专委会-理想汽车-wk4nnl_1",
+      "heatScore": 877,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-09T11:32:42.000Z",
+      "lead": {
+        "id": 14632,
+        "urlHash": "u_wk4nnl_1exom3r",
+        "url": "https://www.ithome.com/1/039/488.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
+        "rawBody": "IT之家 12 月 9 日消息，据充电联盟 EVCIPA 今日消息，在 2026 中国汽车充换电生态大会期间，AI 智能充电发展研究专题会议暨 AI 智能充电专委会成立会议于北京阳光国际会议中心举行。会议举行了 AI 智能充电专委会成立仪式。理想汽车、国广顺能、绿能慧充、特来电、星星充电、亿创智联、吉利浩瀚能源、中国电科院等 8 家单位获授副主任单位证书，两批委员单位代表以及中国汽车工程研究院股份有限公司充放电测评研究高级专家熊萌、中汽新能源汽车检验（天津）有限公司充电技术部部长李川两位专家委员现场受证。会上发布《AI 智能充电专业委员会工作条例》。据介绍，专委会首批成员单位 45 家，覆盖整车、充电设施制造与运营、能源电力、检测认证及高校科研等环节，另有 6 家单位已提出加入申请。▲ 理想汽车此前演示的自动充电机器人IT之家从官方介绍了解到，AI 智能充电专委会是电动汽车充电基础设施促进联盟的二级组织，受联盟领导和指导，组织架构由成员代表大会、委员会和办公室构成，委员会下设主任单位 1 家、副主任单位 8 家、委员单位及专家委员会，日常工作由办公室承担。工作方向包括产业研究、标准共识、场景落地与产业链接：以研究梳理技术路线与产业边界，以标准把行业共识固化为可执行的条文，以场景推动技术进入真实运营环境，以链接打通整车、充电、能源与数字化各环节之间的协作。会议研讨环节，专委会办公室主任、上海挚达科技股份有限公司总裁助理沈琪提出以分级统一行业口径的建议：按智能化水平将 AI 充电划分为 L0 至 L4。L0 为完全手动L1 可自动对接但需人工辅助L2 充电作业无需人工、故障仍需人工介入L3 与 L4 实现完全无人化并具备故障自动恢复能力在此基础上，无人充电场站的建设、施工、验收与消防要求，以及机器人专项、协同交互、运维、测试评价等议题，构成团体标准的第一批清单；家用充电机器人已梳理为 5 类 11 项。工作组也将由机器人、无线充电、移动充电三个方向扩展，底部自动充电、换电等形态均纳入讨论。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2025/7/fecdf6f9-2e7d-45d1-b24a-b0d8c63166a3.png",
+        "titleZh": "AI智能充电专委会在京成立，提出L0至L4充电智能化分级",
+        "summaryZh": "AI智能充电专委会在北京成立，首批45家成员单位覆盖整车、充电设施与能源电力等环节，理想汽车、特来电等8家任副主任单位。会议提出按智能化水平将AI充电分为L0至L4，L3与L4实现完全无人化并具备故障自动恢复能力。",
+        "reasonZh": "充电机器人分级口径若成团体标准，将影响自动充电机器人的产品定义与场站验收要求，从业者可关注后续标准清单落地。",
+        "titleEn": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
+        "summaryEn": "IT之家 12 月 9 日消息，据充电联盟 EVCIPA 今日消息，在 2026 中国汽车充换电生态大会期间，AI 智能充电发展研究专题会议暨 AI 智能充电专委会成立会议于北京阳光国际会议中心举行。会议举行了 AI 智能充电专委会成立仪式。理想汽车、国广顺能、绿能慧充、特来电、星星充电、亿创智联、吉利浩瀚能源、中国电科院等 8 家单位获授副主任单位证书，两批委员单位代表以及中国汽车工程研究院股份有限公司充放电测评研究高级专家熊萌、中汽新能源汽车检验（天津）有限公司充电技术部部长李川两位专家委员现场受证。会上…",
+        "tags": [
+          "自动充电机器人",
+          "行业标准",
+          "充电基础设施"
+        ],
+        "entities": [
+          "AI智能充电专委会",
+          "理想汽车",
+          "特来电",
+          "充电联盟 EVCIPA"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-09-ai智能充电专委会-理想汽车-wk4nnl_1",
+        "heatScore": 924,
+        "publishedAt": "2026-12-09T11:32:42.000Z",
+        "fetchedAt": "2026-12-09T13:00:22.299Z",
+        "enrichedAt": "2026-12-09T12:01:34.864Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 14632,
+          "url": "https://www.ithome.com/1/039/488.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "AI智能充电专委会在京成立，提出L0至L4充电智能化分级",
+          "rawTitle": "汽车 AI 充电也有 L0 至 L4 等级：AI 智能充电专委会在京成立，理想汽车、特来电等加入",
+          "aiScore": 58,
+          "publishedAt": "2026-12-09T11:32:42.000Z"
         }
       ]
     }
