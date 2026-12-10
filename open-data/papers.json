@@ -1,7 +1,377 @@
 {
   "license": "CC-BY-4.0",
-  "count": 154,
+  "count": 178,
   "papers": [
+    {
+      "arxivId": "2612.15491",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning substantially improves the reward's training effectiveness, whereas positive steering using privileged information or behavioral descriptions yields only marginal gains. We analyze this asymmetry through the Steering-Success Rate, defined as the probability that a completion from the steered policy is preferred over (for positive steering) or dispreferred to (for negative steering) one from the base policy. We theoretically show that this quantity is related to the converged student's win rate over its KL-regularized reference policy under certain conditions. Through ablations, we show that training performance follows the trend of the Steering-Success Rate of its corresponding contrastive reward. In particular, negative steering consistently achieves higher success rates than positive steering, and improving its reliability further enhances the reward's training effectiveness. Together, our results establish natural-language steering as a simple and intuitive approach to contrastive distillation, while highlighting Steering-Success Rate as a useful criterion for designing effective contrastive rewards.",
+      "summaryTwoSentence": "The paper proposes a contrastive distillation method that contrasts a strong teacher with a negatively steered version of itself via natural-language descriptions, removing the need for task-specific RL training. Experiments on mathematical reasoning tasks show negative steering toward incorrect reasoning improves training effectiveness, analyzed through a Steering-Success Rate criterion.",
+      "embodiment": null,
+      "tasks": [
+        "mathematical reasoning"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:59:52Z",
+      "classifiedAt": "2026-12-10T06:00:28.320Z"
+    },
+    {
+      "arxivId": "2612.15482",
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "abstract": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in long personal photo histories. We first build a benchmark of 167,286 images from 213 people and 17,040 independently validated question--answer pairs guided by user-elicited needs. This benchmark reveals that long-horizon visual understanding is costly, and that the key to an effective personal AI agent is knowing how to find relevant evidence and decide when to escalate from textual memory to visual inspection. Motivated by these insights, we present camroll-agent, a trainable agent for question answering over personal photo histories. Our camroll-agent searches a hierarchy of summaries, image captions, and source images. To learn this evidence-acquisition policy, we introduce a modality-aware GRPO objective that relates textual and visual evidence use to answer quality while reweighting question groups. Our trained agent, using Qwen3.8-27B, performs on par with proprietary models, including Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+      "summaryTwoSentence": "The paper introduces a benchmark of 167,286 images from 213 people with 17,040 validated question-answer pairs for reasoning over long-horizon personal photo histories, showing that effective personal AI agents must find relevant evidence and decide when to escalate from textual memory to visual inspection. It presents camroll-agent, trained with a modality-aware GRPO objective to search a hierarchy of summaries, image captions, and source images, performing on par with proprietary models like Gemini 3.7 Flash, Claude Opus 5, and GPT 5.6 Sol.",
+      "embodiment": null,
+      "tasks": [
+        "question answering over long-horizon personal photo histories",
+        "long-horizon visual understanding",
+        "evidence acquisition"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:57:02Z",
+      "classifiedAt": "2026-12-10T06:00:30.082Z"
+    },
+    {
+      "arxivId": "2612.15479",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+      "summaryTwoSentence": "RobotArena∞ 360 builds a fully 3D interactive digital twin from a single image of a real manipulation environment and uses a coding agent to translate natural-language tasks into deterministic programs over simulator state for scoring. It instantiates 20 environments from DROID and benchmarks six state-of-the-art policies, revealing performance differences and simulation-evaluation mismatch sources like shadows, controller dynamics, and inference latency.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [
+        "DROID"
+      ],
+      "publishedAt": "2026-12-09T18:55:23Z",
+      "classifiedAt": "2026-12-10T06:00:33.419Z"
+    },
+    {
+      "arxivId": "2612.15470",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native &lt;think&gt;, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+      "summaryTwoSentence": "Phycoder is a physical coding model trained directly from binary simulation rewards via the SPARK reinforcement learning framework, compiling scene understanding into executable 6-DoF motion chunks within a constant Markov state of live RGB views and verified physical receipts. Trained from Qwen3.8-27B across all 40 LIBERO tasks, it surpasses PEAR at 75.0% versus 74.4% using over 10x less compute and reaches 72.5% zero-shot on LIBERO-Plus.",
+      "embodiment": null,
+      "tasks": [
+        "6-DoF motion chunk generation",
+        "robot manipulation"
+      ],
+      "benchmarks": [
+        "LIBERO",
+        "LIBERO-Plus"
+      ],
+      "publishedAt": "2026-12-09T18:51:44Z",
+      "classifiedAt": "2026-12-10T06:00:36.470Z"
+    },
+    {
+      "arxivId": "2612.15428",
+      "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "abstract": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, especially at 2 NFE. In this work, we show that this gap stems from state-dependent teacher reliability: while $π$-Flow queries the teacher at student-generated states, a diffusion teacher is reliable only near its own trajectories, and errors accumulated over a long jump carry queries into regions where teacher supervision breaks down. Building on this analysis, we introduce $π^2$-Flow, a progressive $π$-Flow distillation framework that keeps supervision within reliable regions. To learn a strong 4-NFE model, $π^2$-Flow trains the student with on-policy $π$-Flow under a jump-length curriculum that gradually expands queries from short to long jumps. To avoid querying the teacher after long jumps at fewer steps, we further distill this 4-NFE model into a 1-2 NFE student by imitating the frozen 4-NFE policy along a small, fixed set of its trajectories. Across Qwen-Image and Wan2.1 (1.3B and 14B), $π^2$-Flow outperforms prior $π$-Flow-based methods and closes the quality gap with DMD at 4 and 2 NFE (1 NFE on Qwen-Image), while preserving higher overall sample diversity.",
+      "summaryTwoSentence": "The paper analyzes why π-Flow lags behind DMD in visual quality, attributing the gap to state-dependent teacher reliability where diffusion teachers are only reliable near their own trajectories and long jumps accumulate errors into unreliable regions. It introduces π²-Flow, a progressive distillation framework using a jump-length curriculum and subsequent distillation of a frozen 4-NFE model into a 1-2 NFE student, which closes the quality gap with DMD at 4 and 2 NFE while preserving higher sample diversity on Qwen-Image and Wan2.1.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:29:36Z",
+      "classifiedAt": "2026-12-10T06:00:40.009Z"
+    },
+    {
+      "arxivId": "2612.15424",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+      "summaryTwoSentence": "OmniSyntax is a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs written by a reconstructor agent and interpreted by a solver agent. It enables perception without modality encoders and improves cross-modal fusion, evaluated on the proposed OmniRead benchmark across five multimodal tasks.",
+      "embodiment": null,
+      "tasks": [
+        "video-audio question answering",
+        "image-table fusion",
+        "image-3D fusion",
+        "image-robot-state fusion",
+        "robot control"
+      ],
+      "benchmarks": [
+        "OmniRead"
+      ],
+      "publishedAt": "2026-12-09T18:24:07Z",
+      "classifiedAt": "2026-12-10T06:00:42.121Z"
+    },
+    {
+      "arxivId": "2612.15420",
+      "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+      "abstract": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0° and 90°, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices.",
+      "summaryTwoSentence": "The paper shows that a geometry-aware model using a per-organ linear projection with leaf self-attention and a Vector Neuron encoder matches state-of-the-art GNN leaf-ranking performance while guaranteeing invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans and finds a view with less than 20% occlusion for 96.9% of fruits within three choices.",
+      "embodiment": null,
+      "tasks": [
+        "leaf-ranking",
+        "occlusion prediction",
+        "viewpoint selection"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:22:17Z",
+      "classifiedAt": "2026-12-10T06:00:45.497Z"
+    },
+    {
+      "arxivId": "2612.15412",
+      "title": "Extended Learning Self-Tuning Regulator: Learning What Repeats and Robust to Changes",
+      "abstract": "Robots repeat their tasks, but the trip, payload, friction, or tempo changes between repetitions. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993), tested then on a piezoelectric actuator, learns a local model of the robot at every sampling instant across the repetitions. Its extension, the ELSTR, also learns along the sampling instants. In 54 of 70 simulated conditions on two six-link chains, three robots, and a pneumatic-muscle joint, the task or plant changes from trip to trip. There the ELSTR alone tracked significantly better than the strongest classical iterative learning control (ILC) in 48 and worse in 4, all on the muscle joint. With its model held over a trip, a change of the plant reaches its position error only through its prediction error. Part of the ELSTR's error still repeats. This paper splits its velocity error into a prediction error and a shortfall of its law. The part of their sum that the earlier trips predict leaves a repeatable position error that, for a given mismatch, no proportional gain removes at low frequencies. Two learning layers aim at it: an offset of the law's reference, learned from the position errors as in ILC (ELSTR+ref), and a correction learned from the law's residual (ELSTR+rc). Over the 70, the ELSTR+ref tracked significantly better than the ELSTR alone in 41 and worse in 6. Its gains, down to 0.18 of the ELSTR's error, came on idealized chains and with differenced velocities, except on the Pelican. On the robots a later joint commissioning of the base did as well or better without learning. The ELSTR+ref's worst repetition was significantly higher than the ELSTR's in none of the 54 that change. On the serial chain at its higher noise level, on the repeated task and under a drifting friction, the ELSTR with either layer lost 10 to 14% of the repetitions (error above 0.5 rad). The ELSTR alone lost under 2% there.",
+      "summaryTwoSentence": "The paper extends the Learning Self-Tuning Regulator (ELSTR) by splitting velocity error into prediction error and law shortfall, adding two learning layers (ELSTR+ref and ELSTR+rc) to reduce repeatable position error. Across 70 simulated conditions on two six-link chains, three robots, and a pneumatic-muscle joint, ELSTR+ref tracked significantly better than ELSTR alone in 41 and worse in 6, though on the serial chain at higher noise it lost 10-14% of repetitions versus under 2% for ELSTR alone.",
+      "embodiment": "multi",
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:18:16Z",
+      "classifiedAt": "2026-12-10T06:00:48.392Z"
+    },
+    {
+      "arxivId": "2612.15397",
+      "title": "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly",
+      "abstract": "Robots repeat their tasks, but rarely identically. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993) learns a local model of the robot at every sampling instant across the repetitions. It was tested then on a piezoelectric actuator, when computers allowed only limited simulation. This paper revives it, with simulations at scale and bounds. It introduces the Extended LSTR (ELSTR), which also learns along the sampling instants, fusing the two priors by covariance intersection, and its hybrid start, the H-ELSTR. Every regulator sets its own gain. Qualitative bounds, under assumed bounded signals, show that beyond the first samples of a trip the information of the ELSTR stays bounded below if each trip excites its regressor. With exact data, the information of the LSTR decays in the directions that a converging identical task stops exciting. The simulations cover six-link chains and three robots with unmodeled friction, under small variations of one motion, task families, payloads, and drifting friction. Specified before the runs, the LSTR and the ELSTR tracked significantly better than the strongest classical iterative learning control (ILC) in 45 and 44 of 48 conditions (46 and 48 at 240 repetitions). Of the three regulators, the LSTR was the most accurate in 33 (38 at 240). Against the baseline hardest for it to beat, a self-tuning regulator that keeps its model and learns a reference offset, the ELSTR was better in 24, worse in 17, and level in 7. While the plant or the task changed, the ELSTR's error over the first 20 repetitions and its worst repetition were significantly lower than the LSTR's in 33 and 31 of 38 conditions. At a payload step on the one robot where the LSTR exhibited a burst, the ELSTR and the H-ELSTR did not. At convergence the LSTR ended significantly lower in 22 of the 48 conditions, the ELSTR in 6.",
+      "summaryTwoSentence": "The paper revives the Learning Self-Tuning Regulator (LSTR) and introduces the Extended LSTR (ELSTR) and hybrid H-ELSTR for robot tasks that repeat but not exactly, learning local models across repetitions and sampling instants. In simulations on six-link chains and three robots with unmodeled friction, LSTR and ELSTR tracked significantly better than the strongest classical ILC in 45 and 44 of 48 conditions, with ELSTR more robust to plant and task changes.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T18:08:19Z",
+      "classifiedAt": "2026-12-10T06:00:50.336Z"
+    },
+    {
+      "arxivId": "2612.15384",
+      "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+      "abstract": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided word replacement, modern multilingual TTS, neural speech editing), so it is unclear whether cues learned from older attacks still transfer or whether different architectures fail in different ways. We audit three representative localization detectors, MRM, BAM, and CFPRF, across PartialSpoof, LlamaPartialSpoof, PartialEdit, and the English subset of HQ-MPSD, with thresholds calibrated in-domain and applied without target-domain recalibration. Detectors that perform well on PartialSpoof degrade sharply once the attack distribution changes. BAM and MRM fall below 1 % utterance-level EER on PartialSpoof, but on LlamaPartialSpoof, utterance-level EER reaches 12.26 - 27.65 % and segment-level EER 24.52 - 43.82 %, and PartialEdit pushes segment-level EER to 32.71 - 45.15 %. Majority-vote fusion does not recover performance because the detectors fail on the same utterances, and per-utterance IoU shows that a detector can flag an utterance while still missing the manipulated region. PartialSpoof-trained cues therefore transfer unevenly, and the audit protocol used here offers a practical way to test detector generalization before deployment.",
+      "summaryTwoSentence": "This paper audits three partial spoof localization detectors (MRM, BAM, CFPRF) across PartialSpoof, LlamaPartialSpoof, PartialEdit, and the English subset of HQ-MPSD with in-domain calibrated thresholds applied without target-domain recalibration. Detectors that achieve below 1% utterance-level EER on PartialSpoof degrade sharply under distribution shift, reaching 12.26-27.65% utterance-level and 24.52-43.82% segment-level EER on LlamaPartialSpoof and 32.71-45.15% segment-level EER on PartialEdit, with majority-vote fusion failing to recover performance.",
+      "embodiment": null,
+      "tasks": [
+        "partial spoof detection",
+        "spoof localization"
+      ],
+      "benchmarks": [
+        "PartialSpoof",
+        "LlamaPartialSpoof",
+        "PartialEdit",
+        "HQ-MPSD"
+      ],
+      "publishedAt": "2026-12-09T17:54:42Z",
+      "classifiedAt": "2026-12-10T06:00:52.215Z"
+    },
+    {
+      "arxivId": "2612.15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+      "summaryTwoSentence": "The paper introduces Robot Daily Exam (RDE), a benchmark where robot-use agents work 10 consecutive workdays across six realistic workplaces (Home, Office, Hospital, Library, Restaurant, Supermarket) with stateful user simulators, testing continual interaction, persistent physical state, and cross-day self-improvement. Evaluating frontier MLLMs with a shared Codex harness, it finds top models like GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) lead in motor-only mode with positive cross-day gains, cross-day memory improves scores by 13.2%, and user-simulator verification tracks physical verification in rankings but overestimates subtask completion.",
+      "embodiment": null,
+      "tasks": [
+        "daily work tasks in Home",
+        "daily work tasks in Office",
+        "daily work tasks in Hospital",
+        "daily work tasks in Library",
+        "daily work tasks in Restaurant",
+        "daily work tasks in Supermarket"
+      ],
+      "benchmarks": [
+        "Robot Daily Exam"
+      ],
+      "publishedAt": "2026-12-09T17:36:59Z",
+      "classifiedAt": "2026-12-10T06:00:56.866Z"
+    },
+    {
+      "arxivId": "2612.15351",
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "abstract": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/",
+      "summaryTwoSentence": "DEPO addresses real-world RL post-training in out-of-distribution target environments where SFT policies have near-zero success, reusing existing SFT demonstrations instead of collecting new ones. It pretrains a dynamics model and value function from demonstrations to guide exploration and provide model-based gradients for flow-matching policies, achieving 96.7% success within 75 minutes on two contact-rich real-world tasks.",
+      "embodiment": null,
+      "tasks": [
+        "contact-rich real-world tasks"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T17:36:19Z",
+      "classifiedAt": "2026-12-10T06:01:00.606Z"
+    },
+    {
+      "arxivId": "2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "abstract": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by using an external VLM to specify what to do, which object to interact with, and how to move. Steer-S1 translates this guidance into precise actions while retaining the efficiency of learned action priors. We enable this capability through Steerability Pretraining on our 6,500-hour SteerData corpus, which aligns heterogeneous robot demonstrations with subtask instructions, target boxes, and 2D end-effector trajectories. We further propose Guidance Progress Modeling (GPM), which jointly predicts actions and future visual states to capture scene dynamics and progress toward the guided objective. As pretraining data scales, downstream success rises by 55 percentage points with our approach versus 11 points with standard WAM pretraining. In simulation, Steer-S1 achieves 80.1% overall success on RoboTwin 2.0 (+13.8 points in randomized scenes via VLM guidance) and leads on RoboDojo while using over 96% fewer VLM tokens and up to $22\\times$ less wall-clock time per episode than direct VLM control. In real-world experiments, it performs fine manipulation independently and achieves over 85% success on complex reasoning and in-context learning tasks with VLM guidance.",
+      "summaryTwoSentence": "Steer-S1 is a steerable world-action model pretrained on a 6,500-hour SteerData corpus that uses an external VLM to specify what to do, which object to interact with, and how to move, translating this guidance into precise actions while retaining learned action priors. It achieves 80.1% overall success on RoboTwin 2.0 and leads on RoboDojo with over 96% fewer VLM tokens and up to 22x less wall-clock time per episode than direct VLM control, and exceeds 85% success on real-world complex reasoning and in-context learning tasks with VLM guidance.",
+      "embodiment": null,
+      "tasks": [
+        "robotic manipulation",
+        "fine manipulation",
+        "complex reasoning",
+        "in-context learning"
+      ],
+      "benchmarks": [
+        "RoboTwin 2.0",
+        "RoboDojo"
+      ],
+      "publishedAt": "2026-12-09T16:40:52Z",
+      "classifiedAt": "2026-12-10T06:01:02.479Z"
+    },
+    {
+      "arxivId": "2612.15255",
+      "title": "Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning",
+      "abstract": "Soft continuum arms offer inherent compliance, making them well suited for manipulation tasks where tolerance to positioning errors is essential. However, their integration with aerial platforms introduces significant control and planning challenges due to collision constraints, coupled UAV-arm motion, and inaccuracies in modelling soft arm deformations. This paper presents a hierarchical planning and control framework for a whole-body system comprising a soft continuum arm mounted on a fully actuated UAV, designed for grasping tasks. The proposed method combines constrained Inverse Kinematics (IK) for terminal configuration selection, RRT* for global collision-free path planning, and Nonlinear Model Predictive Control (NMPC) for real-time trajectory generation, complemented by a Gaussian Process (GP)-based correction to improve end-effector prediction accuracy. Extensive software-in-the-loop (SITL) experiments across two scenarios demonstrate the framework's ability to plan and execute grasping missions while satisfying system's physical and collision constraints. The GP correction reduced arm-model error by 60% on a bench and approximately one-third during flight, improving the grasp success from 20% to 80% in the cluttered obstacle scenario.",
+      "summaryTwoSentence": "The paper presents a hierarchical planning and control framework for whole-body grasping with a soft continuum arm mounted on a fully actuated UAV, combining constrained IK, RRT* global planning, NMPC trajectory generation, and Gaussian Process-based correction of end-effector predictions. Software-in-the-loop experiments across two scenarios show the GP correction reduced arm-model error by 60% on a bench and about one-third in flight, raising grasp success from 20% to 80% in the cluttered obstacle scenario.",
+      "embodiment": "uav",
+      "tasks": [
+        "aerial grasping",
+        "whole-body planning",
+        "trajectory generation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T16:31:34Z",
+      "classifiedAt": "2026-12-10T06:01:06.058Z"
+    },
+    {
+      "arxivId": "2612.15254",
+      "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+      "abstract": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric interactions, and robotic manipulation under explicit zero-shot constraints, without target-task training or labeled demonstrations. A unified prompting interface elicits temporal boundaries and semantic attributes, while evaluation preserves each dataset's native schema and metrics. To extend this evaluation to embodied manipulation, we introduce Ego-Engine, a dataset of 402 videos and 5,188 annotated events covering everyday human activity and factory robot execution. Both subsets provide event boundaries and descriptions, while the human subset additionally supports hand-action-object evaluation, with 200 human videos reserved for a competition with non-public ground truth. Controlled studies with Qwen isolate the effects of visual sampling, spatial resolution, temporal context, reasoning effort, and timestamp placement. Complementary diagnostics show that strong temporal overlap can conceal imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances. Together, our benchmark, dataset, and diagnostic analyses pinpoint where current MLLMs fall short of reliable temporal annotation and clarify how inference choices govern annotation quality.",
+      "summaryTwoSentence": "This paper benchmarks six general-purpose multimodal large language models for zero-shot temporal action detection across six datasets covering conventional action detection, egocentric interactions, and robotic manipulation, and introduces Ego-Engine, a dataset of 402 videos and 5,188 annotated events for embodied manipulation. Controlled studies and diagnostics reveal that strong temporal overlap can mask imprecise boundaries, semantic errors persist among temporally matched events, and model rankings shift across tasks and localization tolerances.",
+      "embodiment": null,
+      "tasks": [
+        "zero-shot temporal action detection",
+        "temporal localization",
+        "semantic description of fine-grained interactions",
+        "robotic manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T16:31:07Z",
+      "classifiedAt": "2026-12-10T06:01:08.023Z"
+    },
+    {
+      "arxivId": "2612.15249",
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "abstract": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld.",
+      "summaryTwoSentence": "HarnessWorld models harness edits as state transitions and jointly predicts agent behavior and task performance, using multi-step lookahead to rank candidate edit paths and evaluating only the first edit of the highest-scoring path on real tasks. It achieves higher Task Goal Completion on AppWorld and higher Mean Final Score on ScienceWorld while reducing scored task executions by over 60% and end-to-end GPU hours by 44.2% and 42.9%, respectively.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [
+        "AppWorld",
+        "ScienceWorld"
+      ],
+      "publishedAt": "2026-12-09T16:27:07Z",
+      "classifiedAt": "2026-12-10T06:01:10.049Z"
+    },
+    {
+      "arxivId": "2612.15247",
+      "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+      "abstract": "Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel each have their own critic and horizon. Navigation is learned from a goal reward that prescribes no path. Gaze is part of the action, guided by a self-supervised hindsight prior that rewards the head for having looked where the robot walked next. Each depth frame is reprojected into a robot-centric height grid that stays aligned as the head moves. In simulation, LoNG reaches 80.9% of goals on terrain with obstacles and mazes, against at most 20.2% with the same reward at a shared horizon. On the robot, one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.",
+      "summaryTwoSentence": "LoNG learns humanoid locomotion, navigation, and gaze in a single policy and single training stage without human motion references, a teacher policy, or pretrained modules, separating time scales via a dense stability channel and a sparse navigation channel each with its own critic and horizon. In simulation it reaches 80.9% of goals on obstacle and maze terrain versus at most 20.2% with a shared horizon, and on the robot one policy walks over stairs, detours around obstacles, and reaches goals beyond 20 m.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "locomotion",
+        "navigation",
+        "gaze"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T16:25:49Z",
+      "classifiedAt": "2026-12-10T06:01:12.735Z"
+    },
+    {
+      "arxivId": "2612.15245",
+      "title": "Atosek: Visual-Inertial Tracking of Anonymous LED Constellations with Sub-Centimeter Accuracy",
+      "abstract": "Sub-centimeter device tracking enables precise spatial input for extended reality (XR), robotics, and other applications. Tracking constellations of active LEDs with head-mounted cameras offers a low-cost solution, but establishing correspondences between anonymous LED observations remains challenging under occlusion, motion blur, and bright distractors. We present Atosek, a visual-inertial tracker for rigid LED constellations that avoids general blind PnP by pruning P3P hypotheses early, jointly refining poses across cameras, and using IMU data to guide correspondence search and reject implausible poses. We also introduce a dataset featuring two LED controller constellations observed by four headset cameras, synchronized IMU measurements, precise calibration, and motion-capture ground truth. Atosek achieves median errors of 4.3 mm and 1.05 degrees with 93% recall and a mean processing time of 15.9 ms. Ablations show that its components reduce the 95th-percentile position error from 85 cm to 1.1 cm.",
+      "summaryTwoSentence": "Atosek is a visual-inertial tracker for rigid constellations of anonymous active LEDs that prunes P3P hypotheses early, jointly refines poses across cameras, and uses IMU data to guide correspondence search and reject implausible poses. It achieves median errors of 4.3 mm and 1.05 degrees with 93% recall at 15.9 ms mean processing time, and ablations reduce 95th-percentile position error from 85 cm to 1.1 cm.",
+      "embodiment": null,
+      "tasks": [
+        "visual-inertial tracking",
+        "LED constellation pose estimation",
+        "device tracking"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T16:25:06Z",
+      "classifiedAt": "2026-12-10T06:01:14.593Z"
+    },
+    {
+      "arxivId": "2612.15228",
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "abstract": "Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how forecasts are used within a system, we build a hybrid agent combining VLM reasoning, robotic skill execution, and an optional ACWM forecasting tool. Across tracks, VLM agents and robot policies excel on different tasks, and visual variation is the condition that most affects policies, ACWMs, and the hybrid agent. Decision replay shows that even with ground-truth futures, the agent rarely attains the local goal after a failed plan, even at states where an executable repair is known to exist.",
+      "summaryTwoSentence": "RoboExam is a shared-task benchmark and evaluation toolkit with three simulation tracks for VLM agents, action-conditioned world models, and robot policies, plus a fourth track for real-robot deployment, all sharing 24 manipulation tasks on a dual-arm platform with 2,400 training demonstrations and 600 evaluation cases across five conditions. Experiments show VLM agents and robot policies excel on different tasks, visual variation most affects all components, and decision replay reveals the hybrid agent rarely reaches the local goal after a failed plan even when an executable repair exists.",
+      "embodiment": "dual-arm",
+      "tasks": [
+        "manipulation"
+      ],
+      "benchmarks": [
+        "RoboExam"
+      ],
+      "publishedAt": "2026-12-09T16:17:02Z",
+      "classifiedAt": "2026-12-10T06:01:15.818Z"
+    },
+    {
+      "arxivId": "2612.15222",
+      "title": "When a Teacher Contradicts Its Own Rules: Rule-Constrained On-Policy Distillation",
+      "abstract": "On-policy distillation (OPD) trains a student on teacher feedback for its own responses. In rule-governed tasks, a frozen teacher can assign a high probability to an overall decision while assigning low scores to the rules that support it. We propose Rule-Constrained On-Policy Distillation (RC-OPD), which uses example-specific rule judgments to revise the teacher's decision target. A weighted Bernoulli I-projection preserves scores that already satisfy the constraint and repairs conflicting scores in log-odds space. With Qwen3-VL (8B to 2B), adding rule probes and projection to standard OPD improves AUROC by 4.42, 4.04, and 1.56 percentage points on Hateful Memes, EVADE, and ProcessBench, respectively. The three tasks cover a single necessary condition, any-of policies, and all-of steps. The distilled student answers from the task prompt alone at inference.",
+      "summaryTwoSentence": "The paper proposes Rule-Constrained On-Policy Distillation (RC-OPD), which uses example-specific rule judgments and a weighted Bernoulli I-projection to revise a frozen teacher's decision target when it contradicts its own rules. With Qwen3-VL (8B to 2B), adding rule probes and projection to standard OPD improves AUROC by 4.42, 4.04, and 1.56 percentage points on Hateful Memes, EVADE, and ProcessBench.",
+      "embodiment": null,
+      "tasks": [
+        "hateful meme classification",
+        "rule-governed decision tasks",
+        "process evaluation"
+      ],
+      "benchmarks": [
+        "Hateful Memes",
+        "EVADE",
+        "ProcessBench"
+      ],
+      "publishedAt": "2026-12-09T16:11:28Z",
+      "classifiedAt": "2026-12-10T06:01:18.677Z"
+    },
+    {
+      "arxivId": "2612.15210",
+      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "abstract": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
+      "summaryTwoSentence": "GeoAuto supervises geometry at the output level by having a VLA predict a metric point map and an occupancy expert predict class-agnostic occupancy and scene flow, with all geometry heads removed after training so it stays camera-only. It achieves the best planning results on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
+      "embodiment": null,
+      "tasks": [
+        "autonomous driving",
+        "planning"
+      ],
+      "benchmarks": [
+        "nuScenes",
+        "Bench2Drive",
+        "NAVSIM"
+      ],
+      "publishedAt": "2026-12-09T16:01:04Z",
+      "classifiedAt": "2026-12-10T06:01:21.235Z"
+    },
+    {
+      "arxivId": "2612.15208",
+      "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+      "abstract": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Second, Genius-Holo encodes all task conditions in a single understanding tower, jointly optimized for vision-language understanding, world prediction, and action generation. This representation integrates task semantics with action-induced state changes and conditions a separately parameterized generation tower. Following joint pretraining on multiple data sources and post-training on target tasks, the model supports independent or joint generation of actions and future videos. Genius-Holo achieves state-of-the-art performance on the LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
+      "summaryTwoSentence": "Genius-Holo is a Mixture-of-Transformers model that jointly learns vision-language understanding, world prediction, and action generation, using a Temporally Consistent Representation Autoencoder (T-RAE) to build a semantically rich, decodable video latent space for action learning. It achieves state-of-the-art performance on LIBERO and RoboTwin 2.0 simulation benchmarks and four real-world robotic manipulation tasks.",
+      "embodiment": null,
+      "tasks": [
+        "robotic manipulation"
+      ],
+      "benchmarks": [
+        "LIBERO",
+        "RoboTwin 2.0"
+      ],
+      "publishedAt": "2026-12-09T15:59:55Z",
+      "classifiedAt": "2026-12-10T06:01:23.819Z"
+    },
+    {
+      "arxivId": "2612.15202",
+      "title": "Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling",
+      "abstract": "Safe and adaptive physical interaction is one of the defining principles of soft robotics. These interactions often involve fast, highly dynamic motions with large deformations. While contact mechanics has matured for rigid-body dynamics, simulating such interactions accurately and efficiently for highly deformable and dynamic robots remains an open problem. We present a modular contact mechanics framework for hybrid soft-rigid robots based on the Geometric Variable Strain (GVS) approach, a geometrically exact, strain-based reduced-order model. Combined with GVS, a Lagrangian convex decomposition of each rod lets the collision detection and contact solvers of rigid-body robotics apply directly to hybrid robots. Contact is resolved at the velocity level, either as a Nonlinear Complementarity Problem (NCP) or with a compliant model solved by strongly convex optimization, both with rolling and spin resistance. Both solvers use implicit-explicit time integration and handle constraints such as closed chains, coordinate-controlled joints, joint limits, and length-controlled cables. The framework is implemented in SoRoSim++, an open-source C++ physics engine for soft robots (https://github.com/GVSRobotics/sorosimpp). On benchmarks with impacts, self-contact, grasping, and frictional moments, the two solvers agree within 4% of the rod length, run 2.4 to 12.3 times faster than real time, and are compared with a discretized Cosserat rod simulator. To demonstrate practical applications, we apply the framework to a hybrid soft-rigid gripper, a quadruped with flexible legs, and dual-arm manipulation of a deformable linear object. Finally, the simulation is compared with an experiment on a hybrid soft-rigid serial robot (a Franka arm with a length-controlled tendon-driven continuum robot) in frictional contact with a plane, with an RMS marker error of 2.5% of the robot length.",
+      "summaryTwoSentence": "The paper presents a modular contact mechanics framework for hybrid soft-rigid robots based on the Geometric Variable Strain approach, using Lagrangian convex decomposition to enable rigid-body collision detection and contact solvers, with contact resolved at the velocity level via either an NCP or a compliant optimization model. It is implemented in the open-source SoRoSim++ engine and validated on impacts, self-contact, grasping, and frictional moments, plus a hybrid soft-rigid gripper, a quadruped with flexible legs, dual-arm manipulation of a deformable linear object, and a Franka arm with a tendon-driven continuum robot in frictional contact with a plane.",
+      "embodiment": "franka",
+      "tasks": [
+        "impact",
+        "self-contact",
+        "grasping",
+        "frictional moments",
+        "hybrid soft-rigid gripper",
+        "quadruped locomotion with flexible legs",
+        "dual-arm manipulation of a deformable linear object",
+        "frictional contact with a plane"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T15:56:28Z",
+      "classifiedAt": "2026-12-10T06:01:26.904Z"
+    },
+    {
+      "arxivId": "2612.15199",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "abstract": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task success by enabling a GPT-based vision-language policy to preview the visual consequences of candidate actions before deciding which to execute. DejaWorld thus extends world-model scaling beyond training, turning accumulated experience into more accurate predictions and better robot decisions.",
+      "summaryTwoSentence": "DejaWorld trains action-conditioned video world models by selecting relevant video-action examples from each query's setup as in-context grounding, enabling a shared model to learn across heterogeneous robot data and adapt to unseen setups without parameter updates. Experiments show prediction quality improves as deployment experience accumulates, and a GPT-based vision-language policy using DejaWorld to preview candidate action consequences achieves higher task success.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-09T15:55:27Z",
+      "classifiedAt": "2026-12-10T06:01:28.233Z"
+    },
     {
       "arxivId": "2612.13645",
       "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
