@@ -9,7 +9,7 @@
       "org": "Robotera",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-dexmal-dm0",
@@ -18,7 +18,7 @@
       "org": "Dexmal",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-lyf-gigabrain-0-1",
@@ -27,7 +27,7 @@
       "org": "lyf",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-atlas-lira-generalist",
@@ -36,7 +36,7 @@
       "org": "Atlas",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-atlas-atlas-generalist",
@@ -45,7 +45,7 @@
       "org": "Atlas",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-dexmal-dm0-generalist",
@@ -54,7 +54,7 @@
       "org": "Dexmal",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-pushi-zhang-wall-oss-v0-1",
@@ -63,7 +63,7 @@
       "org": "Pushi Zhang",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-sicheng-xie-vlo",
@@ -72,7 +72,7 @@
       "org": "Sicheng Xie",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-chongyang-xu-x-vla",
@@ -81,7 +81,7 @@
       "org": "Chongyang Xu",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-wyf-pi05-generalist",
@@ -90,7 +90,7 @@
       "org": "wyf",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-sicheng-xie-gr00t",
@@ -99,7 +99,7 @@
       "org": "Sicheng Xie",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-sicheng-xie-gr00t-multi",
@@ -108,7 +108,7 @@
       "org": "Sicheng Xie",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-atlas-zr-0-generalist",
@@ -117,7 +117,7 @@
       "org": "Atlas",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-xiangyue-wu-vla-test-0204",
@@ -126,7 +126,7 @@
       "org": "Xiangyue Wu",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-wyf-pi0-generalist",
@@ -135,7 +135,7 @@
       "org": "wyf",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "robochallenge-xiangyue-wu-vla-test-0119",
@@ -144,7 +144,7 @@
       "org": "Xiangyue Wu",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "pi05",
@@ -156,7 +156,7 @@
         "policy": "pi05_droid",
         "evaluations": 745
       },
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "spirit-v15",
@@ -165,7 +165,7 @@
       "org": "Spirit AI",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "pi0",
@@ -177,7 +177,7 @@
         "policy": "pi0_droid",
         "evaluations": 1120
       },
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "rdt-1b",
@@ -186,7 +186,7 @@
       "org": "Tsinghua",
       "paperArxivId": "2410.07864",
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "cogact",
@@ -195,7 +195,7 @@
       "org": "Microsoft Research",
       "paperArxivId": "2411.19650",
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "openvla-oft",
@@ -204,7 +204,7 @@
       "org": "Stanford",
       "paperArxivId": "2502.19645",
       "specs": {},
-      "updatedAt": "2026-12-10T06:01:40.923Z"
+      "updatedAt": "2026-12-11T06:01:27.173Z"
     },
     {
       "slug": "roboarena-apricot",
@@ -216,7 +216,7 @@
         "policy": "Apricot",
         "evaluations": 63
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-redroid-0-0",
@@ -228,7 +228,7 @@
         "policy": "ReDROID-0.0",
         "evaluations": 6
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-allenai-molmoact2-droid",
@@ -240,7 +240,7 @@
         "policy": "allenai/MolmoAct2-DROID",
         "evaluations": 5
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-floppy-bagel-195k-temp1p0",
@@ -252,7 +252,7 @@
         "policy": "floppy_bagel_195k_temp1p0",
         "evaluations": 8
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-g0-5-droid-ar",
@@ -264,7 +264,7 @@
         "policy": "G0.5-Droid-AR",
         "evaluations": 45
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-floppy-bagel-525k-temp1p0",
@@ -276,7 +276,7 @@
         "policy": "floppy_bagel_525k_temp1p0",
         "evaluations": 33
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-vq-droid",
@@ -288,7 +288,7 @@
         "policy": "paligemma_vq_droid",
         "evaluations": 952
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-diffusion-droid",
@@ -300,7 +300,7 @@
         "policy": "paligemma_diffusion_droid",
         "evaluations": 949
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-fast-specialist-droid",
@@ -312,7 +312,7 @@
         "policy": "paligemma_fast_specialist_droid",
         "evaluations": 1057
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-fast-droid",
@@ -324,7 +324,7 @@
         "policy": "paligemma_fast_droid",
         "evaluations": 1062
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-dam",
@@ -336,7 +336,7 @@
         "policy": "dam",
         "evaluations": 60
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-pi05-tta",
@@ -348,7 +348,7 @@
         "policy": "pi05_TTA",
         "evaluations": 9
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-norm-droid",
@@ -360,7 +360,7 @@
         "policy": "paligemma_norm_droid",
         "evaluations": 28
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-floppy-bagel-420k",
@@ -372,7 +372,7 @@
         "policy": "floppy_bagel_420k",
         "evaluations": 29
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-floppy-bagel-285k-temp1p0",
@@ -384,7 +384,7 @@
         "policy": "floppy_bagel_285k_temp1p0",
         "evaluations": 12
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-floppy-bagel-90k-temp1p0",
@@ -396,7 +396,7 @@
         "policy": "floppy_bagel_90k_temp1p0",
         "evaluations": 10
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-phoenix",
@@ -408,7 +408,7 @@
         "policy": "Phoenix",
         "evaluations": 8
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "roboarena-paligemma-binning-droid",
@@ -420,7 +420,7 @@
         "policy": "paligemma_binning_droid",
         "evaluations": 629
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "spirit-v16",
@@ -432,7 +432,7 @@
         "policy": "j2-vla",
         "evaluations": 25
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "dreamzero",
@@ -444,7 +444,7 @@
         "policy": "dreaming_zebra",
         "evaluations": 190
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "cosmos3-nano-policy",
@@ -456,7 +456,7 @@
         "policy": "Cosmos3-Nano-Policy",
         "evaluations": 2
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "pi0-fast",
@@ -468,7 +468,7 @@
         "policy": "pi0_fast_droid",
         "evaluations": 941
       },
-      "updatedAt": "2026-12-10T05:04:54.565020Z"
+      "updatedAt": "2026-12-11T05:07:19.991118Z"
     },
     {
       "slug": "phycoder",
