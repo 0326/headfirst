@@ -2,189 +2,553 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-13-优必选-19adcg1_",
-      "heatScore": 917,
+      "storyKey": "st-2026-12-14-戴盟机器人-鲲鹏资本-1tcawj0_",
+      "heatScore": 989,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T12:40:30.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-14T10:19:33.000Z",
       "lead": {
-        "id": 22621,
-        "urlHash": "u_19adcg1_ch835h",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHNCVzBFWlFoOVBEUFliMFNoekZ4ZkE2TWdicHF3cElhVzFnY1hNRWZDNEczUTNjTG5KaVZCSjJSTlNBdVJiWlpUdi13eEtwZ1JoTGh6Tll4LV9HTUlCY1BFYllLQnZzemdlWG84dUlSZnNaek00Mkl0TS1hZjFpMmtVTEtHZms2V0UxWEw3V3lqTnU2dWc?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "新浪网",
+        "id": 24252,
+        "urlHash": "u_1tcawj0_1bg5rhu",
+        "url": "https://www.ithome.com/1/041/684.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-        "rawBody": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首 新浪网",
+        "rawTitle": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
+        "rawBody": "IT之家 12 月 14 日消息，戴盟机器人今日宣布完成数亿元战略轮融资。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资，累计金额达 10 亿元。",
         "imageUrl": null,
-        "titleZh": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-        "summaryZh": "中东首只人形机器人主题ETF公布持仓，优必选进入前十，并在中国核心资产中权重居首。这反映资本市场对人形机器人赛道的配置意愿，但原文未披露具体权重数值与产品细节。",
-        "reasonZh": "对从业者而言，这是人形机器人被纳入主题指数化投资的信号，可观察后续资金流向与同类ETF的持仓结构。",
-        "titleEn": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-        "summaryEn": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首 新浪网",
+        "titleZh": "戴盟机器人完成数亿元战略融资，半年累计融资10亿元",
+        "summaryZh": "戴盟机器人宣布完成数亿元战略轮融资，投资方包括全球光模块龙头、鲲鹏资本、湖南能源集团等产业资本及国信资本、天启资本，老股东国中资本超额追投。资金将用于触觉基础模型研发、Physical AI Data Infra 体系建设与全球市场拓展，公司近期还将发布新一代「物理交互脑」及融合通用大模型的 Agentic 精细操作框架。",
+        "reasonZh": "触觉基础模型与物理交互脑是具身智能落地的关键短板，戴盟连续融资并加码数据基础设施，对关注触觉感知与精细操作路线的从业者有参考价值。",
+        "titleEn": "Daimon Robotics Raises Hundreds of Millions in Strategic Round, Totaling 1 Billion Yuan in Six Months",
+        "summaryEn": "Daimon Robotics announced a strategic funding round of hundreds of millions of yuan, backed by industrial investors including a global optical module leader, Kunpeng Capital and Hunan Energy Group. The funds will go toward tactile foundation model R&D, Physical AI Data Infra, and global expansion, with a new physical interaction brain and an Agentic fine manipulation framework coming soon.",
         "tags": [
-          "人形机器人",
-          "ETF",
-          "资本市场",
-          "优必选"
+          "融资",
+          "触觉感知",
+          "具身智能",
+          "精细操作"
         ],
         "entities": [
-          "优必选"
+          "戴盟机器人",
+          "鲲鹏资本",
+          "湖南能源集团",
+          "国中资本"
         ],
-        "aiScore": 62,
+        "aiScore": 78,
         "isFeatured": false,
-        "storyKey": "st-2026-12-13-优必选-19adcg1_",
-        "heatScore": 948,
-        "publishedAt": "2026-12-13T12:40:30.000Z",
-        "fetchedAt": "2026-12-13T14:00:25.328Z",
-        "enrichedAt": "2026-12-13T14:01:03.479Z",
+        "storyKey": "st-2026-12-14-戴盟机器人-鲲鹏资本-1tcawj0_",
+        "heatScore": 1153,
+        "publishedAt": "2026-12-14T10:19:33.000Z",
+        "fetchedAt": "2026-12-14T16:00:22.733Z",
+        "enrichedAt": "2026-12-14T11:01:57.086Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 22621,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHNCVzBFWlFoOVBEUFliMFNoekZ4ZkE2TWdicHF3cElhVzFnY1hNRWZDNEczUTNjTG5KaVZCSjJSTlNBdVJiWlpUdi13eEtwZ1JoTGh6Tll4LV9HTUlCY1BFYllLQnZzemdlWG84dUlSZnNaek00Mkl0TS1hZjFpMmtVTEtHZms2V0UxWEw3V3lqTnU2dWc?oc=5",
-          "sourceName": "新浪网",
+          "id": 24252,
+          "url": "https://www.ithome.com/1/041/684.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-          "rawTitle": "优必选入列中东首只人形机器人ETF前十，居中国核心资产权重之首",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T12:40:30.000Z"
+          "titleZh": "戴盟机器人完成数亿元战略融资，半年累计融资10亿元",
+          "rawTitle": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
+          "aiScore": 78,
+          "publishedAt": "2026-12-14T10:19:33.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-13-优必选-ik6f3d_h",
-      "heatScore": 903,
+      "storyKey": "st-2026-12-14-松延动力-x-head-1-n8megt_1",
+      "heatScore": 953,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-13T08:46:00.000Z",
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-14T09:44:03.000Z",
       "lead": {
-        "id": 22359,
-        "urlHash": "u_ik6f3d_hkgwkb",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sR3FEb3I3M3VOZ1JYSUc0Y0VUVFVQM3pRVElwYnhVSmVRV2tQTS1kZ0F2WEtSdXE4X3c4N2MtUk94NmVGd0NzdVJGVXdlZTFmRHczSkN4ZEE?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "驱动之家",
+        "id": 24253,
+        "urlHash": "u_n8megt_1xzziyd",
+        "url": "https://www.ithome.com/1/041/665.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "hardware",
-        "rawTitle": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
-        "rawBody": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架 驱动之家",
-        "imageUrl": null,
-        "titleZh": "优必选新人形机器人挑战模拟救援：单膝跪地搭人梯抬担架",
-        "summaryZh": "优必选展示全新人形机器人在模拟救援场景中的表现，可单膝跪地、搭人梯并抬担架。该演示体现人形机器人在复杂地形与非结构化任务中的运动与协作能力。",
-        "reasonZh": "对从业者而言，这是人形机器人从展示走向救援等实用场景的一次能力验证，可关注其运动控制与任务执行细节。",
-        "titleEn": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
-        "summaryEn": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架 驱动之家",
+        "rawTitle": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+        "rawBody": "IT之家 12 月 14 日消息，松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调，呈现自然、细腻的情感表达。这款产品采用高紧凑型驱动架构，将头围控制在 56 厘米内，并在头颈部共集成 30 个主动自由度。针对高自由度头部的运动控制需求，团队自主研发底层控制系统。通过软硬件协同，单块驱动板最多可实现对 36 个微型伺服电机的统一调度，动作数据每秒最高更新 100 帧。官方表示，经过多轮迭代，目前“默渊”能够融合视觉、语音、文本等多模态信息，理解用户的意图与情绪，并结合自身人设，生成适宜的内在情绪与外在表达。▲ “默渊”的口型会随语音同步变化在交流中，“默渊”的交互系统会根据对话内容生成回应，它搭载的 Audio2Face、Audio2Gaze、Audio2HeadPose 等模型则会驱动面部、视线和头部姿态的变化，实现动作与语音的同步。▲ “默渊”的眼神表现此外，这款产品采用模块化结构设计，由硅胶脸皮、中间面壳及内部机械组成三层快拆架构，各层之间可以通过标准化接口实现快速拆装。提升了产品的制造、维护效率及规模化交付能力。IT之家获悉，松延动力面向开发者开放 SDK，兼容 Android、Ubuntu 操作系统，支持 Python、C++ 等编程语言。标准化接口封装 W 系列整机的底盘、双臂、头部仿生与语音认知能力，以及 X-Head 1 的头部仿生与语音认知能力，能满足不同场景下的二次开发需求。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/feeecc21-7f8c-450f-990b-787acd5d5b64.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "松延动力发布X-Head 1全身版仿生机器人，头颈30自由度支持多模态交互",
+        "summaryZh": "松延动力推出X-Head 1全身版及IP形象“默渊”，头颈集成30个主动自由度，可融合视觉、语音、文本理解用户情绪并同步口型、眼神与头部动作。产品采用三层快拆模块化结构，并开放兼容Android/Ubuntu的SDK供开发者二次开发。",
+        "reasonZh": "对机器人从业者而言，其高自由度头颈控制、Audio2Face等交互模型与开放SDK，为仿生交互与二次开发提供了可参考的软硬件方案。",
+        "titleEn": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+        "summaryEn": "IT之家 12 月 14 日消息，松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调，呈现自然、细腻的情感表达。这款产品采用高紧凑型驱动架构，将头围控制在 56 厘米内，并在头颈部共集成 30 个主动自由度。针对高自由度头部的运动控制需求，团队自主研发底层控制系统。通…",
         "tags": [
-          "人形机器人",
-          "优必选",
-          "救援场景",
-          "运动控制"
+          "仿生机器人",
+          "多模态交互",
+          "自由度",
+          "SDK"
         ],
         "entities": [
-          "优必选"
+          "松延动力",
+          "X-Head 1",
+          "默渊"
         ],
-        "aiScore": 70,
+        "aiScore": 76,
         "isFeatured": false,
-        "storyKey": "st-2026-12-13-优必选-ik6f3d_h",
-        "heatScore": 1014,
-        "publishedAt": "2026-12-13T08:46:00.000Z",
-        "fetchedAt": "2026-12-13T12:00:22.128Z",
-        "enrichedAt": "2026-12-13T11:01:25.720Z",
+        "storyKey": "st-2026-12-14-松延动力-x-head-1-n8megt_1",
+        "heatScore": 1111,
+        "publishedAt": "2026-12-14T09:44:03.000Z",
+        "fetchedAt": "2026-12-14T16:00:22.733Z",
+        "enrichedAt": "2026-12-14T11:01:59.723Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 22359,
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sR3FEb3I3M3VOZ1JYSUc0Y0VUVFVQM3pRVElwYnhVSmVRV2tQTS1kZ0F2WEtSdXE4X3c4N2MtUk94NmVGd0NzdVJGVXdlZTFmRHczSkN4ZEE?oc=5",
-          "sourceName": "驱动之家",
+          "id": 24253,
+          "url": "https://www.ithome.com/1/041/665.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "优必选新人形机器人挑战模拟救援：单膝跪地搭人梯抬担架",
-          "rawTitle": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
-          "aiScore": 70,
-          "publishedAt": "2026-12-13T08:46:00.000Z"
+          "titleZh": "松延动力发布X-Head 1全身版仿生机器人，头颈30自由度支持多模态交互",
+          "rawTitle": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+          "aiScore": 76,
+          "publishedAt": "2026-12-14T09:44:03.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-13-石头科技-17jkyk4_",
-      "heatScore": 899,
+      "storyKey": "st-2026-12-14-赛力斯-airob-1n3741r_",
+      "heatScore": 891,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-14T07:18:37.000Z",
+      "lead": {
+        "id": 24029,
+        "urlHash": "u_1n3741r_ygy5on",
+        "url": "https://www.ithome.com/1/041/560.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
+        "rawBody": "IT之家 12 月 14 日消息，赛力斯今日发布物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。赛力斯称，要把经过整车验证的工程能力迁移到更多机器人形态上，持续打造能长期与人共处的下一代智能体。12 月 17 日，AIROB 将发布首款消费级四足机器人。目前，AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。IT之家注意到，按照赛力斯的规划，未来 AIROB 将围绕工业、服务、消费三个方向展开探索，拓展产品矩阵，并建设开放技术平台。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/eed991e4-f8f5-4727-bad5-7505df88718d.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "赛力斯发布物理AI品牌AIROB，12月17日推出首款消费级四足机器人",
+        "summaryZh": "赛力斯宣布成立物理AI品牌AIROB，计划把整车验证过的工程能力迁移到多种机器人形态。12月17日该品牌将发布首款消费级四足机器人，其自研人形机器人已在赛力斯超级工厂承担真实生产任务。",
+        "reasonZh": "整车厂跨界入局消费级四足机器人，值得关注其12月17日新品形态与定价，以及工业场景验证能否反哺消费产品。",
+        "titleEn": "Seres Launches Physical AI Brand AIROB, First Consumer Quadruped Robot Due Dec 17",
+        "summaryEn": "Seres unveiled its physical AI brand AIROB, aiming to transfer vehicle-validated engineering capabilities to multiple robot forms. The brand will launch its first consumer quadruped robot on Dec 17, while its humanoid robot already works on real production tasks at Seres' super factory.",
+        "tags": [
+          "消费级机器人",
+          "四足机器人",
+          "人形机器人",
+          "物理AI"
+        ],
+        "entities": [
+          "赛力斯",
+          "AIROB"
+        ],
+        "aiScore": 76,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-赛力斯-airob-1n3741r_",
+        "heatScore": 1129,
+        "publishedAt": "2026-12-14T07:18:37.000Z",
+        "fetchedAt": "2026-12-14T11:00:22.299Z",
+        "enrichedAt": "2026-12-14T08:01:29.246Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 24029,
+          "url": "https://www.ithome.com/1/041/560.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "赛力斯发布物理AI品牌AIROB，12月17日推出首款消费级四足机器人",
+          "rawTitle": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
+          "aiScore": 76,
+          "publishedAt": "2026-12-14T07:18:37.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-2026扫地机器-z8omdi_1",
+      "heatScore": 851,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 58,
-      "latestPublishedAt": "2026-12-13T13:46:10.000Z",
+      "latestPublishedAt": "2026-12-14T13:07:58.000Z",
       "lead": {
-        "id": 22629,
-        "urlHash": "u_17jkyk4_1avdryn",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FQ3hCSTBQTW1VRmRtYVI3TF9ZWTJMVnI2OUZBdmZtQWRybEdQTXh0RDZKZk9kU3lxaU04TUpKeld1LTRzQ2ZSM3hiazIzMERveUgxck1ubWpIcjhVcGlB?oc=5",
+        "id": 24468,
+        "urlHash": "u_z8omdi_1prga7d",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaG9GdUIwQ04yQUNlaEdpcjdnY2VHLVZjRWIzaFBqWnBxUG9HM0FNcXg5bTBFMzRZeVl5T0h5Nlk5ZG5BNklfeUNaMFVIQjlkRW9GaU5BOXhXaHBlTVRn?oc=5",
         "sourceKey": "gnews-zh-consumer",
         "sourceName": "手机新浪网",
         "sourceTier": "T2",
         "category": "consumer",
-        "rawTitle": "石头扫地机器人哪款值得买？2026年全系选购指南+FAQ",
-        "rawBody": "石头扫地机器人哪款值得买？2026年全系选购指南+FAQ 手机新浪网",
+        "rawTitle": "扫地机器人品牌排行榜前十名谁登顶？2026实测3大梯队+分人群避坑指南+FAQ",
+        "rawBody": "扫地机器人品牌排行榜前十名谁登顶？2026实测3大梯队+分人群避坑指南+FAQ 手机新浪网",
         "imageUrl": null,
-        "titleZh": "石头扫地机器人2026全系选购指南：按需选型与常见问题解答",
-        "summaryZh": "手机新浪网发布石头扫地机器人2026年全系选购指南，梳理各型号差异并附FAQ，帮助消费者按需求选型。内容为导购汇总，未涉及新品发布或实测数据。",
-        "reasonZh": "对打算入手扫地机器人的消费者可作为型号对比参考，但缺乏一手实测与价格细节，从业者参考价值有限。",
-        "titleEn": "石头扫地机器人哪款值得买？2026年全系选购指南+FAQ",
-        "summaryEn": "石头扫地机器人哪款值得买？2026年全系选购指南+FAQ 手机新浪网",
+        "titleZh": "2026扫地机器人品牌榜前十实测：三大梯队与分人群避坑指南",
+        "summaryZh": "文章按2026年实测结果将扫地机器人品牌分为三大梯队，并给出不同人群的选购避坑建议与常见问题解答。内容以榜单和选购指南为主，未披露具体新品发布或价格信息。",
+        "reasonZh": "对普通消费者选购扫地机器人有参考价值，但属常规榜单导购内容，缺乏一手新品或技术突破信息。",
+        "titleEn": "扫地机器人品牌排行榜前十名谁登顶？2026实测3大梯队+分人群避坑指南+FAQ",
+        "summaryEn": "扫地机器人品牌排行榜前十名谁登顶？2026实测3大梯队+分人群避坑指南+FAQ 手机新浪网",
         "tags": [
           "扫地机器人",
+          "消费级机器人",
           "选购指南",
-          "消费级机器人"
+          "实测"
+        ],
+        "entities": [],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-2026扫地机器-z8omdi_1",
+        "heatScore": 913,
+        "publishedAt": "2026-12-14T13:07:58.000Z",
+        "fetchedAt": "2026-12-14T14:00:21.733Z",
+        "enrichedAt": "2026-12-14T14:01:18.363Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 24468,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOaG9GdUIwQ04yQUNlaEdpcjdnY2VHLVZjRWIzaFBqWnBxUG9HM0FNcXg5bTBFMzRZeVl5T0h5Nlk5ZG5BNklfeUNaMFVIQjlkRW9GaU5BOXhXaHBlTVRn?oc=5",
+          "sourceName": "手机新浪网",
+          "sourceTier": "T2",
+          "titleZh": "2026扫地机器人品牌榜前十实测：三大梯队与分人群避坑指南",
+          "rawTitle": "扫地机器人品牌排行榜前十名谁登顶？2026实测3大梯队+分人群避坑指南+FAQ",
+          "aiScore": 58,
+          "publishedAt": "2026-12-14T13:07:58.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-北京亦庄-人形机器人半程马拉松-1tbecoe_",
+      "heatScore": 837,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-14T08:10:36.000Z",
+      "lead": {
+        "id": 24103,
+        "urlHash": "u_1tbecoe_1kpxszm",
+        "url": "https://www.ithome.com/1/041/611.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+        "rawBody": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，北京亦庄宣布将于 2027 年 4 月 18 日举办人形机器人半程马拉松和北京亦庄半程马拉松。2027 年人形机器人半程马拉松将突出“更稳定、更安全、更自主、更拟人”四大技术导向。竞速组取消遥控操作，感知、决策、执行须由机器人自己完成；鼓励机器人跌倒后自主复位、起身，考验机器人动态平衡与运动控制能力；队伍可自选是否使用跟随车，选择跟随车保障将予以罚时，逐步取消“人机辅助参赛”模式。此外，保障条件同步调整，补给站从 7 个精简到 4 个，引导赛队优化能源管理、少换电甚至不换电。实行“一机到底”新规 —— 取消备用机器人，每台机器人须独立跑完全程，重点检验机器人的结构可靠性、运行稳定性。竞速组除冠、亚、季军奖项外，还增设极限耐力、极限自主等单项奖，鼓励单电池完赛、全程自主决策与执行，推动机器人能力边界的突破。增设风采展示组，为暂未达到竞速要求、不能自主完赛的队伍搭建展示平台，让更多机器人团队登台亮相、交流互鉴。赛事路线全面优化，起点设于通明湖，终点设于南海子公园南 2 门，全长 21.0975 公里，其中近 17 公里为平坦笔直赛道。IT之家查询获悉，今天，2027 北京亦庄人形机器人半马赛事报名通道正式开启，机器人勇士挑战赛同步启动招募，用户可在“亦竞派”赛事官网、“北京亦庄半程马拉松”微信公众号查看更多详情。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/a6adb6bc-a11b-4519-9772-f0b9a5902e01.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+        "titleZh": "2027北京亦庄人形机器人半马4月开跑：竞速组取消遥控与备用机",
+        "summaryZh": "北京亦庄宣布2027年4月18日举办人形机器人半程马拉松，竞速组取消遥控操作，感知、决策、执行须由机器人自主完成，并取消备用机器人实行“一机到底”。补给站从7个精简至4个，鼓励少换电甚至单电池完赛，同时增设风采展示组。",
+        "reasonZh": "赛事规则从“人机辅助”转向全程自主与单机完赛，是观察人形机器人运动控制、能源管理和结构可靠性进展的行业风向标。",
+        "titleEn": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+        "summaryEn": "IT之家 12 月 14 日消息，据央视新闻报道，12 月 14 日，北京亦庄宣布将于 2027 年 4 月 18 日举办人形机器人半程马拉松和北京亦庄半程马拉松。2027 年人形机器人半程马拉松将突出“更稳定、更安全、更自主、更拟人”四大技术导向。竞速组取消遥控操作，感知、决策、执行须由机器人自己完成；鼓励机器人跌倒后自主复位、起身，考验机器人动态平衡与运动控制能力；队伍可自选是否使用跟随车，选择跟随车保障将予以罚时，逐步取消“人机辅助参赛”模式。此外，保障条件同步调整，补给站从 7 个精简到 4 个，引导…",
+        "tags": [
+          "人形机器人",
+          "半程马拉松",
+          "自主导航",
+          "行业动态"
         ],
         "entities": [
-          "石头科技"
+          "北京亦庄",
+          "人形机器人半程马拉松"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-北京亦庄-人形机器人半程马拉松-1tbecoe_",
+        "heatScore": 1031,
+        "publishedAt": "2026-12-14T08:10:36.000Z",
+        "fetchedAt": "2026-12-14T14:00:21.637Z",
+        "enrichedAt": "2026-12-14T09:01:46.320Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 24103,
+          "url": "https://www.ithome.com/1/041/611.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "2027北京亦庄人形机器人半马4月开跑：竞速组取消遥控与备用机",
+          "rawTitle": "2027 北京亦庄人形机器人半马明年 4 月开跑：竞速组取消遥控操作，取消备用机器人",
+          "aiScore": 68,
+          "publishedAt": "2026-12-14T08:10:36.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-榕生智造-1aust0l_",
+      "heatScore": 825,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-14T12:02:14.000Z",
+      "lead": {
+        "id": 24465,
+        "urlHash": "u_1aust0l_1tdxcer",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMFkwN0pWTU1tS3VsZlI4RTBVQlRyUFlFU0FkVUhpajJRS08wbk1WRXMwOG1pT04yRTdGSTJkbjNLTWQ0NzN6eWFNMW51cWlCYWg4UWpVTzNTcmtpRndQU1FxaTc1Y3M4djhZY3Nnc0I?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "中国科技网",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "榕生智造·具身智能产业供需对接大会举行",
+        "rawBody": "榕生智造·具身智能产业供需对接大会举行 中国科技网",
+        "imageUrl": null,
+        "titleZh": "榕生智造具身智能产业供需对接大会举行",
+        "summaryZh": "中国科技网报道，榕生智造·具身智能产业供需对接大会举行，聚焦具身智能产业链上下游的供需对接。原文未披露参会企业、签约项目或具体成果等细节。",
+        "reasonZh": "对从业者而言，这是了解具身智能产业供需撮合与地方产业布局动向的常规行业快讯，但信息量有限。",
+        "titleEn": "榕生智造·具身智能产业供需对接大会举行",
+        "summaryEn": "榕生智造·具身智能产业供需对接大会举行 中国科技网",
+        "tags": [
+          "具身智能",
+          "产业对接",
+          "行业动态"
+        ],
+        "entities": [
+          "榕生智造"
         ],
         "aiScore": 58,
         "isFeatured": false,
-        "storyKey": "st-2026-12-13-石头科技-17jkyk4_",
-        "heatScore": 930,
-        "publishedAt": "2026-12-13T13:46:10.000Z",
-        "fetchedAt": "2026-12-13T14:00:21.862Z",
-        "enrichedAt": "2026-12-13T14:01:06.078Z",
+        "storyKey": "st-2026-12-14-榕生智造-1aust0l_",
+        "heatScore": 886,
+        "publishedAt": "2026-12-14T12:02:14.000Z",
+        "fetchedAt": "2026-12-14T14:00:21.805Z",
+        "enrichedAt": "2026-12-14T14:01:16.807Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 22629,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FQ3hCSTBQTW1VRmRtYVI3TF9ZWTJMVnI2OUZBdmZtQWRybEdQTXh0RDZKZk9kU3lxaU04TUpKeld1LTRzQ2ZSM3hiazIzMERveUgxck1ubWpIcjhVcGlB?oc=5",
-          "sourceName": "手机新浪网",
+          "id": 24465,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMFkwN0pWTU1tS3VsZlI4RTBVQlRyUFlFU0FkVUhpajJRS08wbk1WRXMwOG1pT04yRTdGSTJkbjNLTWQ0NzN6eWFNMW51cWlCYWg4UWpVTzNTcmtpRndQU1FxaTc1Y3M4djhZY3Nnc0I?oc=5",
+          "sourceName": "中国科技网",
           "sourceTier": "T2",
-          "titleZh": "石头扫地机器人2026全系选购指南：按需选型与常见问题解答",
-          "rawTitle": "石头扫地机器人哪款值得买？2026年全系选购指南+FAQ",
+          "titleZh": "榕生智造具身智能产业供需对接大会举行",
+          "rawTitle": "榕生智造·具身智能产业供需对接大会举行",
           "aiScore": 58,
-          "publishedAt": "2026-12-13T13:46:10.000Z"
+          "publishedAt": "2026-12-14T12:02:14.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-13-追觅-58znbu_v",
-      "heatScore": 853,
+      "storyKey": "st-2026-12-14-robohub-1uo4py0_",
+      "heatScore": 787,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 58,
-      "latestPublishedAt": "2026-12-13T11:53:01.000Z",
+      "latestPublishedAt": "2026-12-14T10:20:09.000Z",
       "lead": {
-        "id": 22458,
-        "urlHash": "u_58znbu_v6pimd",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eXpVQk9FMUpIcnVaOHM4ZnllYl85SDk0bV9RYndDN0c0aDdNam93VGtVUzlWbVlXYzAtcnJZRllWb1Y3LTF6Q0NwNmtpM3pfMXNrcGZFY2RpeVN5X1Rv?oc=5",
+        "id": 24208,
+        "urlHash": "u_1uo4py0_hdv5k5",
+        "url": "https://robohub.org/call-for-robot-holiday-videos-2026",
+        "sourceKey": "robohub",
+        "sourceName": "Robohub",
+        "sourceTier": "T1_5",
+        "category": "industry",
+        "rawTitle": "Call for robot holiday videos 2026",
+        "rawBody": "You better not run, you better not hide, you better watch out for brand new robot holiday videos on Robohub! Drop your submissions down our chimney at lucy.smith@robohub.org and share the spirit of the season. For inspiration, here are our lists from previous years.",
+        "imageUrl": "https://robohub.org/wp-content/uploads/2016/12/bigstock-Robot-Santa-With-Gift-Boxes-C-79520170.jpg",
+        "titleZh": "Robohub征集2026机器人节日视频，投稿邮箱已开放",
+        "summaryZh": "Robohub面向机器人社区征集2026年节日主题视频，投稿可发送至 lucy.smith@robohub.org。官方同时列出往年合集供创作者参考灵感。",
+        "reasonZh": "对机器人从业者和爱好者而言，这是低成本展示自家机器人项目、获得社区曝光的年度征集机会。",
+        "titleEn": "Call for robot holiday videos 2026",
+        "summaryEn": "Robohub is calling for submissions of 2026 robot holiday videos, with entries sent to lucy.smith@robohub.org and previous years' lists offered for inspiration.",
+        "tags": [
+          "行业动态",
+          "机器人社区",
+          "视频征集"
+        ],
+        "entities": [
+          "Robohub"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-robohub-1uo4py0_",
+        "heatScore": 918,
+        "publishedAt": "2026-12-14T10:20:09.000Z",
+        "fetchedAt": "2026-12-14T16:00:23.035Z",
+        "enrichedAt": "2026-12-14T11:01:54.340Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 24208,
+          "url": "https://robohub.org/call-for-robot-holiday-videos-2026",
+          "sourceName": "Robohub",
+          "sourceTier": "T1_5",
+          "titleZh": "Robohub征集2026机器人节日视频，投稿邮箱已开放",
+          "rawTitle": "Call for robot holiday videos 2026",
+          "aiScore": 58,
+          "publishedAt": "2026-12-14T10:20:09.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-特斯拉-马斯克-1wqikqk_",
+      "heatScore": 761,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-14T07:17:48.000Z",
+      "lead": {
+        "id": 24030,
+        "urlHash": "u_1wqikqk_1nbmj1o",
+        "url": "https://www.ithome.com/1/041/558.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "马斯克：所有搭载 AI4 硬件的特斯拉车型均具备成为 Robotaxi 的能力",
+        "rawBody": "IT之家 12 月 14 日消息，埃隆 · 马斯克表示，Cybercab 并非特斯拉唯一为 Robotaxi（自动驾驶出租车）打造的车型。他指出，目前所有搭载 AI4 硬件下线的特斯拉汽车均已具备成为 Robotaxi 的能力，而 Cybercab 的主要存在意义在于进一步降低每一英里的自动驾驶运营成本。“Cybercab V1 只是对‘每英里全包成本’的极致优化。所有搭载 AI4 硬件的汽车都有能力成为 Robotaxi。”马斯克当地时间周日晚间在 X 平台上写道。他当时引用了 X 用户 Jesse Peltan 的帖子，Peltan 表示不理解为什么人们对特斯拉每年生产数百万辆 Robotaxi 感到“如此难以置信”，毕竟特斯拉“每年已经生产数百万辆具备 Robotaxi 能力的汽车”，而 Cybercab “则是为更高的运营效率而设计的”。针对 Peltan 周六晚间发布的类似观点，马斯克回复道：“是的，这显而易见。”“每英里全包成本”涵盖了维持一辆汽车持续盈利所需的所有开支：包括购车价格、能源、清洁、维护以及保险，这些费用被分摊到车辆的整个使用寿命中。Cybercab 通过仅设置两个座位、取消方向盘和踏板来压低这一数字，目前以 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币）的价格出售给特定买家。马斯克并未透露 Cybercab 或 Model Y 的具体每英里成本数据。马斯克此前已明确表示，AI4 是目前汽车硬件的终点。“汽车将停留在 AI4 硬件。这足以解决超越人类水平的驾驶问题。”他上个月写道，并补充称下一代 AI5 芯片将优先用于 Optimus 人形机器人。这番言论也正值特斯拉致力于让车主将自己的车辆投入运营之际。11 月，马斯克表示，客户自有车辆加入 Robotaxi 网络的试点最早可能在本月启动，而特斯拉 AI 团队此前给出的时间线大约是 2027 年第二季度。在 12 月 3 日的年度股东大会上，马斯克将最终愿景描述为类似“Uber 和 Airbnb”的模式，车主可以向特斯拉网络中添加一辆或十辆车。不过，特斯拉尚未宣布这些试点已经启动。与此同时，特斯拉自有的车队正在不断壮大。得克萨斯州目前登记了 2,295 辆用于无人驾驶运营的特斯拉车辆，其中 1,561 辆为 Cybercab，734 辆为 Model Y。该 Robotaxi 服务现已在得克萨斯州和佛罗里达州的八座城市运营。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/11/5ef3b9e1-18d7-45da-8c46-4f2c8fab66d2.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "马斯克称所有搭载AI4硬件的特斯拉车型均具备Robotaxi能力",
+        "summaryZh": "马斯克表示，Cybercab并非特斯拉唯一为Robotaxi打造的车型，所有搭载AI4硬件下线的特斯拉汽车都已具备成为Robotaxi的能力。Cybercab的意义在于进一步压低每英里全包运营成本，其两座、无方向盘和踏板的设计以29990美元售予特定买家。",
+        "reasonZh": "对关注自动驾驶商业化的从业者而言，这条消息透露了特斯拉Robotaxi车队扩张路径与成本优化思路，但缺乏具体运营数据支撑。",
+        "titleEn": "Musk: All Tesla Vehicles With AI4 Hardware Can Become Robotaxis",
+        "summaryEn": "Elon Musk said Cybercab is not Tesla's only Robotaxi model, claiming all Tesla cars shipped with AI4 hardware are capable of becoming Robotaxis. Cybercab's role is to further cut per-mile operating costs, with its two-seat, no-steering-wheel design sold to select buyers at $29,990.",
+        "tags": [
+          "自动驾驶",
+          "Robotaxi",
+          "特斯拉",
+          "商业落地"
+        ],
+        "entities": [
+          "特斯拉",
+          "马斯克",
+          "Cybercab",
+          "AI4"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-特斯拉-马斯克-1wqikqk_",
+        "heatScore": 964,
+        "publishedAt": "2026-12-14T07:17:48.000Z",
+        "fetchedAt": "2026-12-14T11:00:22.299Z",
+        "enrichedAt": "2026-12-14T08:01:32.787Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 24030,
+          "url": "https://www.ithome.com/1/041/558.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "马斯克称所有搭载AI4硬件的特斯拉车型均具备Robotaxi能力",
+          "rawTitle": "马斯克：所有搭载 AI4 硬件的特斯拉车型均具备成为 Robotaxi 的能力",
+          "aiScore": 62,
+          "publishedAt": "2026-12-14T07:17:48.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-法拉第未来-ff-eai-robotics-ecosystem-1nt6vn8_",
+      "heatScore": 729,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 70,
+      "latestPublishedAt": "2026-12-14T02:25:07.000Z",
+      "lead": {
+        "id": 23567,
+        "urlHash": "u_1nt6vn8_9hto68",
+        "url": "https://www.ithome.com/1/041/334.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
+        "rawBody": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。FF 创始人、全球 CEO 贾跃亭在投资者周报中承认辜负了投资人信任，承诺公司回归正轨前只拿加州最低工资。“调路径改变，理想不变。”贾跃亭说，“在 AI 递归时代重新出发，极限 All in，永不放弃。”据IT之家此前报道，法拉第未来（Faraday Future，简称 FF）旗下具身智能与机器人业务实体 FF EAI Robotics Ecosystem Inc.（纳斯达克股票代码 FFR）已于今年 10 月正式完成与法拉第未来机器人资产的合并并挂牌上市。法拉第未来在 11 月公布了 FFR 截至 2026 年 9 月 30 日的第三季度财务业绩，并披露所收购机器人业务的独立经营数据及后续规划。未经审计的独立合并财务数据显示，该机器人业务前九个月收入约 230 万美元（IT之家注：现汇率约合 1,538.2 万元人民币），毛利约 59.3 万美元，毛利率约 26%；研发费用占总运营费用的 26.2%。相关阅读：《贾跃亭 12 年造车梦落幕！法拉第未来宣布正式退出整车制造业务：拟整体出售汽车业务》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/11/826a3bab-7662-403e-88e6-9c2eba93d072.jpg",
+        "titleZh": "法拉第未来退出整车制造，转向机器人AI与Physical AI投资",
+        "summaryZh": "法拉第未来宣布拟整体出售整车业务及资产，正式退出AI整车制造，转而聚焦机器人产业链AI技术、AI视舱平台与Physical AI投资控股。其机器人业务实体FFR今年10月完成合并上市，前九个月收入约230万美元、毛利率约26%。",
+        "reasonZh": "对从业者而言，这是FF从造车转向机器人AI赛道的明确信号，其已上市机器人实体的独立营收数据可作为观察其转型成色的参考。",
+        "titleEn": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
+        "summaryEn": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。FF 创始人、全球 CEO 贾跃亭在投资者周报中承认辜负了投资人信任，承诺公司回归正轨前只拿加州最低工资。“调路径改变，理想不变。”贾跃亭说，“在 AI 递归时代重新出发，极…",
+        "tags": [
+          "行业动态",
+          "机器人业务",
+          "Physical AI",
+          "FF"
+        ],
+        "entities": [
+          "法拉第未来",
+          "FF EAI Robotics Ecosystem",
+          "贾跃亭",
+          "FFR"
+        ],
+        "aiScore": 70,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-14-法拉第未来-ff-eai-robotics-ecosystem-1nt6vn8_",
+        "heatScore": 1058,
+        "publishedAt": "2026-12-14T01:17:39.000Z",
+        "fetchedAt": "2026-12-14T07:00:22.014Z",
+        "enrichedAt": "2026-12-14T02:01:16.706Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 23567,
+          "url": "https://www.ithome.com/1/041/334.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "法拉第未来退出整车制造，转向机器人AI与Physical AI投资",
+          "rawTitle": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
+          "aiScore": 70,
+          "publishedAt": "2026-12-14T01:17:39.000Z"
+        },
+        {
+          "id": 23643,
+          "url": "https://www.ithome.com/1/041/361.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "法拉第未来出售整车业务退出造车，贾跃亭称未来三年95%车企或消失",
+          "rawTitle": "贾跃亭解释为何放弃造车：AI 递归时代让传统巨头、公司失去竞争优势，未来三年 95% 车企可能都会消失",
+          "aiScore": 62,
+          "publishedAt": "2026-12-14T02:25:07.000Z"
+        },
+        {
+          "id": 23644,
+          "url": "https://www.ithome.com/1/041/350.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "法拉第未来官宣退出整车制造，12年仅交付约20辆转投机器人AI",
+          "rawTitle": "贾跃亭造车 12 年仅交付约 20 辆，法拉第未来官宣退出整车制造业务",
+          "aiScore": 62,
+          "publishedAt": "2026-12-14T02:09:06.000Z"
+        },
+        {
+          "id": 23568,
+          "url": "https://www.ithome.com/1/041/300.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "法拉第未来退出整车制造，整体出售汽车业务转向Physical AI机器人",
+          "rawTitle": "贾跃亭 12 年造车梦落幕！法拉第未来宣布正式退出整车制造业务：拟整体出售汽车业务",
+          "aiScore": 62,
+          "publishedAt": "2026-12-14T01:04:10.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-14-追觅-1rg3fi_1",
+      "heatScore": 702,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-14T06:11:32.000Z",
+      "lead": {
+        "id": 23947,
+        "urlHash": "u_1rg3fi_10uf0yp",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2YnNFMXFhVGxjQkxNZWltOWdVeWxnVGtSYVNYSTZRQjVvN0ZIcmQtM0ZHSUhDVkczNW1EUG9JeWdfUkFQMDhfZGFHeGFzUk1VbzlxVHJ3dEVIbTZwSWxB?oc=5",
         "sourceKey": "gnews-zh-consumer",
         "sourceName": "手机新浪网",
         "sourceTier": "T2",
         "category": "consumer",
-        "rawTitle": "扫地机器人追觅哪款值得买？2026实测93分登顶+3类人闭眼选指南+FAQ",
-        "rawBody": "扫地机器人追觅哪款值得买？2026实测93分登顶+3类人闭眼选指南+FAQ 手机新浪网",
+        "rawTitle": "扫地机器人追觅哪款值得买？3个维度说清全系怎么选+FAQ",
+        "rawBody": "扫地机器人追觅哪款值得买？3个维度说清全系怎么选+FAQ 手机新浪网",
         "imageUrl": null,
-        "titleZh": "追觅扫地机器人2026实测93分登顶，选购指南按人群分类",
-        "summaryZh": "新浪手机频道发布追觅扫地机器人选购指南，称2026年实测中某款机型以93分登顶，并按三类人群给出闭眼选建议。内容以导购推荐为主，未披露具体型号的完整评测数据与测试方法。",
-        "reasonZh": "对想买扫地机器人的消费者可作为初步选购参考，但实测分数与推荐依据较单薄，建议结合多方评测再决策。",
-        "titleEn": "扫地机器人追觅哪款值得买？2026实测93分登顶+3类人闭眼选指南+FAQ",
-        "summaryEn": "扫地机器人追觅哪款值得买？2026实测93分登顶+3类人闭眼选指南+FAQ 手机新浪网",
+        "titleZh": "追觅扫地机器人全系选购指南：三维度对比各型号差异",
+        "summaryZh": "这篇导购按三个维度梳理追觅扫地机器人全系产品，帮读者判断哪款值得买，并附常见问题解答。内容以选购建议为主，未涉及新品发布或实测数据。",
+        "reasonZh": "对想买扫地机器人的消费者有选购参考价值，但缺少一手实测与具体参数，从业者参考意义有限。",
+        "titleEn": "扫地机器人追觅哪款值得买？3个维度说清全系怎么选+FAQ",
+        "summaryEn": "扫地机器人追觅哪款值得买？3个维度说清全系怎么选+FAQ 手机新浪网",
         "tags": [
           "扫地机器人",
           "消费级机器人",
@@ -195,347 +559,23 @@
         ],
         "aiScore": 58,
         "isFeatured": false,
-        "storyKey": "st-2026-12-13-追觅-58znbu_v",
-        "heatScore": 932,
-        "publishedAt": "2026-12-13T11:53:01.000Z",
-        "fetchedAt": "2026-12-13T12:00:21.912Z",
-        "enrichedAt": "2026-12-13T12:01:36.526Z",
+        "storyKey": "st-2026-12-14-追觅-1rg3fi_1",
+        "heatScore": 915,
+        "publishedAt": "2026-12-14T06:11:32.000Z",
+        "fetchedAt": "2026-12-14T07:00:21.870Z",
+        "enrichedAt": "2026-12-14T07:01:11.525Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 22458,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0eXpVQk9FMUpIcnVaOHM4ZnllYl85SDk0bV9RYndDN0c0aDdNam93VGtVUzlWbVlXYzAtcnJZRllWb1Y3LTF6Q0NwNmtpM3pfMXNrcGZFY2RpeVN5X1Rv?oc=5",
+          "id": 23947,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2YnNFMXFhVGxjQkxNZWltOWdVeWxnVGtSYVNYSTZRQjVvN0ZIcmQtM0ZHSUhDVkczNW1EUG9JeWdfUkFQMDhfZGFHeGFzUk1VbzlxVHJ3dEVIbTZwSWxB?oc=5",
           "sourceName": "手机新浪网",
           "sourceTier": "T2",
-          "titleZh": "追觅扫地机器人2026实测93分登顶，选购指南按人群分类",
-          "rawTitle": "扫地机器人追觅哪款值得买？2026实测93分登顶+3类人闭眼选指南+FAQ",
+          "titleZh": "追觅扫地机器人全系选购指南：三维度对比各型号差异",
+          "rawTitle": "扫地机器人追觅哪款值得买？3个维度说清全系怎么选+FAQ",
           "aiScore": 58,
-          "publishedAt": "2026-12-13T11:53:01.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-lg-display-real-face-display-150lvfs_",
-      "heatScore": 830,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T09:03:59.000Z",
-      "lead": {
-        "id": 22283,
-        "urlHash": "u_150lvfs_1s5woco",
-        "url": "https://www.ithome.com/1/041/194.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
-        "rawBody": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼真的面部表情，减少机器人的恐怖谷效应。该产品仅通过软件控制，就能根据不同情境细致地调整面部表情，无需增加额外硬件组件。▲ 图源：LG Display同时，该产品集成眼球追踪技术，使机器人的视线和面部表情能根据用户观看角度自然调整。即使用户转头或在周围移动，机器人也能保持自然、连贯的眼神交流，让用户产生正在与真人互动的感觉。Real-Face Display 还能够根据不同场景和用户需求，在不同显示模式之间无缝切换。与用户交流时，屏幕可以呈现逼真的面部表情；当需要清晰展示文字或数据等信息时，则会切换为清晰度更高的显示模式，以提升内容的可读性。此外，LGD 还将在现场展示两款汽车显示屏。分别是此前荣获 CES 2026 创新奖的 Automotive Dual View OLED（汽车双视角 OLED）和 Automotive UDC-IR（汽车屏下红外摄像头技术）。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/623398ba-c7d5-4f11-8184-dd2fb61ef5bb.png",
-        "titleZh": "LG Display 将在 CES 2027 展示全球首款人形机器人专用面孔显示屏",
-        "summaryZh": "LG Display 宣布将于 CES 2027 展出 Real-Face Display，可呈现接近真人的面部表情并集成眼球追踪，随用户视角自然调整视线。该屏仅靠软件即可切换表情与高清晰度信息显示模式，无需额外硬件。",
-        "reasonZh": "对从业者而言，这是人形机器人面部交互硬件的新选项，但产品仍处展示阶段，尚无规格与量产信息。",
-        "titleEn": "LG Display to Show World's First Humanoid Robot Face Display at CES 2027",
-        "summaryEn": "LG Display will showcase its Real-Face Display at CES 2027, rendering lifelike facial expressions with eye tracking that adjusts gaze to the viewer's angle. The panel switches between expressive and high-clarity modes via software alone, without extra hardware.",
-        "tags": [
-          "人形机器人",
-          "显示屏",
-          "CES 2027"
-        ],
-        "entities": [
-          "LG Display",
-          "Real-Face Display",
-          "CES 2027"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-lg-display-real-face-display-150lvfs_",
-        "heatScore": 958,
-        "publishedAt": "2026-12-13T09:03:59.000Z",
-        "fetchedAt": "2026-12-13T15:00:22.796Z",
-        "enrichedAt": "2026-12-13T10:01:18.292Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22283,
-          "url": "https://www.ithome.com/1/041/194.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "LG Display 将在 CES 2027 展示全球首款人形机器人专用面孔显示屏",
-          "rawTitle": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T09:03:59.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-仙工智能-叶杨笙-t8abo_n7",
-      "heatScore": 825,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T08:51:38.000Z",
-      "lead": {
-        "id": 22284,
-        "urlHash": "u_t8abo_n7ydl0",
-        "url": "https://www.ithome.com/1/041/190.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-        "rawBody": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉理解、空间推理和长程任务规划等方面不断突破，这一时刻似乎正在临近。叶杨笙表示，不必等待具身智能的“ChatGPT 时刻”，关键是把模型能力变成真实作业能力；模型越强，越要打通底层控制、现场响应与长程规划。按其判断，具身智能竞争不只在模型，也在工程落地和数据回流。我们未必能够决定 GPT 时刻什么时候到来，但可以决定，当它到来时，我们有没有能力把它用到真实世界里。相关阅读：《银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”》《宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点》",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9c6c8d5b-fe86-4933-b289-0fff980fcbb4.jpg",
-        "titleZh": "仙工智能叶杨笙：不必等具身智能ChatGPT时刻，先落地真实场景",
-        "summaryZh": "在GEIA中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙提出，行业不应等待具身智能的“ChatGPT时刻”，而应把模型能力转化为真实作业能力。他强调竞争不只在模型，还在于底层控制、现场响应、长程规划与数据回流的工程落地。",
-        "reasonZh": "为从业者提供头部落地派厂商对具身智能商业化节奏的判断，提示工程化与数据闭环比等待模型拐点更务实。",
-        "titleEn": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-        "summaryEn": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉理解、空间推理和长程任务规划等方面不断…",
-        "tags": [
-          "具身智能",
-          "行业观点",
-          "商业落地"
-        ],
-        "entities": [
-          "仙工智能",
-          "叶杨笙",
-          "GEIA"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-仙工智能-叶杨笙-t8abo_n7",
-        "heatScore": 953,
-        "publishedAt": "2026-12-13T08:51:38.000Z",
-        "fetchedAt": "2026-12-13T15:00:22.796Z",
-        "enrichedAt": "2026-12-13T10:01:19.994Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22284,
-          "url": "https://www.ithome.com/1/041/190.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "仙工智能叶杨笙：不必等具身智能ChatGPT时刻，先落地真实场景",
-          "rawTitle": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T08:51:38.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-中新经纬-1gtuc5i_",
-      "heatScore": 726,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T04:16:20.000Z",
-      "lead": {
-        "id": 22358,
-        "urlHash": "u_1gtuc5i_1rtyqsi",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GVW5lWFVzN244Wmt1eG1Kc05NbEk3eGRWRDRrZV80dUJZZlVycFFLdWpaeGFjM2l6bExXVU9ScjRJX3hnZ1JIS2t1QW1NOW92bDVfUnhHX18xajRMUzNsektiTDQ?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "中新经纬",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "传感器赋能具身智能：机器人如何拥有“感官神经”？",
-        "rawBody": "传感器赋能具身智能：机器人如何拥有“感官神经”？ 中新经纬",
-        "imageUrl": null,
-        "titleZh": "传感器赋能具身智能：机器人如何获得“感官神经”",
-        "summaryZh": "中新经纬发文解析传感器在具身智能中的角色，将其比作机器人的“感官神经”，说明机器人如何借助传感实现对外界环境的感知。文章属科普性行业解读，未涉及具体新品或数据。",
-        "reasonZh": "适合普通读者快速理解传感器为何是具身智能的关键环节，但缺少一手产品与实测信息，从业者参考价值有限。",
-        "titleEn": "传感器赋能具身智能：机器人如何拥有“感官神经”？",
-        "summaryEn": "传感器赋能具身智能：机器人如何拥有“感官神经”？ 中新经纬",
-        "tags": [
-          "传感器",
-          "具身智能",
-          "行业解读"
-        ],
-        "entities": [
-          "中新经纬"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-中新经纬-1gtuc5i_",
-        "heatScore": 816,
-        "publishedAt": "2026-12-13T04:16:20.000Z",
-        "fetchedAt": "2026-12-13T14:00:25.328Z",
-        "enrichedAt": "2026-12-13T11:01:28.544Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22358,
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GVW5lWFVzN244Wmt1eG1Kc05NbEk3eGRWRDRrZV80dUJZZlVycFFLdWpaeGFjM2l6bExXVU9ScjRJX3hnZ1JIS2t1QW1NOW92bDVfUnhHX18xajRMUzNsektiTDQ?oc=5",
-          "sourceName": "中新经纬",
-          "sourceTier": "T2",
-          "titleZh": "传感器赋能具身智能：机器人如何获得“感官神经”",
-          "rawTitle": "传感器赋能具身智能：机器人如何拥有“感官神经”？",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T04:16:20.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-追觅-wvz4s6_8",
-      "heatScore": 713,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T03:35:09.000Z",
-      "lead": {
-        "id": 22367,
-        "urlHash": "u_wvz4s6_8ofn34",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aUE5mcWpVYWhLRmdKdEYtYmhHRFh3d0xIMUNaOXQ0VFBoSm9TR3JsWG5saXRZQjFxbktLd2FEdTBSMXMyTDQ1cw?oc=5",
-        "sourceKey": "gnews-zh-consumer",
-        "sourceName": "凤凰网",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-        "rawBody": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一 凤凰网",
-        "imageUrl": null,
-        "titleZh": "追觅扫地机器人前三季度欧洲出货量与销售额均居第一",
-        "summaryZh": "追觅科技公布，其扫地机器人前三季度在欧洲市场的出货量和销售额均排名第一。该数据反映中国清洁机器人品牌在欧洲份额持续提升。",
-        "reasonZh": "对关注家用清洁机器人的消费者和行业从业者而言，这是中国品牌海外市场地位的参考信号，但原文未披露具体份额与机型细节。",
-        "titleEn": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-        "summaryEn": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一 凤凰网",
-        "tags": [
-          "扫地机器人",
-          "消费级机器人",
-          "出海",
-          "行业动态"
-        ],
-        "entities": [
-          "追觅"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-追觅-wvz4s6_8",
-        "heatScore": 800,
-        "publishedAt": "2026-12-13T03:35:09.000Z",
-        "fetchedAt": "2026-12-13T14:00:21.862Z",
-        "enrichedAt": "2026-12-13T11:01:37.896Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22367,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aUE5mcWpVYWhLRmdKdEYtYmhHRFh3d0xIMUNaOXQ0VFBoSm9TR3JsWG5saXRZQjFxbktLd2FEdTBSMXMyTDQ1cw?oc=5",
-          "sourceName": "凤凰网",
-          "sourceTier": "T2",
-          "titleZh": "追觅扫地机器人前三季度欧洲出货量与销售额均居第一",
-          "rawTitle": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T03:35:09.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-追觅-12i7r35_",
-      "heatScore": 713,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T03:35:09.000Z",
-      "lead": {
-        "id": 22459,
-        "urlHash": "u_12i7r35_1kltk15",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KeGY5ZjhzZEFabk9uM19SM3gwSW9VZ05DV2V3MUZlYkZ6VEtpd3N2WFFZbUJkeGZSX3h6TUZrOVFNd0R5MzkybGI4MTk?oc=5",
-        "sourceKey": "gnews-zh-consumer",
-        "sourceName": "凤凰网科技",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-        "rawBody": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一 凤凰网科技",
-        "imageUrl": null,
-        "titleZh": "追觅扫地机器人前三季度欧洲出货量与销售额双第一",
-        "summaryZh": "凤凰网科技报道，追觅扫地机器人今年前三季度在欧洲市场的出货量和销售额均排名第一。该消息体现中国扫地机器人品牌在欧洲份额持续领先。",
-        "reasonZh": "对关注家用清洁机器人出海格局的消费者与从业者，这是一条可参考的市场份额信号，但原文未披露具体数字与统计机构。",
-        "titleEn": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-        "summaryEn": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一 凤凰网科技",
-        "tags": [
-          "扫地机器人",
-          "消费级机器人",
-          "出海",
-          "市场份额"
-        ],
-        "entities": [
-          "追觅"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-追觅-12i7r35_",
-        "heatScore": 778,
-        "publishedAt": "2026-12-13T03:35:09.000Z",
-        "fetchedAt": "2026-12-13T12:00:21.912Z",
-        "enrichedAt": "2026-12-13T12:01:39.864Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22459,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KeGY5ZjhzZEFabk9uM19SM3gwSW9VZ05DV2V3MUZlYkZ6VEtpd3N2WFFZbUJkeGZSX3h6TUZrOVFNd0R5MzkybGI4MTk?oc=5",
-          "sourceName": "凤凰网科技",
-          "sourceTier": "T2",
-          "titleZh": "追觅扫地机器人前三季度欧洲出货量与销售额双第一",
-          "rawTitle": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T03:35:09.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-13-广东-jmni6_m1",
-      "heatScore": 706,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-13T03:16:00.000Z",
-      "lead": {
-        "id": 22356,
-        "urlHash": "u_jmni6_m1bmdq",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmpvbE5zUG84cWtEUnVMaFZJTjBMb3ZRMVhVaExmVEg0VVlXcUx4UHZSSDNxTlpnaWFIdTltTkRSM2pVMUlfUU5EdkNDbE1NVDRUaHZfVC1jelI1UnFYQmtyMnZPT1U4UGpNWW5nbkNLbEZBTFpoU3FoUURKTTYyc2s2QkNKalViRTBIeg?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "21财经",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题",
-        "rawBody": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 21财经",
-        "imageUrl": null,
-        "titleZh": "广东具身智能攻关灵巧手，进厂前需破“三小三大”难题",
-        "summaryZh": "21财经报道广东具身智能产业在机器人“手”上的攻关进展，指出灵巧手进入工厂应用前仍面临“三小三大”难题。文章聚焦灵巧手从技术研发走向工业落地的现实门槛。",
-        "reasonZh": "对关注灵巧手工程化与工业落地节奏的从业者，这条报道点出了进厂前必须跨越的具体障碍，可作为技术路线与商业化评估的参考。",
-        "titleEn": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题",
-        "summaryEn": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题 21财经",
-        "tags": [
-          "灵巧手",
-          "具身智能",
-          "工业落地"
-        ],
-        "entities": [
-          "广东"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-13-广东-jmni6_m1",
-        "heatScore": 793,
-        "publishedAt": "2026-12-13T03:16:00.000Z",
-        "fetchedAt": "2026-12-13T14:00:25.328Z",
-        "enrichedAt": "2026-12-13T11:01:30.816Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 22356,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmpvbE5zUG84cWtEUnVMaFZJTjBMb3ZRMVhVaExmVEg0VVlXcUx4UHZSSDNxTlpnaWFIdTltTkRSM2pVMUlfUU5EdkNDbE1NVDRUaHZfVC1jelI1UnFYQmtyMnZPT1U4UGpNWW5nbkNLbEZBTFpoU3FoUURKTTYyc2s2QkNKalViRTBIeg?oc=5",
-          "sourceName": "21财经",
-          "sourceTier": "T2",
-          "titleZh": "广东具身智能攻关灵巧手，进厂前需破“三小三大”难题",
-          "rawTitle": "广东具身智能如何造“手”？进厂前先突破“三小三大”难题",
-          "aiScore": 62,
-          "publishedAt": "2026-12-13T03:16:00.000Z"
+          "publishedAt": "2026-12-14T06:11:32.000Z"
         }
       ]
     }
