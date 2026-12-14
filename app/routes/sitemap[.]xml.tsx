@@ -23,37 +23,45 @@ const xmlEscape = (value: string) =>
 		({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" })[ch] ?? ch,
 	);
 
+function knownDate(value: string | null | undefined): string | undefined {
+	const date = value?.slice(0, 10);
+	if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return undefined;
+	const parsed = new Date(date);
+	return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === date
+		? date
+		: undefined;
+}
+
+type SitemapEntry = { loc: string; lastmod?: string; changefreq: string; priority: string };
+
 export async function loader({ context }: Route.LoaderArgs) {
 	const origin = SITE_ORIGIN;
-	const now = new Date().toISOString().slice(0, 10);
 	const db = context.cloudflare.env.DB;
 	const [models, featuredNews] = await Promise.all([
 		safeQuery(() => listModels(db), []),
 		safeQuery(() => listNewsItems(db, { mode: "featured", limit: 100 }), []),
 	]);
 
-	const entries = [
+	const entries: SitemapEntry[] = [
 		...STATIC_ENTRIES.map((s) => ({
 			loc: `${origin}${s.path}`,
-			lastmod: now,
 			changefreq: s.changefreq,
 			priority: s.priority,
 		})),
 		...TOPIC_HUBS.map((topic) => ({
 			loc: `${origin}/topics/${encodeURIComponent(topic.slug)}`,
-			lastmod: now,
 			changefreq: "daily",
 			priority: "0.85",
 		})),
 		...models.map((m) => ({
 			loc: `${origin}/models/${encodeURIComponent(m.slug)}`,
-			lastmod: m.updatedAt?.slice(0, 10) || now,
+			lastmod: knownDate(m.updatedAt),
 			changefreq: "weekly",
 			priority: "0.7",
 		})),
 		...featuredNews.map((n) => ({
 			loc: `${origin}/news/${encodeURIComponent(n.urlHash)}`,
-			lastmod: n.publishedAt?.slice(0, 10) || now,
+			lastmod: knownDate(n.publishedAt),
 			changefreq: "weekly",
 			priority: "0.75",
 		})),
@@ -62,7 +70,7 @@ export async function loader({ context }: Route.LoaderArgs) {
 	const urls = entries
 		.map(
 			(e) =>
-				`<url><loc>${xmlEscape(e.loc)}</loc><lastmod>${xmlEscape(e.lastmod)}</lastmod><changefreq>${e.changefreq}</changefreq><priority>${e.priority}</priority></url>`,
+				`<url><loc>${xmlEscape(e.loc)}</loc>${e.lastmod ? `<lastmod>${xmlEscape(e.lastmod)}</lastmod>` : ""}<changefreq>${e.changefreq}</changefreq><priority>${e.priority}</priority></url>`,
 		)
 		.join("");
 	const xml = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`;
