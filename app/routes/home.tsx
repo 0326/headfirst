@@ -157,6 +157,19 @@ function pickBalancedSota(rows: LeaderboardRow[], limit: number): LeaderboardRow
 	return picked;
 }
 
+function SpotlightBriefLink({ item, lang }: { item: NewsItemWithRelated; lang: "zh" | "en" }) {
+	const title = (lang === "zh" ? item.titleZh : item.titleEn) ?? item.rawTitle;
+	return (
+		<Link
+			to={`/news/${item.urlHash}`}
+			aria-label={lang === "zh" ? `解读：${title}` : `Brief: ${title}`}
+			className="self-start px-5 pb-4 text-xs font-medium text-accent hover:underline sm:px-6"
+		>
+			{lang === "zh" ? "站内解读 →" : "Read the brief →"}
+		</Link>
+	);
+}
+
 function groupByDay(items: NewsItemWithRelated[]): Array<{ day: string; items: NewsItemWithRelated[] }> {
 	const map = new Map<string, NewsItemWithRelated[]>();
 	for (const item of items) {
@@ -261,69 +274,72 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 
 					<div className="grid divide-y divide-border lg:grid-cols-12 lg:divide-x lg:divide-y-0">
 						{/* #1 Lead Focal Story — primary visual anchor on the page */}
-						<a
-							href={leadStory.lead.url}
-							target="_blank"
-							rel="noreferrer"
-							data-hf-module="spotlight_lead"
-							data-hf-track="spotlight_lead"
-							data-hf-news={leadStory.lead.urlHash}
-							data-hf-news-click={leadStory.lead.urlHash}
-							data-hf-slot="spotlight_lead"
-							className="group flex flex-col justify-between p-5 transition-colors hover:bg-surface-hover sm:p-6 lg:col-span-7"
-						>
-							<div>
-								<NewsFocalCover
-									imageUrl={leadStory.lead.imageUrl}
-									alt={
-										lang === "zh"
-											? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
-											: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)
-									}
-									sourceName={leadStory.lead.sourceName}
-									fallbackVisual={leadVisual}
-									lang={lang}
-									priority
-									aspectClass="aspect-[16/9] sm:aspect-[2.35/1]"
-									className="mb-4"
-								/>
-								<div className="flex items-center gap-2 text-xs">
-									<span className="tnum rounded bg-accent-bg px-1.5 py-0.5 text-[11px] font-semibold text-accent-deep">
-										01
-									</span>
-									<EntityMark
-										name={leadStory.lead.sourceName}
-										sourceKey={leadStory.lead.sourceKey}
-										url={leadStory.lead.url}
-										size="xs"
+						<article className="flex flex-col lg:col-span-7">
+							<a
+								href={leadStory.lead.url}
+								target="_blank"
+								rel="noreferrer"
+								data-hf-module="spotlight_lead"
+								data-hf-track="spotlight_lead"
+								data-hf-news={leadStory.lead.urlHash}
+								data-hf-news-click={leadStory.lead.urlHash}
+								data-hf-slot="spotlight_lead"
+								className="group flex flex-col justify-between flex-1 p-5 transition-colors hover:bg-surface-hover sm:p-6"
+							>
+								<div>
+									<NewsFocalCover
+										imageUrl={leadStory.lead.imageUrl}
+										alt={
+											lang === "zh"
+												? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
+												: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)
+										}
+										sourceName={leadStory.lead.sourceName}
+										fallbackVisual={leadVisual}
+										lang={lang}
+										priority
+										aspectClass="aspect-[16/9] sm:aspect-[2.35/1]"
+										className="mb-4"
 									/>
-									<span className="font-medium text-muted">{leadStory.lead.sourceName}</span>
-									<span className="tnum ml-auto text-[11px] font-medium text-accent">
-										+{leadStory.heatScore.toLocaleString()} {t("hot.heat")}
-									</span>
+									<div className="flex items-center gap-2 text-xs">
+										<span className="tnum rounded bg-accent-bg px-1.5 py-0.5 text-[11px] font-semibold text-accent-deep">
+											01
+										</span>
+										<EntityMark
+											name={leadStory.lead.sourceName}
+											sourceKey={leadStory.lead.sourceKey}
+											url={leadStory.lead.url}
+											size="xs"
+										/>
+										<span className="font-medium text-muted">{leadStory.lead.sourceName}</span>
+										<span className="tnum ml-auto text-[11px] font-medium text-accent">
+											+{leadStory.heatScore.toLocaleString()} {t("hot.heat")}
+										</span>
+									</div>
+									<h3 className="mt-2.5 text-xl font-semibold leading-snug tracking-tight text-ink transition-colors group-hover:text-accent sm:text-[22px]">
+										<span>
+											{lang === "zh"
+												? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
+												: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)}
+										</span>
+										<ArrowUpRight className="ml-1 inline h-4 w-4 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
+									</h3>
+									{(lang === "zh" ? leadStory.lead.summaryZh : leadStory.lead.summaryEn) ? (
+										<p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">
+											{lang === "zh"
+												? (leadStory.lead.summaryZh ?? leadStory.lead.summaryEn)
+												: (leadStory.lead.summaryEn ?? leadStory.lead.summaryZh)}
+										</p>
+									) : null}
 								</div>
-								<h3 className="mt-2.5 text-xl font-semibold leading-snug tracking-tight text-ink transition-colors group-hover:text-accent sm:text-[22px]">
-									<span>
-										{lang === "zh"
-											? (leadStory.lead.titleZh ?? leadStory.lead.rawTitle)
-											: (leadStory.lead.titleEn ?? leadStory.lead.rawTitle)}
-									</span>
-									<ArrowUpRight className="ml-1 inline h-4 w-4 text-faint opacity-0 transition-opacity group-hover:text-accent group-hover:opacity-100" />
-								</h3>
-								{(lang === "zh" ? leadStory.lead.summaryZh : leadStory.lead.summaryEn) ? (
-									<p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted">
-										{lang === "zh"
-											? (leadStory.lead.summaryZh ?? leadStory.lead.summaryEn)
-											: (leadStory.lead.summaryEn ?? leadStory.lead.summaryZh)}
-									</p>
+								{leadStory.sourceCount > 1 ? (
+									<div className="mt-3.5 text-xs font-medium text-faint">
+										{t("hot.sourcesCount", { n: leadStory.sourceCount })}
+									</div>
 								) : null}
-							</div>
-							{leadStory.sourceCount > 1 ? (
-								<div className="mt-3.5 text-xs font-medium text-faint">
-									{t("hot.sourcesCount", { n: leadStory.sourceCount })}
-								</div>
-							) : null}
-						</a>
+							</a>
+							<SpotlightBriefLink item={leadStory.lead} lang={lang} />
+						</article>
 
 						{/* #2 & #3 Secondary Focus Stories — crisp text + publisher marks */}
 						{runnerUps.length > 0 ? (
@@ -337,45 +353,47 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 											? (story.lead.summaryZh ?? story.lead.summaryEn)
 											: (story.lead.summaryEn ?? story.lead.summaryZh);
 									return (
-										<a
-											key={story.storyKey}
-											href={story.lead.url}
-											target="_blank"
-											rel="noreferrer"
-											data-hf-track="spotlight_runnerup"
-											data-hf-news={story.lead.urlHash}
-											data-hf-news-click={story.lead.urlHash}
-											data-hf-slot="spotlight_runnerup"
-											className="group flex flex-1 flex-col justify-center p-5 transition-colors hover:bg-surface-hover sm:px-6"
-										>
-											<div className="flex items-center gap-2 text-xs">
-												<span className="tnum font-semibold text-faint">
-													0{i + 2}
-												</span>
-												<EntityMark
-													name={story.lead.sourceName}
-													sourceKey={story.lead.sourceKey}
-													url={story.lead.url}
-													size="xs"
-												/>
-												<span className="truncate font-medium text-muted">
-													{story.lead.sourceName}
-												</span>
-												<span className="tnum ml-auto text-[11px] text-faint">
-													+{story.heatScore.toLocaleString()}
-												</span>
-											</div>
-											<h3 className="mt-2 line-clamp-2 text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-accent">
-												{lang === "zh"
-													? (story.lead.titleZh ?? story.lead.rawTitle)
-													: (story.lead.titleEn ?? story.lead.rawTitle)}
-											</h3>
-											{secSummary ? (
-												<p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted">
-													{secSummary}
-												</p>
-											) : null}
-										</a>
+										<article key={story.storyKey} className="flex flex-1 flex-col">
+											<a
+												href={story.lead.url}
+												target="_blank"
+												rel="noreferrer"
+												data-hf-track="spotlight_runnerup"
+												data-hf-news={story.lead.urlHash}
+												data-hf-news-click={story.lead.urlHash}
+												data-hf-slot="spotlight_runnerup"
+												className="group flex flex-1 flex-col justify-center p-5 transition-colors hover:bg-surface-hover sm:px-6"
+											>
+												<div className="flex items-center gap-2 text-xs">
+													<span className="tnum font-semibold text-faint">
+														0{i + 2}
+													</span>
+													<EntityMark
+														name={story.lead.sourceName}
+														sourceKey={story.lead.sourceKey}
+														url={story.lead.url}
+														size="xs"
+													/>
+													<span className="truncate font-medium text-muted">
+														{story.lead.sourceName}
+													</span>
+													<span className="tnum ml-auto text-[11px] text-faint">
+														+{story.heatScore.toLocaleString()}
+													</span>
+												</div>
+												<h3 className="mt-2 line-clamp-2 text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-accent">
+													{lang === "zh"
+														? (story.lead.titleZh ?? story.lead.rawTitle)
+														: (story.lead.titleEn ?? story.lead.rawTitle)}
+												</h3>
+												{secSummary ? (
+													<p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted">
+														{secSummary}
+													</p>
+												) : null}
+											</a>
+											<SpotlightBriefLink item={story.lead} lang={lang} />
+										</article>
 									);
 								})}
 							</div>
