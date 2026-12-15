@@ -162,7 +162,7 @@ function SpotlightBriefLink({ item, lang }: { item: HotStory["lead"]; lang: Lang
 	return (
 		<Link
 			to={`/news/${item.urlHash}`}
-			aria-label={lang === "zh" ? `解读：${title}` : `Brief: ${title}`}
+			aria-label={lang === "zh" ? `站内解读：${title}` : `Read the brief: ${title}`}
 			className="self-start px-5 pb-4 text-xs font-medium text-accent hover:underline sm:px-6"
 		>
 			{lang === "zh" ? "站内解读 →" : "Read the brief →"}
