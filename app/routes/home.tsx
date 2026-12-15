@@ -23,7 +23,7 @@ import {
 } from "../components/visuals";
 import { cachedClientLoad, publicRouteHeaders } from "../lib/clientCache";
 import { fmtNum, fmtPct, relTime, safeQuery } from "../lib/utils";
-import { useT, type I18nKey } from "../lib/i18n";
+import { useT, type I18nKey, type Lang } from "../lib/i18n";
 
 import { buildSeoMeta } from "../lib/seo";
 import { TOPIC_HUBS } from "../lib/topics";
@@ -157,7 +157,7 @@ function pickBalancedSota(rows: LeaderboardRow[], limit: number): LeaderboardRow
 	return picked;
 }
 
-function SpotlightBriefLink({ item, lang }: { item: NewsItemWithRelated; lang: "zh" | "en" }) {
+function SpotlightBriefLink({ item, lang }: { item: HotStory["lead"]; lang: Lang }) {
 	const title = (lang === "zh" ? item.titleZh : item.titleEn) ?? item.rawTitle;
 	return (
 		<Link
@@ -284,7 +284,7 @@ export default function Home({ loaderData }: Route.ComponentProps) {
 								data-hf-news={leadStory.lead.urlHash}
 								data-hf-news-click={leadStory.lead.urlHash}
 								data-hf-slot="spotlight_lead"
-								className="group flex flex-col justify-between flex-1 p-5 transition-colors hover:bg-surface-hover sm:p-6"
+								className="group flex flex-1 flex-col justify-between p-5 transition-colors hover:bg-surface-hover sm:p-6"
 							>
 								<div>
 									<NewsFocalCover
