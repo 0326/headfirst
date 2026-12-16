@@ -2,620 +2,560 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-15-multiverse-computing-ash-q51wnf_7",
-      "heatScore": 1240,
-      "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-15T15:47:52.000Z",
-      "lead": {
-        "id": 26201,
-        "urlHash": "u_q51wnf_7q251u",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "sourceKey": "hf-blog",
-        "sourceName": "Hugging Face",
-        "sourceTier": "T1",
-        "category": "opensource",
-        "rawTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "rawBody": null,
-        "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/AXHimHKaUOJ24Bl6fAsxP.png",
-        "titleZh": "Multiverse开源Ash：8GB Jetson驱动真机机械臂，技能全在仿真中学会",
-        "summaryZh": "Multiverse Computing在Hugging Face发布Ash，可在仅8GB显存的Jetson设备上驱动真实机械臂，其操作技能全部来自仿真训练。该方案展示了低成本边缘硬件上完成仿真到真机迁移的可行性。",
-        "reasonZh": "对机器人工程师而言，这是低算力边缘部署与仿真到真机迁移的可复现开源参考，能直接降低真机实验门槛。",
-        "titleEn": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "summaryEn": "Multiverse Computing released Ash on Hugging Face, which drives a real robot arm from an 8 GB Jetson device using skills learned entirely in simulation, demonstrating low-cost sim-to-real deployment.",
-        "tags": [
-          "开源",
-          "仿真到真机",
-          "边缘部署",
-          "机械臂"
-        ],
-        "entities": [
-          "Multiverse Computing",
-          "Ash",
-          "Jetson",
-          "Hugging Face"
-        ],
-        "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-15-multiverse-computing-ash-q51wnf_7",
-        "heatScore": 1423,
-        "publishedAt": "2026-12-15T15:47:52.000Z",
-        "fetchedAt": "2026-12-15T20:00:21.813Z",
-        "enrichedAt": "2026-12-15T16:01:07.470Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 26201,
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-          "sourceName": "Hugging Face",
-          "sourceTier": "T1",
-          "titleZh": "Multiverse开源Ash：8GB Jetson驱动真机机械臂，技能全在仿真中学会",
-          "rawTitle": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-          "aiScore": 76,
-          "publishedAt": "2026-12-15T15:47:52.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-15-mes-erp-15pc1l5_",
-      "heatScore": 958,
+      "storyKey": "st-2026-12-16-云深处-山猫-p50-6zcl8n_s",
+      "heatScore": 1113,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-15T19:59:48.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-16T10:58:14.000Z",
       "lead": {
-        "id": 26526,
-        "urlHash": "u_15pc1l5_1bvt07r",
-        "url": "https://roboticsandautomationnews.com/2026/12/15/robots-are-only-as-smart-as-their-data-connecting-automation-cells-to-mes-and-erp/108757",
-        "sourceKey": "robotics-automation-news",
-        "sourceName": "Robotics & Automation",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Robots Are Only as Smart as Their Data: Connecting Automation Cells to MES and ERP",
-        "rawBody": "Factories are buying more robots, cobots and automated cells than ever. Each new cell promises higher throughput, fewer errors and less dependence on scarce labour. Yet walk into many plants and you will find the same picture: a robot that runs flawlessly, and a planner upstairs who still learns about its output from a spreadsheet […]",
-        "imageUrl": null,
-        "titleZh": "机器人再智能也缺数据：自动化单元与MES、ERP打通成工厂新痛点",
-        "summaryZh": "文章指出工厂大量采购机器人与协作机器人，但许多产线机器人运行正常，管理层却仍靠表格了解产出。核心问题在于自动化单元与MES、ERP系统未打通，数据孤岛限制了机器人真正发挥价值。",
-        "reasonZh": "对制造业与机器人集成商而言，这是产线数字化落地的关键提醒：机器人部署的瓶颈往往不在本体，而在与上层系统的数据连接。",
-        "titleEn": "Robots Are Only as Smart as Their Data: Connecting Automation Cells to MES and ERP",
-        "summaryEn": "Factories are buying more robots and cobots than ever, yet many plants still rely on spreadsheets to track output because automation cells are not connected to MES and ERP systems. The article argues that data integration, not robot hardware, is the real bottleneck for smart manufacturing.",
-        "tags": [
-          "工业机器人",
-          "MES",
-          "ERP",
-          "智能制造"
-        ],
-        "entities": [
-          "MES",
-          "ERP"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-15-mes-erp-15pc1l5_",
-        "heatScore": 983,
-        "publishedAt": "2026-12-15T19:59:48.000Z",
-        "fetchedAt": "2026-12-15T20:00:22.866Z",
-        "enrichedAt": "2026-12-15T20:01:21.591Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 26526,
-          "url": "https://roboticsandautomationnews.com/2026/12/15/robots-are-only-as-smart-as-their-data-connecting-automation-cells-to-mes-and-erp/108757",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "机器人再智能也缺数据：自动化单元与MES、ERP打通成工厂新痛点",
-          "rawTitle": "Robots Are Only as Smart as Their Data: Connecting Automation Cells to MES and ERP",
-          "aiScore": 62,
-          "publishedAt": "2026-12-15T19:59:48.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-14-赛力斯-airob-1n3741r_",
-      "heatScore": 957,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-15T07:28:33.000Z",
-      "lead": {
-        "id": 24029,
-        "urlHash": "u_1n3741r_ygy5on",
-        "url": "https://www.ithome.com/1/041/560.htm",
+        "id": 27686,
+        "urlHash": "u_6zcl8n_sg6y15",
+        "url": "https://www.ithome.com/1/043/078.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
-        "rawBody": "IT之家 12 月 14 日消息，赛力斯今日发布物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。赛力斯称，要把经过整车验证的工程能力迁移到更多机器人形态上，持续打造能长期与人共处的下一代智能体。12 月 17 日，AIROB 将发布首款消费级四足机器人。目前，AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。IT之家注意到，按照赛力斯的规划，未来 AIROB 将围绕工业、服务、消费三个方向展开探索，拓展产品矩阵，并建设开放技术平台。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/eed991e4-f8f5-4727-bad5-7505df88718d.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "赛力斯发布物理AI品牌AIROB，12月17日推出首款消费级四足机器人",
-        "summaryZh": "赛力斯宣布成立物理AI品牌AIROB，计划把整车验证过的工程能力迁移到多种机器人形态。12月17日该品牌将发布首款消费级四足机器人，其自研人形机器人已在赛力斯超级工厂承担真实生产任务。",
-        "reasonZh": "整车厂跨界入局消费级四足机器人，值得关注其12月17日新品形态与定价，以及工业场景验证能否反哺消费产品。",
-        "titleEn": "Seres Launches Physical AI Brand AIROB, First Consumer Quadruped Robot Due Dec 17",
-        "summaryEn": "Seres unveiled its physical AI brand AIROB, aiming to transfer vehicle-validated engineering capabilities to multiple robot forms. The brand will launch its first consumer quadruped robot on Dec 17, while its humanoid robot already works on real production tasks at Seres' super factory.",
+        "category": "hardware",
+        "rawTitle": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+        "rawBody": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg，一次可搭载多件装备，减少分批往返、提高作业效率。续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂环境。此外，山猫 P50 可在 -30°C 至 55°C 宽温域稳定运行，整机具备 IP67、轮关节达 IP68。IT之家附完整参数如下：",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/13cf2acd-119b-40f9-8c5f-6107ecc146cf.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "云深处发布大型轮足机器人山猫P50：负载70kg、可翻越1米高台",
+        "summaryZh": "云深处推出大型轮足机器人山猫P50，全地形负载达70kg，空载续航40km/6小时，满载续航30km/4小时。其极限速度超10m/s，可攀爬25cm台阶与45°工业楼梯、翻越1米高台，并支持-30°C至55°C宽温域运行。",
+        "reasonZh": "面向工业巡检与重载运输场景的轮足平台，负载、续航与越障参数对机器人工程师选型有直接参考价值。",
+        "titleEn": "Deep Robotics Launches Lynx P50 Wheeled-Legged Robot with 70kg Payload",
+        "summaryEn": "Deep Robotics unveiled the Lynx P50 large wheeled-legged robot, featuring a 70kg all-terrain payload, 40km/6h unloaded range and 30km/4h loaded range. It reaches over 10m/s, climbs 25cm steps and 45° industrial stairs, clears 1m obstacles, and operates from -30°C to 55°C.",
         "tags": [
-          "消费级机器人",
-          "四足机器人",
-          "人形机器人",
-          "物理AI"
-        ],
-        "entities": [
-          "赛力斯",
-          "AIROB"
-        ],
-        "aiScore": 76,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-14-赛力斯-airob-1n3741r_",
-        "heatScore": 1129,
-        "publishedAt": "2026-12-14T07:18:37.000Z",
-        "fetchedAt": "2026-12-14T11:00:22.299Z",
-        "enrichedAt": "2026-12-14T08:01:29.246Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 24029,
-          "url": "https://www.ithome.com/1/041/560.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯发布物理AI品牌AIROB，12月17日推出首款消费级四足机器人",
-          "rawTitle": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
-          "aiScore": 76,
-          "publishedAt": "2026-12-14T07:18:37.000Z"
-        },
-        {
-          "id": 25612,
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wNFd1LVdsOGs3cmV6T1ZHWm9kbDZ1ZVMwMEVqOExxeFNXVzZzRlVNNFdoRnhMU0Y5ZkVLSGdPckpDVWlBRVpibzR2NDJIY2dRRHZjYVZLeUR3VlNuN0VseFlMMWpkRUItOWVZN0VBV2tnTnNrVVBJ?oc=5",
-          "sourceName": "CnEVPost",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯推出AIROB品牌，正式进军消费级机器人市场",
-          "rawTitle": "Seres launches AIROB brand to enter consumer robotics market",
-          "aiScore": 68,
-          "publishedAt": "2026-12-15T06:34:00.000Z"
-        },
-        {
-          "id": 25701,
-          "url": "https://www.ithome.com/1/042/129.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯A股涨停，首款消费级四足机器人12月17日发布",
-          "rawTitle": "赛力斯 A 股直线涨停，首款消费级四足机器人 12 月 17 日发布",
-          "aiScore": 62,
-          "publishedAt": "2026-12-15T07:28:33.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-15-lg-ul-solutions-qtg6bk_1",
-      "heatScore": 956,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 66,
-      "latestPublishedAt": "2026-12-15T18:11:51.000Z",
-      "lead": {
-        "id": 26455,
-        "urlHash": "u_qtg6bk_18knaur",
-        "url": "https://roboticsandautomationnews.com/2026/12/15/lg-receives-ul-3115-safety-certification-for-robot-ai-software/108740",
-        "sourceKey": "robotics-automation-news",
-        "sourceName": "Robotics & Automation",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "LG receives UL 3115 safety certification for robot AI software",
-        "rawBody": "LG Electronics has received UL 3115 certification from UL Solutions for its vision-language-action (VLA) software intended for industrial robots. LG says the award is the first under UL 3115 for AI software intended for this application, based on its review and confirmation from UL Solutions. The certification covers the software and associated development and operating […]",
-        "imageUrl": null,
-        "titleZh": "LG工业机器人VLA软件获UL 3115安全认证，称系该标准首例",
-        "summaryZh": "LG电子宣布其面向工业机器人的视觉-语言-动作（VLA）软件通过UL Solutions的UL 3115认证，覆盖软件本体及配套开发与运行环节。LG称这是该标准下首个获认证的此类AI软件，但认证细节与具体应用场景尚未披露。",
-        "reasonZh": "对机器人从业者而言，这是VLA软件进入工业场景时安全合规路径的一个参考信号，但原文信息有限，实际落地效果仍待观察。",
-        "titleEn": "LG receives UL 3115 safety certification for robot AI software",
-        "summaryEn": "LG Electronics said its vision-language-action software for industrial robots received UL 3115 certification from UL Solutions, covering the software and its development and operating processes. LG claims it is the first such AI software certified under the standard, though details remain undisclosed.",
-        "tags": [
-          "VLA",
-          "安全认证",
+          "轮足机器人",
+          "机器狗",
           "工业机器人",
-          "行业动态"
+          "硬件"
         ],
         "entities": [
-          "LG",
-          "UL Solutions",
-          "UL 3115"
+          "云深处",
+          "山猫 P50"
         ],
-        "aiScore": 66,
+        "aiScore": 78,
         "isFeatured": false,
-        "storyKey": "st-2026-12-15-lg-ul-solutions-qtg6bk_1",
-        "heatScore": 1009,
-        "publishedAt": "2026-12-15T18:11:51.000Z",
-        "fetchedAt": "2026-12-15T20:00:22.866Z",
-        "enrichedAt": "2026-12-15T19:01:15.812Z",
+        "storyKey": "st-2026-12-16-云深处-山猫-p50-6zcl8n_s",
+        "heatScore": 1142,
+        "publishedAt": "2026-12-16T10:58:14.000Z",
+        "fetchedAt": "2026-12-16T12:00:21.869Z",
+        "enrichedAt": "2026-12-16T12:01:18.031Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 26455,
-          "url": "https://roboticsandautomationnews.com/2026/12/15/lg-receives-ul-3115-safety-certification-for-robot-ai-software/108740",
-          "sourceName": "Robotics & Automation",
+          "id": 27686,
+          "url": "https://www.ithome.com/1/043/078.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "LG工业机器人VLA软件获UL 3115安全认证，称系该标准首例",
-          "rawTitle": "LG receives UL 3115 safety certification for robot AI software",
-          "aiScore": 66,
-          "publishedAt": "2026-12-15T18:11:51.000Z"
+          "titleZh": "云深处发布大型轮足机器人山猫P50：负载70kg、可翻越1米高台",
+          "rawTitle": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+          "aiScore": 78,
+          "publishedAt": "2026-12-16T10:58:14.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-15-cyberhero-engineai-1ypawyo_",
-      "heatScore": 917,
+      "storyKey": "st-2026-12-16-天数智芯-rlinf-43oerg_1",
+      "heatScore": 1001,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-15T18:26:36.000Z",
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-16T06:44:42.000Z",
       "lead": {
-        "id": 26454,
-        "urlHash": "u_1ypawyo_9gna7k",
-        "url": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743",
-        "sourceKey": "robotics-automation-news",
-        "sourceName": "Robotics & Automation",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
-        "rawBody": "Robot sports initiative CyberHero has demonstrated humanoid robots controlled by human participants at an event in Shenzhen, China, featuring livestreamer IShowSpeed. CyberHero, part of Hero Esports, collaborated with robotics developer EngineAI and its robot competition league URKL to showcase an upgraded teleoperation platform. The system, called Parallel Space – Real Dragon Steel, translates human movement […]",
-        "imageUrl": null,
-        "titleZh": "CyberHero在深圳演示EngineAI人形机器人遥操作平台",
-        "summaryZh": "机器人赛事机构CyberHero联合EngineAI及URKL联赛，在深圳展示升级版遥操作平台“Parallel Space – Real Dragon Steel”，由真人参与者操控人形机器人，主播IShowSpeed参与。该系统可将人体动作映射到机器人，用于赛事与展示场景。",
-        "reasonZh": "遥操作是当前人形机器人落地与赛事娱乐化的关键环节，从业者可关注其动作映射方案与赛事生态合作模式。",
-        "titleEn": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
-        "summaryEn": "CyberHero, part of Hero Esports, demonstrated an upgraded teleoperation platform called Parallel Space – Real Dragon Steel in Shenzhen with EngineAI and its URKL robot competition league, with human participants controlling humanoid robots.",
-        "tags": [
-          "人形机器人",
-          "遥操作",
-          "机器人赛事",
-          "行业动态"
-        ],
-        "entities": [
-          "CyberHero",
-          "EngineAI",
-          "URKL",
-          "IShowSpeed"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-15-cyberhero-engineai-1ypawyo_",
-        "heatScore": 968,
-        "publishedAt": "2026-12-15T18:26:36.000Z",
-        "fetchedAt": "2026-12-15T20:00:22.866Z",
-        "enrichedAt": "2026-12-15T19:01:13.668Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 26454,
-          "url": "https://roboticsandautomationnews.com/2026/12/15/cyberhero-showcases-engineai-humanoid-robot-teleoperation-in-shenzhen/108743",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "CyberHero在深圳演示EngineAI人形机器人遥操作平台",
-          "rawTitle": "CyberHero showcases EngineAI humanoid robot teleoperation in Shenzhen",
-          "aiScore": 62,
-          "publishedAt": "2026-12-15T18:26:36.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-14-法拉第未来-ff-eai-robotics-ecosystem-1nt6vn8_",
-      "heatScore": 887,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-15T13:53:51.000Z",
-      "lead": {
-        "id": 23567,
-        "urlHash": "u_1nt6vn8_9hto68",
-        "url": "https://www.ithome.com/1/041/334.htm",
+        "id": 27405,
+        "urlHash": "u_43oerg_19mjk4g",
+        "url": "https://www.ithome.com/1/042/751.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
-        "rawBody": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。FF 创始人、全球 CEO 贾跃亭在投资者周报中承认辜负了投资人信任，承诺公司回归正轨前只拿加州最低工资。“调路径改变，理想不变。”贾跃亭说，“在 AI 递归时代重新出发，极限 All in，永不放弃。”据IT之家此前报道，法拉第未来（Faraday Future，简称 FF）旗下具身智能与机器人业务实体 FF EAI Robotics Ecosystem Inc.（纳斯达克股票代码 FFR）已于今年 10 月正式完成与法拉第未来机器人资产的合并并挂牌上市。法拉第未来在 11 月公布了 FFR 截至 2026 年 9 月 30 日的第三季度财务业绩，并披露所收购机器人业务的独立经营数据及后续规划。未经审计的独立合并财务数据显示，该机器人业务前九个月收入约 230 万美元（IT之家注：现汇率约合 1,538.2 万元人民币），毛利约 59.3 万美元，毛利率约 26%；研发费用占总运营费用的 26.2%。相关阅读：《贾跃亭 12 年造车梦落幕！法拉第未来宣布正式退出整车制造业务：拟整体出售汽车业务》",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/11/826a3bab-7662-403e-88e6-9c2eba93d072.jpg",
-        "titleZh": "法拉第未来退出整车制造，转向机器人AI与Physical AI投资",
-        "summaryZh": "法拉第未来宣布拟整体出售整车业务及资产，正式退出AI整车制造，转而聚焦机器人产业链AI技术、AI视舱平台与Physical AI投资控股。其机器人业务实体FFR今年10月完成合并上市，前九个月收入约230万美元、毛利率约26%。",
-        "reasonZh": "对从业者而言，这是FF从造车转向机器人AI赛道的明确信号，其已上市机器人实体的独立营收数据可作为观察其转型成色的参考。",
-        "titleEn": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
-        "summaryEn": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。公司已正式签约某投行，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达兴趣。FF 创始人、全球 CEO 贾跃亭在投资者周报中承认辜负了投资人信任，承诺公司回归正轨前只拿加州最低工资。“调路径改变，理想不变。”贾跃亭说，“在 AI 递归时代重新出发，极…",
-        "tags": [
-          "行业动态",
-          "机器人业务",
-          "Physical AI",
-          "FF"
-        ],
-        "entities": [
-          "法拉第未来",
-          "FF EAI Robotics Ecosystem",
-          "贾跃亭",
-          "FFR"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-14-法拉第未来-ff-eai-robotics-ecosystem-1nt6vn8_",
-        "heatScore": 1058,
-        "publishedAt": "2026-12-14T01:17:39.000Z",
-        "fetchedAt": "2026-12-14T07:00:22.014Z",
-        "enrichedAt": "2026-12-14T02:01:16.706Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 23567,
-          "url": "https://www.ithome.com/1/041/334.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "法拉第未来退出整车制造，转向机器人AI与Physical AI投资",
-          "rawTitle": "法拉第未来宣布退出整车制造业务！贾跃亭：辜负投资人信任，AI 递归时代重新出发",
-          "aiScore": 70,
-          "publishedAt": "2026-12-14T01:17:39.000Z"
-        },
-        {
-          "id": 23643,
-          "url": "https://www.ithome.com/1/041/361.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "法拉第未来出售整车业务退出造车，贾跃亭称未来三年95%车企或消失",
-          "rawTitle": "贾跃亭解释为何放弃造车：AI 递归时代让传统巨头、公司失去竞争优势，未来三年 95% 车企可能都会消失",
-          "aiScore": 62,
-          "publishedAt": "2026-12-14T02:25:07.000Z"
-        },
-        {
-          "id": 23644,
-          "url": "https://www.ithome.com/1/041/350.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "法拉第未来官宣退出整车制造，12年仅交付约20辆转投机器人AI",
-          "rawTitle": "贾跃亭造车 12 年仅交付约 20 辆，法拉第未来官宣退出整车制造业务",
-          "aiScore": 62,
-          "publishedAt": "2026-12-14T02:09:06.000Z"
-        },
-        {
-          "id": 23568,
-          "url": "https://www.ithome.com/1/041/300.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "法拉第未来退出整车制造，整体出售汽车业务转向Physical AI机器人",
-          "rawTitle": "贾跃亭 12 年造车梦落幕！法拉第未来宣布正式退出整车制造业务：拟整体出售汽车业务",
-          "aiScore": 62,
-          "publishedAt": "2026-12-14T01:04:10.000Z"
-        },
-        {
-          "id": 26186,
-          "url": "https://www.ithome.com/1/042/469.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "法拉第未来高管无折扣增持75万股，贾跃亭称聚焦具身智能机器人",
-          "rawTitle": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
-          "aiScore": 60,
-          "publishedAt": "2026-12-15T13:53:51.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-15-群核科技-2v3p2z_1",
-      "heatScore": 821,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-15T11:05:05.000Z",
-      "lead": {
-        "id": 26152,
-        "urlHash": "u_2v3p2z_1r7f8h2",
-        "url": "https://www.qbitai.com/2026/12/517395.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-        "rawBody": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+        "category": "hardware",
+        "rawTitle": "国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练",
+        "rawBody": "IT之家 12 月 16 日消息，据《科创板日报》报道，国内通用 GPU 及 AI 算力系统厂商天数智芯完成具身智能强化学习框架 RLinf 适配，相关代码已正式合入 RLinf 官方主线。开发者可直接使用官方训练示例，在天数智芯通用 GPU 上微调 π0.5 模型，无需修改上层模型与算法代码。其 AI4S 团队完成两阶段验证：单机多卡连续 2 万步监督微调零中断，损失曲线与国际主流 GPU 相关系数达 0.99964；跨机 600 步强化学习后训练中，国产 GPU 承担推理采样与策略更新，仿真环境保留在原平台，训练侧成功率升至 89.6%，国际主流 GPU 方案对应成功率为 90.6%。据IT之家此前报道，今年 10 月的 2026 媒体开放日上，天数智芯首次公开展示了天垓 300 通用 GPU 的实机运行。根据介绍，天垓 300 成为国内首个实测性能达到英伟达 H200 水平的通用 GPU，第三方实测折算单卡整体吞吐达到 H200 的 1.05 倍（具体的测试方法、模型负载和工作负载条件尚未同步公布）。今年 1 月 8 日，上海天数智芯半导体股份有限公司正式在香港联合交易所主板挂牌上市，上市首日股价高开 31.54%，午盘市值突破 409 亿港元，创下 414.24 倍超额认购的亮眼成绩。天数智芯是国内首家实现通用 GPU 量产的企业，其通用 GPU 产品涵盖天垓及智铠系列，具备优效能、易迁移、高通用优势，全面兼容国内外主流 AI 生态与深度学习框架。",
         "imageUrl": null,
-        "titleZh": "群核用机器狗加3D高斯改造数据流水线，批量生产机器人训练教材",
-        "summaryZh": "群核科技将机器狗采集与3D高斯重建结合，打造可批量生成机器人训练数据的流水线，并称已获硅谷多家公司采用。该方案试图绕开世界模型路线之争，直接解决具身智能训练数据稀缺问题。",
-        "reasonZh": "对机器人从业者而言，这是数据采集与合成环节的新思路，可关注其流水线能否真正降低真机数据成本。",
-        "titleEn": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-        "summaryEn": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+        "titleZh": "天数智芯GPU完成具身智能模型2万步零中断训练，成功率逼近国际主流",
+        "summaryZh": "天数智芯通用GPU完成RLinf框架适配并合入官方主线，开发者可直接在其GPU上微调π0.5模型。两阶段验证中，单机多卡连续2万步监督微调零中断，损失曲线与国际主流GPU相关系数达0.99964；跨机强化学习后训练成功率89.6%，接近国际方案的90.6%。",
+        "reasonZh": "对机器人工程师而言，这意味着具身智能训练多了一条可迁移的国产算力路径，但具体测试负载条件尚未公布，实际选型仍需谨慎验证。",
+        "titleEn": "国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练",
+        "summaryEn": "IT之家 12 月 16 日消息，据《科创板日报》报道，国内通用 GPU 及 AI 算力系统厂商天数智芯完成具身智能强化学习框架 RLinf 适配，相关代码已正式合入 RLinf 官方主线。开发者可直接使用官方训练示例，在天数智芯通用 GPU 上微调 π0.5 模型，无需修改上层模型与算法代码。其 AI4S 团队完成两阶段验证：单机多卡连续 2 万步监督微调零中断，损失曲线与国际主流 GPU 相关系数达 0.99964；跨机 600 步强化学习后训练中，国产 GPU 承担推理采样与策略更新，仿真环境保留在原平…",
         "tags": [
+          "国产GPU",
           "具身智能",
-          "数据采集",
-          "3D高斯",
-          "世界模型"
+          "强化学习",
+          "算力"
         ],
         "entities": [
-          "群核科技"
+          "天数智芯",
+          "RLinf",
+          "π0.5",
+          "天垓300"
         ],
-        "aiScore": 70,
+        "aiScore": 76,
         "isFeatured": false,
-        "storyKey": "st-2026-12-15-群核科技-2v3p2z_1",
-        "heatScore": 968,
-        "publishedAt": "2026-12-15T11:05:05.000Z",
-        "fetchedAt": "2026-12-15T20:00:22.684Z",
-        "enrichedAt": "2026-12-15T15:01:37.015Z",
+        "storyKey": "st-2026-12-16-天数智芯-rlinf-43oerg_1",
+        "heatScore": 1112,
+        "publishedAt": "2026-12-16T06:44:42.000Z",
+        "fetchedAt": "2026-12-16T09:00:22.436Z",
+        "enrichedAt": "2026-12-16T08:01:20.979Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 26152,
-          "url": "https://www.qbitai.com/2026/12/517395.html",
-          "sourceName": "量子位",
+          "id": 27405,
+          "url": "https://www.ithome.com/1/042/751.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "群核用机器狗加3D高斯改造数据流水线，批量生产机器人训练教材",
-          "rawTitle": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-          "aiScore": 70,
-          "publishedAt": "2026-12-15T11:05:05.000Z"
+          "titleZh": "天数智芯GPU完成具身智能模型2万步零中断训练，成功率逼近国际主流",
+          "rawTitle": "国产 GPU 训练性能逼近国际主流：天数智芯完成具身智能模型 2 万步零中断训练",
+          "aiScore": 76,
+          "publishedAt": "2026-12-16T06:44:42.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-15-沃尔沃-aeon-1gzbuw3_",
-      "heatScore": 812,
+      "storyKey": "st-2026-12-16-boston-dynamics-atlas-15xkb46_",
+      "heatScore": 931,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-16T10:57:28.000Z",
+      "lead": {
+        "id": 27575,
+        "urlHash": "u_15xkb46_151161q",
+        "url": "https://robohub.org/robots-in-society-business-and-culture-november-2026",
+        "sourceKey": "robohub",
+        "sourceName": "Robohub",
+        "sourceTier": "T1_5",
+        "category": "paper",
+        "rawTitle": "Robots in society, business and culture: November 2026",
+        "rawBody": "By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from specialized industrial machines to an increasingly visible social phenomenon. Balance in all things What happens when you put wheels on a humanoid and let a learned controller drive it? That’s the question behind a new “research testbed” at Boston Dynamics, unveiled early November. Researchers swapped the humanoid Atlas’ feet for wheels to see how well a learned whole-body controller can work with real actuators, especially when they’re running at the edge of their performance envelopes. A 2022 report from the Public Health Agency of Canada found that falls are the leading cause of injury-related hospitalizations and deaths among people aged 65 and older. To better study balance and potential rehabilitation technologies, University of Calgary researchers have developed a hexapod robotic platform for use in a pilot-stage research programme. Participants stand on its surface, secured in a harness, while the platform tilts unexpectedly beneath them, simulating the sudden disturbances that can cause a fall. The team has reported promising improvements in balance and mobility among older adults, especially when using the platform alongside inner-ear stimulation. The research is still at the pilot stage, but it could help inform treatments for people with other balance-related conditions, including vertigo and concussion. Also in November, a paper published in Biomimetics asked “How should a humanoid robot control its body when the ground beneath it moves?” Researchers trained a simulated humanoid to balance on a wobble board using three different control approaches: two based on inverse kinematics and o…",
+        "imageUrl": "https://robohub.org/wp-content/uploads/2026/12/nov.roundup-1024x332.jpeg",
+        "titleZh": "波士顿动力给Atlas装上轮子，测试全身控制器极限性能",
+        "summaryZh": "波士顿动力11月初公布新研究测试平台，把Atlas人形机器人的脚换成轮子，检验学习型全身控制器在真实执行器接近性能极限时的表现。同期卡尔加里大学用六足平台研究老年人平衡与康复，另有论文探讨地面晃动时人形机器人如何控制身体。",
+        "reasonZh": "对机器人工程师而言，这是观察学习型全身控制与真实执行器边界的重要一手测试，也提示平衡与康复场景正成为人形机器人研究的新方向。",
+        "titleEn": "Boston Dynamics puts wheels on Atlas to test learned whole-body controller",
+        "summaryEn": "Boston Dynamics unveiled a research testbed in early November that swaps Atlas's feet for wheels to test how a learned whole-body controller performs with real actuators near their performance limits. Meanwhile, University of Calgary researchers built a hexapod platform to study balance and rehabilitation in older adults, and a Biomimetics paper examined how a humanoid balances on a moving wobble board.",
+        "tags": [
+          "人形机器人",
+          "全身控制",
+          "康复机器人",
+          "研究测试"
+        ],
+        "entities": [
+          "Boston Dynamics",
+          "Atlas",
+          "University of Calgary",
+          "Biomimetics"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-boston-dynamics-atlas-15xkb46_",
+        "heatScore": 982,
+        "publishedAt": "2026-12-16T10:57:28.000Z",
+        "fetchedAt": "2026-12-16T12:00:23.678Z",
+        "enrichedAt": "2026-12-16T11:01:29.319Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27575,
+          "url": "https://robohub.org/robots-in-society-business-and-culture-november-2026",
+          "sourceName": "Robohub",
+          "sourceTier": "T1_5",
+          "titleZh": "波士顿动力给Atlas装上轮子，测试全身控制器极限性能",
+          "rawTitle": "Robots in society, business and culture: November 2026",
+          "aiScore": 62,
+          "publishedAt": "2026-12-16T10:57:28.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-小鹏集团-何小鹏-buq7un_r",
+      "heatScore": 915,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 68,
-      "latestPublishedAt": "2026-12-15T11:30:13.000Z",
+      "latestPublishedAt": "2026-12-16T07:47:41.000Z",
       "lead": {
-        "id": 26112,
-        "urlHash": "u_1gzbuw3_229v59",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVVMzcGxLNVNkVlBLNWtZalo1YTNTOWZVSEk3NWJ5RDk1OEF2aTdfci1KUDRXa2dmNUFucHAyS0NjR1gxTm1NUnJyM3NXQjFzcTdEXzJNZmlVc3c?oc=5",
-        "sourceKey": "gnews-zh-consumer",
-        "sourceName": "汽车之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "人形机器人进车间：沃尔沃把AEON带进了根特工厂！",
-        "rawBody": "人形机器人进车间：沃尔沃把AEON带进了根特工厂！ 汽车之家",
-        "imageUrl": null,
-        "titleZh": "沃尔沃将人形机器人AEON引入根特工厂车间",
-        "summaryZh": "沃尔沃在比利时根特工厂引入人形机器人AEON，探索其在汽车制造车间的实际应用。这是人形机器人进入真实产线的又一落地案例。",
-        "reasonZh": "对从业者而言，这是观察人形机器人能否在汽车工厂稳定作业的落地样本，可作为产线部署参考。",
-        "titleEn": "Volvo brings humanoid robot AEON into its Ghent factory",
-        "summaryEn": "Volvo has introduced the humanoid robot AEON into its Ghent plant in Belgium to explore real-world applications on the automotive production line.",
-        "tags": [
-          "人形机器人",
-          "汽车制造",
-          "工业落地"
-        ],
-        "entities": [
-          "沃尔沃",
-          "AEON",
-          "根特工厂"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-15-沃尔沃-aeon-1gzbuw3_",
-        "heatScore": 985,
-        "publishedAt": "2026-12-15T11:30:13.000Z",
-        "fetchedAt": "2026-12-15T14:00:22.048Z",
-        "enrichedAt": "2026-12-15T14:01:10.689Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 26112,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVVMzcGxLNVNkVlBLNWtZalo1YTNTOWZVSEk3NWJ5RDk1OEF2aTdfci1KUDRXa2dmNUFucHAyS0NjR1gxTm1NUnJyM3NXQjFzcTdEXzJNZmlVc3c?oc=5",
-          "sourceName": "汽车之家",
-          "sourceTier": "T2",
-          "titleZh": "沃尔沃将人形机器人AEON引入根特工厂车间",
-          "rawTitle": "人形机器人进车间：沃尔沃把AEON带进了根特工厂！",
-          "aiScore": 68,
-          "publishedAt": "2026-12-15T11:30:13.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-15-宇树科技-中信证券-1jaqk7t_",
-      "heatScore": 807,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-15T13:49:42.000Z",
-      "lead": {
-        "id": 26187,
-        "urlHash": "u_1jaqk7t_debizx",
-        "url": "https://www.ithome.com/1/042/468.htm",
+        "id": 27472,
+        "urlHash": "u_buq7un_r4wm4v",
+        "url": "https://www.ithome.com/1/042/826.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
-        "rawBody": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。公告称，公司募投项目拟分二至三年投入。四个项目合计拟投入募集资金 420,171.12 万元，涵盖智能机器人模型研发、机器人本体研发、新型智能机器人产品开发及制造基地建设。IT之家注：宇树科技首次公开发行 4044.6434 万股，发行价 150.80 元，募集资金总额 609,932.22 万元，扣除发行费用后净额为 591,714.92 万元。公司称部分资金在 12 个月内处于闲置状态。现金管理产品限于安全性高、流动性好、具有合法经营资质的金融机构销售的保本型产品，包括结构性存款、通知存款、定期存款、大额存单、协定存款等。产品期限不超过 12 个月，不得质押，不得用于证券投资。宇树表示，上述 35 亿元额度自董事会审议通过之日起 12 个月内有效，可在额度内循环滚动使用。公司称，随着募投项目投入，现金管理金额会相应减少。相关产品可按募投项目资金需求随时赎回或支取，提前赎回或支取仅损失一定收益。公司表示，此举不影响募投项目正常实施和正常生产经营。公司于 12 月 14 日召开第一届董事会审计委员会第十二次会议及第一届董事会第二十六次会议，审议通过该议案，无需提交股东会审议。保荐人中信证券股份有限公司出具核查意见，对该事项无异议。公司提示，金融市场受宏观经济影响较大，不排除现金管理收益受到市场波动影响。公司将按决策、执行、监督职能分离原则建立审批和执行程序。现金管理所得收益归公司所有，优先用于募投项目，产品到期后归还募集资金专户。董事会授权总经理在额度范围内行使决策权，财务部负责实施，公司拟开立专用结算账户。相关阅读：《宇树科技午后触及 20% 涨停，股价升至 708 元》《宇树科技上市后首份财报公布：2026 年前三季度归母净利润 3.87 亿元，同比增长 270.54%》《摩尔线程回应“ 75 亿元闲资做理财”：实际金额明显小于上限，绝不会因现金管理影响募投项目的正常实施和公司主营业务的正常发展》",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/17a3812b-0b10-4383-a690-cb8dfe5cdf5d.jpg",
-        "titleZh": "宇树科技拟用不超35亿元闲置募集资金做现金管理",
-        "summaryZh": "宇树科技公告称，拟使用最高不超过35亿元闲置募集资金进行保本型现金管理，额度12个月内可循环滚动使用。公司募投项目分二至三年投入，涵盖智能机器人模型研发、本体研发、新产品开发及制造基地建设。",
-        "reasonZh": "这是宇树上市后资金安排的常规披露，可侧面了解其募投项目节奏与资金规模，但对机器人技术或产品进展无直接信息增量。",
-        "titleEn": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
-        "summaryEn": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。公告称，公司募投项目拟分二至三年投入。四个项目合计拟投入募集资金 420,171.12 万元，涵盖智能机器人模型研发、机器人本体研发、新型智能机器人产品开发及制造基地建设。IT之家注：宇树科技首次公开发行 4044.6434 万股，发行价 150.80 元，募集资金总额 609,932.22 万元，扣除发行费用后净额…",
+        "rawTitle": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
+        "rawBody": "IT之家 12 月 16 日消息，小鹏汽车官方今日宣布，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。香港研发中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。据IT之家此前报道，在今年 3 月的业绩电话会议上，小鹏汽车董事长兼 CEO 何小鹏表示，2026 年开始，物理 AI 的技术进步将会极大地加速，物理 AI Agent 的量产应用开启，规模即将进入陡峭的增长曲线。公司将持续加大 AI 相关研发投入，今年物理 AI 相关研发投入预计提升至 70 亿元。另外，在今年的两会期间，何小鹏还分享了自己对未来的思考：2026 年将会是 AI 走向物理世界的元年 —— 全球自动驾驶将初步实现从 L2 到 L4 的跨越，人形机器人也会加快走入家庭与日常生活。他认为，在新的十年里，相信会是物理跟 AI 的结合，并且从中国走向全球。今年 11 月，在 2026 小鹏科技日结束后，何小鹏与小鹏集团副董事长、总裁顾宏地共同出席媒体对话环节。围绕机器人业务的发展前景，何小鹏给出了“长期极度乐观、短期保持审慎”的判断。他直言，从中长期来看，机器人产业的规模“毋庸置疑”，一定会成为世界上超过汽车的最大产业。相关阅读：《何小鹏：小鹏汽车今年物理 AI 相关研发投入预计提升至 70 亿元》《何小鹏：机器人产业规模将超汽车，关键是做出高等级机器人、跑通商业模型》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/5d436e1b-74b5-419a-b618-ac450cb3559c.jpg",
+        "titleZh": "小鹏集团在香港设立研发中心，主攻机器人与通用智能",
+        "summaryZh": "小鹏集团宣布在香港成立研发中心，目标打造其最大国际研发枢纽，并与深圳、广州联动，聚焦机器人与通用智能的前沿基础研究和高端算法研发。何小鹏此前表示，今年物理 AI 相关研发投入预计提升至 70 亿元，并判断机器人产业规模将超过汽车。",
+        "reasonZh": "这是小鹏在物理 AI 与机器人方向加码研发布局的行业信号，可观察其后续人才与算法投入如何转化为机器人产品。",
+        "titleEn": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
+        "summaryEn": "IT之家 12 月 16 日消息，小鹏汽车官方今日宣布，小鹏集团正式在香港成立研发中心，目标打造小鹏最大国际研发枢纽。香港研发中心将联动深圳、广州，聚焦机器人与通用智能两大方向，主攻前沿基础研究与高端算法研发。据IT之家此前报道，在今年 3 月的业绩电话会议上，小鹏汽车董事长兼 CEO 何小鹏表示，2026 年开始，物理 AI 的技术进步将会极大地加速，物理 AI Agent 的量产应用开启，规模即将进入陡峭的增长曲线。公司将持续加大 AI 相关研发投入，今年物理 AI 相关研发投入预计提升至 70 亿元。另…",
         "tags": [
-          "宇树科技",
-          "现金管理",
-          "募投项目",
+          "机器人",
+          "物理AI",
+          "研发中心",
           "行业动态"
         ],
         "entities": [
-          "宇树科技",
-          "中信证券"
+          "小鹏集团",
+          "何小鹏",
+          "香港研发中心"
         ],
-        "aiScore": 62,
+        "aiScore": 68,
         "isFeatured": false,
-        "storyKey": "st-2026-12-15-宇树科技-中信证券-1jaqk7t_",
-        "heatScore": 952,
-        "publishedAt": "2026-12-15T13:49:42.000Z",
-        "fetchedAt": "2026-12-15T18:00:22.601Z",
-        "enrichedAt": "2026-12-15T15:01:42.978Z",
+        "storyKey": "st-2026-12-16-小鹏集团-何小鹏-buq7un_r",
+        "heatScore": 1021,
+        "publishedAt": "2026-12-16T07:47:41.000Z",
+        "fetchedAt": "2026-12-16T10:00:22.075Z",
+        "enrichedAt": "2026-12-16T09:01:28.438Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 26187,
-          "url": "https://www.ithome.com/1/042/468.htm",
+          "id": 27472,
+          "url": "https://www.ithome.com/1/042/826.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "宇树科技拟用不超35亿元闲置募集资金做现金管理",
-          "rawTitle": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
-          "aiScore": 62,
-          "publishedAt": "2026-12-15T13:49:42.000Z"
+          "titleZh": "小鹏集团在香港设立研发中心，主攻机器人与通用智能",
+          "rawTitle": "小鹏集团官宣在香港成立研发中心：联动深圳、广州，主攻机器人和通用智能",
+          "aiScore": 68,
+          "publishedAt": "2026-12-16T07:47:41.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-15-mit-csail-improbable-ai-lab-1buafpx_",
-      "heatScore": 792,
+      "storyKey": "st-2026-12-16-脉脉-ai科学家-1xd8ly0_",
+      "heatScore": 914,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 62,
-      "latestPublishedAt": "2026-12-15T13:10:00.000Z",
+      "latestPublishedAt": "2026-12-16T10:17:49.000Z",
       "lead": {
-        "id": 26113,
-        "urlHash": "u_1buafpx_18wkl66",
-        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
-        "sourceKey": "mit-techreview",
-        "sourceName": "MIT Tech Review",
+        "id": 27614,
+        "urlHash": "u_1xd8ly0_1ji7op8",
+        "url": "https://www.ithome.com/1/043/035.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "paper",
-        "rawTitle": "The Download: Teaching robots to move and the AI clone economy",
-        "rawBody": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. To make progress in execution, most of the field has turned to imitation. This means learning from a person who steers the robot through a task for many hours, so that the robot can imitate the movements. I don’t think it’s enough to get us there. Imitation teaches neither the speed nor the ability to recover from failure that real work requires. Those come only from practice, which means reinforcement learning in simulation. Here’s why it’s the best way for robots to learn. We might be easier to clone than we think —James O’Donnell In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys). I was asking him all about his experience getting paid to train an AI clone of himself. A burgeoning wave of startups is trying to simulate the preferences and behavior of real people with AI. If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture. But my call with the kidney doctor left me wondering: What if we are more predictable than we think? Here’s why the answer might leave you feeling deflated. This story is from The Algorithm, our weekly AI newsletter. Sign up to receive it in your inbox every Monday. Who deserves a spot on our 2027 Innovators Under 35 list? Every year since 1999, MIT Technology Review has h…",
-        "imageUrl": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
-        "titleZh": "MIT学者：机器人光靠模仿不够，需在仿真中强化学习练出速度与容错",
-        "summaryZh": "MIT CSAIL Improbable AI Lab主任Pulkit Agrawal在MIT科技评论撰文指出，当前机器人擅长规划却难以可靠、快速地执行，主流模仿学习既教不会速度也无法从失败中恢复。他认为只有通过仿真中的强化学习反复练习，才能获得真实工作所需的速度与容错能力。",
-        "reasonZh": "为机器人工程师提供了执行层学习路线的判断依据，有助于权衡模仿学习与仿真强化学习的投入方向。",
-        "titleEn": "The Download: Teaching robots to move and the AI clone economy",
-        "summaryEn": "Pulkit Agrawal, director of MIT CSAIL's Improbable AI Lab, argues that imitation learning alone cannot give robots the speed and failure recovery real work demands, and that reinforcement learning in simulation is the better path.",
+        "category": "industry",
+        "rawTitle": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
+        "rawBody": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 AI 岗位平均月薪为 60691 元，高于新经济行业整体的 51742 元。从岗位结构来看，AI 应用开发岗位占 AI 岗位总量的 63.1%，是招聘需求最大的类别。AI 技术底座和 AI 业务效能岗位分列第二、第三位，三类岗位的人才供需比分别为 1.32、0.71 和 3.09。其中，AI 技术底座人才供不应求，基础大模型相关人才仍然紧缺。城市方面，北京新发 AI 岗位占当地全部新发岗位的比例达到 52.1%，是报告统计的十大新发岗位量城市中唯一超过半数的城市。深圳和上海的新发 AI 岗位量同比增幅分别达到 262.7% 和 251.8%，位居前两位。Agent 相关岗位也成为招聘市场的重要增长点。报告显示，Agent 开发岗位位居热招技术岗位榜首，Agent 开发和 Agent 记忆岗位数量分别同比增长 397.7% 和 378.7%。此外，Agent 应用已成为产品、运营、市场、销售和人力资源等岗位常见的 AI 技能要求，其中在产品和销售岗位的技能要求中排名第一。高薪岗位方面，AI 科学家 / 负责人以约 13.5 万元的平均月薪位居榜首，大模型预训练岗位以 81175 元位居第二，世界模型岗位以 79877 元位居第三。具身智能领域的人才缺口同样较为突出，SLAM 算法、高性能计算和机器人运动规划岗位的人才供需比分别为 0.41、0.42 和 0.45，位居紧缺岗位前三名。报告统计的高薪岗位 TOP20 平均月薪均超过 7 万元。企业招聘方面，字节跳动、小红书、腾讯、美团和大疆位居脉脉平台热招企业榜前五。值得一提的是，报告显示有 74.1% 的职场人曾自费使用 AI 工具，其中 19.5% 的职场人年度支出超过 1000 元。其中，11.5% 的人年支出在 1000~3000 元之间，另有 8% 的人年支出超过 3000 元。AI 能力也正在影响企业招聘和薪酬议价。报告显示，超过七成招聘从业者表示，所在公司已将 AI 能力纳入人才招聘考量，部分企业甚至将其设为硬性门槛。在薪酬谈判方面，75.1% 的招聘从业者认为，在岗位、经验和专业能力相近的情况下，AI 能力较强的候选人拥有更大的谈薪空间。其中，55.6% 认为这类候选人可以在原有薪酬区间内争取更高薪资，19.5% 认为优秀候选人有机会突破原定薪酬区间。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b02ec8c7-21ec-4c22-aba5-f75d853ecd1b.png",
+        "titleZh": "脉脉报告：AI岗位占新经济招聘41.6%，具身智能SLAM等岗位最紧缺",
+        "summaryZh": "脉脉《2026年度新经济人才趋势报告》显示，AI岗位占新经济新发岗位的41.6%，平均月薪60691元，AI科学家以约13.5万元居首。具身智能领域SLAM算法、高性能计算、机器人运动规划人才供需比仅0.41至0.45，位列紧缺岗位前三。",
+        "reasonZh": "报告量化了具身智能算法岗位的紧缺程度与薪酬水平，对机器人从业者择业和团队招聘定价有直接参考价值。",
+        "titleEn": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
+        "summaryEn": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 AI 岗位平均月薪为 60691 元，高于新经济行业整体的 51742 元。…",
         "tags": [
-          "强化学习",
-          "模仿学习",
-          "仿真",
-          "机器人策略"
+          "行业动态",
+          "人才招聘",
+          "具身智能",
+          "薪酬"
         ],
         "entities": [
-          "MIT CSAIL",
-          "Improbable AI Lab",
-          "Pulkit Agrawal",
-          "Eka Robotics"
+          "脉脉",
+          "AI科学家",
+          "SLAM",
+          "世界模型"
         ],
         "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-15-mit-csail-improbable-ai-lab-1buafpx_",
-        "heatScore": 961,
-        "publishedAt": "2026-12-15T13:10:00.000Z",
-        "fetchedAt": "2026-12-15T20:00:21.833Z",
-        "enrichedAt": "2026-12-15T14:01:13.172Z",
+        "storyKey": "st-2026-12-16-脉脉-ai科学家-1xd8ly0_",
+        "heatScore": 964,
+        "publishedAt": "2026-12-16T10:17:49.000Z",
+        "fetchedAt": "2026-12-16T12:00:21.869Z",
+        "enrichedAt": "2026-12-16T11:01:30.888Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 26113,
-          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
-          "sourceName": "MIT Tech Review",
+          "id": 27614,
+          "url": "https://www.ithome.com/1/043/035.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "MIT学者：机器人光靠模仿不够，需在仿真中强化学习练出速度与容错",
-          "rawTitle": "The Download: Teaching robots to move and the AI clone economy",
+          "titleZh": "脉脉报告：AI岗位占新经济招聘41.6%，具身智能SLAM等岗位最紧缺",
+          "rawTitle": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
           "aiScore": 62,
-          "publishedAt": "2026-12-15T13:10:00.000Z"
+          "publishedAt": "2026-12-16T10:17:49.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-特斯拉-optimus-1lqiaxy_",
+      "heatScore": 887,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-16T09:13:44.000Z",
+      "lead": {
+        "id": 27543,
+        "urlHash": "u_1lqiaxy_ny0bdg",
+        "url": "https://www.ithome.com/1/042/964.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
+        "rawBody": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2027 年底，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · 厄利（Eric Earley）在今年 10 月接受 Munro Live 采访时表示，特斯拉计划利用 Optimus 人形机器人为无人驾驶出租车插拔充电枪，同时继续研发自动化程度更高的无线充电系统。两人表示：“希望 Optimus 很快就能帮我们完成这项工作。”马斯克曾在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战》中虚构的机器人）马斯克强调，制造 Optimus 人形机器人比开发其原型要困难得多。他补充说，特斯拉预计在明年第四季度之前能够生产出功能完备的机器人，并投入大规模生产。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/00433b2d-0ff7-4372-989c-d2368711fe6f.jpg",
+        "titleZh": "马斯克点赞：特斯拉拟2027年底用Optimus给Cybercab洗车",
+        "summaryZh": "特斯拉投资者爆料称，2027年底或看到Optimus人形机器人在私人超充站为Cybercab无人出租车洗车，马斯克以💯表情回应。特斯拉高管此前还表示计划让Optimus负责插拔充电枪，并继续研发无线充电。",
+        "reasonZh": "这是Optimus从工厂走向真实商业场景的早期信号，但时间表仍属爆料与表态，从业者可关注其落地节奏而非当作确定计划。",
+        "titleEn": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
+        "summaryEn": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2027 年底，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · 厄利（Eric Earley）在今年 10 月接受 Munro Live 采访时…",
+        "tags": [
+          "人形机器人",
+          "特斯拉",
+          "Optimus",
+          "商业落地"
+        ],
+        "entities": [
+          "特斯拉",
+          "Optimus",
+          "Cybercab",
+          "马斯克"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-特斯拉-optimus-1lqiaxy_",
+        "heatScore": 962,
+        "publishedAt": "2026-12-16T09:13:44.000Z",
+        "fetchedAt": "2026-12-16T12:00:21.869Z",
+        "enrichedAt": "2026-12-16T10:01:27.309Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27543,
+          "url": "https://www.ithome.com/1/042/964.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "马斯克点赞：特斯拉拟2027年底用Optimus给Cybercab洗车",
+          "rawTitle": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
+          "aiScore": 62,
+          "publishedAt": "2026-12-16T09:13:44.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-火山引擎-seedance-154p9dz_",
+      "heatScore": 860,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-16T09:55:00.000Z",
+      "lead": {
+        "id": 27616,
+        "urlHash": "u_154p9dz_1dgift1",
+        "url": "https://www.ithome.com/1/042/978.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "火山引擎谭待：微短剧监管对 Seedance 模型收入没有太大影响",
+        "rawBody": "IT之家 12 月 16 日消息，2026 火山引擎原动力大会今日举行。据第一财经报道，谈及此前广电总局推进会释放的微短剧专项治理政策信号，火山引擎总裁谭待表示，自己不了解微短剧行业政策，Seedance 视频模型收入没有受到太大影响。目前 Seedance 一半以上的收入来自海外市场，且短剧在国内 AI 视频市场的占比也比较低，Seedance 在广告营销、具身智能数据合成、实体工业等场景增幅明显。据IT之家此前援引国家广播电视总局微信公众号消息，广电总局本月初召开微短剧专项治理推进会。会议部署八个方面重点治理举措，切实解决微短剧领域存在的流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题，不断提高微短剧的文化内涵、艺术品质、社会价值。",
+        "imageUrl": null,
+        "titleZh": "火山引擎谭待：微短剧监管对Seedance收入影响不大，具身智能数据合成场景增长明显",
+        "summaryZh": "火山引擎总裁谭待回应微短剧专项治理政策，称Seedance视频模型收入未受太大影响，一半以上收入来自海外。他提到Seedance在广告营销、具身智能数据合成、实体工业等场景增幅明显。",
+        "reasonZh": "对具身智能从业者而言，这条消息透露视频生成模型正被用于机器人训练数据合成，是数据供给端的一个行业信号。",
+        "titleEn": "火山引擎谭待：微短剧监管对 Seedance 模型收入没有太大影响",
+        "summaryEn": "IT之家 12 月 16 日消息，2026 火山引擎原动力大会今日举行。据第一财经报道，谈及此前广电总局推进会释放的微短剧专项治理政策信号，火山引擎总裁谭待表示，自己不了解微短剧行业政策，Seedance 视频模型收入没有受到太大影响。目前 Seedance 一半以上的收入来自海外市场，且短剧在国内 AI 视频市场的占比也比较低，Seedance 在广告营销、具身智能数据合成、实体工业等场景增幅明显。据IT之家此前援引国家广播电视总局微信公众号消息，广电总局本月初召开微短剧专项治理推进会。会议部署八个方面重点…",
+        "tags": [
+          "行业动态",
+          "视频生成模型",
+          "数据合成",
+          "具身智能"
+        ],
+        "entities": [
+          "火山引擎",
+          "Seedance",
+          "谭待"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-火山引擎-seedance-154p9dz_",
+        "heatScore": 908,
+        "publishedAt": "2026-12-16T09:55:00.000Z",
+        "fetchedAt": "2026-12-16T12:00:21.869Z",
+        "enrichedAt": "2026-12-16T11:01:34.927Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27616,
+          "url": "https://www.ithome.com/1/042/978.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "火山引擎谭待：微短剧监管对Seedance收入影响不大，具身智能数据合成场景增长明显",
+          "rawTitle": "火山引擎谭待：微短剧监管对 Seedance 模型收入没有太大影响",
+          "aiScore": 58,
+          "publishedAt": "2026-12-16T09:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-英国机器人石雕工厂-1jrnn43_",
+      "heatScore": 857,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-16T08:00:33.000Z",
+      "lead": {
+        "id": 27444,
+        "urlHash": "u_1jrnn43_pxtzrx",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+        "sourceKey": "guardian-robots",
+        "sourceName": "The Guardian",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+        "rawBody": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale.Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
+        "imageUrl": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=460&quality=85&auto=format&fit=max&s=8c620ef2cfee6312feac81352061a7ab",
+        "titleZh": "英国首家机器人石雕工厂明年开业，以工业级速度复兴传统石雕工艺",
+        "summaryZh": "英国将于明年开设首家机器人驱动的石雕工厂，以工业级速度和规模加工装饰石材。创始人称此举可为熟练石匠创造新工作，并让女性、残障人士和年长工人更易进入这一行业。",
+        "reasonZh": "这是机器人进入传统手工艺与建筑装饰领域的落地案例，对关注机器人商业化场景的从业者有一定参考价值。",
+        "titleEn": "UK's first robotic stone carving factory aims to revive dwindling craft",
+        "summaryEn": "Britain will open its first robot-powered stone factory next year to carve decorative stone at industrial speed and scale, with the founder saying it will create new work for skilled masons and make the craft more accessible to women, people with disabilities and older workers.",
+        "tags": [
+          "机器人应用",
+          "建筑装饰",
+          "传统工艺",
+          "行业动态"
+        ],
+        "entities": [
+          "英国机器人石雕工厂"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-英国机器人石雕工厂-1jrnn43_",
+        "heatScore": 957,
+        "publishedAt": "2026-12-16T08:00:33.000Z",
+        "fetchedAt": "2026-12-16T12:00:22.056Z",
+        "enrichedAt": "2026-12-16T09:01:26.146Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27444,
+          "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
+          "sourceName": "The Guardian",
+          "sourceTier": "T2",
+          "titleZh": "英国首家机器人石雕工厂明年开业，以工业级速度复兴传统石雕工艺",
+          "rawTitle": "UK’s first robotic stone carving factory aims to revive dwindling craft",
+          "aiScore": 62,
+          "publishedAt": "2026-12-16T08:00:33.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-宇树科技-摩尔线程-55m8aj_1",
+      "heatScore": 833,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-16T06:58:55.000Z",
+      "lead": {
+        "id": 27404,
+        "urlHash": "u_55m8aj_12gdksp",
+        "url": "https://www.ithome.com/1/042/776.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "宇树科技回应“拟用不超 35 亿元闲置资金理财”：35 亿元是最大额度，后续也会根据募投项目进度进行调整",
+        "rawBody": "IT之家 12 月 16 日消息，宇树科技昨日（15 日）发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。宇树科技募集资金投资项目拟分二至三年投入，总投资金额达 42.02 亿元，包括智能机器人模型研发、机器人本体研发、新型智能机器人产品开发、智能机器人制造基地建设等项目。该公司称，由于募投项目建设约三年，按募集资金使用要求规范，部分募集资金（含超募资金）在 12 个月内处于闲置状态，为提高募集资金的使用效率，公司将合理利用暂时闲置募集资金进行现金管理。宇树科技将大额闲置募集资金用于理财，也迅速在市场上引发争议，集中于对研发投入的担忧。据第一财经，记者以投资者身份致电宇树科技证券部询问相关情况，接电工作人员表示，35 亿元是最大额度，后续也会根据募投项目进度进行调整，技术研发进展可关注公告。IT之家注意到，此前多家上市公司公开过类似计划。例如，摩尔线程在上市 7 天后发布公告称，公司及实施募投项目的子公司计划使用最高不超过 75 亿元（含本数）的闲置募集资金进行现金管理。相关阅读：《宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用》《摩尔线程回应“ 75 亿元闲资做理财”：实际金额明显小于上限，绝不会因现金管理影响募投项目的正常实施和公司主营业务的正常发展》",
+        "imageUrl": null,
+        "titleZh": "宇树科技回应35亿元闲置资金理财：为最大额度，将随募投进度调整",
+        "summaryZh": "宇树科技公告拟用不超35亿元闲置募集资金进行现金管理，引发市场对研发投入的担忧。公司证券部回应称35亿元是最大额度，后续会根据募投项目进度调整。",
+        "reasonZh": "这条动态反映头部人形机器人公司的资金安排与募投节奏，从业者可据此观察其研发投入与量产基地建设的推进情况。",
+        "titleEn": "宇树科技回应“拟用不超 35 亿元闲置资金理财”：35 亿元是最大额度，后续也会根据募投项目进度进行调整",
+        "summaryEn": "IT之家 12 月 16 日消息，宇树科技昨日（15 日）发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。宇树科技募集资金投资项目拟分二至三年投入，总投资金额达 42.02 亿元，包括智能机器人模型研发、机器人本体研发、新型智能机器人产品开发、智能机器人制造基地建设等项目。该公司称，由于募投项目建设约三年，按募集资金使用要求规范，部分募集资金（含超募资金）在 12 个月内处于闲置状态，为提高募集资金的使用效率，公司将合理利用暂时闲置募集资金进行现金管理。宇树科技将…",
+        "tags": [
+          "行业动态",
+          "人形机器人",
+          "融资",
+          "宇树科技"
+        ],
+        "entities": [
+          "宇树科技",
+          "摩尔线程"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-宇树科技-摩尔线程-55m8aj_1",
+        "heatScore": 956,
+        "publishedAt": "2026-12-16T06:58:55.000Z",
+        "fetchedAt": "2026-12-16T10:00:22.075Z",
+        "enrichedAt": "2026-12-16T08:01:18.509Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27404,
+          "url": "https://www.ithome.com/1/042/776.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "宇树科技回应35亿元闲置资金理财：为最大额度，将随募投进度调整",
+          "rawTitle": "宇树科技回应“拟用不超 35 亿元闲置资金理财”：35 亿元是最大额度，后续也会根据募投项目进度进行调整",
+          "aiScore": 62,
+          "publishedAt": "2026-12-16T06:58:55.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-追觅-1df97qz_",
+      "heatScore": 795,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-16T02:43:52.000Z",
+      "lead": {
+        "id": 27333,
+        "urlHash": "u_1df97qz_1puvr5w",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TY0NUT200TW01XzVrVkxTc2R3djZrR2lXNjZsemt6bVg0bmhqeGMxcktEWjJ3NTY3YTdHTGlmdUZDSkhoSlB2MGp6Nm9SUXJUd1JTR2ZiRWlHUVNrQkh3?oc=5",
+        "sourceKey": "gnews-zh-consumer",
+        "sourceName": "手机新浪网",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "扫地机器人追觅哪款值得买？93分登顶+全系5款实测+FAQ",
+        "rawBody": "扫地机器人追觅哪款值得买？93分登顶+全系5款实测+FAQ 手机新浪网",
+        "imageUrl": null,
+        "titleZh": "追觅扫地机器人全系5款实测：93分登顶，哪款值得买",
+        "summaryZh": "文章对追觅扫地机器人全系5款机型进行实测对比，其中一款以93分登顶评分榜，并附选购FAQ。内容覆盖各机型清洁表现与选购建议，帮助消费者判断哪款更值得入手。",
+        "reasonZh": "对想买扫地机器人的消费者有直接参考价值，可快速了解追觅各价位机型的实测差异与选购要点。",
+        "titleEn": "扫地机器人追觅哪款值得买？93分登顶+全系5款实测+FAQ",
+        "summaryEn": "扫地机器人追觅哪款值得买？93分登顶+全系5款实测+FAQ 手机新浪网",
+        "tags": [
+          "扫地机器人",
+          "消费级机器人",
+          "实测",
+          "选购指南"
+        ],
+        "entities": [
+          "追觅"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-16-追觅-1df97qz_",
+        "heatScore": 937,
+        "publishedAt": "2026-12-16T02:43:52.000Z",
+        "fetchedAt": "2026-12-16T07:00:21.842Z",
+        "enrichedAt": "2026-12-16T07:01:10.667Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 27333,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TY0NUT200TW01XzVrVkxTc2R3djZrR2lXNjZsemt6bVg0bmhqeGMxcktEWjJ3NTY3YTdHTGlmdUZDSkhoSlB2MGp6Nm9SUXJUd1JTR2ZiRWlHUVNrQkh3?oc=5",
+          "sourceName": "手机新浪网",
+          "sourceTier": "T2",
+          "titleZh": "追觅扫地机器人全系5款实测：93分登顶，哪款值得买",
+          "rawTitle": "扫地机器人追觅哪款值得买？93分登顶+全系5款实测+FAQ",
+          "aiScore": 68,
+          "publishedAt": "2026-12-16T02:43:52.000Z"
         }
       ]
     }
