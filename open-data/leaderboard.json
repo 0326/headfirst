@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "count": 192,
+  "count": 195,
   "entries": [
     {
       "benchmarkKey": "roboarena",
@@ -9,7 +9,7 @@
       "score": 1788,
       "successRate": null,
       "rank": 1,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -17,8 +17,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1788",
         "confidence": 1,
         "verified": true
@@ -31,7 +31,7 @@
       "score": 1735,
       "successRate": null,
       "rank": 2,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -39,8 +39,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1735",
         "confidence": 1,
         "verified": true
@@ -75,7 +75,7 @@
       "score": 1661,
       "successRate": null,
       "rank": 3,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -83,8 +83,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1661",
         "confidence": 1,
         "verified": true
@@ -97,7 +97,7 @@
       "score": 1634,
       "successRate": null,
       "rank": 4,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -105,8 +105,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1634",
         "confidence": 1,
         "verified": true
@@ -119,7 +119,7 @@
       "score": 1608,
       "successRate": null,
       "rank": 5,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -127,8 +127,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1608",
         "confidence": 1,
         "verified": true
@@ -141,7 +141,7 @@
       "score": 1582,
       "successRate": null,
       "rank": 6,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -149,8 +149,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1582",
         "confidence": 1,
         "verified": true
@@ -163,7 +163,7 @@
       "score": 1579,
       "successRate": null,
       "rank": 7,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -171,8 +171,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1579",
         "confidence": 1,
         "verified": true
@@ -185,7 +185,7 @@
       "score": 1573,
       "successRate": null,
       "rank": 8,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -193,8 +193,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1573",
         "confidence": 1,
         "verified": true
@@ -207,7 +207,7 @@
       "score": 1559,
       "successRate": null,
       "rank": 9,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -215,8 +215,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1559",
         "confidence": 1,
         "verified": true
@@ -229,7 +229,7 @@
       "score": 1546,
       "successRate": null,
       "rank": 10,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -237,8 +237,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1546",
         "confidence": 1,
         "verified": true
@@ -251,7 +251,7 @@
       "score": 1546,
       "successRate": null,
       "rank": 11,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -259,8 +259,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1546",
         "confidence": 1,
         "verified": true
@@ -273,7 +273,7 @@
       "score": 1533,
       "successRate": null,
       "rank": 12,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -281,8 +281,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1533",
         "confidence": 1,
         "verified": true
@@ -295,7 +295,7 @@
       "score": 1531,
       "successRate": null,
       "rank": 13,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -303,8 +303,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1531",
         "confidence": 1,
         "verified": true
@@ -317,7 +317,7 @@
       "score": 1516,
       "successRate": null,
       "rank": 14,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -325,8 +325,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1516",
         "confidence": 1,
         "verified": true
@@ -339,7 +339,7 @@
       "score": 1494,
       "successRate": null,
       "rank": 15,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -347,8 +347,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1494",
         "confidence": 1,
         "verified": true
@@ -361,7 +361,7 @@
       "score": 1490,
       "successRate": null,
       "rank": 16,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -369,8 +369,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1490",
         "confidence": 1,
         "verified": true
@@ -383,7 +383,7 @@
       "score": 1481,
       "successRate": null,
       "rank": 17,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -391,8 +391,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1481",
         "confidence": 1,
         "verified": true
@@ -405,7 +405,7 @@
       "score": 1475,
       "successRate": null,
       "rank": 18,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -413,8 +413,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1475",
         "confidence": 1,
         "verified": true
@@ -427,7 +427,7 @@
       "score": 1461,
       "successRate": null,
       "rank": 19,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -435,8 +435,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1461",
         "confidence": 1,
         "verified": true
@@ -449,7 +449,7 @@
       "score": 1458,
       "successRate": null,
       "rank": 20,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -457,8 +457,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1458",
         "confidence": 1,
         "verified": true
@@ -471,7 +471,7 @@
       "score": 1441,
       "successRate": null,
       "rank": 21,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -479,8 +479,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1441",
         "confidence": 1,
         "verified": true
@@ -493,7 +493,7 @@
       "score": 1299,
       "successRate": null,
       "rank": 22,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -501,8 +501,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1299",
         "confidence": 1,
         "verified": true
@@ -537,7 +537,7 @@
       "score": 1222,
       "successRate": null,
       "rank": 23,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -545,8 +545,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "1222",
         "confidence": 1,
         "verified": true
@@ -559,7 +559,7 @@
       "score": 786,
       "successRate": null,
       "rank": 24,
-      "evaluatedAt": "2026-12-16T05:19:42.044564Z",
+      "evaluatedAt": "2026-12-17T05:22:55.924548Z",
       "comparabilityFlag": "Pairwise policy ranking on real DROID robots; rating and success percentage measure different things.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboArena",
@@ -567,8 +567,8 @@
       "provenance": {
         "sourceKey": "roboarena",
         "url": "https://robo-arena.github.io/leaderboard",
-        "snapshotKey": "roboarena/2026-12-16T06:01:19.781Z-1s4f5x4.txt",
-        "fetchedAt": "2026-12-16T06:01:19.781Z",
+        "snapshotKey": "roboarena/2026-12-17T06:01:43.190Z-1s4f5x4.txt",
+        "fetchedAt": "2026-12-17T06:01:43.190Z",
         "verbatimExcerpt": "786",
         "confidence": 1,
         "verified": true
@@ -596,13 +596,34 @@
       }
     },
     {
+      "benchmarkKey": "roboarena",
+      "modelSlug": "etherwm",
+      "metric": "elo",
+      "score": 81.79,
+      "successRate": null,
+      "rank": null,
+      "evaluatedAt": "2026-12-16",
+      "comparabilityFlag": "Extracted from arXiv abstract — unverified pending official benchmark confirmation.",
+      "benchmarkKind": "real",
+      "benchmarkName": "RoboArena",
+      "modelName": "EtherWM",
+      "provenance": {
+        "sourceKey": "arxiv-vla",
+        "url": "https://arxiv.org/abs/2612.26939",
+        "fetchedAt": "2026-12-17T06:01:08.635Z",
+        "verbatimExcerpt": "achieves a single-view score of 81.79 on WorldOracle-Core (AgiBot G2)",
+        "confidence": 0.7,
+        "verified": false
+      }
+    },
+    {
       "benchmarkKey": "robochallenge",
       "modelSlug": "robochallenge-robotera-era0",
       "metric": "success_rate",
       "score": 76.34166666666667,
       "successRate": 64.33,
       "rank": 1,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -610,8 +631,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "76.34166666666667",
         "confidence": 1,
         "verified": true
@@ -624,7 +645,7 @@
       "score": 72.24583333333334,
       "successRate": 62,
       "rank": 2,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -632,8 +653,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "72.24583333333334",
         "confidence": 1,
         "verified": true
@@ -646,7 +667,7 @@
       "score": 68.3375,
       "successRate": 51.67,
       "rank": 3,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -654,8 +675,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "68.3375",
         "confidence": 1,
         "verified": true
@@ -668,7 +689,7 @@
       "score": 67.1875,
       "successRate": 51,
       "rank": 4,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -676,8 +697,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "67.1875",
         "confidence": 1,
         "verified": true
@@ -690,7 +711,7 @@
       "score": 59.829166666666666,
       "successRate": 45,
       "rank": 5,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -698,8 +719,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "59.829166666666666",
         "confidence": 1,
         "verified": true
@@ -712,7 +733,7 @@
       "score": 61.8375,
       "successRate": 42.67,
       "rank": 6,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -720,8 +741,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "61.8375",
         "confidence": 1,
         "verified": true
@@ -734,7 +755,7 @@
       "score": 55.09583333333333,
       "successRate": 39.67,
       "rank": 7,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -742,8 +763,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "55.09583333333333",
         "confidence": 1,
         "verified": true
@@ -756,7 +777,7 @@
       "score": 49.079166666666666,
       "successRate": 37.33,
       "rank": 8,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -764,8 +785,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "49.079166666666666",
         "confidence": 1,
         "verified": true
@@ -778,7 +799,7 @@
       "score": 55.30433333333334,
       "successRate": 35.33,
       "rank": 9,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -786,8 +807,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "55.30433333333334",
         "confidence": 1,
         "verified": true
@@ -800,7 +821,7 @@
       "score": 46.4125,
       "successRate": 28.33,
       "rank": 10,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -808,8 +829,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "46.4125",
         "confidence": 1,
         "verified": true
@@ -822,7 +843,7 @@
       "score": 42.3375,
       "successRate": 25.67,
       "rank": 11,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -830,8 +851,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "42.3375",
         "confidence": 1,
         "verified": true
@@ -844,7 +865,7 @@
       "score": 34.75,
       "successRate": 21.33,
       "rank": 12,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -852,8 +873,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "34.75",
         "confidence": 1,
         "verified": true
@@ -866,7 +887,7 @@
       "score": 31.266666666666666,
       "successRate": 17.67,
       "rank": 13,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -874,8 +895,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "31.266666666666666",
         "confidence": 1,
         "verified": true
@@ -888,7 +909,7 @@
       "score": 28.8375,
       "successRate": 15,
       "rank": 14,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -896,8 +917,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "28.8375",
         "confidence": 1,
         "verified": true
@@ -910,7 +931,7 @@
       "score": 31.641666666666666,
       "successRate": 14.33,
       "rank": 15,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -918,8 +939,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "31.641666666666666",
         "confidence": 1,
         "verified": true
@@ -932,7 +953,7 @@
       "score": 28.391666666666666,
       "successRate": 13.33,
       "rank": 16,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -940,8 +961,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "28.391666666666666",
         "confidence": 1,
         "verified": true
@@ -954,7 +975,7 @@
       "score": 29.195833333333333,
       "successRate": 12.67,
       "rank": 17,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -962,8 +983,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "29.195833333333333",
         "confidence": 1,
         "verified": true
@@ -976,7 +997,7 @@
       "score": 21.833333333333332,
       "successRate": 11.67,
       "rank": 18,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -984,8 +1005,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "21.833333333333332",
         "confidence": 1,
         "verified": true
@@ -998,7 +1019,7 @@
       "score": 17.329166666666666,
       "successRate": 9,
       "rank": 19,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -1006,8 +1027,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "17.329166666666666",
         "confidence": 1,
         "verified": true
@@ -1020,7 +1041,7 @@
       "score": 20.216666666666665,
       "successRate": 9,
       "rank": 20,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -1028,8 +1049,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "20.216666666666665",
         "confidence": 1,
         "verified": true
@@ -1042,7 +1063,7 @@
       "score": 21.95,
       "successRate": 5,
       "rank": 21,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -1050,8 +1071,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "21.95",
         "confidence": 1,
         "verified": true
@@ -1064,7 +1085,7 @@
       "score": 8.6625,
       "successRate": 5,
       "rank": 22,
-      "evaluatedAt": "2026-12-16T06:01:10.546Z",
+      "evaluatedAt": "2026-12-17T06:01:36.263Z",
       "comparabilityFlag": "Original Table30 protocol. V2 uses a different set of tasks and scoring.",
       "benchmarkKind": "real",
       "benchmarkName": "RoboChallenge Table30",
@@ -1072,8 +1093,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.546Z-pw5s85.txt",
-        "fetchedAt": "2026-12-16T06:01:10.546Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.263Z-pw5s85.txt",
+        "fetchedAt": "2026-12-17T06:01:36.263Z",
         "verbatimExcerpt": "8.6625",
         "confidence": 1,
         "verified": true
@@ -1137,8 +1158,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "56.8",
         "confidence": 1,
         "verified": true
@@ -1159,8 +1180,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "54.4167",
         "confidence": 1,
         "verified": true
@@ -1181,8 +1202,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "45.0",
         "confidence": 1,
         "verified": true
@@ -1203,8 +1224,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "41.2667",
         "confidence": 1,
         "verified": true
@@ -1225,8 +1246,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "27.5833",
         "confidence": 1,
         "verified": true
@@ -1247,8 +1268,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "23.6333",
         "confidence": 1,
         "verified": true
@@ -1269,8 +1290,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "20.8167",
         "confidence": 1,
         "verified": true
@@ -1291,8 +1312,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "31.4833",
         "confidence": 1,
         "verified": true
@@ -1313,8 +1334,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "27.9333",
         "confidence": 1,
         "verified": true
@@ -1335,8 +1356,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "22.7333",
         "confidence": 1,
         "verified": true
@@ -1357,8 +1378,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "22.4",
         "confidence": 1,
         "verified": true
@@ -1379,8 +1400,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "21.85",
         "confidence": 1,
         "verified": true
@@ -1401,8 +1422,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "18.7167",
         "confidence": 1,
         "verified": true
@@ -1423,8 +1444,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "19.2",
         "confidence": 1,
         "verified": true
@@ -1445,8 +1466,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "13.4333",
         "confidence": 1,
         "verified": true
@@ -1467,8 +1488,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "16.3667",
         "confidence": 1,
         "verified": true
@@ -1489,8 +1510,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "13.8667",
         "confidence": 1,
         "verified": true
@@ -1511,8 +1532,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "20.05",
         "confidence": 1,
         "verified": true
@@ -1533,8 +1554,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "14.9",
         "confidence": 1,
         "verified": true
@@ -1555,8 +1576,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "12.7167",
         "confidence": 1,
         "verified": true
@@ -1577,8 +1598,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "13.0",
         "confidence": 1,
         "verified": true
@@ -1599,8 +1620,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "11.5667",
         "confidence": 1,
         "verified": true
@@ -1621,8 +1642,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "12.85",
         "confidence": 1,
         "verified": true
@@ -1643,8 +1664,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "12.3333",
         "confidence": 1,
         "verified": true
@@ -1665,8 +1686,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "7.95",
         "confidence": 1,
         "verified": true
@@ -1687,8 +1708,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "16.1167",
         "confidence": 1,
         "verified": true
@@ -1709,8 +1730,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "8.8333",
         "confidence": 1,
         "verified": true
@@ -1731,8 +1752,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "10.2833",
         "confidence": 1,
         "verified": true
@@ -1753,9 +1774,31 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "9.5833",
+        "confidence": 1,
+        "verified": true
+      }
+    },
+    {
+      "benchmarkKey": "robochallenge-table30-v2",
+      "modelSlug": "robochallenge-pan-yuhao-pi05-arx5-wsp",
+      "metric": "success_rate",
+      "score": 9.2,
+      "successRate": 5,
+      "rank": 30,
+      "evaluatedAt": "2026-12-16",
+      "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
+      "benchmarkKind": "real",
+      "benchmarkName": "RoboChallenge Table30 V2",
+      "modelName": "pi05_arx5_wsp",
+      "provenance": {
+        "sourceKey": "robochallenge",
+        "url": "https://robochallenge.ai/challenges",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
+        "verbatimExcerpt": "9.2",
         "confidence": 1,
         "verified": true
       }
@@ -1766,7 +1809,7 @@
       "metric": "success_rate",
       "score": 7.25,
       "successRate": 4,
-      "rank": 30,
+      "rank": 31,
       "evaluatedAt": "2026-05-15",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1775,8 +1818,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "7.25",
         "confidence": 1,
         "verified": true
@@ -1788,7 +1831,7 @@
       "metric": "success_rate",
       "score": 8.4167,
       "successRate": 3.67,
-      "rank": 31,
+      "rank": 32,
       "evaluatedAt": "2026-06-30",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1797,8 +1840,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "8.4167",
         "confidence": 1,
         "verified": true
@@ -1810,7 +1853,7 @@
       "metric": "success_rate",
       "score": 15.2667,
       "successRate": 3.33,
-      "rank": 32,
+      "rank": 33,
       "evaluatedAt": "2026-11-10",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1819,8 +1862,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "15.2667",
         "confidence": 1,
         "verified": true
@@ -1832,7 +1875,7 @@
       "metric": "success_rate",
       "score": 6.2833,
       "successRate": 3.33,
-      "rank": 33,
+      "rank": 34,
       "evaluatedAt": "2026-05-11",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1841,8 +1884,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "6.2833",
         "confidence": 1,
         "verified": true
@@ -1854,7 +1897,7 @@
       "metric": "success_rate",
       "score": 10.1,
       "successRate": 3,
-      "rank": 34,
+      "rank": 35,
       "evaluatedAt": "2026-04-24",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1863,8 +1906,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "10.1",
         "confidence": 1,
         "verified": true
@@ -1876,7 +1919,7 @@
       "metric": "success_rate",
       "score": 5.5333,
       "successRate": 3,
-      "rank": 35,
+      "rank": 36,
       "evaluatedAt": "2026-09-09",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1885,8 +1928,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "5.5333",
         "confidence": 1,
         "verified": true
@@ -1898,7 +1941,7 @@
       "metric": "success_rate",
       "score": 7.8167,
       "successRate": 2.67,
-      "rank": 36,
+      "rank": 37,
       "evaluatedAt": "2026-11-09",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1907,8 +1950,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "7.8167",
         "confidence": 1,
         "verified": true
@@ -1920,7 +1963,7 @@
       "metric": "success_rate",
       "score": 3.8833,
       "successRate": 2.33,
-      "rank": 37,
+      "rank": 38,
       "evaluatedAt": "2026-11-03",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1929,8 +1972,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "3.8833",
         "confidence": 1,
         "verified": true
@@ -1942,7 +1985,7 @@
       "metric": "success_rate",
       "score": 8.6833,
       "successRate": 2,
-      "rank": 38,
+      "rank": 39,
       "evaluatedAt": "2026-09-03",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1951,8 +1994,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "8.6833",
         "confidence": 1,
         "verified": true
@@ -1964,7 +2007,7 @@
       "metric": "success_rate",
       "score": 5.9167,
       "successRate": 2,
-      "rank": 39,
+      "rank": 40,
       "evaluatedAt": "2026-09-04",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1973,8 +2016,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "5.9167",
         "confidence": 1,
         "verified": true
@@ -1986,7 +2029,7 @@
       "metric": "success_rate",
       "score": 5.4167,
       "successRate": 2,
-      "rank": 40,
+      "rank": 41,
       "evaluatedAt": "2026-05-13",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -1995,8 +2038,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "5.4167",
         "confidence": 1,
         "verified": true
@@ -2008,7 +2051,7 @@
       "metric": "success_rate",
       "score": 5.1167,
       "successRate": 2,
-      "rank": 41,
+      "rank": 42,
       "evaluatedAt": "2026-04-24",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2017,8 +2060,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "5.1167",
         "confidence": 1,
         "verified": true
@@ -2030,7 +2073,7 @@
       "metric": "success_rate",
       "score": 4.05,
       "successRate": 1.67,
-      "rank": 42,
+      "rank": 43,
       "evaluatedAt": "2026-05-12",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2039,8 +2082,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "4.05",
         "confidence": 1,
         "verified": true
@@ -2052,7 +2095,7 @@
       "metric": "success_rate",
       "score": 2.3333,
       "successRate": 1.33,
-      "rank": 43,
+      "rank": 44,
       "evaluatedAt": "2026-11-02",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2061,8 +2104,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "2.3333",
         "confidence": 1,
         "verified": true
@@ -2074,7 +2117,7 @@
       "metric": "success_rate",
       "score": 1.5167,
       "successRate": 1,
-      "rank": 44,
+      "rank": 45,
       "evaluatedAt": "2026-07-07",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2083,8 +2126,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "1.5167",
         "confidence": 1,
         "verified": true
@@ -2096,7 +2139,7 @@
       "metric": "success_rate",
       "score": 4.35,
       "successRate": 0.67,
-      "rank": 45,
+      "rank": 46,
       "evaluatedAt": "2026-11-11",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2105,8 +2148,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "4.35",
         "confidence": 1,
         "verified": true
@@ -2118,7 +2161,7 @@
       "metric": "success_rate",
       "score": 3.2167,
       "successRate": 0.67,
-      "rank": 46,
+      "rank": 47,
       "evaluatedAt": "2026-05-14",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2127,8 +2170,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "3.2167",
         "confidence": 1,
         "verified": true
@@ -2140,7 +2183,7 @@
       "metric": "success_rate",
       "score": 4.2167,
       "successRate": 0.33,
-      "rank": 47,
+      "rank": 48,
       "evaluatedAt": "2026-05-15",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2149,8 +2192,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "4.2167",
         "confidence": 1,
         "verified": true
@@ -2162,7 +2205,7 @@
       "metric": "success_rate",
       "score": 2.9667,
       "successRate": 0,
-      "rank": 48,
+      "rank": 49,
       "evaluatedAt": "2026-05-12",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2171,8 +2214,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "2.9667",
         "confidence": 1,
         "verified": true
@@ -2184,7 +2227,7 @@
       "metric": "success_rate",
       "score": 2.6,
       "successRate": 0,
-      "rank": 49,
+      "rank": 50,
       "evaluatedAt": "2026-05-11",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2193,8 +2236,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "2.6",
         "confidence": 1,
         "verified": true
@@ -2206,7 +2249,7 @@
       "metric": "success_rate",
       "score": 2.5333,
       "successRate": 0,
-      "rank": 50,
+      "rank": 51,
       "evaluatedAt": "2026-05-07",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2215,8 +2258,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "2.5333",
         "confidence": 1,
         "verified": true
@@ -2228,7 +2271,7 @@
       "metric": "success_rate",
       "score": 1.9167,
       "successRate": 0,
-      "rank": 51,
+      "rank": 52,
       "evaluatedAt": "2026-04-23",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2237,8 +2280,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "1.9167",
         "confidence": 1,
         "verified": true
@@ -2250,7 +2293,7 @@
       "metric": "success_rate",
       "score": 1.4167,
       "successRate": 0,
-      "rank": 52,
+      "rank": 53,
       "evaluatedAt": "2026-07-28",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2259,8 +2302,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "1.4167",
         "confidence": 1,
         "verified": true
@@ -2272,7 +2315,7 @@
       "metric": "success_rate",
       "score": 1.15,
       "successRate": 0,
-      "rank": 53,
+      "rank": 54,
       "evaluatedAt": "2026-07-15",
       "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
       "benchmarkKind": "real",
@@ -2281,31 +2324,9 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "1.15",
-        "confidence": 1,
-        "verified": true
-      }
-    },
-    {
-      "benchmarkKey": "robochallenge-table30-v2",
-      "modelSlug": "robochallenge-pan-yuhao-pi05-arx5-wsp",
-      "metric": "success_rate",
-      "score": 0.9167,
-      "successRate": 0,
-      "rank": 54,
-      "evaluatedAt": "2026-12-15",
-      "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
-      "benchmarkKind": "real",
-      "benchmarkName": "RoboChallenge Table30 V2",
-      "modelName": "pi05_arx5_wsp",
-      "provenance": {
-        "sourceKey": "robochallenge",
-        "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
-        "verbatimExcerpt": "0.9167",
         "confidence": 1,
         "verified": true
       }
@@ -2347,8 +2368,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.7333",
         "confidence": 1,
         "verified": true
@@ -2369,8 +2390,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.7",
         "confidence": 1,
         "verified": true
@@ -2391,8 +2412,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.3667",
         "confidence": 1,
         "verified": true
@@ -2413,8 +2434,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.2",
         "confidence": 1,
         "verified": true
@@ -2435,8 +2456,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.1833",
         "confidence": 1,
         "verified": true
@@ -2457,8 +2478,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.1667",
         "confidence": 1,
         "verified": true
@@ -2479,8 +2500,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.1667",
         "confidence": 1,
         "verified": true
@@ -2501,8 +2522,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.0",
         "confidence": 1,
         "verified": true
@@ -2523,8 +2544,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.0",
         "confidence": 1,
         "verified": true
@@ -2545,8 +2566,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.0",
         "confidence": 1,
         "verified": true
@@ -2567,8 +2588,8 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.0",
         "confidence": 1,
         "verified": true
@@ -2589,8 +2610,30 @@
       "provenance": {
         "sourceKey": "robochallenge",
         "url": "https://robochallenge.ai/challenges",
-        "snapshotKey": "robochallenge/2026-12-16T06:01:10.685Z-1cleet3.txt",
-        "fetchedAt": "2026-12-16T06:01:10.685Z",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
+        "verbatimExcerpt": "0.0",
+        "confidence": 1,
+        "verified": true
+      }
+    },
+    {
+      "benchmarkKey": "robochallenge-table30-v2",
+      "modelSlug": "robochallenge-yuhao-chen-egoxr",
+      "metric": "success_rate",
+      "score": 0,
+      "successRate": 0,
+      "rank": 67,
+      "evaluatedAt": "2026-12-16",
+      "comparabilityFlag": "Table30 V2 uses an updated set of tasks, robots and scoring protocol.",
+      "benchmarkKind": "real",
+      "benchmarkName": "RoboChallenge Table30 V2",
+      "modelName": "EgoXR",
+      "provenance": {
+        "sourceKey": "robochallenge",
+        "url": "https://robochallenge.ai/challenges",
+        "snapshotKey": "robochallenge/2026-12-17T06:01:36.457Z-1cleet3.txt",
+        "fetchedAt": "2026-12-17T06:01:36.457Z",
         "verbatimExcerpt": "0.0",
         "confidence": 1,
         "verified": true
@@ -3178,6 +3221,27 @@
         "url": "https://arxiv.org/abs/2611.40464",
         "fetchedAt": "2026-12-01T06:00:37.781Z",
         "verbatimExcerpt": "achieves a success rate of 74.8% on LIBERO-Plus",
+        "confidence": 0.7,
+        "verified": false
+      }
+    },
+    {
+      "benchmarkKey": "libero",
+      "modelSlug": "streamrua",
+      "metric": "success_rate",
+      "score": null,
+      "successRate": 63.8,
+      "rank": null,
+      "evaluatedAt": "2026-12-16",
+      "comparabilityFlag": "Extracted from arXiv abstract — unverified pending official benchmark confirmation.",
+      "benchmarkKind": "sim",
+      "benchmarkName": "LIBERO",
+      "modelName": "StreamRUA",
+      "provenance": {
+        "sourceKey": "arxiv-vla",
+        "url": "https://arxiv.org/abs/2612.26902",
+        "fetchedAt": "2026-12-17T06:01:24.561Z",
+        "verbatimExcerpt": "63.8% on LIBERO-PRO (80 tasks, 25.7 s)",
         "confidence": 0.7,
         "verified": false
       }
