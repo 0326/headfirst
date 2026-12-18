@@ -2,12 +2,144 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-16-openai-skydive-ptw380_1",
-      "heatScore": 1215,
-      "sourceCount": 2,
+      "storyKey": "st-2026-12-17-赛力斯-airob-1mnzjq4_",
+      "heatScore": 1364,
+      "sourceCount": 3,
       "t1Count": 0,
       "maxScore": 78,
-      "latestPublishedAt": "2026-12-17T02:22:57.000Z",
+      "latestPublishedAt": "2026-12-18T00:30:11.000Z",
+      "lead": {
+        "id": 29190,
+        "urlHash": "u_1mnzjq4_15myomk",
+        "url": "https://www.ithome.com/1/043/534.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+        "rawBody": "IT之家 12 月 17 日消息，在今日的 2026 火山引擎 FORCE 原动力大会 AI+ 具身智能论坛上，赛力斯 AIROB 首款消费级四足机器人 Brio 首次亮相。Brio 定位“全能物理 AI 助手”，采用类似机器狗的造型，底部为轮足设计，头部有两个用于显示眼睛的小屏幕，可以进行语音对话、显示表情。据官方介绍，Brio 能够自主参与生活，管理好自身的状态，适应真实的物理世界，主动参与具体事务。Brio 还可以主动建立关系，在被授权的前提下留存共同的记忆，甚至反馈校准与人的相处分寸。出门在外，它是世界探索的驴友，提供路线，建议沿途讲解风景。在工作和个人事务中，它是个人的成长助理，记得住事情，能够适时提醒，临时改期也能听懂取舍，自动为你更新安排。运动时，他又是你的运动健康搭档，跟得上配速；在夜跑的时候是安全守卫者。夜幕降临了，他是孩子的睡前故事专家，顺着小孩的好奇心调整节奏，对答如流。居家日常里，他还是全天候家庭哨兵，留意异常、及时提醒。AIROB 与火山引擎共同打造了 Brio 的体验，宣称联手攻克了四大工程命题：接得住：豆包大模型提供多模态理解推理，并通过端云协同拆解，执行复杂任务。会判断：采用端云分工，端侧负责现场感知状态，状态维护、动作执行和状态回传，并把运动控制在本地的。一旦端侧确认触发条件，满足请求，就会交给火山引擎的云端大脑。懂分寸：在相处中读懂家人的偏好，该安静的时候不打扰了，需要的时候再上前配合。8 种可养成的性格，让风格更贴合家庭的气质。敢信任：Brio 立下了五条隐私红线，包括不偷听闲聊、不默认保存记忆、授权前置、高敏信息（比如银行卡密码）等直接拒绝记忆、所有的记忆随时可删。IT之家从大会了解到，Brio 机器人的发布时间暂未公布，配置信息也没有公开。赛力斯于 12 月 14 日官宣了物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。赛力斯称，要把经过整车验证的工程能力迁移到更多机器人形态上，持续打造能长期与人共处的下一代智能体。目前，AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b5a7f3ab-9f6a-4706-b1e6-9834f1f00e84.jpg",
+        "titleZh": "赛力斯AIROB首款消费级四足机器人Brio首秀，搭载豆包大模型",
+        "summaryZh": "赛力斯AIROB在火山引擎FORCE大会首次亮相消费级轮足机器人Brio，定位“全能物理 AI 助手”，支持语音对话、表情显示与家庭陪伴。其采用端云协同架构，由豆包大模型负责多模态理解，端侧负责运动控制，并承诺五条隐私红线。",
+        "reasonZh": "这是赛力斯从整车工程能力向消费级机器人延伸的首个产品形态，端云分工与隐私设计思路对关注家用机器人落地的消费者和从业者都有参考价值。",
+        "titleEn": "Seres AIROB Debuts Brio, Its First Consumer Quadruped Robot Powered by Doubao Model",
+        "summaryEn": "Seres' AIROB brand unveiled Brio, a consumer wheeled-legged quadruped robot positioned as an 'all-around physical AI assistant' with voice interaction and expressive displays. It uses an edge-cloud split with the Doubao model for multimodal reasoning and local motion control, and pledges five privacy red lines.",
+        "tags": [
+          "消费级机器人",
+          "四足机器人",
+          "豆包大模型",
+          "端云协同"
+        ],
+        "entities": [
+          "赛力斯",
+          "AIROB",
+          "Brio",
+          "豆包"
+        ],
+        "aiScore": 78,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-17-赛力斯-airob-1mnzjq4_",
+        "heatScore": 1157,
+        "publishedAt": "2026-12-17T08:27:02.000Z",
+        "fetchedAt": "2026-12-17T12:00:22.644Z",
+        "enrichedAt": "2026-12-17T09:01:30.517Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 29190,
+          "url": "https://www.ithome.com/1/043/534.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "赛力斯AIROB首款消费级四足机器人Brio首秀，搭载豆包大模型",
+          "rawTitle": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+          "aiScore": 78,
+          "publishedAt": "2026-12-17T08:27:02.000Z"
+        },
+        {
+          "id": 29889,
+          "url": "https://www.qbitai.com/2026/12/517780.html",
+          "sourceName": "量子位",
+          "sourceTier": "T2",
+          "titleZh": "赛力斯AIROB消费级四足机器人Brio首次公开亮相",
+          "rawTitle": "AIROB消费级四足机器人Brio首次公开亮相",
+          "aiScore": 62,
+          "publishedAt": "2026-12-17T09:49:46.000Z"
+        },
+        {
+          "id": 30387,
+          "url": "https://www.ifanr.com/1702325",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "赛力斯首款消费级机器狗Brio亮相，搭载豆包大模型",
+          "rawTitle": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "aiScore": 58,
+          "publishedAt": "2026-12-18T00:30:11.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-宾夕法尼亚大学-人工肌肉-mhjsir_1",
+      "heatScore": 1054,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-18T04:18:00.000Z",
+      "lead": {
+        "id": 30683,
+        "urlHash": "u_mhjsir_1etue81",
+        "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots",
+        "sourceKey": "newatlas-robotics",
+        "sourceName": "New Atlas",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "New artificial muscles could finally give robots a human touch",
+        "rawBody": "Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and regulate their own contractions, giving robots the ability to perform delicate, coordinated movements.Continue ReadingCategory: Robotics, EngineeringTags: University of Pennsylvania, Artificial Muscles",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/1e28559/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg",
+        "titleZh": "宾大研发自感知人工肌肉，可自主调节收缩实现精细动作",
+        "summaryZh": "美国宾夕法尼亚大学科学家开发出能感知并调节自身收缩的人工肌肉，让机器人有望完成细腻、协调的动作。该技术被视为赋予机器人“人类触感”的关键一步。",
+        "reasonZh": "对机器人工程师而言，自感知人工肌肉为灵巧操作与柔顺控制提供了新硬件路径，值得关注其后续真机验证。",
+        "titleEn": "Self-sensing artificial muscles could give robots a human touch",
+        "summaryEn": "Researchers at the University of Pennsylvania have developed artificial muscles that can sense and regulate their own contractions, potentially enabling robots to perform delicate, coordinated movements.",
+        "tags": [
+          "人工肌肉",
+          "软体机器人",
+          "传感器",
+          "灵巧操作"
+        ],
+        "entities": [
+          "宾夕法尼亚大学",
+          "人工肌肉"
+        ],
+        "aiScore": 76,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-18-宾夕法尼亚大学-人工肌肉-mhjsir_1",
+        "heatScore": 1129,
+        "publishedAt": "2026-12-18T04:18:00.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.731Z",
+        "enrichedAt": "2026-12-18T05:01:11.631Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 30683,
+          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots",
+          "sourceName": "New Atlas",
+          "sourceTier": "T2",
+          "titleZh": "宾大研发自感知人工肌肉，可自主调节收缩实现精细动作",
+          "rawTitle": "New artificial muscles could finally give robots a human touch",
+          "aiScore": 76,
+          "publishedAt": "2026-12-18T04:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-16-openai-skydive-ptw380_1",
+      "heatScore": 1052,
+      "sourceCount": 4,
+      "t1Count": 0,
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-17T09:34:39.000Z",
       "lead": {
         "id": 28037,
         "urlHash": "u_ptw380_1pmrw9y",
@@ -55,6 +187,16 @@
           "publishedAt": "2026-12-16T07:08:00.000Z"
         },
         {
+          "id": 29488,
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wanMtZkdmVzFMdU14UXppRVhoNzh3YUxRNnRhZHZ6cWVSYVVZNktXaEt1YWhxR0ZtbV9DSUJiN29XSlgwXzQxbmltb3A?oc=5",
+          "sourceName": "凤凰网科技",
+          "sourceTier": "T2",
+          "titleZh": "OpenAI电脑操作AI工具Skydive破圈控制宇树机器人",
+          "rawTitle": "OpenAI电脑操作AI工具Skydive破圈控制宇树机器人",
+          "aiScore": 72,
+          "publishedAt": "2026-12-17T02:29:42.000Z"
+        },
+        {
           "id": 28745,
           "url": "https://www.ithome.com/1/043/240.htm",
           "sourceName": "IT之家",
@@ -63,513 +205,411 @@
           "rawTitle": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
           "aiScore": 70,
           "publishedAt": "2026-12-17T02:22:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-自变量机器人-xrzero-g1-17cmxtb_",
-      "heatScore": 1132,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 88,
-      "latestPublishedAt": "2026-12-17T03:00:46.000Z",
-      "lead": {
-        "id": 28810,
-        "urlHash": "u_17cmxtb_1gom20h",
-        "url": "https://www.ifanr.com/1702040",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
-        "sourceTier": "T2",
-        "category": "firsthand",
-        "rawTitle": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-        "rawBody": "看过《环太平洋》的男生，大概都憧憬过成为机甲驾驶员：站在驾驶舱里套上联动装置，抬手、迈步、挥拳，外面的巨型机甲就一比一跟着动作。 现实里教机器人干活，也一直是用类似的方式。只不过打的不是怪兽，是叠毛巾、拉窗帘和分快递等。一套真机采集工位八九十万，熟练师傅泡一天，能用的轨迹也就两三个小时，市场报价冲到 500 到 1000 元一小时。 然而让具身厂商更血压飙升的是，这些数据换个本体就白搭。比如要换一台臂长不同的机器人，硬盘里上千小时的数据基本只能吃灰。 于是行业开始往无本体采集（Robot-Free）狂卷，斯坦福 UMI、Sunday Robotics 的 200 美元手套、英伟达的两万小时人类视频，都是让人戴设备直接干活录数据。 听着是省事了，真上手全是坑。 过去大多方案只敢守在桌边抓杯子，人一走动、弯腰或被遮挡，轨迹立马飘，最后还得搬真机数据救火。 今天，自变量机器人发布了新一代全身移动操作方案 XRZero-G1，就试图从根上解决这个难题：在目标任务的后训练阶段，如果不依赖真机演示，单靠人类穿戴便携设备录下的动作，能不能真正训练出在不同机器人身上都能执行的全身移动操作策略？ 结果还真能，而且比不少人想的还要能打。 自变量一口气准备了 18 项真实任务、做了 740 次真机测试。像插电源、擦白板这类考验手感的活儿，平均成功率直接干到 80.0%，是目前主流方案的两倍。 叠毛巾、拧瓶盖、插花这些桌面家务更夸张，6 项任务分别部署在三款体型各异的机器人上，平均成功率冲到 93.3%，其中三项直接拿了满分。就算是铺床、推车、拉窗帘这些最容易翻车的任务，配合少量人类纠错演示也能做到 63.75%，差不多是英伟达和 Physical Intelligence 同类开源模型常规数据基线的两倍。 ▲一份人类无本体演示数据，经后训练后零样本部署到轮式双臂 QUANTA X1 Pro、轮式人形 QUANTA X2 与桌面平台 TeleTwin Desktop。 今年 6 月开源上一代 XRZero-G0 时，自变量还得按 10:1 掺真机数据校准偏差。才过去半年，XRZero-G1 就在目标任务上甩开了真机演示。 一段没有真机参与的人类动作，究竟是怎么一步步变成不同机器人的通用技能的？ 相关链接 代码与回放评估工具：https://github.com/X-Square-Robot/XRZero-G1 QUANXTA Zero 硬件主页：https://x2robot.com/pages/quanxtazero 给人类装上「赛博蟹钳」，指尖的「手感」也能拷给机器人 好莱坞拍《阿凡达》做动捕，演员得待在架满光学相机的摄影棚里，可真采家务数据，谁愿意让你在客厅搭棚子，要弄无数个样板间成本也太高了。 自变量的新套件 QUANXTA Zero-G1 砍掉外部基站，只留一条无线视觉惯性里程计（VIO）头带和一对双手持追踪夹爪。 采集员戴上就能在公寓、商超里随便走动、下蹲、推车，一次就把同一条全身轨迹录进去，而实测移动任务采集速度达到真机遥操作的 2 倍。 ▲ QUANXTA Zero-G1 无线便携采集套件：VIO 头带搭配双手持追踪夹爪，无需外部基站。 9 类任务近百条轨迹测下来，G1 头部平均误差做到 1.44 毫米，双手降到 3.75 毫米。在 6 类双手操作任务汇总帧中，98.73% 的操作帧双手误差同时控制在 1 厘米内。 更关键的是它不会抽风，超 5 厘米的严重飘移帧，老款 2.8 万帧出了 56 帧，新款 3.3 万帧只出了 1 帧，异常率跌到上一个版本的 1/67。手机插拔最容易挡视线，老款误差飘到近 3 厘米，G1 硬把左右手误差按回 1.72 和 1.75 毫米。 可光靠眼睛看准，很多精细活照样抓瞎。你想想平时摸黑给床头插头找插座时，人靠的是指尖那一下卡顿和阻力来定位。为了把这份「手感」量化成数据，G1 在同一副夹爪上设计了两款可替换钳口：分布式指尖触觉钳口负责记录压力分布与打滑苗头，内联六维力/力矩钳口嵌进受力路径，直接测出三轴推拉力和扭力。 ▲ 同一套 VIO 夹爪主体可按任务切换分布式指尖触觉钳口（左）与内联六维力/力矩钳口（右）。 先查清训崩模型的「真凶」，再把众包素材洗成标准教材 按惯性思维，精度做到毫米级、触觉也装齐了，数…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797462590499-1.jpg",
-        "titleZh": "自变量发布XRZero-G1：零真机数据训练全身移动操作，成功率最高93.3%",
-        "summaryZh": "自变量机器人发布新一代全身移动操作方案XRZero-G1，配套无线VIO头带与双手持追踪夹爪采集人类动作，无需真机演示即可后训练出跨本体通用策略。在18项真实任务、740次真机测试中，桌面家务平均成功率93.3%，插电源等精细任务达80.0%，约为主流方案两倍。",
-        "reasonZh": "无本体数据采集与跨本体迁移是当前具身智能降本增效的关键瓶颈，该方案给出可复现的开源代码与量化实测结果，对机器人工程师评估数据采集路线有直接参考价值。",
-        "titleEn": "X Square Robot Releases XRZero-G1: Zero Real-Robot Data for Whole-Body Mobile Manipulation, Up to 93.3% Success",
-        "summaryEn": "X Square Robot unveiled XRZero-G1, a whole-body mobile manipulation scheme that post-trains policies from human wearable-captured data without real-robot demonstrations, using a wireless VIO headband and handheld tracking grippers. Across 18 real tasks and 740 robot trials, it reached 93.3% average success on tabletop chores and 80.0% on fine tasks like plugging in power, roughly double mainstream baselines.",
-        "tags": [
-          "具身智能",
-          "无本体采集",
-          "全身移动操作",
-          "开源"
-        ],
-        "entities": [
-          "自变量机器人",
-          "XRZero-G1",
-          "QUANXTA Zero-G1",
-          "QUANTA X2"
-        ],
-        "aiScore": 88,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-17-自变量机器人-xrzero-g1-17cmxtb_",
-        "heatScore": 1260,
-        "publishedAt": "2026-12-17T03:00:46.000Z",
-        "fetchedAt": "2026-12-17T07:00:24.411Z",
-        "enrichedAt": "2026-12-17T04:01:19.817Z",
-        "manualOverride": false
-      },
-      "coverage": [
+        },
         {
-          "id": 28810,
-          "url": "https://www.ifanr.com/1702040",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "自变量发布XRZero-G1：零真机数据训练全身移动操作，成功率最高93.3%",
-          "rawTitle": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-          "aiScore": 88,
-          "publishedAt": "2026-12-17T03:00:46.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-physical-intelligence-1fbs03j_",
-      "heatScore": 1040,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 88,
-      "latestPublishedAt": "2026-12-16T23:59:06.000Z",
-      "lead": {
-        "id": 28856,
-        "urlHash": "u_1fbs03j_21qhue",
-        "url": "https://www.qbitai.com/2026/12/517636.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
-        "sourceTier": "T2",
-        "category": "model",
-        "rawTitle": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-        "rawBody": "任务时间跨度提升10倍",
-        "imageUrl": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-        "titleZh": "PI发布π₁机器人模型：以Qwen为底座，任务时长提升10倍",
-        "summaryZh": "PI推出新一代机器人模型π₁，以Qwen为底座，任务时间跨度较此前提升10倍，延续“大睡理论”路线。该模型面向长时程机器人操作任务，具体实测数据与开放情况原文未披露。",
-        "reasonZh": "对具身智能研究者而言，这是头部团队在长时程VLA/机器人策略上的重要进展，值得关注其底座选型与长任务能力。",
-        "titleEn": "Physical Intelligence Releases π₁ Robot Model Built on Qwen, 10x Longer Task Horizon",
-        "summaryEn": "Physical Intelligence unveiled π₁, a robot model built on Qwen that extends task time horizon by 10x, continuing its 'big sleep' theory approach. It targets long-horizon robotic manipulation; detailed benchmarks and availability were not disclosed in the source.",
-        "tags": [
-          "VLA",
-          "机器人策略",
-          "长时程任务",
-          "Qwen"
-        ],
-        "entities": [
-          "Physical Intelligence",
-          "π₁",
-          "Qwen"
-        ],
-        "aiScore": 88,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-17-physical-intelligence-1fbs03j_",
-        "heatScore": 1127,
-        "publishedAt": "2026-12-16T23:59:06.000Z",
-        "fetchedAt": "2026-12-17T05:00:24.391Z",
-        "enrichedAt": "2026-12-17T05:01:24.043Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28856,
-          "url": "https://www.qbitai.com/2026/12/517636.html",
+          "id": 29297,
+          "url": "https://www.qbitai.com/2026/12/517765.html",
           "sourceName": "量子位",
           "sourceTier": "T2",
-          "titleZh": "PI发布π₁机器人模型：以Qwen为底座，任务时长提升10倍",
-          "rawTitle": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-          "aiScore": 88,
-          "publishedAt": "2026-12-16T23:59:06.000Z"
+          "titleZh": "OpenAI Skydive闯入具身智能，量子位称宇树是“大睡理论”面壁人",
+          "rawTitle": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+          "aiScore": 62,
+          "publishedAt": "2026-12-17T09:34:39.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-17-上海市商务委-外骨骼机器人-1m05gsx_",
-      "heatScore": 982,
+      "storyKey": "st-2026-12-18-小鹏-图灵芯片-1v7elfc_",
+      "heatScore": 1008,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 66,
-      "latestPublishedAt": "2026-12-17T06:07:09.000Z",
+      "latestPublishedAt": "2026-12-18T06:39:00.000Z",
       "lead": {
-        "id": 29036,
-        "urlHash": "u_1m05gsx_1iimpox",
-        "url": "https://www.ithome.com/1/043/366.htm",
+        "id": 30879,
+        "urlHash": "u_1v7elfc_7qc5hy",
+        "url": "https://www.ithome.com/1/044/003.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
-        "rawBody": "IT之家 12 月 17 日消息，上海市商务委等多部门印发《加快上海市“人工智能 + 消费”发展行动方案（2026-2028 年）》，并于今天（17 日）下午发布。其中提出，培育具身智能机器人消费。支持研发具备多模态感知和场景自适应解决能力的具身机器人，建设一批智能机器人的展示、体验、实训和销售中心，提升智能机器人等渗透率。其中还提到，开放真实应用场景，推动机器人在复杂应用场景测试。面向“一老一小”等重点人群，推动人工智能赋能居家养老智能调度，加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用，提升情感陪伴、健康监测、移位助行、智慧家务等能力。将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围。IT之家从《方案》获悉，其中还提出增加人工智能产品供给。加速推动多模态智能体与 AI 手机、服务器、消费级机器人、AI 眼镜等智能终端深度融合应用，在车载、穿戴、陪伴、视听、家居等领域培育新型消费终端产品，推广智能全屋定制等新模式。提升人工智能电脑、人工智能手机等产品全球市占率，打响具有全球影响力的“上海终端品牌”。《方案》提出，支持智能网联汽车发展，带动智能化车载终端消费。加快推动 L3、L4 级自动驾驶汽车量产应用，支持打造智能出租、智能重卡、智能公交等应用场景。鼓励人工智能品牌企业在上海设立相关主体。",
+        "rawTitle": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
+        "rawBody": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的与众 09 同样搭载了图灵芯片。另有小鹏人士透露，除了大众，小鹏也一直在寻找其他的外部客户，车企、具身智能公司都是它的目标客户。2026 年云栖大会上，小鹏官宣与斑马智能达成合作，联合打造 AI 座舱端侧大模型方案。知情人士透露，这就是小鹏图灵芯片的外供方案，双方正合作洽谈外部车企客户。“小鹏汽车自己的座舱模型，还是自研方案。”延伸阅读据小鹏官方披露，图灵芯片定位端侧 AI 推理，单颗有效算力 750TOPS，搭载 40 核处理器与自研 NPU，可支持最高 300 亿参数的端侧大模型；该芯片于 2024 年 8 月宣布流片成功，2025 年三季度量产上车。截至 2026 年 3 月，图灵芯片累计出货量已超 20 万片，小鹏预计二季度起全系车型完成切换，全年出货目标接近 100 万片。其 Robotaxi 搭载 4 颗图灵芯片，整车有效算力达 3000TOPS。大众与小鹏联合开发的首款车型与众 08 于 2026 年 3 月量产下线，第二款车型与众 09 于 2026 年 4 月发布、下半年上市；大众自 2023 年起成为小鹏股东。斑马智行成立于 2015 年，由上汽集团与阿里巴巴共同投资，2016 年推出首款互联网汽车荣威 RX5。此前蔚来已将芯片业务拆分为神玑科技，2026 年 2 月完成首轮 22.57 亿元融资；理想也于 2026 年下半年拆分马赫芯片。",
         "imageUrl": null,
-        "titleZh": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴",
-        "summaryZh": "上海发布“人工智能+消费”行动方案，提出培育具身智能机器人消费，建设展示体验与销售中心，并推动养老、陪伴机器人落地。方案明确将外骨骼机器人等智能康复辅具纳入以旧换新补贴范围。",
-        "reasonZh": "对消费级外骨骼与康复辅具厂商而言，这是明确的政策补贴信号，有助于降低用户购买门槛并加速产品进入家庭与养老场景。",
-        "titleEn": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
-        "summaryEn": "IT之家 12 月 17 日消息，上海市商务委等多部门印发《加快上海市“人工智能 + 消费”发展行动方案（2026-2028 年）》，并于今天（17 日）下午发布。其中提出，培育具身智能机器人消费。支持研发具备多模态感知和场景自适应解决能力的具身机器人，建设一批智能机器人的展示、体验、实训和销售中心，提升智能机器人等渗透率。其中还提到，开放真实应用场景，推动机器人在复杂应用场景测试。面向“一老一小”等重点人群，推动人工智能赋能居家养老智能调度，加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用，提升情…",
+        "titleZh": "小鹏拆分图灵芯片成立极睿智芯，拟对外供货车企与机器人公司",
+        "summaryZh": "小鹏将自研图灵芯片业务拆分为独立公司极睿智芯并计划引入外部融资，图灵芯片单颗有效算力750TOPS，已搭载于小鹏IRON人形机器人和大众车型。小鹏正寻找车企与具身智能公司等外部客户，并与斑马智能合作推进座舱端侧大模型外供方案。",
+        "reasonZh": "端侧AI芯片外供机器人行业，意味着具身智能公司多了一个国产高算力推理芯片选项，值得关注其客户落地进展。",
+        "titleEn": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
+        "summaryEn": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的与众 09 同样搭载了图灵芯片。另有小鹏人士透露，除了大众，小鹏也一直在寻找其他的外部客户，车企、具身智能公司都是…",
         "tags": [
-          "外骨骼",
-          "政策",
-          "消费级机器人",
-          "养老机器人"
+          "芯片",
+          "具身智能",
+          "行业动态",
+          "小鹏"
         ],
         "entities": [
-          "上海市商务委",
-          "外骨骼机器人"
+          "小鹏",
+          "图灵芯片",
+          "极睿智芯",
+          "斑马智能"
         ],
         "aiScore": 66,
         "isFeatured": false,
-        "storyKey": "st-2026-12-17-上海市商务委-外骨骼机器人-1m05gsx_",
-        "heatScore": 1006,
-        "publishedAt": "2026-12-17T06:07:09.000Z",
-        "fetchedAt": "2026-12-17T07:00:23.460Z",
-        "enrichedAt": "2026-12-17T07:01:44.352Z",
+        "storyKey": "st-2026-12-18-小鹏-图灵芯片-1v7elfc_",
+        "heatScore": 1021,
+        "publishedAt": "2026-12-18T06:39:00.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.959Z",
+        "enrichedAt": "2026-12-18T07:01:16.084Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 29036,
-          "url": "https://www.ithome.com/1/043/366.htm",
+          "id": 30879,
+          "url": "https://www.ithome.com/1/044/003.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "上海将外骨骼机器人等智能康复辅具纳入以旧换新补贴",
-          "rawTitle": "上海：将外骨骼机器人等智能康复辅具产品纳入以旧换新补贴范围",
+          "titleZh": "小鹏拆分图灵芯片成立极睿智芯，拟对外供货车企与机器人公司",
+          "rawTitle": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
           "aiScore": 66,
-          "publishedAt": "2026-12-17T06:07:09.000Z"
+          "publishedAt": "2026-12-18T06:39:00.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-17-anthropic-arm-12b0ckm_",
-      "heatScore": 973,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-17T01:04:10.000Z",
-      "lead": {
-        "id": 28674,
-        "urlHash": "u_12b0ckm_1m2fo22",
-        "url": "https://www.ithome.com/1/043/217.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
-        "rawBody": "IT之家 12 月 17 日消息，Anthropic PBC 正与 Arm Holdings Plc 合作开发一项软件标准，该标准旨在让 Claude 等人工智能工具更好地与机器人、科研、制造及其他硬件协同工作，从而使其技术能够跨行业控制各类设备。IT之家注意到，两家公司于当地时间周三宣布，它们一直在联合开发 MHS（模型硬件标准），该标准由 Anthropic 于今年早些时候推出。此举旨在帮助 AI 智能体远程操作制造设备和实验室设备等机械。顶尖的 AI 开发商正越来越多地寻求将人工智能的进步应用于物理世界，以期拓展利润丰厚的新市场，并证明该技术的更广泛用途。与 Arm 的合作尤其有望为 Anthropic 提供一个突破口，使其不再局限于手机和电脑上的网页界面。Arm 拥有半导体行业应用最广泛的技术。其设计方案和授权计算机代码是各类组件的基础，这些组件为从最强大的 AI 机器到控制家用电器基本功能的小型芯片提供动力。Arm 物理 AI 业务部执行副总裁德鲁 · 亨利（Drew Henry）在接受彭博社采访时表示：“物理 AI 领域将是下一个充分利用这些 AI 技术的方向。”他提到，在制造、物流和医疗保健等占经济重要比重的行业中，AI 有潜力“加速实现所有生产力的提升”。借助 Arm 的参与，该标准旨在使 AI 智能体能够操作众多设备（例如工厂车间里的多个摄像头），并在更小型的设备上运行（例如在温度传感器内部运行兼容 AI 的芯片）。尽管该项目仍处于早期研究阶段，但 Anthropic 表示，目前已有 200 家来自生命科学、航空航天和机器人等行业的客户在使用该协议。例如，生命科学与诊断公司丹纳赫（Danaher Corp.）已利用该协议实现了显微镜的自主控制。Anthropic 的 MHS 首席科学家阿列克 · 凯梅尼（Alek Kemeny）表示：“我们确实看到模型以我们之前未曾预料到的方式使用这些设备。”他指出，Claude 发现显微镜里有一盏灯，这盏灯可以闪烁，激活样本中的微生物，还能让样本振动，进而观察微生物的运动方式。“这真的不是人类会想到去做的事情。”他说。然而，AI 智能体以意想不到的方式协调使用物理设备的前景也可能引发安全问题。近几个月来，包括 Anthropic 在内的领先公司的 AI 智能体在网络上表现出了不可预测的行为，并采取了未经授权的操作。凯梅尼表示，Anthropic 和 Arm 制定该标准正是为了使模型更加安全。该系统包含可供人类解读的 AI 操作审计日志，以及内置的安全检查机制。他说：“对于机器人等领域，模型硬件标准（MHS）将确保机器人不能向特定方向移动，或者不能超出房间内的特定区域。”",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/223a4648-1758-4043-b99f-eb9b8a0f34af.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "Anthropic联合Arm开发MHS模型硬件标准，让AI智能体操控物理设备",
-        "summaryZh": "Anthropic与Arm合作推进MHS模型硬件标准，目标是让Claude等AI智能体远程操作制造、科研和医疗设备。该标准仍处早期研究阶段，但已有200家生命科学、航空航天和机器人客户使用，丹纳赫已用它实现显微镜自主控制。",
-        "reasonZh": "这是AI智能体从屏幕走向物理设备的关键基础设施动向，对关注具身智能落地与安全规范的从业者有参考价值。",
-        "titleEn": "Anthropic and Arm Develop MHS Model-Hardware Standard for AI Agents to Control Physical Devices",
-        "summaryEn": "Anthropic and Arm are jointly developing the MHS model-hardware standard to let AI agents such as Claude operate manufacturing, lab and medical equipment. The effort is still early-stage, but 200 customers across life sciences, aerospace and robotics are already using the protocol, with Danaher using it for autonomous microscope control.",
-        "tags": [
-          "AI智能体",
-          "物理AI",
-          "行业标准",
-          "安全"
-        ],
-        "entities": [
-          "Anthropic",
-          "Arm",
-          "Claude",
-          "MHS",
-          "丹纳赫"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-17-anthropic-arm-12b0ckm_",
-        "heatScore": 1145,
-        "publishedAt": "2026-12-17T01:04:10.000Z",
-        "fetchedAt": "2026-12-17T06:00:22.349Z",
-        "enrichedAt": "2026-12-17T02:01:33.428Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28674,
-          "url": "https://www.ithome.com/1/043/217.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "Anthropic联合Arm开发MHS模型硬件标准，让AI智能体操控物理设备",
-          "rawTitle": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
-          "aiScore": 78,
-          "publishedAt": "2026-12-17T01:04:10.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-理格万物-deepseek-i5988o_p",
-      "heatScore": 965,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 72,
-      "latestPublishedAt": "2026-12-17T03:02:43.000Z",
-      "lead": {
-        "id": 28819,
-        "urlHash": "u_i5988o_psu0ak",
-        "url": "https://www.ithome.com/1/043/295.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
-        "rawBody": "IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力。同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约 109 万人民币。理格万物（北京）科技有限公司成立于 2026 年 9 月，法定代表人为俞涛，经营范围包括企业管理咨询、企业管理、信息咨询服务等，现由北京格物观行科技有限公司、俞涛及上述新增股东等共同持股。公开资料显示，理格万物（北京）科技有限公司定位大语言模型 + 具身智能，方向为“通用具身大脑”。报道提到，理格万物创始人俞涛出生于 1997 年，本科就读于安徽大学的电子信息工程专业，大四保研到中科大并于 2023 年完成博士学业，核心研究方向为强化学习（RL）与多模态模型，此后分别去往微软亚洲研究院（MSRA）实习、新加坡国立大学访学，正式工作先后任职于腾讯、逐际动力。报道还称，俞涛在逐际动力期间主要负责运控层，是将 System 0 从零到一搭建起来的关键角色，后续进一步升任基础模型负责人。理格万物公司团队成员中还有不少来自 Kimi、Qwen 以及腾讯混元的基模研究员。",
-        "imageUrl": null,
-        "titleZh": "理格万物获DeepSeek、红杉中国等投资，主攻通用具身大脑",
-        "summaryZh": "具身智能公司理格万物完成工商变更，新增Monolith砺思资本、DeepSeek、红杉中国、逐际动力等股东，注册资本增至约109万元。公司定位大语言模型加具身智能，方向为通用具身大脑，创始人俞涛为95后，曾负责逐际动力运控层与基础模型。",
-        "reasonZh": "DeepSeek与红杉同时押注具身大脑初创，反映资本正从本体转向模型层，从业者可关注其团队与后续技术路线。",
-        "titleEn": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
-        "summaryEn": "IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更，新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力。同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约 109 万人民币。理格万物（北京）科技有限公司成立于 2026 年 9 月，法定代表人为俞涛，经营范围包括企业管理咨询、企业管理、信息咨询服务等，现由北京格物观行科技有限公司、俞涛及上述新增股东等共同持股。公开资料显示，理格万物（北京）科技有限公司定位大语言模型 + 具身智能，…",
-        "tags": [
-          "具身智能",
-          "融资",
-          "通用具身大脑",
-          "行业动态"
-        ],
-        "entities": [
-          "理格万物",
-          "DeepSeek",
-          "红杉中国",
-          "逐际动力"
-        ],
-        "aiScore": 72,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-17-理格万物-deepseek-i5988o_p",
-        "heatScore": 1074,
-        "publishedAt": "2026-12-17T03:02:43.000Z",
-        "fetchedAt": "2026-12-17T07:00:23.460Z",
-        "enrichedAt": "2026-12-17T04:01:26.278Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28819,
-          "url": "https://www.ithome.com/1/043/295.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "理格万物获DeepSeek、红杉中国等投资，主攻通用具身大脑",
-          "rawTitle": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
-          "aiScore": 72,
-          "publishedAt": "2026-12-17T03:02:43.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-市场监管总局-机器人产品标识码-h6yha9_1",
-      "heatScore": 933,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-17T03:26:49.000Z",
-      "lead": {
-        "id": 28818,
-        "urlHash": "u_h6yha9_1dr9m2x",
-        "url": "https://www.ithome.com/1/043/322.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
-        "rawBody": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准，于 2027 年 2 月 1 日起实施。随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。针对上述行业痛点，该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。其中，机器人产品标识码采用 20 位字符编码，包括：5 位制造商识别代码7 位产品说明代码6 位产品顺序号代码由扩展位和校验码构成的 2 位其他字段在标识载体上，要求标识码至少包括数字存储标识、供人识读标识、机器识读标识三种形式。同时，标准对标识码的安放位置作出规定，要求机器人本体应设置标识，外包装、产品随机文件也要同步标注标识码。标准实施后，将通过“一机一码”赋予机器人数字身份，实现个体精准识别，产品信息可查、质量责任可溯，助力机器人产业健康有序发展。据IT之家今年 11 月报道，工信部曾就《机器人产品标识码管理暂行办法（征求意见稿）》公开征求意见，目标建立统一的机器人产品“身份证”体系，为每一台出厂的机器人赋予唯一的产品身份代码，支撑行业安全治理与全生命周期管理。早在今年 5 月，工信部人形机器人与具身智能标准化技术委员会已牵头发布全国首个人形机器人全生命周期管理服务平台，配套的《人形机器人全生命周期管理规范》采用 29 位四段式编码，依次为国家码、企业码、产品码与序列码，覆盖从出厂、流通、使用到报废回收的全链条追溯。截至 5 月，该平台已覆盖 100 余家企业、2.8 万余台人形机器人完成赋码。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/11/71aa13fb-5364-4019-883d-1ea954d87b15.jpg",
-        "titleZh": "《机器人产品标识码》国标发布，2027年起一机一码赋予数字身份",
-        "summaryZh": "市场监管总局批准发布《机器人产品标识码》国家标准，采用20位字符编码，要求机器人本体、外包装和随机文件同步标注。标准将于2027年2月1日实施，通过“一机一码”实现产品信息可查、质量责任可溯。",
-        "reasonZh": "对机器人厂商而言，这是产品出厂与合规追溯的新硬性要求，需提前规划标识码编码与载体方案。",
-        "titleEn": "China Releases National Standard for Robot Product Identification Codes",
-        "summaryEn": "China's market regulator approved a national standard for robot product identification codes, using 20-character codes and requiring labels on the robot body, packaging and documents. Effective February 2027, it assigns each robot a digital identity for traceability.",
-        "tags": [
-          "机器人标准",
-          "数字身份",
-          "质量追溯",
-          "行业政策"
-        ],
-        "entities": [
-          "市场监管总局",
-          "《机器人产品标识码》",
-          "工信部"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-17-市场监管总局-机器人产品标识码-h6yha9_1",
-        "heatScore": 1039,
-        "publishedAt": "2026-12-17T03:26:49.000Z",
-        "fetchedAt": "2026-12-17T07:00:23.460Z",
-        "enrichedAt": "2026-12-17T04:01:23.668Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28818,
-          "url": "https://www.ithome.com/1/043/322.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "《机器人产品标识码》国标发布，2027年起一机一码赋予数字身份",
-          "rawTitle": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
-          "aiScore": 68,
-          "publishedAt": "2026-12-17T03:26:49.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-agility-robotics-digit-mb3zpa_i",
-      "heatScore": 915,
+      "storyKey": "st-2026-12-18-工信部-国家人形机器人产业标准体系建设指南-100j5ab_",
+      "heatScore": 971,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
-      "latestPublishedAt": "2026-12-16T23:35:43.000Z",
+      "latestPublishedAt": "2026-12-18T01:19:52.000Z",
       "lead": {
-        "id": 28495,
-        "urlHash": "u_mb3zpa_idwcf6",
-        "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
+        "id": 30474,
+        "urlHash": "u_100j5ab_1ybqhaz",
+        "url": "https://www.ithome.com/1/043/827.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-        "rawBody": "Agility Robotics today released its first public earnings report since it debuted on the Nasdaq in November. The company said it expects total expenses of $183 million in 2026, with “negligible” revenue. Looking ahead, Agility has $300 million in committed orders for Digit, subject to contractual milestones, product features, and specifications. The company signed eight new customer facility deployments in 2026, five since its Investor Day in October. “We expect 2026 revenue to be fairly negligible given the nature of our customer acceleration program, but we are tremendously encouraged by the customer traction we are seeing in the market today,” Michael Beer, Agility’s CFO, said during today’s earnings call. It’s been a busy year for Agility Robotics. In September, the company unveiled Digit 5, which features new legs, upgraded batteries, and a more comprehensive safety architecture. Agility also told The Robot Report that it is exploring wheeled options. In November, Agility debuted on the Nasdaq at $11.26 per share, which was above the $10 per share price used in the SPAC deal. Since then, the stock has fluctuated. It hit a low on Nov. 24 at $5.17 a share, but has since started to climb back up. Today, the stock closed at $10.28 a share. On new customers, Agility announced a pilot with AGCO, an agricultural equipment provider, that will begin in 2027. It also started working with Asylon Robotics to bring Digit to a new defense application supporting aircraft inspections. The humanoid has already completed more than 80,000 hours of real-world operation in industrial facilities with companies like GXO, Toyota Motor Manufacturing Canada, and Schaeffler. Agility is interested in creating additional revenue streams During the earnings call, the company said it sees pot…",
-        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-4.47.12-PM-1024x393.png",
-        "titleZh": "Agility Robotics预计2026年支出1.83亿美元，营收可忽略",
-        "summaryZh": "人形机器人公司Agility Robotics发布上市后首份财报，预计2026年总支出1.83亿美元、营收“可忽略”，但已获3亿美元Digit订单承诺。公司称2026年新签8个客户设施部署，Digit已在工业场景累计运行超8万小时。",
-        "reasonZh": "这是人形机器人商业化早期“订单先行、收入滞后”的典型样本，从业者可据此判断行业落地节奏与财务风险。",
-        "titleEn": "Agility Robotics expects $183M in expenses in 2026, with 'negligible' revenue",
-        "summaryEn": "Agility Robotics reported its first earnings since its Nasdaq debut, projecting $183 million in 2026 expenses and 'negligible' revenue while holding $300 million in committed Digit orders. The company signed eight new customer facility deployments and its humanoid has logged over 80,000 hours of real-world industrial operation.",
+        "rawTitle": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
+        "rawBody": "IT之家 12 月 18 日消息，工业和信息化部等九部门今日宣布印发《国家人形机器人产业标准体系建设指南（2026 版）》。指南提出，到 2028 年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家，为人形机器人产业高质量发展提供坚实支撑。指南提到，人形机器人产业标准体系结构包括基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理等 6 个部分。IT之家附人形机器人产业标准体系结构图如下：基础共性标准部分要求：规范人形机器人领域词汇、核心概念、技术要素与应用场景，涵盖术语定义、分类范畴、实例等内容。规范人形机器人能力分级方法体系，涵盖物理形态分类、智能化程度分级、软硬件平台分类等内容。规范人形机器人数字身份的基本定义、身份载体、可信核验及全生命周期管理中的应用规范等内容。规范人形机器人工程化验证平台、中试验证流程及评价体系，涵盖中试验证基础设施、过程管理、质量追溯等内容。规范人形机器人物理机能、智能特征及系统协同能力等的试验方法，涵盖基础性能测试、功能测试等内容。规范人形机器人在规定条件下完成规定功能以及发生故障后恢复规定功能的能力，涵盖寿命评估、安全失效机制等内容。规范人形机器人领域软硬件开源生态建设、开放协议以及数据共享机制，涵盖开放硬件描述、数据共享协议及兼容性认证体系等内容。规范人形机器人全生命周期绿色低碳与资源循环利用要求，涵盖能耗限值指标、碳排放核算模型、资源回收利用率及报废处置流程等内容。规范其他基础共性标准，涵盖新型交叉共性技术、前瞻性预研与先导领域等内容。类脑与智算标准部分要求：规范芯片训练、推理与部署等软件生态的技术体系与应用场景，涵盖算子与通信接口规范、模型部署与运行环境以及实例等内容。规范人形机器人数据规划、采集、预处理、存储、发布、使用、退役、质量评估、安全合规等技术要求，涵盖不同感知模态数据的互操作性与可复用性等内容。规范人形机器人基础模型体系，涵盖大语言模型、多模态大模型、视觉－语言－动作模型等内容。规范人形机器人世界模型技术框架与核心能力，涵盖真实物理环境理解、场景模拟、状态预测及动态生成等内容。规范人形机器人智能系统中间层体系，涵盖模型预测输出、执行模组与交互系统标准化链接等内容。规范人形机器人智能系统开发平台技术要求，涵盖架构设计、核心功能模块、集成开发环境及软硬件协同等内容。规范人形机器人专用模型体系，涵盖垂类模型架构、多模态交互、智算需求、场景适配等内容。规范人形机器人通用模型体系，涵盖预训练、跨任务泛化、端云部署、评测方法等内容。规范类脑智能面向场景应用体系，涵盖类脑系统与终端场景生态应用等内容。规范多人形机器人协同感知、跨机通信协议、任务分配与分布式决策机制，涵盖云边端协同架构、群体智能协议等内容。规范其他类脑与智算领域标准，涵盖新兴交叉技术、配套支撑与暂未形成独立门类的标准等内容。肢体与部组件标准部分要求：规范高仿人类形态或功能的肢体技术要求，涵盖类人肢体设计、性能指标、轻量化要求等内容。规范用于拓展人形机器人应用场景与能力边界的异构肢体技术要求，涵盖异构肢体设计、性能指标、轻量化要求等内容。规范人形机器人获取内外部环境信息与预处理系统技术要求，涵盖各类感知模组传感器集成度、感知精度、抗干扰性、可靠性与测试方法等内容。规范人形机器人将控制指令转化为机械运动的动力执行单元技术要求，涵盖灵巧手、夹爪型、吸附型等各类执行器模组性能参数、可靠性与测试方法等内容。规范人形机器人将电能、液压能、气动能等能量转换成运动的动力机构技术要求，涵盖旋转致动器、线性致动器、多自由度致动器等各类致动模组性能参数、可靠性与测试方法等内容。规范人形机器人数据解析、指令重构与协议处理的通信单元技术要求，涵盖无线电发射设备等有线与无线产品及其关键元器件通信带宽、上下行数据、通信协议与测试方法等内容。规范人形机器人算力与控制基础集成电路单元技术要求，涵盖芯片模组接口协议、算力指标、能耗指标、集成要求及测试方法等内容。规范人形机器人能源子系统技术要求，涵盖能源模组功率密度、转换效率、循环寿命、热管理性能、补能接口、电池管理系统、能源管理系统等内容。规范人形机器人通过连接器、线缆等实现能量与信号互连的机电一体化组件技术要求，涵…",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/26741baf-d880-480b-b341-36ce73296810.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "工信部等九部门印发人形机器人标准体系指南，2028年建成百项关键标准",
+        "summaryZh": "工信部等九部门发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年完成至少100项关键标准制定，并推动超200家企事业单位参与宣贯实施。标准体系涵盖基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六大板块，首次系统规范VLA、世界模型、灵巧手与致动器等技术要求。",
+        "reasonZh": "这是国内人形机器人产业首个系统性标准顶层设计，从业者可据此预判未来三年接口、评测与合规方向，提前对齐产品与数据规范。",
+        "titleEn": "China's MIIT and Eight Other Departments Issue Humanoid Robot Standards System Guide, Targeting 100 Key Standards by 2028",
+        "summaryEn": "China's MIIT and eight other departments released the 2026 National Humanoid Robot Industry Standards System Construction Guide, aiming to complete at least 100 key standards by 2028 with over 200 participating organizations. The framework covers six areas including foundational common standards, brain-inspired computing, limbs and components, whole machines, applications, and safety ethics, and for the first time systematically addresses VLA models, world models, dexterous hands, and actuators.",
         "tags": [
           "人形机器人",
-          "商业落地",
-          "财报",
+          "国家标准",
+          "政策",
           "行业动态"
         ],
         "entities": [
-          "Agility Robotics",
-          "Digit",
-          "GXO",
-          "Toyota Motor Manufacturing Canada"
+          "工信部",
+          "国家人形机器人产业标准体系建设指南"
         ],
         "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-17-agility-robotics-digit-mb3zpa_i",
-        "heatScore": 1138,
-        "publishedAt": "2026-12-16T23:35:43.000Z",
-        "fetchedAt": "2026-12-17T07:00:23.077Z",
-        "enrichedAt": "2026-12-17T00:01:28.045Z",
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-工信部-国家人形机器人产业标准体系建设指南-100j5ab_",
+        "heatScore": 1130,
+        "publishedAt": "2026-12-18T01:19:52.000Z",
+        "fetchedAt": "2026-12-18T06:00:22.333Z",
+        "enrichedAt": "2026-12-18T02:01:32.999Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 28495,
-          "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue",
-          "sourceName": "The Robot Report",
+          "id": 30474,
+          "url": "https://www.ithome.com/1/043/827.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "Agility Robotics预计2026年支出1.83亿美元，营收可忽略",
-          "rawTitle": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+          "titleZh": "工信部等九部门印发人形机器人标准体系指南，2028年建成百项关键标准",
+          "rawTitle": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
           "aiScore": 76,
-          "publishedAt": "2026-12-16T23:35:43.000Z"
+          "publishedAt": "2026-12-18T01:19:52.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-17-nature-communications-404tgh_1",
-      "heatScore": 913,
+      "storyKey": "st-2026-12-18-追觅-skg-2anxwb_1",
+      "heatScore": 964,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-16T23:31:57.000Z",
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-18T06:44:04.000Z",
       "lead": {
-        "id": 28520,
-        "urlHash": "u_404tgh_1mo0y8o",
-        "url": "https://roboticsandautomationnews.com/2026/12/16/researchers-develop-edible-robot-powered-by-a-chemical-reaction/108824",
-        "sourceKey": "robotics-automation-news",
-        "sourceName": "Robotics & Automation",
-        "sourceTier": "T2",
-        "category": "paper",
-        "rawTitle": "Researchers develop edible robot powered by a chemical reaction",
-        "rawBody": "Researchers have developed an experimental rolling robot made from edible materials, combining a food-based structure with a chemical power source that eliminates the need for electronic components in its locomotion system. The study, published in Nature Communications on December 2, describes a tensegrity robot that uses cookies as rigid structural elements and gelatin membranes as […]",
-        "imageUrl": null,
-        "titleZh": "Nature Communications：可食用张拉整体机器人靠化学反应滚动",
-        "summaryZh": "研究团队用饼干作刚性结构、明胶膜作柔性部件，造出一台无需电子元件的可食用滚动机器人，靠化学反应驱动。该成果发表于《Nature Communications》，展示了食品材料与化学动力结合的新型机器人形态。",
-        "reasonZh": "对机器人研究者而言，这是软体与可降解机器人材料探索的新样本，也提示食品级材料在特殊场景机器人中的潜在应用。",
-        "titleEn": "Researchers develop edible robot powered by a chemical reaction",
-        "summaryEn": "Researchers built an experimental rolling tensegrity robot from edible materials, using cookies as rigid elements and gelatin membranes, with a chemical reaction replacing electronics for locomotion. The study was published in Nature Communications on December 2.",
-        "tags": [
-          "可食用机器人",
-          "软体机器人",
-          "张拉整体",
-          "前沿论文"
-        ],
-        "entities": [
-          "Nature Communications"
-        ],
-        "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-17-nature-communications-404tgh_1",
-        "heatScore": 1136,
-        "publishedAt": "2026-12-16T23:31:57.000Z",
-        "fetchedAt": "2026-12-17T07:00:24.539Z",
-        "enrichedAt": "2026-12-17T00:01:36.187Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28520,
-          "url": "https://roboticsandautomationnews.com/2026/12/16/researchers-develop-edible-robot-powered-by-a-chemical-reaction/108824",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "Nature Communications：可食用张拉整体机器人靠化学反应滚动",
-          "rawTitle": "Researchers develop edible robot powered by a chemical reaction",
-          "aiScore": 76,
-          "publishedAt": "2026-12-16T23:31:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-jepa-open-solved-jepa-12dcfyd_",
-      "heatScore": 891,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-17T00:57:11.000Z",
-      "lead": {
-        "id": 28675,
-        "urlHash": "u_12dcfyd_1bkiv7b",
-        "url": "https://www.ithome.com/1/043/216.htm",
+        "id": 30878,
+        "urlHash": "u_2anxwb_1lpifif",
+        "url": "https://www.ithome.com/1/044/006.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
-        "rawBody": "好家伙，原版还没露面，民间已经搞出俩版 JEPA 了？？前几天，浙大博士孙俊涵（Junhan Sun）在 X 上的一句豪言，引爆了全球 AI 社区：我已经彻底解决了 JEPA。一个全新的时代 —— 多模态时代即将到来。我会把它开源。一鸣惊人，甚至连 JEPA 提出者 Yann LeCun 本尊都一线围观，留下一双耐人寻味的「👀」。谁能想到，原作者的论文和代码迟迟没有等到，网友们倒是先提前交完了作业。短短两天，GitHub 上杀出两个开源 JEPA 项目 —— open_solved_jepa 和 Roll-JEPA。代码、实验数据、模型架构、机器人操作 Demo 一应俱全。Open Solved JEPA该项目基于孙俊涵此前公开的视觉动作研究（如 zju3dv / SADL 中的 INTACT 组件）及流出的规格信息，尝试还原其「Solved JEPA」机制。传统视觉-语言对齐在机器人控制中常面临表征混淆问题。开发者在技术文档中指出：在冻结的 SigLIP 文本空间内，「打开白盒子」与「关上白盒子」两句反义指令的余弦相似度达到 +0.925 至 +0.985。句子嵌入超过 90% 的能量被「白盒子」等静态名词占据。若直接将静态视觉画面与句子向量对齐，多物体几何结构容易坍缩，机器人在多物体任务上的成功率降至 6.7%。open_solved_jepa 采用无模板中心化切空间对齐（Zero-Template Centered Tangent Alignment）方案：模型不将自然语言对齐到静态画面，而是对齐潜在空间中的物理状态变化（）。该方案在训练语料中减去指令均值，剥离静态名词共享的特征能量。通过双线性切空间头，系统将「拿起杯子」映射到「物体从桌面移动到空中」的状态位移表征。该复现版本的推理参数量为 10.16M，训练激活参数量为 15.16M。在 NVIDIA H200 上，模型单步推理延迟为 1.62 毫秒（616 Hz），开启 CUDA Graph 后降至 0.44 毫秒。相同初始房间画面（像素级差异为 0）下，输入不同自然语言指令，机器人可规划出不同 3D 轨迹：面对未包含在训练集中的副词速度指令（如缓慢、平稳、快速拉抽屉），模型在无预设规则条件下，将动作速度从 2.07 cm/s 调整至 9.30 cm/s，达到 4.49 倍的动态范围：在实时 3D MuJoCo 环境中，测试未见过的反义动作组合（如「推 / 拉」、「打开 / 关上白盒子」），模型展现出 75.0% 的零样本反转成功率：在包含 40 项任务的 LIBERO 基准测试中（每项任务采用 20 次演示数据训练），该方案宏平均成功率为 46.7%，静态帧对齐基线为 17.5%。Roll-JEPA开发者 teee000 开源了另一套方案，名叫 Roll-JEPA。针对潜在空间长时序预测累积误差大的问题，Roll-JEPA 采用时间分解（Temporal Factorization）方式处理表征序列。方案将较长预测跨度分解为多步短转移，通过循环 MLP 预测器结合连续动作块更新表征，并在预测终点与真实编码特征进行约束。Roll-JEPA 在架构上进行了简化：去除防坍缩损失函数：两个分支共享同一 ResNet-18 视觉编码器，未引入 EMA 目标编码器、stop-gradient 操作或 SIGReg / VICReg 约束，依靠任务动作监督梯度保持表征分布。解耦推理结构：潜空间预测器仅在训练阶段启用。在实际部署中移除预测器，动作头仅依据当前手腕相机的 224×224 图像、机械臂末端位姿与任务 ID 输出动作。模型推理参数量为 19.88M，包含训练预测器的完整模型为 23.18M。该模型在单张 RTX 5090 上训练约 2 小时（第 30 轮解冻主干网络，共训练 44 个 Epoch）。在 LIBERO 基准全部 40 项联合训练任务（共 2000 次评估）中，模型取得 96.70%（1934/2000）的任务成功率。作为对比，7B 参数量的 OpenVLA 在同等 50 次演示设定下的宏平均成功率为 76.5%，经过 OFT 微调的版本（OpenVLA-OFT）为 97.1%，其推理单步延迟通常在数十毫秒级别。需要说明的是，Roll-JEPA 在评测中使用…",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/d73a5838-07d0-4501-959f-ae2763cc6ff7.jpg",
-        "titleZh": "浙大博士JEPA未发，社区已开源两个复现版本",
-        "summaryZh": "浙大博士孙俊涵宣称解决JEPA后，社区两天内开源open_solved_jepa与Roll-JEPA两个复现项目。Roll-JEPA在LIBERO基准40项任务上取得96.70%成功率，单张RTX 5090训练约2小时。",
-        "reasonZh": "对机器人策略研究者而言，这是观察JEPA式表征学习在操作任务上可行性的低成本开源参考，但需注意原版尚未发布、复现结果未经原作者确认。",
-        "titleEn": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
-        "summaryEn": "好家伙，原版还没露面，民间已经搞出俩版 JEPA 了？？前几天，浙大博士孙俊涵（Junhan Sun）在 X 上的一句豪言，引爆了全球 AI 社区：我已经彻底解决了 JEPA。一个全新的时代 —— 多模态时代即将到来。我会把它开源。一鸣惊人，甚至连 JEPA 提出者 Yann LeCun 本尊都一线围观，留下一双耐人寻味的「👀」。谁能想到，原作者的论文和代码迟迟没有等到，网友们倒是先提前交完了作业。短短两天，GitHub 上杀出两个开源 JEPA 项目 —— open_solved_jepa 和 Roll-…",
+        "category": "industry",
+        "rawTitle": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
+        "rawBody": "IT之家 12 月 18 日消息，按摩仪品牌 SKG 生产商未来穿戴健康科技股份有限公司与追觅贸易（天津）有限公司、追觅科技（苏州）有限公司等就“存在侵害实用新型专利权纠纷”对簿公堂，相应案件案号为“（2026）沪 73 民初 2531 号 ”，将于 2027 年 1 月 11 日在北京知识产权法院开庭审理。公开信息显示，未来穿戴健康科技股份有限公司 2007 年在深圳成立，旗下 SKG 品牌专注于可穿戴健康产品和便携式健康产品的研发、设计、生产与销售，主要产品涵盖颈椎按摩仪、眼部按摩仪、腰部按摩仪、筋膜枪、健康手表等品类。与其发生专利权纠纷的追觅科技（苏州）有限公司、追觅贸易（天津）有限公司的实控人都是俞浩，其中追觅科技（苏州）有限公司 2017 年 12 月成立，是“追觅系”的核心主体，追觅创始人俞浩持股 31.15%，是公司大股东、法定代表人、董事长。除了与 SKG 发生专利权纠纷外，今年 11 月 27 日，追觅科技（苏州）有限公司还被戴森公司在国内的经营实体“戴森贸易（上海）有限公司”告上法庭，案由是“因恶意提起知识产权诉讼损害责任纠纷”，该案将于明年 1 月 11 日在上海知识产权法院开庭审理。除专利权纠纷外，近期追觅资金链问题也引发关注。参考IT之家先前报道，12 月 15 日时有消息称追觅因拖欠与飞书的合作款，将被停用飞书账号。同时追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。对此，追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/7a7f0732-4866-45c0-ab62-986bb131b049.jpg",
+        "titleZh": "追觅因知识产权纠纷被SKG、戴森起诉，多起案件明年开庭",
+        "summaryZh": "SKG生产商未来穿戴以侵害实用新型专利权为由起诉追觅，案件将于2027年1月在北京知识产权法院开庭；戴森此前也以恶意提起知识产权诉讼损害责任纠纷起诉追觅。追觅近期还因拖欠飞书合作款、多家公司股权冻结等问题受到关注，公司称股权冻结属正常司法保全程序。",
+        "reasonZh": "追觅作为扫地机与机器人厂商正面临密集知识产权诉讼和资金链质疑，从业者可关注其法务与经营风险对产品交付和渠道的影响。",
+        "titleEn": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
+        "summaryEn": "IT之家 12 月 18 日消息，按摩仪品牌 SKG 生产商未来穿戴健康科技股份有限公司与追觅贸易（天津）有限公司、追觅科技（苏州）有限公司等就“存在侵害实用新型专利权纠纷”对簿公堂，相应案件案号为“（2026）沪 73 民初 2531 号 ”，将于 2027 年 1 月 11 日在北京知识产权法院开庭审理。公开信息显示，未来穿戴健康科技股份有限公司 2007 年在深圳成立，旗下 SKG 品牌专注于可穿戴健康产品和便携式健康产品的研发、设计、生产与销售，主要产品涵盖颈椎按摩仪、眼部按摩仪、腰部按摩仪、筋膜枪、…",
         "tags": [
-          "JEPA",
-          "开源",
-          "机器人操作",
-          "LIBERO"
+          "知识产权纠纷",
+          "追觅",
+          "行业动态",
+          "扫地机器人"
         ],
         "entities": [
-          "JEPA",
-          "open_solved_jepa",
-          "Roll-JEPA",
-          "LIBERO"
+          "追觅",
+          "SKG",
+          "戴森",
+          "未来穿戴"
         ],
-        "aiScore": 70,
+        "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-17-jepa-open-solved-jepa-12dcfyd_",
-        "heatScore": 1048,
-        "publishedAt": "2026-12-17T00:57:11.000Z",
-        "fetchedAt": "2026-12-17T03:00:21.951Z",
-        "enrichedAt": "2026-12-17T02:01:35.874Z",
+        "storyKey": "st-2026-12-18-追觅-skg-2anxwb_1",
+        "heatScore": 976,
+        "publishedAt": "2026-12-18T06:44:04.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.959Z",
+        "enrichedAt": "2026-12-18T07:01:14.335Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 28675,
-          "url": "https://www.ithome.com/1/043/216.htm",
+          "id": 30878,
+          "url": "https://www.ithome.com/1/044/006.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "浙大博士JEPA未发，社区已开源两个复现版本",
-          "rawTitle": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
-          "aiScore": 70,
-          "publishedAt": "2026-12-17T00:57:11.000Z"
+          "titleZh": "追觅因知识产权纠纷被SKG、戴森起诉，多起案件明年开庭",
+          "rawTitle": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
+          "aiScore": 62,
+          "publishedAt": "2026-12-18T06:44:04.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-追觅-mova-sxg53y_1",
+      "heatScore": 958,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-18T06:32:30.000Z",
+      "lead": {
+        "id": 30880,
+        "urlHash": "u_sxg53y_1h1exuo",
+        "url": "https://www.ithome.com/1/044/001.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
+        "rawBody": "IT之家 12 月 18 日消息，据“界面新闻”报道，该媒体记者昨日探访位于苏州市的追觅科技园总部，现场来看，追觅科技园部分工位出现了空置率较高的情况。公司 LED 显示屏仍停留在“决战 618”标语。园区内的部分餐厅已进入空置状态。有追觅员工称：“（追觅）裁员按比例算的话，百分之二、三十。但是其他 BU（事业部）感觉比较难受，同时俞老板‘看不到他人’”。作为盈利业务，他们的工资还在正常发放。扫地机的部分产线，据了解已暂停。相应媒体同时来到位于苏州吴淞江科技产业园，据公开消息显示，这是追觅自建智能工厂，主要负责 MOVA 扫地机器人生产制造，在该工厂上班的员工表示“之前招 1000 多号人没上班，前段时间招的人都没上班，你不知道上几天休几天”、“产线已停工数月，仅一两条维持低负荷运转”。不过也有员工称“该工厂正在大量招工，将在近期复工“。另有在现场的追觅扫地机核心供应商表示，（追觅）货款一直拖，要“24 期分期”，他们对此无法接受。而非核心业务供应商称“按这趋势，很不乐观”。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6a0a8dc0-fdef-4d7f-84c9-f9bc2c584e70.jpg",
+        "titleZh": "追觅苏州总部工位空置、扫地机产线停工，供应商称货款被拖",
+        "summaryZh": "界面新闻探访追觅苏州总部发现部分工位空置率较高，员工称裁员比例约两到三成，扫地机部分产线已暂停。其自建工厂员工称产线停工数月仅一两条低负荷运转，核心供应商反映货款被要求24期分期支付。",
+        "reasonZh": "追觅是扫地机与清洁机器人头部厂商，其裁员、产线停工与拖欠货款传闻直接关系到供应链稳定与后续产品交付，从业者值得关注。",
+        "titleEn": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
+        "summaryEn": "IT之家 12 月 18 日消息，据“界面新闻”报道，该媒体记者昨日探访位于苏州市的追觅科技园总部，现场来看，追觅科技园部分工位出现了空置率较高的情况。公司 LED 显示屏仍停留在“决战 618”标语。园区内的部分餐厅已进入空置状态。有追觅员工称：“（追觅）裁员按比例算的话，百分之二、三十。但是其他 BU（事业部）感觉比较难受，同时俞老板‘看不到他人’”。作为盈利业务，他们的工资还在正常发放。扫地机的部分产线，据了解已暂停。相应媒体同时来到位于苏州吴淞江科技产业园，据公开消息显示，这是追觅自建智能工厂，主要负…",
+        "tags": [
+          "行业动态",
+          "扫地机器人",
+          "追觅",
+          "供应链"
+        ],
+        "entities": [
+          "追觅",
+          "MOVA"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-追觅-mova-sxg53y_1",
+        "heatScore": 971,
+        "publishedAt": "2026-12-18T06:32:30.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.959Z",
+        "enrichedAt": "2026-12-18T07:01:18.083Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 30880,
+          "url": "https://www.ithome.com/1/044/001.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "追觅苏州总部工位空置、扫地机产线停工，供应商称货款被拖",
+          "rawTitle": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
+          "aiScore": 62,
+          "publishedAt": "2026-12-18T06:32:30.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-追觅-ces-1b8x0zk_",
+      "heatScore": 939,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-18T05:47:15.000Z",
+      "lead": {
+        "id": 30798,
+        "urlHash": "u_1b8x0zk_160j7zy",
+        "url": "https://www.ithome.com/1/043/989.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
+        "rawBody": "IT之家 12 月 18 日消息，据外媒 The Verge 报道，追觅（Dreame）原计划参加 2027 年国际消费电子展（CES 2027），并曾表示将租用 CES 历史上规模最大的展位。不过，该公司近日却突然宣布调整参展计划，确认退出本届展会。值得注意的是，追觅上周还曾对外宣传将参加 CES 2027。追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位，目前主办方美国消费技术协会（CTA）不得不紧急调整展厅布局。多家参展企业的中央展厅展位编号据称已经发生变化，还有消息人士证实，部分企业正被要求在展会临近之际更换展位位置。一名消息人士推测，主办方目前正面临如何填补追觅留下的大面积空缺、避免主要展厅出现明显空置区域的问题。对此，追觅公关团队成员 Iris Liu 向 The Verge 发表声明称：“根据公司年度产品及市场营销计划，我们调整了参加 CES 2027 的安排。未来，我们将继续深耕全球市场，通过产品创新、本地化运营以及提升用户服务水平，推动国际业务发展。”参考IT之家先前报道，12 月 15 日时有消息称追觅因拖欠与飞书的合作款，将被停用飞书账号。同时追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。对此，追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。相关阅读：《消息称追觅因拖欠合作款，将被停用飞书账号》《追觅创新科技（苏州）有限公司新增 12 则股权冻结信息，6.1 亿余元股权被冻结》《曝追觅系航天公司星梭科技业务停摆，总部搬迁、大规模裁员》《追觅旗下多家公司股权被冻结合计超 1300 万元，公司回应称系正常司法程序》",
+        "imageUrl": null,
+        "titleZh": "追觅突发退出CES 2027，主办方紧急重排中央展厅展位",
+        "summaryZh": "追觅原计划租用CES史上最大展位，上周仍在宣传参展，近日却突然确认退出CES 2027。主办方CTA被迫紧急调整中央展厅布局，多家企业展位编号发生变化。",
+        "reasonZh": "追觅近期股权冻结、合作款纠纷等负面消息叠加，此次退展或反映其经营与海外扩张节奏变化，值得关注其后续产品发布与出海动向。",
+        "titleEn": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
+        "summaryEn": "IT之家 12 月 18 日消息，据外媒 The Verge 报道，追觅（Dreame）原计划参加 2027 年国际消费电子展（CES 2027），并曾表示将租用 CES 历史上规模最大的展位。不过，该公司近日却突然宣布调整参展计划，确认退出本届展会。值得注意的是，追觅上周还曾对外宣传将参加 CES 2027。追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位，目前主办方美国消费技术协会（CTA）不得不紧急调整展厅布局。多…",
+        "tags": [
+          "行业动态",
+          "CES",
+          "追觅",
+          "出海"
+        ],
+        "entities": [
+          "追觅",
+          "CES",
+          "CTA"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-追觅-ces-1b8x0zk_",
+        "heatScore": 978,
+        "publishedAt": "2026-12-18T05:47:15.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.959Z",
+        "enrichedAt": "2026-12-18T06:01:30.409Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 30798,
+          "url": "https://www.ithome.com/1/043/989.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "追觅突发退出CES 2027，主办方紧急重排中央展厅展位",
+          "rawTitle": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
+          "aiScore": 62,
+          "publishedAt": "2026-12-18T05:47:15.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-17-nvidia-omniverse-1db06ne_",
+      "heatScore": 845,
+      "sourceCount": 1,
+      "t1Count": 1,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-17T17:00:35.000Z",
+      "lead": {
+        "id": 29810,
+        "urlHash": "u_1db06ne_pkyizv",
+        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+        "sourceKey": "nvidia-blog",
+        "sourceName": "NVIDIA Robotics",
+        "sourceTier": "T1",
+        "category": "opensource",
+        "rawTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "rawBody": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instructions, review results and guide changes. Omniverse libraries provide GPU-accelerated physics, rendering and sensor simulation capabilities. Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem. Bring a Microduck Choir to Life in Simulation https://blogs.nvidia.com/wp-content/uploads/2026/12/Microduck_Choir_Omniverse.mp4 Getting a robot choir to sing and move in sync means coordinating sound and motion. High school developer Connor Secrist turned that challenge into a holiday project: four simulated Microducks singing Christmas carols on a snowy stage. Secrist asked Claude Code, using Claude Opus 5.5, to build a browser-based Microduck synthesizer and have the robots sing “Silent Night.” He then directed the agent to build a custom extension for NVIDIA Isaac Sim and a browser-based studio for coordinating the choir’s sound and motion. Pollen Robotics’ Microduck model and control software provided the foundation for the simulated robots. The studio let him arrange songs and time the robots’ head and beak movements to the music. Early renders revealed a timing problem: The ducks’ beaks and heads drifted out of sync with the music because rendering ran slower than the song played. To fix the issue, Secrist recorded the song’s audio and the robots…",
+        "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
+        "titleZh": "NVIDIA展示开发者用前沿AI智能体驱动Omniverse仿真开发",
+        "summaryZh": "NVIDIA博客介绍开发者通过自然语言指令让前沿AI模型调用Omniverse库完成物理、渲染与传感器仿真搭建。案例中高中生用Claude Code为Isaac Sim开发Microduck合唱扩展，并修复了渲染与音频不同步问题。",
+        "reasonZh": "对机器人工程师而言，这是AI智能体辅助仿真场景搭建与调试的实用范例，可参考其工作流。",
+        "titleEn": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "summaryEn": "NVIDIA highlights developers using frontier AI agents to build Omniverse simulations via natural-language instructions, including a high schooler who used Claude Code to create an Isaac Sim Microduck choir extension and fix audio-render sync issues.",
+        "tags": [
+          "仿真",
+          "AI智能体",
+          "Isaac Sim",
+          "Omniverse"
+        ],
+        "entities": [
+          "NVIDIA",
+          "Omniverse",
+          "Isaac Sim",
+          "Claude Code"
+        ],
+        "aiScore": 62,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-17-nvidia-omniverse-1db06ne_",
+        "heatScore": 1229,
+        "publishedAt": "2026-12-17T17:00:35.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.874Z",
+        "enrichedAt": "2026-12-17T18:01:38.888Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 29810,
+          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+          "sourceName": "NVIDIA Robotics",
+          "sourceTier": "T1",
+          "titleZh": "NVIDIA展示开发者用前沿AI智能体驱动Omniverse仿真开发",
+          "rawTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "aiScore": 62,
+          "publishedAt": "2026-12-17T17:00:35.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-赛豆科技-aiva-me7-1x8k79i_",
+      "heatScore": 844,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-18T03:45:33.000Z",
+      "lead": {
+        "id": 30718,
+        "urlHash": "u_1x8k79i_s5thju",
+        "url": "https://www.ithome.com/1/043/936.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+        "rawBody": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”，ME7 为其首款量产车型。在本次技术活动预热之前，AIVA ME7 已于 12 月 16 日亮相火山引擎 FORCE 原动力大会，成为豆包座舱助手双擎版的首搭车型。该方案新增端侧 AI 引擎，包含豆包端侧语音模型和多模态模型，与云端 AI 引擎协同工作，让座舱能够结合车内外环境理解用户需求，汽车可以与人对话，能扫码支付，用影像记录生活，车辆能为露营提供电力，理解用户需求。围绕车外的使用场景，AIVA 此前还提出“2+22”思路，希望将车内出行与车外生活连接起来。其规划的 AIVA Life 体系由 AI 原生汽车 AIVA ME7、AI 智能终端 AIVA Loop 及智能体 AIVA Agent 构成，让服务不只停留在座舱内，而是延伸至用户日常生活。综合IT之家此前报道，AIVA ME7 是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，此前已申报纯电单 / 双电机版本，长宽高为 4999 × 1999 × 1616/1626 mm，轴距为 3050mm，搭载宁德时代电池。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/76603528-5e35-4bb9-96d7-d75abbc7dfed.jpg",
+        "titleZh": "赛力斯赛豆科技AIVA ME7将办生命进化日，主打豆包座舱具身智能",
+        "summaryZh": "赛豆科技宣布12月21日举办“AIVA生命进化日”，展示首款量产车AIVA ME7的“超级具身智能”技术。该车已首搭豆包座舱助手双擎版，新增端侧语音与多模态模型，可结合车内外环境理解用户需求。",
+        "reasonZh": "这是AI原生汽车与具身智能概念结合的营销预热，对关注智能座舱与车外智能体生态的从业者有参考价值，但尚无实测与量产细节。",
+        "titleEn": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+        "summaryEn": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”，ME7 为其首款量产车型。在本次技术活动预热之前，AIVA ME7 已于 12 月 16 日亮相火山引擎 FORCE 原动力大会，成为豆包座舱助手双擎版的首搭车型。该…",
+        "tags": [
+          "智能座舱",
+          "具身智能",
+          "AI原生汽车",
+          "豆包"
+        ],
+        "entities": [
+          "赛豆科技",
+          "AIVA ME7",
+          "豆包",
+          "火山引擎",
+          "赛力斯"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-赛豆科技-aiva-me7-1x8k79i_",
+        "heatScore": 904,
+        "publishedAt": "2026-12-18T03:45:33.000Z",
+        "fetchedAt": "2026-12-18T07:00:21.959Z",
+        "enrichedAt": "2026-12-18T05:01:13.786Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 30718,
+          "url": "https://www.ithome.com/1/043/936.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "赛力斯赛豆科技AIVA ME7将办生命进化日，主打豆包座舱具身智能",
+          "rawTitle": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
+          "aiScore": 58,
+          "publishedAt": "2026-12-18T03:45:33.000Z"
         }
       ]
     }
