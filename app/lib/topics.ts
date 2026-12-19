@@ -273,7 +273,7 @@ export const TOPIC_HUBS: readonly TopicHub[] = [
 		summaryEn:
 			"Adding foldable robotic arms to flagship robot vacuums marks the first mass-market wave of home manipulation, enabling autonomous object pickup alongside floor cleaning.",
 		audience: "consumer",
-		keywords: ["扫地机器人", "机械臂", "石头科技", "追觅", "科沃斯", "Roborock", "Dreame", "Ecovacs", "robot vacuum"],
+		keywords: ["扫地机器人", "石头科技", "追觅", "科沃斯", "Roborock", "Dreame", "Ecovacs", "robot vacuum"],
 		faqs: [
 			{
 				q: "带机械臂的扫地机器人真的实用吗？",
