@@ -2,614 +2,570 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-17-赛力斯-airob-1mnzjq4_",
-      "heatScore": 1364,
-      "sourceCount": 3,
+      "storyKey": "st-2026-12-17-波士顿动力-atlas-3wysik_e",
+      "heatScore": 1095,
+      "sourceCount": 2,
       "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-18T00:30:11.000Z",
+      "maxScore": 82,
+      "latestPublishedAt": "2026-12-18T20:44:04.000Z",
       "lead": {
-        "id": 29190,
-        "urlHash": "u_1mnzjq4_15myomk",
-        "url": "https://www.ithome.com/1/043/534.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
-        "rawBody": "IT之家 12 月 17 日消息，在今日的 2026 火山引擎 FORCE 原动力大会 AI+ 具身智能论坛上，赛力斯 AIROB 首款消费级四足机器人 Brio 首次亮相。Brio 定位“全能物理 AI 助手”，采用类似机器狗的造型，底部为轮足设计，头部有两个用于显示眼睛的小屏幕，可以进行语音对话、显示表情。据官方介绍，Brio 能够自主参与生活，管理好自身的状态，适应真实的物理世界，主动参与具体事务。Brio 还可以主动建立关系，在被授权的前提下留存共同的记忆，甚至反馈校准与人的相处分寸。出门在外，它是世界探索的驴友，提供路线，建议沿途讲解风景。在工作和个人事务中，它是个人的成长助理，记得住事情，能够适时提醒，临时改期也能听懂取舍，自动为你更新安排。运动时，他又是你的运动健康搭档，跟得上配速；在夜跑的时候是安全守卫者。夜幕降临了，他是孩子的睡前故事专家，顺着小孩的好奇心调整节奏，对答如流。居家日常里，他还是全天候家庭哨兵，留意异常、及时提醒。AIROB 与火山引擎共同打造了 Brio 的体验，宣称联手攻克了四大工程命题：接得住：豆包大模型提供多模态理解推理，并通过端云协同拆解，执行复杂任务。会判断：采用端云分工，端侧负责现场感知状态，状态维护、动作执行和状态回传，并把运动控制在本地的。一旦端侧确认触发条件，满足请求，就会交给火山引擎的云端大脑。懂分寸：在相处中读懂家人的偏好，该安静的时候不打扰了，需要的时候再上前配合。8 种可养成的性格，让风格更贴合家庭的气质。敢信任：Brio 立下了五条隐私红线，包括不偷听闲聊、不默认保存记忆、授权前置、高敏信息（比如银行卡密码）等直接拒绝记忆、所有的记忆随时可删。IT之家从大会了解到，Brio 机器人的发布时间暂未公布，配置信息也没有公开。赛力斯于 12 月 14 日官宣了物理 AI 品牌 AIROB，AIROB 由 AI 与 ROBOT 缩合而成。赛力斯称，要把经过整车验证的工程能力迁移到更多机器人形态上，持续打造能长期与人共处的下一代智能体。目前，AIROB 人形机器人已进入赛力斯超级工厂，在真实生产任务中持续工作。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b5a7f3ab-9f6a-4706-b1e6-9834f1f00e84.jpg",
-        "titleZh": "赛力斯AIROB首款消费级四足机器人Brio首秀，搭载豆包大模型",
-        "summaryZh": "赛力斯AIROB在火山引擎FORCE大会首次亮相消费级轮足机器人Brio，定位“全能物理 AI 助手”，支持语音对话、表情显示与家庭陪伴。其采用端云协同架构，由豆包大模型负责多模态理解，端侧负责运动控制，并承诺五条隐私红线。",
-        "reasonZh": "这是赛力斯从整车工程能力向消费级机器人延伸的首个产品形态，端云分工与隐私设计思路对关注家用机器人落地的消费者和从业者都有参考价值。",
-        "titleEn": "Seres AIROB Debuts Brio, Its First Consumer Quadruped Robot Powered by Doubao Model",
-        "summaryEn": "Seres' AIROB brand unveiled Brio, a consumer wheeled-legged quadruped robot positioned as an 'all-around physical AI assistant' with voice interaction and expressive displays. It uses an edge-cloud split with the Doubao model for multimodal reasoning and local motion control, and pledges five privacy red lines.",
-        "tags": [
-          "消费级机器人",
-          "四足机器人",
-          "豆包大模型",
-          "端云协同"
-        ],
-        "entities": [
-          "赛力斯",
-          "AIROB",
-          "Brio",
-          "豆包"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-17-赛力斯-airob-1mnzjq4_",
-        "heatScore": 1157,
-        "publishedAt": "2026-12-17T08:27:02.000Z",
-        "fetchedAt": "2026-12-17T12:00:22.644Z",
-        "enrichedAt": "2026-12-17T09:01:30.517Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 29190,
-          "url": "https://www.ithome.com/1/043/534.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯AIROB首款消费级四足机器人Brio首秀，搭载豆包大模型",
-          "rawTitle": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
-          "aiScore": 78,
-          "publishedAt": "2026-12-17T08:27:02.000Z"
-        },
-        {
-          "id": 29889,
-          "url": "https://www.qbitai.com/2026/12/517780.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯AIROB消费级四足机器人Brio首次公开亮相",
-          "rawTitle": "AIROB消费级四足机器人Brio首次公开亮相",
-          "aiScore": 62,
-          "publishedAt": "2026-12-17T09:49:46.000Z"
-        },
-        {
-          "id": 30387,
-          "url": "https://www.ifanr.com/1702325",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "赛力斯首款消费级机器狗Brio亮相，搭载豆包大模型",
-          "rawTitle": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-          "aiScore": 58,
-          "publishedAt": "2026-12-18T00:30:11.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-宾夕法尼亚大学-人工肌肉-mhjsir_1",
-      "heatScore": 1054,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-18T04:18:00.000Z",
-      "lead": {
-        "id": 30683,
-        "urlHash": "u_mhjsir_1etue81",
-        "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots",
-        "sourceKey": "newatlas-robotics",
-        "sourceName": "New Atlas",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "New artificial muscles could finally give robots a human touch",
-        "rawBody": "Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed artificial muscles that can sense and regulate their own contractions, giving robots the ability to perform delicate, coordinated movements.Continue ReadingCategory: Robotics, EngineeringTags: University of Pennsylvania, Artificial Muscles",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/1e28559/2147483647/strip/true/crop/6000x4000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg",
-        "titleZh": "宾大研发自感知人工肌肉，可自主调节收缩实现精细动作",
-        "summaryZh": "美国宾夕法尼亚大学科学家开发出能感知并调节自身收缩的人工肌肉，让机器人有望完成细腻、协调的动作。该技术被视为赋予机器人“人类触感”的关键一步。",
-        "reasonZh": "对机器人工程师而言，自感知人工肌肉为灵巧操作与柔顺控制提供了新硬件路径，值得关注其后续真机验证。",
-        "titleEn": "Self-sensing artificial muscles could give robots a human touch",
-        "summaryEn": "Researchers at the University of Pennsylvania have developed artificial muscles that can sense and regulate their own contractions, potentially enabling robots to perform delicate, coordinated movements.",
-        "tags": [
-          "人工肌肉",
-          "软体机器人",
-          "传感器",
-          "灵巧操作"
-        ],
-        "entities": [
-          "宾夕法尼亚大学",
-          "人工肌肉"
-        ],
-        "aiScore": 76,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-18-宾夕法尼亚大学-人工肌肉-mhjsir_1",
-        "heatScore": 1129,
-        "publishedAt": "2026-12-18T04:18:00.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.731Z",
-        "enrichedAt": "2026-12-18T05:01:11.631Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30683,
-          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots",
-          "sourceName": "New Atlas",
-          "sourceTier": "T2",
-          "titleZh": "宾大研发自感知人工肌肉，可自主调节收缩实现精细动作",
-          "rawTitle": "New artificial muscles could finally give robots a human touch",
-          "aiScore": 76,
-          "publishedAt": "2026-12-18T04:18:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-16-openai-skydive-ptw380_1",
-      "heatScore": 1052,
-      "sourceCount": 4,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-17T09:34:39.000Z",
-      "lead": {
-        "id": 28037,
-        "urlHash": "u_ptw380_1pmrw9y",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RDZzTTRUMUFsemJLSHpMcUwyaDRyUHpYcjJQSl9vWEFNNzVuWHBvdnZoX1ZXS1E2OExudDNPRVB3bnlHcEZGbnU0aV8xQ1FDNWY1OXNUMlJOVm1IbGNQaW1hNXFFUQ?oc=5",
-        "sourceKey": "gnews-zh-consumer",
-        "sourceName": "每日经济新闻",
-        "sourceTier": "T2",
-        "category": "model",
-        "rawTitle": "OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试”",
-        "rawBody": "OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试” 每日经济新闻",
-        "imageUrl": null,
-        "titleZh": "OpenAI新工具Skydive闯入机器人领域，无需专项训练即可操控机械臂",
-        "summaryZh": "OpenAI推出新工具Skydive，相关77项实验密集涌现，显示其无需专项训练就能操控机械臂。有专家称它似乎通过了“物理图灵测试”。",
-        "reasonZh": "若通用模型真能零样本操控机械臂，将大幅降低机器人部署门槛，值得从业者关注其后续真机验证。",
-        "titleEn": "OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试”",
-        "summaryEn": "OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试” 每日经济新闻",
-        "tags": [
-          "OpenAI",
-          "机械臂",
-          "通用模型",
-          "物理图灵测试"
-        ],
-        "entities": [
-          "OpenAI",
-          "Skydive"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-16-openai-skydive-ptw380_1",
-        "heatScore": 894,
-        "publishedAt": "2026-12-16T07:08:00.000Z",
-        "fetchedAt": "2026-12-16T17:00:21.856Z",
-        "enrichedAt": "2026-12-16T17:01:06.138Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 28037,
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RDZzTTRUMUFsemJLSHpMcUwyaDRyUHpYcjJQSl9vWEFNNzVuWHBvdnZoX1ZXS1E2OExudDNPRVB3bnlHcEZGbnU0aV8xQ1FDNWY1OXNUMlJOVm1IbGNQaW1hNXFFUQ?oc=5",
-          "sourceName": "每日经济新闻",
-          "sourceTier": "T2",
-          "titleZh": "OpenAI新工具Skydive闯入机器人领域，无需专项训练即可操控机械臂",
-          "rawTitle": "OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试”",
-          "aiScore": 78,
-          "publishedAt": "2026-12-16T07:08:00.000Z"
-        },
-        {
-          "id": 29488,
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wanMtZkdmVzFMdU14UXppRVhoNzh3YUxRNnRhZHZ6cWVSYVVZNktXaEt1YWhxR0ZtbV9DSUJiN29XSlgwXzQxbmltb3A?oc=5",
-          "sourceName": "凤凰网科技",
-          "sourceTier": "T2",
-          "titleZh": "OpenAI电脑操作AI工具Skydive破圈控制宇树机器人",
-          "rawTitle": "OpenAI电脑操作AI工具Skydive破圈控制宇树机器人",
-          "aiScore": 72,
-          "publishedAt": "2026-12-17T02:29:42.000Z"
-        },
-        {
-          "id": 28745,
-          "url": "https://www.ithome.com/1/043/240.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "OpenAI Skydive 被用于操控宇树机器人，37秒把可乐罐放进抽屉",
-          "rawTitle": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
-          "aiScore": 70,
-          "publishedAt": "2026-12-17T02:22:57.000Z"
-        },
-        {
-          "id": 29297,
-          "url": "https://www.qbitai.com/2026/12/517765.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "OpenAI Skydive闯入具身智能，量子位称宇树是“大睡理论”面壁人",
-          "rawTitle": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-          "aiScore": 62,
-          "publishedAt": "2026-12-17T09:34:39.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-小鹏-图灵芯片-1v7elfc_",
-      "heatScore": 1008,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 66,
-      "latestPublishedAt": "2026-12-18T06:39:00.000Z",
-      "lead": {
-        "id": 30879,
-        "urlHash": "u_1v7elfc_7qc5hy",
-        "url": "https://www.ithome.com/1/044/003.htm",
+        "id": 29492,
+        "urlHash": "u_3wysik_es59lo",
+        "url": "https://www.ithome.com/1/043/732.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
-        "rawBody": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的与众 09 同样搭载了图灵芯片。另有小鹏人士透露，除了大众，小鹏也一直在寻找其他的外部客户，车企、具身智能公司都是它的目标客户。2026 年云栖大会上，小鹏官宣与斑马智能达成合作，联合打造 AI 座舱端侧大模型方案。知情人士透露，这就是小鹏图灵芯片的外供方案，双方正合作洽谈外部车企客户。“小鹏汽车自己的座舱模型，还是自研方案。”延伸阅读据小鹏官方披露，图灵芯片定位端侧 AI 推理，单颗有效算力 750TOPS，搭载 40 核处理器与自研 NPU，可支持最高 300 亿参数的端侧大模型；该芯片于 2024 年 8 月宣布流片成功，2025 年三季度量产上车。截至 2026 年 3 月，图灵芯片累计出货量已超 20 万片，小鹏预计二季度起全系车型完成切换，全年出货目标接近 100 万片。其 Robotaxi 搭载 4 颗图灵芯片，整车有效算力达 3000TOPS。大众与小鹏联合开发的首款车型与众 08 于 2026 年 3 月量产下线，第二款车型与众 09 于 2026 年 4 月发布、下半年上市；大众自 2023 年起成为小鹏股东。斑马智行成立于 2015 年，由上汽集团与阿里巴巴共同投资，2016 年推出首款互联网汽车荣威 RX5。此前蔚来已将芯片业务拆分为神玑科技，2026 年 2 月完成首轮 22.57 亿元融资；理想也于 2026 年下半年拆分马赫芯片。",
-        "imageUrl": null,
-        "titleZh": "小鹏拆分图灵芯片成立极睿智芯，拟对外供货车企与机器人公司",
-        "summaryZh": "小鹏将自研图灵芯片业务拆分为独立公司极睿智芯并计划引入外部融资，图灵芯片单颗有效算力750TOPS，已搭载于小鹏IRON人形机器人和大众车型。小鹏正寻找车企与具身智能公司等外部客户，并与斑马智能合作推进座舱端侧大模型外供方案。",
-        "reasonZh": "端侧AI芯片外供机器人行业，意味着具身智能公司多了一个国产高算力推理芯片选项，值得关注其客户落地进展。",
-        "titleEn": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
-        "summaryEn": "IT之家 12 月 18 日消息，据 36 氪援引多位行业人士消息，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。IT之家注意到，小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。目前，小鹏的人形机器人 IRON、大众旗下的与众 09 同样搭载了图灵芯片。另有小鹏人士透露，除了大众，小鹏也一直在寻找其他的外部客户，车企、具身智能公司都是…",
-        "tags": [
-          "芯片",
-          "具身智能",
-          "行业动态",
-          "小鹏"
-        ],
-        "entities": [
-          "小鹏",
-          "图灵芯片",
-          "极睿智芯",
-          "斑马智能"
-        ],
-        "aiScore": 66,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-18-小鹏-图灵芯片-1v7elfc_",
-        "heatScore": 1021,
-        "publishedAt": "2026-12-18T06:39:00.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.959Z",
-        "enrichedAt": "2026-12-18T07:01:16.084Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30879,
-          "url": "https://www.ithome.com/1/044/003.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小鹏拆分图灵芯片成立极睿智芯，拟对外供货车企与机器人公司",
-          "rawTitle": "消息称小鹏已成立图灵芯片独立公司，拓展智驾、座舱等外供业务",
-          "aiScore": 66,
-          "publishedAt": "2026-12-18T06:39:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-工信部-国家人形机器人产业标准体系建设指南-100j5ab_",
-      "heatScore": 971,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-18T01:19:52.000Z",
-      "lead": {
-        "id": 30474,
-        "urlHash": "u_100j5ab_1ybqhaz",
-        "url": "https://www.ithome.com/1/043/827.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
-        "rawBody": "IT之家 12 月 18 日消息，工业和信息化部等九部门今日宣布印发《国家人形机器人产业标准体系建设指南（2026 版）》。指南提出，到 2028 年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少 100 项关键标准制定，开展标准宣贯和实施推广的企事业单位超过 200 家，为人形机器人产业高质量发展提供坚实支撑。指南提到，人形机器人产业标准体系结构包括基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理等 6 个部分。IT之家附人形机器人产业标准体系结构图如下：基础共性标准部分要求：规范人形机器人领域词汇、核心概念、技术要素与应用场景，涵盖术语定义、分类范畴、实例等内容。规范人形机器人能力分级方法体系，涵盖物理形态分类、智能化程度分级、软硬件平台分类等内容。规范人形机器人数字身份的基本定义、身份载体、可信核验及全生命周期管理中的应用规范等内容。规范人形机器人工程化验证平台、中试验证流程及评价体系，涵盖中试验证基础设施、过程管理、质量追溯等内容。规范人形机器人物理机能、智能特征及系统协同能力等的试验方法，涵盖基础性能测试、功能测试等内容。规范人形机器人在规定条件下完成规定功能以及发生故障后恢复规定功能的能力，涵盖寿命评估、安全失效机制等内容。规范人形机器人领域软硬件开源生态建设、开放协议以及数据共享机制，涵盖开放硬件描述、数据共享协议及兼容性认证体系等内容。规范人形机器人全生命周期绿色低碳与资源循环利用要求，涵盖能耗限值指标、碳排放核算模型、资源回收利用率及报废处置流程等内容。规范其他基础共性标准，涵盖新型交叉共性技术、前瞻性预研与先导领域等内容。类脑与智算标准部分要求：规范芯片训练、推理与部署等软件生态的技术体系与应用场景，涵盖算子与通信接口规范、模型部署与运行环境以及实例等内容。规范人形机器人数据规划、采集、预处理、存储、发布、使用、退役、质量评估、安全合规等技术要求，涵盖不同感知模态数据的互操作性与可复用性等内容。规范人形机器人基础模型体系，涵盖大语言模型、多模态大模型、视觉－语言－动作模型等内容。规范人形机器人世界模型技术框架与核心能力，涵盖真实物理环境理解、场景模拟、状态预测及动态生成等内容。规范人形机器人智能系统中间层体系，涵盖模型预测输出、执行模组与交互系统标准化链接等内容。规范人形机器人智能系统开发平台技术要求，涵盖架构设计、核心功能模块、集成开发环境及软硬件协同等内容。规范人形机器人专用模型体系，涵盖垂类模型架构、多模态交互、智算需求、场景适配等内容。规范人形机器人通用模型体系，涵盖预训练、跨任务泛化、端云部署、评测方法等内容。规范类脑智能面向场景应用体系，涵盖类脑系统与终端场景生态应用等内容。规范多人形机器人协同感知、跨机通信协议、任务分配与分布式决策机制，涵盖云边端协同架构、群体智能协议等内容。规范其他类脑与智算领域标准，涵盖新兴交叉技术、配套支撑与暂未形成独立门类的标准等内容。肢体与部组件标准部分要求：规范高仿人类形态或功能的肢体技术要求，涵盖类人肢体设计、性能指标、轻量化要求等内容。规范用于拓展人形机器人应用场景与能力边界的异构肢体技术要求，涵盖异构肢体设计、性能指标、轻量化要求等内容。规范人形机器人获取内外部环境信息与预处理系统技术要求，涵盖各类感知模组传感器集成度、感知精度、抗干扰性、可靠性与测试方法等内容。规范人形机器人将控制指令转化为机械运动的动力执行单元技术要求，涵盖灵巧手、夹爪型、吸附型等各类执行器模组性能参数、可靠性与测试方法等内容。规范人形机器人将电能、液压能、气动能等能量转换成运动的动力机构技术要求，涵盖旋转致动器、线性致动器、多自由度致动器等各类致动模组性能参数、可靠性与测试方法等内容。规范人形机器人数据解析、指令重构与协议处理的通信单元技术要求，涵盖无线电发射设备等有线与无线产品及其关键元器件通信带宽、上下行数据、通信协议与测试方法等内容。规范人形机器人算力与控制基础集成电路单元技术要求，涵盖芯片模组接口协议、算力指标、能耗指标、集成要求及测试方法等内容。规范人形机器人能源子系统技术要求，涵盖能源模组功率密度、转换效率、循环寿命、热管理性能、补能接口、电池管理系统、能源管理系统等内容。规范人形机器人通过连接器、线缆等实现能量与信号互连的机电一体化组件技术要求，涵…",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/26741baf-d880-480b-b341-36ce73296810.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "工信部等九部门印发人形机器人标准体系指南，2028年建成百项关键标准",
-        "summaryZh": "工信部等九部门发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年完成至少100项关键标准制定，并推动超200家企事业单位参与宣贯实施。标准体系涵盖基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理六大板块，首次系统规范VLA、世界模型、灵巧手与致动器等技术要求。",
-        "reasonZh": "这是国内人形机器人产业首个系统性标准顶层设计，从业者可据此预判未来三年接口、评测与合规方向，提前对齐产品与数据规范。",
-        "titleEn": "China's MIIT and Eight Other Departments Issue Humanoid Robot Standards System Guide, Targeting 100 Key Standards by 2028",
-        "summaryEn": "China's MIIT and eight other departments released the 2026 National Humanoid Robot Industry Standards System Construction Guide, aiming to complete at least 100 key standards by 2028 with over 200 participating organizations. The framework covers six areas including foundational common standards, brain-inspired computing, limbs and components, whole machines, applications, and safety ethics, and for the first time systematically addresses VLA models, world models, dexterous hands, and actuators.",
+        "rawTitle": "波士顿动力 Atlas 机器人完成现代汽车工厂一周测试：零部件排序完成率 98%，但用于真正的汽车产线仍太慢",
+        "rawBody": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，波士顿动力（Boston Dynamics）公布人形机器人 Atlas 在美国佐治亚州现代汽车集团 Metaplant America（HMGMA）工厂完成为期一周的概念验证（POC）测试，零部件排序任务端到端完成率达到 98%，人工干预率为 9.5%。据官方公布信息，测试在 HMGMA 园区内的机器人元工厂应用中心（RMAC）进行，场地模拟真实生产环境，并非由 Atlas 直接承担生产任务的正式装配线。Atlas 本次承担零部件排序任务：从工厂制造执行系统（MES）接收订单，找到指定型号内饰件，从货箱取出并搬运至另一侧运输架，扫描条形码后按车辆装配顺序放入对应格位，并向工厂系统回报结果。测试中，Atlas 每轮处理 10 至 20 件汽车零部件，单次任务持续 20 多分钟，单件零件从取出到归位约需 1 至 2 分钟。一块内饰件掉落地面后，Atlas 弯腰捡起并放到单独检查架，交由工作人员检查是否受损；当人员进入机器人 2 米范围内，设备会暂停动作。官方公布的 98% 为整套零部件排序流程的完成率，其中包含人工协助后完成的任务。人工干预平均约 20 分钟一次，多数干预只需工作人员用自然语言提醒，例如让机器人转身捡起掉落零件，无须接管遥控。IT 之家注意到，Atlas 本次采用分层 AI 架构，按决策周期分为三层：System 0（50Hz）：全身平衡控制，负责步态、平衡、避障与负载稳定；System 1（5Hz）：统一动作模型，在约 400 小时现场行为数据上后训练，负责抓取、扫描与归位等动作执行；System 2（约 0.33Hz）：推理层，基于微调的谷歌 Gemini ER 模型，负责任务状态跟踪、MES 订单衔接与异常恢复。波士顿动力 Atlas 机器人行为负责人 Alberto Rodriguez 表示，现有动作能力已经取得进展，但用于真正的汽车生产线仍然太慢，团队目标是让作业速度提高约一倍。据悉，现代汽车集团计划 2028 年 在佐治亚工厂正式导入 Atlas 执行零部件排序，2030 年 扩展至更复杂的装配工作。另据IT之家 11 月 18 日报道，2027 年初双方还将在格罗方德（GlobalFoundries）晶圆厂开展 Atlas 现场测试，这是该机器人首次进入汽车行业之外的场景。相关阅读：《波士顿动力人形机器人首次进入半导体制造领域，Atlas 明年在格罗方德工厂测试》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/3b60edc5-0ea8-40df-89b5-866bd6020f52.png",
+        "titleZh": "波士顿动力Atlas完成现代汽车工厂一周测试：排序完成率98%但速度仍太慢",
+        "summaryZh": "Atlas在佐治亚州现代汽车工厂完成一周概念验证，零部件排序端到端完成率98%、人工干预率9.5%，单件取放约1至2分钟。官方称现有动作能力已进步，但用于真正汽车产线仍太慢，目标提速约一倍。",
+        "reasonZh": "这是人形机器人进入真实汽车工厂的关键实测数据，从业者可据此判断分层AI架构与现场数据后训练的实际效果及量产落地节奏。",
+        "titleEn": "Boston Dynamics Atlas Completes One-Week Hyundai Factory Test: 98% Part Sequencing Completion but Still Too Slow for Real Production",
+        "summaryEn": "Atlas completed a one-week proof-of-concept at Hyundai's Georgia plant, achieving 98% end-to-end part sequencing completion with 9.5% human intervention and 1-2 minutes per part. Boston Dynamics says the robot is still too slow for a real automotive line and aims to roughly double its speed.",
         "tags": [
           "人形机器人",
-          "国家标准",
-          "政策",
+          "工厂测试",
+          "波士顿动力",
+          "具身智能"
+        ],
+        "entities": [
+          "波士顿动力",
+          "Atlas",
+          "现代汽车",
+          "Gemini ER"
+        ],
+        "aiScore": 82,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-17-波士顿动力-atlas-3wysik_e",
+        "heatScore": 1209,
+        "publishedAt": "2026-12-17T12:35:22.000Z",
+        "fetchedAt": "2026-12-18T00:00:21.820Z",
+        "enrichedAt": "2026-12-17T13:01:08.697Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 29492,
+          "url": "https://www.ithome.com/1/043/732.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "波士顿动力Atlas完成现代汽车工厂一周测试：排序完成率98%但速度仍太慢",
+          "rawTitle": "波士顿动力 Atlas 机器人完成现代汽车工厂一周测试：零部件排序完成率 98%，但用于真正的汽车产线仍太慢",
+          "aiScore": 82,
+          "publishedAt": "2026-12-17T12:35:22.000Z"
+        },
+        {
+          "id": 31967,
+          "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
+          "sourceName": "The Robot Report",
+          "sourceTier": "T2",
+          "titleZh": "波士顿动力Atlas完成现代汽车工厂一周测试：排序完成率98%但速度仍太慢",
+          "rawTitle": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+          "aiScore": 80,
+          "publishedAt": "2026-12-18T20:44:04.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-19-genesis-genesis-embodied-ai-mdvrjr_1",
+      "heatScore": 927,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 70,
+      "latestPublishedAt": "2026-12-19T01:41:15.000Z",
+      "lead": {
+        "id": 32230,
+        "urlHash": "u_mdvrjr_1py0vub",
+        "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+        "sourceKey": "gh-genesis",
+        "sourceName": "GitHub · Genesis",
+        "sourceTier": "T1_5",
+        "category": "opensource",
+        "rawTitle": "Genesis v1.7.0",
+        "rawBody": "This release introduces a batched, GPU-first motion planner supporting joint-space and Cartesian goals with continuous-time collision certification. Non-convex rigid collision has been overhauled end to end with robust mesh preprocessing and a faster, more accurate narrowphase with a smaller memory footprint. The sensor framework has also been redesigned for much faster CPU and GPU stepping, with full support for preserving sensors across scene export, checkpoints, and trajectories. Batched GPU motion planning Non-convex rigid collision Breaking / Changing [FEATURE] Replace the path planner with a batched, GPU-first motion planner supporting Cartesian goals and held entities. (@duburcqa) (#3109, #4146) [FEATURE] Support batched torch outputs, padded mode, and per-environment detection in 'detect_collision'. (@duburcqa) (#4136) [MISC] Fuse and validate non-convex collision meshes as closed solids at build time. (@Milotrince, @duburcqa) (#4075, #4126) [MISC] Split sensors into handle and array with per-field typed aggregate storage. (@duburcqa) (#3478) New Features Preserve sensors, their state, and deterministic noise across scene export, pickling, checkpoints, and trajectories. (@duburcqa) (#4111, #4138, #4146) Support exact frictionless rigid contact ('friction=0.0'). (@duburcqa) (#4144) Bug Fixes Fix missed contacts in path planning, 'detect_collision', and tactile sensors under contact pruning. (@duburcqa) (#4134) Fix spatially disjoint collision geoms on the same link being fused together before convex decomposition. (@duburcqa) (#4144) Fix IMU and raycaster mount-frame orientation on rotated links. (@duburcqa) (#4141) Fix IMU accelerometer readings and link accelerations drifting on rotating links. (@duburcqa) (#4143) Fix step counters and solver error flags not…",
+        "imageUrl": "https://private-user-images.githubusercontent.com/17752950/748653191-ac30c900-4fa6-4567-b108-ad50e57495c5.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc2NDU5MjIsIm5iZiI6MTc5NzY0NTYyMiwicGF0aCI6Ii8xNzc1Mjk1MC83NDg2NTMxOTEtYWMzMGM5MDAtNGZhNi00NTY3LWIxMDgtYWQ1MGU1NzQ5NWM1LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjE5VDAyMDAyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIwNGJiNDc0MjI3NDM1MDQ5OWExMjNjZGRjMmYxOWYyYWUzNmEwOTAwZjhkNDUyNzUyZTNkYzJhZGIwMGY4ODQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.nCzAHQFuLtfeuRUVy2gmE8EZcok_xx3DwNhsaATxSKM",
+        "titleZh": "Genesis v1.7.0发布：GPU批量运动规划与非凸碰撞重构",
+        "summaryZh": "Genesis仿真器v1.7.0引入GPU优先的批量运动规划器，支持关节空间与笛卡尔目标及连续时间碰撞认证，并端到端重构非凸刚体碰撞与传感器框架。传感器状态与确定性噪声现可在场景导出、检查点和轨迹中完整保留。",
+        "reasonZh": "对做机器人仿真与强化学习的工程师，批量GPU规划与更快的碰撞/传感器步进能显著提升大规模并行训练效率，值得升级评估。",
+        "titleEn": "Genesis v1.7.0: Batched GPU Motion Planner and Non-Convex Collision Overhaul",
+        "summaryEn": "Genesis v1.7.0 adds a batched, GPU-first motion planner with Cartesian goals and continuous-time collision certification, plus an end-to-end overhaul of non-convex rigid collision and a redesigned sensor framework. Sensors, their state, and deterministic noise are now preserved across scene export, checkpoints, and trajectories.",
+        "tags": [
+          "开源",
+          "仿真器",
+          "运动规划",
+          "GPU"
+        ],
+        "entities": [
+          "Genesis",
+          "Genesis-Embodied-AI"
+        ],
+        "aiScore": 70,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-19-genesis-genesis-embodied-ai-mdvrjr_1",
+        "heatScore": 1070,
+        "publishedAt": "2026-12-19T01:41:15.000Z",
+        "fetchedAt": "2026-12-19T07:00:22.607Z",
+        "enrichedAt": "2026-12-19T02:01:23.860Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 32230,
+          "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.7.0",
+          "sourceName": "GitHub · Genesis",
+          "sourceTier": "T1_5",
+          "titleZh": "Genesis v1.7.0发布：GPU批量运动规划与非凸碰撞重构",
+          "rawTitle": "Genesis v1.7.0",
+          "aiScore": 70,
+          "publishedAt": "2026-12-19T01:41:15.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-19-特斯拉-tesla-robot-taxi-1m665rs_",
+      "heatScore": 883,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-19T03:16:05.000Z",
+      "lead": {
+        "id": 32425,
+        "urlHash": "u_1m665rs_17pl8hq",
+        "url": "https://www.ithome.com/1/044/407.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+        "rawBody": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服务等业务。瑞士市场的布局也是特斯拉全球扩张 Robotaxi 网络计划的一部分。该公司计划结合现有 Model Y 车型和专为自动驾驶出行设计的 Cybercab，逐步扩大服务规模。此前特斯拉已将 Cybercab 带到苏黎世参与欧洲巡回展示活动，同时向瑞士联邦道路管理部门申请 FSD 辅助驾驶系统的监管许可，预计相关部门将在今年年底前作出决定。特斯拉此前表示，Cybercab 将成为未来 Robotaxi 网络的核心车型。目前该车的生产速度已经超过现阶段车队部署速度。随着服务网络不断扩大，特斯拉预计 Cybercab 未来将承担车队中绝大部分载客里程。在美国，特斯拉 Robotaxi 已在奥斯汀、达拉斯、沃思堡、休斯敦、圣安东尼奥、迈阿密、奥兰多和坦帕提供全天候服务。其中，奥斯汀、达拉斯和迈阿密等地已开放 Cybercab 车型载客。得克萨斯州车辆注册记录显示，特斯拉当地 Robotaxi 车队规模已超过 2,200 辆，其中绝大多数为 Cybercab。奥斯汀的服务范围也已扩大至约 690 平方英里。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/bf1846b5-63f1-4e7f-9383-be4e83c6f372.png",
+        "titleZh": "特斯拉在瑞士申请TESLA ROBOT TAXI商标，Robotaxi拟进军欧洲",
+        "summaryZh": "特斯拉12月14日向瑞士提交“TESLA ROBOT TAXI”商标申请，涵盖自动驾驶电动车、网约车预订软件、车队管理与路线规划等业务，商标仍在审核中。特斯拉同时向瑞士联邦道路管理部门申请FSD监管许可，并计划以Model Y和Cybercab逐步扩大Robotaxi网络。",
+        "reasonZh": "对关注自动驾驶商业化的从业者而言，这是特斯拉Robotaxi从美国向欧洲扩张的早期信号，但商标申请与FSD许可均未落地，实际进展仍需观察。",
+        "titleEn": "Tesla Files 'TESLA ROBOT TAXI' Trademark in Switzerland as It Eyes European Expansion",
+        "summaryEn": "Tesla filed a 'TESLA ROBOT TAXI' trademark application in Switzerland on Dec 14, covering autonomous EVs, ride-hailing booking software, fleet management and route planning tools. The company has also applied for FSD regulatory approval in Switzerland and plans to scale its Robotaxi network with Model Y and Cybercab.",
+        "tags": [
+          "Robotaxi",
+          "特斯拉",
+          "自动驾驶",
           "行业动态"
         ],
         "entities": [
-          "工信部",
-          "国家人形机器人产业标准体系建设指南"
+          "特斯拉",
+          "TESLA ROBOT TAXI",
+          "Cybercab",
+          "Model Y"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-19-特斯拉-tesla-robot-taxi-1m665rs_",
+        "heatScore": 964,
+        "publishedAt": "2026-12-19T03:16:05.000Z",
+        "fetchedAt": "2026-12-19T07:00:22.796Z",
+        "enrichedAt": "2026-12-19T04:01:26.104Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 32425,
+          "url": "https://www.ithome.com/1/044/407.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉在瑞士申请TESLA ROBOT TAXI商标，Robotaxi拟进军欧洲",
+          "rawTitle": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+          "aiScore": 62,
+          "publishedAt": "2026-12-19T03:16:05.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-ascentiz-b-core-pi-1-1jxtes9_",
+      "heatScore": 841,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-18T22:58:19.000Z",
+      "lead": {
+        "id": 32062,
+        "urlHash": "u_1jxtes9_1mivnrt",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "opensource",
+        "rawTitle": "Ascentiz opens its exoskeleton platform to third-party developers",
+        "rawBody": "Wearable robotics company Ascentiz is opening its exoskeleton platform to third-party development with B-core Pi 1, an onboard computer that allows developers to run their own applications and connect external sensors to a working exoskeleton. Through the company’s BodyOS platform, developers can write applications in Python or C++, record movement data, and submit requests for […]",
+        "imageUrl": null,
+        "titleZh": "Ascentiz开放外骨骼平台，开发者可用Python/C++自建应用",
+        "summaryZh": "可穿戴机器人公司Ascentiz推出B-core Pi 1机载计算机，让开发者能在真实外骨骼上运行自研应用并接入外部传感器。开发者可通过BodyOS平台用Python或C++编写程序、记录运动数据并提交申请。",
+        "reasonZh": "对机器人开发者而言，这是少见的可编程外骨骼开发入口，便于验证人机交互与运动控制应用。",
+        "titleEn": "Ascentiz opens its exoskeleton platform to third-party developers",
+        "summaryEn": "Ascentiz is opening its exoskeleton platform to third-party developers with B-core Pi 1, an onboard computer that runs custom applications and connects external sensors on a working exoskeleton. Developers can write Python or C++ apps, record movement data and submit requests via the BodyOS platform.",
+        "tags": [
+          "外骨骼",
+          "开源平台",
+          "开发者工具"
+        ],
+        "entities": [
+          "Ascentiz",
+          "B-core Pi 1",
+          "BodyOS"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-ascentiz-b-core-pi-1-1jxtes9_",
+        "heatScore": 1054,
+        "publishedAt": "2026-12-18T22:58:19.000Z",
+        "fetchedAt": "2026-12-19T07:00:22.868Z",
+        "enrichedAt": "2026-12-18T23:01:27.195Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 32062,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/ascentiz-opens-its-exoskeleton-platform-to-third-party-developers/108982",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Ascentiz开放外骨骼平台，开发者可用Python/C++自建应用",
+          "rawTitle": "Ascentiz opens its exoskeleton platform to third-party developers",
+          "aiScore": 68,
+          "publishedAt": "2026-12-18T22:58:19.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-云深处科技-lynx-p50-j3hm4l_p",
+      "heatScore": 796,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-18T17:51:06.000Z",
+      "lead": {
+        "id": 31711,
+        "urlHash": "u_j3hm4l_phglh4",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "Deep Robotics launches heavy-duty wheeled-legged robot",
+        "rawBody": "Deep Robotics has launched the Lynx P50, a heavy-duty wheeled quadruped designed to carry equipment and supplies across terrain that can be difficult to reach with conventional vehicles. The robot, the largest model in the company’s Lynx range, combines four articulated legs with wheels. The Chinese manufacturer says it can travel at more than 10 […]",
+        "imageUrl": null,
+        "titleZh": "云深处发布Lynx P50重型轮足机器人，时速超10公里",
+        "summaryZh": "云深处科技推出Lynx系列最大型号Lynx P50，采用四轮加四关节腿结构，可在常规车辆难以抵达的地形上运输设备与物资。官方称其行进速度超过10公里/小时。",
+        "reasonZh": "轮足结合的重载平台为野外巡检、应急与工程运输提供了新的硬件选项，值得关注其载重与续航等后续参数。",
+        "titleEn": "Deep Robotics launches heavy-duty wheeled-legged robot Lynx P50",
+        "summaryEn": "Deep Robotics has launched the Lynx P50, the largest model in its Lynx range, combining four articulated legs with wheels to carry equipment across difficult terrain. The company says it can travel at more than 10 km/h.",
+        "tags": [
+          "轮足机器人",
+          "四足机器人",
+          "重载平台",
+          "硬件"
+        ],
+        "entities": [
+          "云深处科技",
+          "Lynx P50",
+          "Lynx"
         ],
         "aiScore": 76,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-18-工信部-国家人形机器人产业标准体系建设指南-100j5ab_",
-        "heatScore": 1130,
-        "publishedAt": "2026-12-18T01:19:52.000Z",
-        "fetchedAt": "2026-12-18T06:00:22.333Z",
-        "enrichedAt": "2026-12-18T02:01:32.999Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30474,
-          "url": "https://www.ithome.com/1/043/827.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "工信部等九部门印发人形机器人标准体系指南，2028年建成百项关键标准",
-          "rawTitle": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
-          "aiScore": 76,
-          "publishedAt": "2026-12-18T01:19:52.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-追觅-skg-2anxwb_1",
-      "heatScore": 964,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-18T06:44:04.000Z",
-      "lead": {
-        "id": 30878,
-        "urlHash": "u_2anxwb_1lpifif",
-        "url": "https://www.ithome.com/1/044/006.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
-        "rawBody": "IT之家 12 月 18 日消息，按摩仪品牌 SKG 生产商未来穿戴健康科技股份有限公司与追觅贸易（天津）有限公司、追觅科技（苏州）有限公司等就“存在侵害实用新型专利权纠纷”对簿公堂，相应案件案号为“（2026）沪 73 民初 2531 号 ”，将于 2027 年 1 月 11 日在北京知识产权法院开庭审理。公开信息显示，未来穿戴健康科技股份有限公司 2007 年在深圳成立，旗下 SKG 品牌专注于可穿戴健康产品和便携式健康产品的研发、设计、生产与销售，主要产品涵盖颈椎按摩仪、眼部按摩仪、腰部按摩仪、筋膜枪、健康手表等品类。与其发生专利权纠纷的追觅科技（苏州）有限公司、追觅贸易（天津）有限公司的实控人都是俞浩，其中追觅科技（苏州）有限公司 2017 年 12 月成立，是“追觅系”的核心主体，追觅创始人俞浩持股 31.15%，是公司大股东、法定代表人、董事长。除了与 SKG 发生专利权纠纷外，今年 11 月 27 日，追觅科技（苏州）有限公司还被戴森公司在国内的经营实体“戴森贸易（上海）有限公司”告上法庭，案由是“因恶意提起知识产权诉讼损害责任纠纷”，该案将于明年 1 月 11 日在上海知识产权法院开庭审理。除专利权纠纷外，近期追觅资金链问题也引发关注。参考IT之家先前报道，12 月 15 日时有消息称追觅因拖欠与飞书的合作款，将被停用飞书账号。同时追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。对此，追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/7a7f0732-4866-45c0-ab62-986bb131b049.jpg",
-        "titleZh": "追觅因知识产权纠纷被SKG、戴森起诉，多起案件明年开庭",
-        "summaryZh": "SKG生产商未来穿戴以侵害实用新型专利权为由起诉追觅，案件将于2027年1月在北京知识产权法院开庭；戴森此前也以恶意提起知识产权诉讼损害责任纠纷起诉追觅。追觅近期还因拖欠飞书合作款、多家公司股权冻结等问题受到关注，公司称股权冻结属正常司法保全程序。",
-        "reasonZh": "追觅作为扫地机与机器人厂商正面临密集知识产权诉讼和资金链质疑，从业者可关注其法务与经营风险对产品交付和渠道的影响。",
-        "titleEn": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
-        "summaryEn": "IT之家 12 月 18 日消息，按摩仪品牌 SKG 生产商未来穿戴健康科技股份有限公司与追觅贸易（天津）有限公司、追觅科技（苏州）有限公司等就“存在侵害实用新型专利权纠纷”对簿公堂，相应案件案号为“（2026）沪 73 民初 2531 号 ”，将于 2027 年 1 月 11 日在北京知识产权法院开庭审理。公开信息显示，未来穿戴健康科技股份有限公司 2007 年在深圳成立，旗下 SKG 品牌专注于可穿戴健康产品和便携式健康产品的研发、设计、生产与销售，主要产品涵盖颈椎按摩仪、眼部按摩仪、腰部按摩仪、筋膜枪、…",
-        "tags": [
-          "知识产权纠纷",
-          "追觅",
-          "行业动态",
-          "扫地机器人"
-        ],
-        "entities": [
-          "追觅",
-          "SKG",
-          "戴森",
-          "未来穿戴"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-18-追觅-skg-2anxwb_1",
-        "heatScore": 976,
-        "publishedAt": "2026-12-18T06:44:04.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.959Z",
-        "enrichedAt": "2026-12-18T07:01:14.335Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30878,
-          "url": "https://www.ithome.com/1/044/006.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "追觅因知识产权纠纷被SKG、戴森起诉，多起案件明年开庭",
-          "rawTitle": "因知识产权纠纷，SKG、戴森等将与追觅对簿公堂",
-          "aiScore": 62,
-          "publishedAt": "2026-12-18T06:44:04.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-追觅-mova-sxg53y_1",
-      "heatScore": 958,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-18T06:32:30.000Z",
-      "lead": {
-        "id": 30880,
-        "urlHash": "u_sxg53y_1h1exuo",
-        "url": "https://www.ithome.com/1/044/001.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
-        "rawBody": "IT之家 12 月 18 日消息，据“界面新闻”报道，该媒体记者昨日探访位于苏州市的追觅科技园总部，现场来看，追觅科技园部分工位出现了空置率较高的情况。公司 LED 显示屏仍停留在“决战 618”标语。园区内的部分餐厅已进入空置状态。有追觅员工称：“（追觅）裁员按比例算的话，百分之二、三十。但是其他 BU（事业部）感觉比较难受，同时俞老板‘看不到他人’”。作为盈利业务，他们的工资还在正常发放。扫地机的部分产线，据了解已暂停。相应媒体同时来到位于苏州吴淞江科技产业园，据公开消息显示，这是追觅自建智能工厂，主要负责 MOVA 扫地机器人生产制造，在该工厂上班的员工表示“之前招 1000 多号人没上班，前段时间招的人都没上班，你不知道上几天休几天”、“产线已停工数月，仅一两条维持低负荷运转”。不过也有员工称“该工厂正在大量招工，将在近期复工“。另有在现场的追觅扫地机核心供应商表示，（追觅）货款一直拖，要“24 期分期”，他们对此无法接受。而非核心业务供应商称“按这趋势，很不乐观”。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6a0a8dc0-fdef-4d7f-84c9-f9bc2c584e70.jpg",
-        "titleZh": "追觅苏州总部工位空置、扫地机产线停工，供应商称货款被拖",
-        "summaryZh": "界面新闻探访追觅苏州总部发现部分工位空置率较高，员工称裁员比例约两到三成，扫地机部分产线已暂停。其自建工厂员工称产线停工数月仅一两条低负荷运转，核心供应商反映货款被要求24期分期支付。",
-        "reasonZh": "追觅是扫地机与清洁机器人头部厂商，其裁员、产线停工与拖欠货款传闻直接关系到供应链稳定与后续产品交付，从业者值得关注。",
-        "titleEn": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
-        "summaryEn": "IT之家 12 月 18 日消息，据“界面新闻”报道，该媒体记者昨日探访位于苏州市的追觅科技园总部，现场来看，追觅科技园部分工位出现了空置率较高的情况。公司 LED 显示屏仍停留在“决战 618”标语。园区内的部分餐厅已进入空置状态。有追觅员工称：“（追觅）裁员按比例算的话，百分之二、三十。但是其他 BU（事业部）感觉比较难受，同时俞老板‘看不到他人’”。作为盈利业务，他们的工资还在正常发放。扫地机的部分产线，据了解已暂停。相应媒体同时来到位于苏州吴淞江科技产业园，据公开消息显示，这是追觅自建智能工厂，主要负…",
-        "tags": [
-          "行业动态",
-          "扫地机器人",
-          "追觅",
-          "供应链"
-        ],
-        "entities": [
-          "追觅",
-          "MOVA"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-18-追觅-mova-sxg53y_1",
-        "heatScore": 971,
-        "publishedAt": "2026-12-18T06:32:30.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.959Z",
-        "enrichedAt": "2026-12-18T07:01:18.083Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30880,
-          "url": "https://www.ithome.com/1/044/001.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "追觅苏州总部工位空置、扫地机产线停工，供应商称货款被拖",
-          "rawTitle": "消息称追觅苏州总部“大片工位空置”：工厂少量产线维持运转、核心供应商称“货款一直拖”",
-          "aiScore": 62,
-          "publishedAt": "2026-12-18T06:32:30.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-18-追觅-ces-1b8x0zk_",
-      "heatScore": 939,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-18T05:47:15.000Z",
-      "lead": {
-        "id": 30798,
-        "urlHash": "u_1b8x0zk_160j7zy",
-        "url": "https://www.ithome.com/1/043/989.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
-        "rawBody": "IT之家 12 月 18 日消息，据外媒 The Verge 报道，追觅（Dreame）原计划参加 2027 年国际消费电子展（CES 2027），并曾表示将租用 CES 历史上规模最大的展位。不过，该公司近日却突然宣布调整参展计划，确认退出本届展会。值得注意的是，追觅上周还曾对外宣传将参加 CES 2027。追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位，目前主办方美国消费技术协会（CTA）不得不紧急调整展厅布局。多家参展企业的中央展厅展位编号据称已经发生变化，还有消息人士证实，部分企业正被要求在展会临近之际更换展位位置。一名消息人士推测，主办方目前正面临如何填补追觅留下的大面积空缺、避免主要展厅出现明显空置区域的问题。对此，追觅公关团队成员 Iris Liu 向 The Verge 发表声明称：“根据公司年度产品及市场营销计划，我们调整了参加 CES 2027 的安排。未来，我们将继续深耕全球市场，通过产品创新、本地化运营以及提升用户服务水平，推动国际业务发展。”参考IT之家先前报道，12 月 15 日时有消息称追觅因拖欠与飞书的合作款，将被停用飞书账号。同时追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。对此，追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。相关阅读：《消息称追觅因拖欠合作款，将被停用飞书账号》《追觅创新科技（苏州）有限公司新增 12 则股权冻结信息，6.1 亿余元股权被冻结》《曝追觅系航天公司星梭科技业务停摆，总部搬迁、大规模裁员》《追觅旗下多家公司股权被冻结合计超 1300 万元，公司回应称系正常司法程序》",
-        "imageUrl": null,
-        "titleZh": "追觅突发退出CES 2027，主办方紧急重排中央展厅展位",
-        "summaryZh": "追觅原计划租用CES史上最大展位，上周仍在宣传参展，近日却突然确认退出CES 2027。主办方CTA被迫紧急调整中央展厅布局，多家企业展位编号发生变化。",
-        "reasonZh": "追觅近期股权冻结、合作款纠纷等负面消息叠加，此次退展或反映其经营与海外扩张节奏变化，值得关注其后续产品发布与出海动向。",
-        "titleEn": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
-        "summaryEn": "IT之家 12 月 18 日消息，据外媒 The Verge 报道，追觅（Dreame）原计划参加 2027 年国际消费电子展（CES 2027），并曾表示将租用 CES 历史上规模最大的展位。不过，该公司近日却突然宣布调整参展计划，确认退出本届展会。值得注意的是，追觅上周还曾对外宣传将参加 CES 2027。追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议中心中央展厅（Central Hall）占据一处大型展位，目前主办方美国消费技术协会（CTA）不得不紧急调整展厅布局。多…",
-        "tags": [
-          "行业动态",
-          "CES",
-          "追觅",
-          "出海"
-        ],
-        "entities": [
-          "追觅",
-          "CES",
-          "CTA"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-18-追觅-ces-1b8x0zk_",
-        "heatScore": 978,
-        "publishedAt": "2026-12-18T05:47:15.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.959Z",
-        "enrichedAt": "2026-12-18T06:01:30.409Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 30798,
-          "url": "https://www.ithome.com/1/043/989.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "追觅突发退出CES 2027，主办方紧急重排中央展厅展位",
-          "rawTitle": "上周还宣称“将租用 CES 史上最大展位”：消息称追觅突发退出 CES 2027，主办方被迫紧急重排",
-          "aiScore": 62,
-          "publishedAt": "2026-12-18T05:47:15.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-17-nvidia-omniverse-1db06ne_",
-      "heatScore": 845,
-      "sourceCount": 1,
-      "t1Count": 1,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-17T17:00:35.000Z",
-      "lead": {
-        "id": 29810,
-        "urlHash": "u_1db06ne_pkyizv",
-        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-        "sourceKey": "nvidia-blog",
-        "sourceName": "NVIDIA Robotics",
-        "sourceTier": "T1",
-        "category": "opensource",
-        "rawTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "rawBody": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instructions, review results and guide changes. Omniverse libraries provide GPU-accelerated physics, rendering and sensor simulation capabilities. Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem. Bring a Microduck Choir to Life in Simulation https://blogs.nvidia.com/wp-content/uploads/2026/12/Microduck_Choir_Omniverse.mp4 Getting a robot choir to sing and move in sync means coordinating sound and motion. High school developer Connor Secrist turned that challenge into a holiday project: four simulated Microducks singing Christmas carols on a snowy stage. Secrist asked Claude Code, using Claude Opus 5.5, to build a browser-based Microduck synthesizer and have the robots sing “Silent Night.” He then directed the agent to build a custom extension for NVIDIA Isaac Sim and a browser-based studio for coordinating the choir’s sound and motion. Pollen Robotics’ Microduck model and control software provided the foundation for the simulated robots. The studio let him arrange songs and time the robots’ head and beak movements to the music. Early renders revealed a timing problem: The ducks’ beaks and heads drifted out of sync with the music because rendering ran slower than the song played. To fix the issue, Secrist recorded the song’s audio and the robots…",
-        "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-        "titleZh": "NVIDIA展示开发者用前沿AI智能体驱动Omniverse仿真开发",
-        "summaryZh": "NVIDIA博客介绍开发者通过自然语言指令让前沿AI模型调用Omniverse库完成物理、渲染与传感器仿真搭建。案例中高中生用Claude Code为Isaac Sim开发Microduck合唱扩展，并修复了渲染与音频不同步问题。",
-        "reasonZh": "对机器人工程师而言，这是AI智能体辅助仿真场景搭建与调试的实用范例，可参考其工作流。",
-        "titleEn": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "summaryEn": "NVIDIA highlights developers using frontier AI agents to build Omniverse simulations via natural-language instructions, including a high schooler who used Claude Code to create an Isaac Sim Microduck choir extension and fix audio-render sync issues.",
-        "tags": [
-          "仿真",
-          "AI智能体",
-          "Isaac Sim",
-          "Omniverse"
-        ],
-        "entities": [
-          "NVIDIA",
-          "Omniverse",
-          "Isaac Sim",
-          "Claude Code"
-        ],
-        "aiScore": 62,
         "isFeatured": true,
-        "storyKey": "st-2026-12-17-nvidia-omniverse-1db06ne_",
-        "heatScore": 1229,
-        "publishedAt": "2026-12-17T17:00:35.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.874Z",
-        "enrichedAt": "2026-12-17T18:01:38.888Z",
+        "storyKey": "st-2026-12-18-云深处科技-lynx-p50-j3hm4l_p",
+        "heatScore": 1146,
+        "publishedAt": "2026-12-18T17:51:06.000Z",
+        "fetchedAt": "2026-12-18T20:00:23.731Z",
+        "enrichedAt": "2026-12-18T18:01:41.517Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 29810,
-          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-          "sourceName": "NVIDIA Robotics",
-          "sourceTier": "T1",
-          "titleZh": "NVIDIA展示开发者用前沿AI智能体驱动Omniverse仿真开发",
-          "rawTitle": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-          "aiScore": 62,
-          "publishedAt": "2026-12-17T17:00:35.000Z"
+          "id": 31711,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "云深处发布Lynx P50重型轮足机器人，时速超10公里",
+          "rawTitle": "Deep Robotics launches heavy-duty wheeled-legged robot",
+          "aiScore": 76,
+          "publishedAt": "2026-12-18T17:51:06.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-18-赛豆科技-aiva-me7-1x8k79i_",
-      "heatScore": 844,
+      "storyKey": "st-2026-12-18-world-mechanics-andreessen-horowitz-s9n4yl_y",
+      "heatScore": 791,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-18T03:45:33.000Z",
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-18T20:46:17.000Z",
       "lead": {
-        "id": 30718,
-        "urlHash": "u_1x8k79i_s5thju",
-        "url": "https://www.ithome.com/1/043/936.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
+        "id": 31926,
+        "urlHash": "u_s9n4yl_y1n0l9",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
-        "rawBody": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”，ME7 为其首款量产车型。在本次技术活动预热之前，AIVA ME7 已于 12 月 16 日亮相火山引擎 FORCE 原动力大会，成为豆包座舱助手双擎版的首搭车型。该方案新增端侧 AI 引擎，包含豆包端侧语音模型和多模态模型，与云端 AI 引擎协同工作，让座舱能够结合车内外环境理解用户需求，汽车可以与人对话，能扫码支付，用影像记录生活，车辆能为露营提供电力，理解用户需求。围绕车外的使用场景，AIVA 此前还提出“2+22”思路，希望将车内出行与车外生活连接起来。其规划的 AIVA Life 体系由 AI 原生汽车 AIVA ME7、AI 智能终端 AIVA Loop 及智能体 AIVA Agent 构成，让服务不只停留在座舱内，而是延伸至用户日常生活。综合IT之家此前报道，AIVA ME7 是赛豆科技（重庆市沙坪坝区与赛力斯共同投资）旗下首款量产车型，此前已申报纯电单 / 双电机版本，长宽高为 4999 × 1999 × 1616/1626 mm，轴距为 3050mm，搭载宁德时代电池。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/76603528-5e35-4bb9-96d7-d75abbc7dfed.jpg",
-        "titleZh": "赛力斯赛豆科技AIVA ME7将办生命进化日，主打豆包座舱具身智能",
-        "summaryZh": "赛豆科技宣布12月21日举办“AIVA生命进化日”，展示首款量产车AIVA ME7的“超级具身智能”技术。该车已首搭豆包座舱助手双擎版，新增端侧语音与多模态模型，可结合车内外环境理解用户需求。",
-        "reasonZh": "这是AI原生汽车与具身智能概念结合的营销预热，对关注智能座舱与车外智能体生态的从业者有参考价值，但尚无实测与量产细节。",
-        "titleEn": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
-        "summaryEn": "IT之家 12 月 18 日消息，火山引擎和赛力斯投资的赛豆科技 AIVA 宣布，将于 12 月 21 日 14:00 举行“AIVA 生命进化日”活动，并预告将跟随影视飓风走近 AIVA ME7 背后的技术，展示其所称的“超级具身智能”如何改变汽车。公开信息显示，AIVA 是赛豆科技于今年 6 月发布的汽车品牌，定位“AI 先锋生态出行品牌”，ME7 为其首款量产车型。在本次技术活动预热之前，AIVA ME7 已于 12 月 16 日亮相火山引擎 FORCE 原动力大会，成为豆包座舱助手双擎版的首搭车型。该…",
+        "rawTitle": "World Mechanics raises $30 million to investigate how physical AI models work",
+        "rawBody": "World Mechanics, a new artificial intelligence research laboratory, has raised $30 million in pre-seed funding to develop methods for understanding how AI systems reason about the physical world – an issue with implications for robotics, autonomous vehicles and surgical automation. Andreessen Horowitz led the round, with participation from investors including Radical Ventures, Laude Ventures, Toyota […]",
+        "imageUrl": null,
+        "titleZh": "World Mechanics获3000万美元种子前融资，研究物理AI模型如何理解世界",
+        "summaryZh": "新成立的AI研究实验室World Mechanics完成3000万美元pre-seed融资，由Andreessen Horowitz领投，Radical Ventures、Laude Ventures、丰田等参投。该公司将开发方法以理解AI系统如何对物理世界进行推理，涉及机器人、自动驾驶和手术自动化。",
+        "reasonZh": "物理AI可解释性是新方向，对关注具身智能基础研究与投资风向的从业者有参考价值，但尚无产品与实测数据。",
+        "titleEn": "World Mechanics raises $30 million to investigate how physical AI models work",
+        "summaryEn": "New AI research lab World Mechanics has raised $30 million in pre-seed funding led by Andreessen Horowitz, with participation from Radical Ventures, Laude Ventures and Toyota. The company aims to develop methods for understanding how AI systems reason about the physical world, with implications for robotics, autonomous vehicles and surgical automation.",
         "tags": [
-          "智能座舱",
-          "具身智能",
-          "AI原生汽车",
-          "豆包"
+          "物理AI",
+          "融资",
+          "可解释性",
+          "行业动态"
         ],
         "entities": [
-          "赛豆科技",
-          "AIVA ME7",
-          "豆包",
-          "火山引擎",
-          "赛力斯"
+          "World Mechanics",
+          "Andreessen Horowitz",
+          "Radical Ventures",
+          "丰田"
         ],
-        "aiScore": 58,
+        "aiScore": 68,
         "isFeatured": false,
-        "storyKey": "st-2026-12-18-赛豆科技-aiva-me7-1x8k79i_",
-        "heatScore": 904,
-        "publishedAt": "2026-12-18T03:45:33.000Z",
-        "fetchedAt": "2026-12-18T07:00:21.959Z",
-        "enrichedAt": "2026-12-18T05:01:13.786Z",
+        "storyKey": "st-2026-12-18-world-mechanics-andreessen-horowitz-s9n4yl_y",
+        "heatScore": 1049,
+        "publishedAt": "2026-12-18T20:46:17.000Z",
+        "fetchedAt": "2026-12-18T22:00:23.093Z",
+        "enrichedAt": "2026-12-18T21:01:26.234Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 30718,
-          "url": "https://www.ithome.com/1/043/936.htm",
-          "sourceName": "IT之家",
+          "id": 31926,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952",
+          "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "赛力斯赛豆科技AIVA ME7将办生命进化日，主打豆包座舱具身智能",
-          "rawTitle": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
-          "aiScore": 58,
-          "publishedAt": "2026-12-18T03:45:33.000Z"
+          "titleZh": "World Mechanics获3000万美元种子前融资，研究物理AI模型如何理解世界",
+          "rawTitle": "World Mechanics raises $30 million to investigate how physical AI models work",
+          "aiScore": 68,
+          "publishedAt": "2026-12-18T20:46:17.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-hyprlabs-roobot-zbetnr_u",
+      "heatScore": 789,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-18T20:42:21.000Z",
+      "lead": {
+        "id": 31927,
+        "urlHash": "u_zbetnr_ud1qkm",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/hyprlabs-introduces-roobot-for-roads-sidewalks-and-restaurants/108951",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "HYPRLABS introduces Roobot! for roads, sidewalks and restaurants",
+        "rawBody": "HYPRLABS, a robotics startup co-founded by Tim Kentley Klay, who previously co-founded Zoox, has unveiled Roobot!, a two-wheeled delivery robot designed to operate on streets and sidewalks as well as inside buildings. Introduced at SHACK15 in San Francisco on December 10, the robot combines a road-going vehicle’s speed with the ability to turn in a […]",
+        "imageUrl": null,
+        "titleZh": "Zoox联合创始人新公司HYPRLABS发布两轮配送机器人Roobot!",
+        "summaryZh": "HYPRLABS在旧金山发布两轮配送机器人Roobot!，可在道路、人行道和建筑内部运行。该机器人结合了道路车辆的速度与灵活转向能力，面向配送与餐厅场景。",
+        "reasonZh": "Zoox联合创始人团队入局末端配送机器人，两轮形态兼顾道路速度与室内通行，值得关注其后续落地与量产进展。",
+        "titleEn": "HYPRLABS unveils Roobot! two-wheeled delivery robot for roads, sidewalks and restaurants",
+        "summaryEn": "HYPRLABS, co-founded by former Zoox co-founder Tim Kentley Klay, unveiled Roobot!, a two-wheeled delivery robot designed for streets, sidewalks and indoor buildings. The robot combines road-vehicle speed with agile turning for delivery and restaurant use cases.",
+        "tags": [
+          "配送机器人",
+          "两轮机器人",
+          "硬件",
+          "行业动态"
+        ],
+        "entities": [
+          "HYPRLABS",
+          "Roobot!",
+          "Tim Kentley Klay",
+          "Zoox"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-hyprlabs-roobot-zbetnr_u",
+        "heatScore": 1047,
+        "publishedAt": "2026-12-18T20:42:21.000Z",
+        "fetchedAt": "2026-12-18T21:00:22.999Z",
+        "enrichedAt": "2026-12-18T21:01:27.924Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 31927,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/hyprlabs-introduces-roobot-for-roads-sidewalks-and-restaurants/108951",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Zoox联合创始人新公司HYPRLABS发布两轮配送机器人Roobot!",
+          "rawTitle": "HYPRLABS introduces Roobot! for roads, sidewalks and restaurants",
+          "aiScore": 68,
+          "publishedAt": "2026-12-18T20:42:21.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-19-beta-infinity-doomi-1a0fgs4_",
+      "heatScore": 785,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-18T23:01:31.000Z",
+      "lead": {
+        "id": 32132,
+        "urlHash": "u_1a0fgs4_ey813h",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "Beta Infinity to demonstrate embodied AI systems at CES",
+        "rawBody": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for collecting data on physical manipulation. The company’s Doomi Home Companion Robot stands 1.2 meters tall, has 44 degrees of freedom, and incorporates a wheel-legged mobile base and a three-finger hand. Beta […]",
+        "imageUrl": null,
+        "titleZh": "Beta Infinity将携Doomi陪伴机器人亮相CES 2027",
+        "summaryZh": "北京Beta Infinity计划在CES 2027展示具身智能系统，核心产品Doomi家用陪伴机器人高1.2米、44个自由度，采用轮腿式移动底座和三指手。该系统还配套物理操作数据采集工具，目前仅公布参展计划，尚无实测或定价信息。",
+        "reasonZh": "对关注家用陪伴机器人与数据采集方案的从业者有一定参考，但信息停留在参展预告层面，缺乏性能与落地细节。",
+        "titleEn": "Beta Infinity to Demonstrate Embodied AI Systems at CES 2027",
+        "summaryEn": "Beijing-based Beta Infinity plans to showcase its embodied AI system at CES 2027, featuring the 1.2-meter Doomi Home Companion Robot with 44 degrees of freedom, a wheel-legged base and a three-finger hand, alongside tools for collecting physical manipulation data.",
+        "tags": [
+          "陪伴机器人",
+          "具身智能",
+          "CES",
+          "轮腿机器人"
+        ],
+        "entities": [
+          "Beta Infinity",
+          "Doomi"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-19-beta-infinity-doomi-1a0fgs4_",
+        "heatScore": 957,
+        "publishedAt": "2026-12-18T23:01:31.000Z",
+        "fetchedAt": "2026-12-19T07:00:22.868Z",
+        "enrichedAt": "2026-12-19T00:01:28.944Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 32132,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Beta Infinity将携Doomi陪伴机器人亮相CES 2027",
+          "rawTitle": "Beta Infinity to demonstrate embodied AI systems at CES",
+          "aiScore": 62,
+          "publishedAt": "2026-12-18T23:01:31.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-hebi-robotics-rs-series-m0klcu_l",
+      "heatScore": 765,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 72,
+      "latestPublishedAt": "2026-12-18T17:58:45.000Z",
+      "lead": {
+        "id": 31707,
+        "urlHash": "u_m0klcu_lw0jq1",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/hebi-robotics-launches-modular-actuators-for-underwater-robots/108911",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "HEBI Robotics launches modular actuators for underwater robots",
+        "rawBody": "HEBI Robotics has introduced a range of modular, oil-filled actuators designed to build robotic arms capable of operating in deep water, expanding the options available to manufacturers and operators of underwater vehicles. The Pittsburgh-based company says its RS-Series actuators have been pressure-tested to conditions equivalent to a depth of 1,000 meters. The components are a […]",
+        "imageUrl": null,
+        "titleZh": "HEBI Robotics推出充油模块化执行器，可耐1000米水深",
+        "summaryZh": "美国HEBI Robotics发布RS系列模块化充油执行器，经压力测试可在相当于1000米水深的条件下工作，用于搭建水下机械臂。该产品面向水下航行器制造商与运营商，扩展了深海作业的硬件选择。",
+        "reasonZh": "对水下机器人从业者而言，这是可直接选型的深海模块化关节方案，值得关注其耐压与集成能力。",
+        "titleEn": "HEBI Robotics launches modular actuators for underwater robots",
+        "summaryEn": "HEBI Robotics introduced oil-filled RS-Series modular actuators pressure-tested to conditions equivalent to 1,000 meters depth, aimed at building robotic arms for underwater vehicles.",
+        "tags": [
+          "水下机器人",
+          "模块化执行器",
+          "机械臂",
+          "硬件"
+        ],
+        "entities": [
+          "HEBI Robotics",
+          "RS-Series"
+        ],
+        "aiScore": 72,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-hebi-robotics-rs-series-m0klcu_l",
+        "heatScore": 1103,
+        "publishedAt": "2026-12-18T17:58:45.000Z",
+        "fetchedAt": "2026-12-18T21:00:22.999Z",
+        "enrichedAt": "2026-12-18T18:01:30.457Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 31707,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/hebi-robotics-launches-modular-actuators-for-underwater-robots/108911",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "HEBI Robotics推出充油模块化执行器，可耐1000米水深",
+          "rawTitle": "HEBI Robotics launches modular actuators for underwater robots",
+          "aiScore": 72,
+          "publishedAt": "2026-12-18T17:58:45.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-18-dealogic-1hvw60n_",
+      "heatScore": 763,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-18T22:02:34.000Z",
+      "lead": {
+        "id": 32063,
+        "urlHash": "u_1hvw60n_1qdvjyz",
+        "url": "https://roboticsandautomationnews.com/2026/12/18/defense-dealmaking-reaches-record-74-4-billion-as-demand-for-specialist-technology-grows/108974",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Defense dealmaking reaches record $74.4 billion as demand for specialist technology grows",
+        "rawBody": "Defense-related dealmaking worldwide has reached a record $74.4 billion in 2026, as companies and investors pursue specialist technologies including autonomous systems, robotics and artificial intelligence. The value of announced transactions is up 86 percent from $40 billion in all of 2025, according to financial markets data provider Dealogic, whose figures were reported by the Financial […]",
+        "imageUrl": null,
+        "titleZh": "2026年国防领域并购交易额达744亿美元，自主系统与机器人技术需求激增",
+        "summaryZh": "据Dealogic数据，2026年全球国防相关并购交易额达到创纪录的744亿美元，较2025年全年的400亿美元增长86%。资本正加速流向自主系统、机器人与人工智能等专业国防技术领域。",
+        "reasonZh": "该数据反映国防需求正成为机器人、自主系统与AI公司的重要资本来源，从业者可据此判断行业融资与并购的活跃方向。",
+        "titleEn": "Defense dealmaking reaches record $74.4 billion as demand for specialist technology grows",
+        "summaryEn": "Global defense-related dealmaking hit a record $74.4 billion in 2026, up 86% from $40 billion in 2025, according to Dealogic, as investors pursue autonomous systems, robotics and AI.",
+        "tags": [
+          "行业动态",
+          "国防科技",
+          "自主系统",
+          "融资并购"
+        ],
+        "entities": [
+          "Dealogic"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-18-dealogic-1hvw60n_",
+        "heatScore": 958,
+        "publishedAt": "2026-12-18T22:02:34.000Z",
+        "fetchedAt": "2026-12-19T07:00:22.868Z",
+        "enrichedAt": "2026-12-18T23:01:28.978Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 32063,
+          "url": "https://roboticsandautomationnews.com/2026/12/18/defense-dealmaking-reaches-record-74-4-billion-as-demand-for-specialist-technology-grows/108974",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "2026年国防领域并购交易额达744亿美元，自主系统与机器人技术需求激增",
+          "rawTitle": "Defense dealmaking reaches record $74.4 billion as demand for specialist technology grows",
+          "aiScore": 62,
+          "publishedAt": "2026-12-18T22:02:34.000Z"
         }
       ]
     }
