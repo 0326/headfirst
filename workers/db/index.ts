@@ -100,6 +100,35 @@ export interface LeaderboardRow extends LeaderboardEntry {
 	modelName: string;
 }
 
+// Canonical slugs adopted by the RoboArena adapter. Keep the old detail URLs
+// readable; only hide their superseded rows from current leaderboard views.
+const ROBOARENA_LEGACY_SLUGS = new Map([
+	["roboarena-dreaming-zebra", "dreamzero"],
+	["roboarena-cosmos3-nano-policy", "cosmos3-nano-policy"],
+]);
+
+function isVerifiedRoboArenaElo(row: LeaderboardRow): boolean {
+	return row.benchmarkKey === "roboarena" && row.metric === "elo"
+		&& row.provenance.sourceKey === "roboarena" && row.provenance.verified;
+}
+
+function hideSupersededRoboArenaRows(rows: LeaderboardRow[]): LeaderboardRow[] {
+	const timestamps = new Map<string, number>();
+	for (const row of rows) {
+		if (!isVerifiedRoboArenaElo(row)) continue;
+		const time = Date.parse(row.evaluatedAt);
+		if (Number.isFinite(time) && time >= (timestamps.get(row.modelSlug) ?? -Infinity)) {
+			timestamps.set(row.modelSlug, time);
+		}
+	}
+	return rows.filter((row) => {
+		const canonical = ROBOARENA_LEGACY_SLUGS.get(row.modelSlug);
+		if (!canonical || !isVerifiedRoboArenaElo(row)) return true;
+		const canonicalTime = timestamps.get(canonical);
+		return canonicalTime === undefined || !(canonicalTime >= Date.parse(row.evaluatedAt));
+	});
+}
+
 export async function listLeaderboard(
 	db: D1Database,
 	opts: { kind?: "real" | "sim"; modelSlug?: string } = {},
@@ -129,7 +158,7 @@ export async function listLeaderboard(
 		ORDER BY b.kind, b.key, le.rank IS NULL, le.rank, COALESCE(le.success_rate, le.score) DESC, le.model_slug`)
 		.bind(...values);
 	const { results } = await stmt.all();
-	return results.map((r) => ({
+	const rows: LeaderboardRow[] = results.map((r) => ({
 		benchmarkKey: r.benchmark_key as string,
 		modelSlug: r.model_slug as string,
 		metric: r.metric as string,
@@ -151,6 +180,7 @@ export async function listLeaderboard(
 			verified: Boolean(r.prov_verified),
 		},
 	}));
+	return opts.modelSlug ? rows : hideSupersededRoboArenaRows(rows);
 }
 
 export async function listLeaderboardForModel(
