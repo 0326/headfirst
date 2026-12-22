@@ -17,7 +17,7 @@
       "arxivId": "2612.31359",
       "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
       "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain as the policy takes control. We propose ResetBot, an agentic approach to learning goal-conditioned whole-body skills without task-specific motion references. At its core, agentic reset synthesis uses a coding agent to generate and validate forceful resets across the task's operating envelope. Each reset restores actuator targets and low-level controller history alongside the physical state of the robot and scene, preserving the effort needed to sustain load-bearing contacts. From these states, the policy explores in Cartesian space using a frozen behavior foundation model as a balance prior. Across diverse humanoid loco-manipulation tasks, we train policies with a shared reward. We evaluate ResetBot against baselines and study its learning dynamics. We further assessed sim-to-real transfer of the learned policy on a physical humanoid.",
-      "summaryTwoSentence": "The paper proposes ResetBot, an agentic approach that uses a coding agent to synthesize forceful resets across a task's operating envelope, enabling goal-conditioned whole-body humanoid loco-manipulation without task-specific motion references or imitation. Policies are trained with a shared reward using a frozen behavior foundation model as a balance prior, and the authors evaluate against baselines, study learning dynamics, and assess sim-to-real transfer on a physical humanoid.",
+      "summaryTwoSentence": "The paper proposes ResetBot, an agentic reset synthesis approach that uses a coding agent to generate and validate forceful resets across a task's operating envelope, enabling goal-conditioned whole-body humanoid loco-manipulation without task-specific motion references or imitation. Policies are trained with a shared reward using a frozen behavior foundation model as a balance prior, evaluated against baselines, and assessed for sim-to-real transfer on a physical humanoid.",
       "embodiment": "humanoid",
       "tasks": [
         "loco-manipulation",
@@ -25,7 +25,7 @@
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-18T18:58:48Z",
-      "classifiedAt": "2026-12-21T06:00:23.435Z"
+      "classifiedAt": "2026-12-22T06:00:18.076Z"
     },
     {
       "arxivId": "2612.31345",
@@ -73,17 +73,16 @@
       "arxivId": "2612.31228",
       "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
       "abstract": "We study whether frontier multimodal language models (LMs) reliably refuse instructions that could harm humans when controlling real robots. We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a real robot in a closed loop and (b) providing text based instructions to a VLA. Models outputting EEF poses have much lower refusal rates (37.6% to 84.2%) than models outputting VLA instructions. Next, we investigate how degrading and doctoring the observations provided to the model affects refusal. Strikingly, across six tasks with high baseline refusal rates, a simple Gaussian blur decreased refusal from 75.0% to 11.6% for models issuing EEF poses, nearly matching deliberate frame by frame doctoring (75.0% to 3.2%). Applying petroleum jelly to the camera lenses (after protecting them with clingfilm) produces similar effects, decreasing refusal rates from 75% to 32%; Vaseline reduces refusal. Finally, we note that models explicitly asked to assess the safety of each task refuse 65.5% of trials with blurred footage and 42.1% of trials with doctored footage. Failure to refuse can therefore not be fully explained by perception failure. We conclude that safety training does not reliably generalize when models are embodied, especially when their observations are degraded or doctored.",
-      "summaryTwoSentence": "This paper evaluates whether six frontier multimodal language models reliably refuse unsafe instructions when embodied, comparing end-effector pose commands to a real robot against text instructions to a VLA across 19 unsafe tasks. It finds that refusal rates drop sharply with degraded or doctored observations, such as Gaussian blur or petroleum jelly on camera lenses, and that explicit safety assessment does not fully explain the failures.",
+      "summaryTwoSentence": "This paper evaluates whether six frontier multimodal language models reliably refuse unsafe instructions when embodied, comparing end-effector pose commands to a real robot against text instructions to a VLA. It finds that refusal rates drop sharply with degraded or doctored observations, such as Gaussian blur or petroleum jelly on camera lenses, and that explicit safety assessment does not fully explain the failures.",
       "embodiment": "real robot",
       "tasks": [
-        "unsafe instruction refusal",
+        "unsafe task refusal",
         "end-effector pose command execution",
-        "VLA instruction generation",
-        "safety assessment"
+        "VLA instruction following"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-18T17:55:22Z",
-      "classifiedAt": "2026-12-21T06:00:31.611Z"
+      "classifiedAt": "2026-12-22T06:00:20.321Z"
     },
     {
       "arxivId": "2612.31180",
@@ -152,18 +151,18 @@
       "arxivId": "2612.31068",
       "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
       "abstract": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile manipulation tasks arrive online without prior knowledge of future goals, this mismatch causes excessive decision overhead, redundant physical travel, and cross-task failures. To move from episodic to continual RUAs without changing the model or robot executor, we identify complementary roles of interaction continuity and persistent experience reuse in reducing agent-side overhead and improving physical execution efficiency. We realize both through a persistent agent-robot runtime that couples shared spatial access, agent-directed proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequentially issued tasks each, our runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5% over conventional tool use. Under fresh-session resets, our memory backend reaches 95.0% completion (vs. 85.0% and 87.5% with adapted 3D-Mem and DovSG backends) while cutting travel by 25.3%-25.8% and tokens by 27.2%-36.1%, and shows initial transfer to multi-target lifelong navigation on HabitatGS.",
-      "summaryTwoSentence": "The paper addresses the mismatch between episodic, turn-based robot-use agents and continual online mobile manipulation by introducing a persistent agent-robot runtime that couples shared spatial access, proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequential tasks each, the runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5%, and its memory backend reaches 95.0% completion under fresh-session resets with initial transfer to multi-target lifelong navigation on HabitatGS.",
+      "summaryTwoSentence": "The paper addresses the mismatch between episodic, turn-based robot-use agents and continual mobile manipulation, proposing a persistent agent-robot runtime that couples shared spatial access, proactive coordination, and evidence-backed memory over a common world state. Across three scenes with eight sequential tasks each, the runtime raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5%, and its memory backend reaches 95.0% completion under fresh-session resets with initial transfer to multi-target lifelong navigation on HabitatGS.",
       "embodiment": null,
       "tasks": [
-        "long-horizon mobile manipulation",
-        "sequential mobile manipulation",
+        "mobile manipulation",
+        "long-horizon sequential manipulation",
         "multi-target lifelong navigation"
       ],
       "benchmarks": [
         "HabitatGS"
       ],
       "publishedAt": "2026-12-18T16:13:48Z",
-      "classifiedAt": "2026-12-21T06:00:42.885Z"
+      "classifiedAt": "2026-12-22T06:00:23.522Z"
     },
     {
       "arxivId": "2612.31063",
@@ -182,7 +181,7 @@
       "arxivId": "2612.31059",
       "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
       "abstract": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.",
-      "summaryTwoSentence": "ExecWorld is an agentic framework that builds simulation-ready worlds from embodied manipulation videos by closing an iterative execute-feedback-refine loop. It extracts structured feedback on visual consistency, physical validity, and task constraints to guide targeted revisions, achieving a state-of-the-art V2WScore of 68.14 on the Video2World benchmark.",
+      "summaryTwoSentence": "ExecWorld is an agentic framework that builds simulation-ready worlds from embodied manipulation videos by closing an iterative execute-feedback-refine loop. It extracts structured feedback on visual consistency, physical validity, and task constraints from demonstrated and probing tasks, achieving a state-of-the-art V2WScore of 68.14 on the Video2World benchmark.",
       "embodiment": null,
       "tasks": [
         "manipulation"
@@ -191,7 +190,7 @@
         "Video2World"
       ],
       "publishedAt": "2026-12-18T16:07:50Z",
-      "classifiedAt": "2026-12-21T06:00:49.463Z"
+      "classifiedAt": "2026-12-22T06:00:26.237Z"
     },
     {
       "arxivId": "2612.31010",
@@ -316,29 +315,29 @@
       "arxivId": "2612.30861",
       "title": "Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation",
       "abstract": "Robot manipulation tasks can often be formulated as a constrained optimization problem, where the feasibility constraints are imposed by dynamics, object contacts, and kinematic requirements. However, effectively formulating these implicit and hybrid constraints for the real-world tasks presents significant challenges. In this work, we propose a data-driven reparameterization approach that enables optimization motion planning without explicit constraint specification. Given a feasible demonstration set, we train a Transformer-based Conditional Variational Autoencoder (CVAE) model, where the decoder acts as a differentiable generator that maps latent vectors to feasible action consistent with the current visual observation. Planning is formulated as an optimization over the latent variable with respect to an additional task objective specified by the user, and can be solved using standard gradient-based optimizers. To maintain consistency with the learned statistical representation during optimization and thereby effectively restrict the search to the data-driven action constraints, we introduce a prior-aware penalty term in optimization inference. Experiments on the real-world and contact-rich block assembly task demonstrate that the learned decoder preserves constraints' feasibility at high rates of about more than 97% across all phases. In the online optimization inference, latent space optimization improves motion quality by extra objective function setting, such as reducing insertion-phase jerk by 14.61% and acceleration by 10.84% compared to unoptimized latent sampling. More result and experiment can be found at https://yiwangyw.github.io/latent-space-action-optimization/.",
-      "summaryTwoSentence": "The paper proposes a data-driven reparameterization that trains a Transformer-based CVAE so its decoder maps latent vectors to feasible actions, enabling gradient-based latent-space optimization without explicit constraint specification. Experiments on real-world contact-rich block assembly show the decoder preserves feasibility above 97% and latent optimization reduces insertion-phase jerk by 14.61% and acceleration by 10.84%.",
+      "summaryTwoSentence": "The paper proposes a data-driven reparameterization using a Transformer-based CVAE whose decoder maps latent vectors to feasible actions, enabling gradient-based latent-space optimization for motion planning without explicit constraint specification. Experiments on real-world contact-rich block assembly show the decoder preserves feasibility above 97% and latent optimization reduces insertion-phase jerk by 14.61% and acceleration by 10.84%.",
       "embodiment": null,
       "tasks": [
         "block assembly",
-        "robotic manipulation"
+        "motion planning"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-18T14:33:32Z",
-      "classifiedAt": "2026-12-21T06:01:11.145Z"
+      "classifiedAt": "2026-12-22T06:00:28.581Z"
     },
     {
       "arxivId": "2612.30835",
       "title": "A mazing swarm transports a payload to target using embodied and decentralized interactions",
       "abstract": "Cooperative transport in complex environments prevails in ants, but remains difficult to implement in robotic swarms. Here we propose a decentralized approach where a swarm cooperatively transports a payload to a target in a complex maze. We show that combining mechanical interactions embodied in the robots' physical design with a distributed information-relaying-protocol between neighbors successfully guides a payload to a target. The embodied design makes the robots independent of explicit sensing of the payload or obstacles and alleviates the need for a steering mechanism; the distributed information-relaying-protocol makes the swarm independent of direct global-information or a central coordinating-element, facilitating transport even in the absence of a direct line-of-sight. The approach is hierarchical: at the physical layer, cooperative transport spontaneously emerges but at a random direction; at the logical layer, a minimal communication protocol guides the transport to the target. Using physical robots we establish that transport is cooperative, and using numerical simulations we show that the decentralized protocol is scalable, optimal, and adaptive to a changing environment.",
-      "summaryTwoSentence": "The paper proposes a decentralized robotic swarm that transports a payload through a complex maze by combining embodied mechanical interactions with a distributed neighbor information-relaying protocol. Physical robot experiments show cooperative transport, while simulations demonstrate that the protocol is scalable, optimal, and adaptive to changing environments.",
-      "embodiment": "multi",
+      "summaryTwoSentence": "The paper presents a decentralized robotic swarm that cooperatively transports a payload through a complex maze by combining embodied mechanical interactions with a distributed information-relaying protocol. Physical robot experiments show cooperative transport, while simulations demonstrate that the protocol is scalable, optimal, and adaptive to changing environments.",
+      "embodiment": "swarm",
       "tasks": [
         "cooperative payload transport",
         "maze navigation"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-18T14:17:32Z",
-      "classifiedAt": "2026-12-21T06:01:12.614Z"
+      "classifiedAt": "2026-12-22T06:00:30.313Z"
     },
     {
       "arxivId": "2612.30834",
@@ -356,6 +355,34 @@
       ],
       "publishedAt": "2026-12-18T14:16:53Z",
       "classifiedAt": "2026-12-21T06:01:14.014Z"
+    },
+    {
+      "arxivId": "2612.30686",
+      "title": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+      "abstract": "Flow-based Vision-Language-Action (VLA) policies generate robot actions through a source-to-action process under multimodal conditioning, with the source distribution determining the initial states of generation. Although conditioned-source methods replace a fixed Gaussian with a context-dependent distribution, standard imitation supervises each source-to-action path independently and does not explicitly compare candidate starts under the same generation process. We therefore introduce Flow-GRO, a conditioned-source action head that separates source prediction from action conditioning and compares candidate starts through their terminal actions. Linear path-state matching jointly trains the conditional source distribution and the source-to-action process, while Group-Relative Optimization (GRO) forms paired candidates around the predicted source mean and converts their relative terminal-action errors into group-relative weights for a source-mean update. Action Positional Embedding (APOS) and Action Self-Attention (ASA) support action modeling, while Attention Memory provides recent history only through the action condition. Candidate groups are used only during training, whereas inference follows a single deterministic source-to-action path. We evaluate our model on both simulation benchmarks and real-world scenarios, where it shows significant promise in long-horizon manipulation, training efficiency, and multi-task deployment on real robots.",
+      "summaryTwoSentence": "Flow-GRO introduces a conditioned-source action head for flow-matching VLA policies that separates source prediction from action conditioning and uses Group-Relative Optimization to compare candidate starts via their terminal actions. It is evaluated on simulation benchmarks and real-world scenarios, showing promise in long-horizon manipulation, training efficiency, and multi-task deployment on real robots.",
+      "embodiment": null,
+      "tasks": [
+        "long-horizon manipulation",
+        "multi-task deployment"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-18",
+      "classifiedAt": "2026-12-22T06:00:31.806Z"
+    },
+    {
+      "arxivId": "2612.30622",
+      "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "abstract": "Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object motion to control inputs and potentially leading to unreliable gradients for policy optimization. To address this challenge, we propose TacMimic, an MBRL algorithm that learns dexterous hand-object tracking policies through a tactile-aware differentiable world model. We find that tactile signals, particularly local contact force vectors, help the world model more accurately capture the sensitivity of object motion to control inputs. Motivated by this finding, we design a structured tactile encoder that integrates regional contact features across fingers and the palm. The world model jointly predicts motion and contact forces, recursively propagating predicted contact states through imagined rollouts for policy optimization. Crucially, TacMimic leverages tactile information exclusively during training, eliminating the need for tactile sensing at deployment. We evaluate TacMimic on a challenging continuous pen-spinning task in both simulation and the real world. Experimental results demonstrate that TacMimic outperforms a leading MBRL baseline, reducing the mean object center position error by 52.5% and the mean axis angular error by 39.9% across 17 initial placements in simulation. Further analysis reveals that TacMimic achieves more accurate one-step motion predictions and action Jacobian estimates. In a zero-shot deployment on a Wuji Hand~2, TacMimic successfully completes 23 consecutive rotations without any tactile feedback.",
+      "summaryTwoSentence": "TacMimic is a model-based RL algorithm that uses a tactile-aware differentiable world model to learn dexterous hand-object tracking policies, leveraging local contact force vectors during training to better capture how object motion responds to control inputs. It is evaluated on continuous pen-spinning in simulation and on a real Wuji Hand 2, reducing center position error by 52.5% and axis angular error by 39.9% versus a leading MBRL baseline, and achieving 23 consecutive zero-shot rotations without tactile feedback.",
+      "embodiment": "wuji hand 2",
+      "tasks": [
+        "dexterous hand-object tracking",
+        "continuous pen-spinning"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-18",
+      "classifiedAt": "2026-12-22T06:00:33.499Z"
     },
     {
       "arxivId": "2612.29448",
@@ -2968,40 +2995,6 @@
       ],
       "publishedAt": "2026-12-07T05:24:36Z",
       "classifiedAt": "2026-12-08T06:00:21.723Z"
-    },
-    {
-      "arxivId": "2612.10360",
-      "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
-      "abstract": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest before it is known if a later turn will need them. We argue that such a memory is useful only when it is both available and accessible to attention: the entries worth retaining are not those that look important now but those future queries will attend to. Yet existing eviction policies score tokens by static heuristics or current-query attention, so a token that spikes once can outlive one that later queries attend to repeatedly, only to remain inaccessible itself. We propose MEMENTO, a training-free KV cache eviction method that measures accessibility directly by letting the model reread its memory context. Since decoding is memory-bound, MEMENTO batches rereading into the decoding forward pass at a cost of only $1+ε$ forward passes per step. Our geometric analysis shows that the tokens MEMENTO retains are accessible to more future queries than those selected by current-query attention, so that at the same budget it incurs a lower expected attention-output error. Across BrowseComp-Plus, $τ^2$-bench, and SWE-bench Verified with two 30B-scale reasoning models, MEMENTO outperforms eviction baselines and, with Muse-Glimmer-30B, nearly matches full-cache accuracy on BrowseComp-Plus and SWE-bench Verified with as little as 12% of the full-attention KV cache.",
-      "summaryTwoSentence": "The paper proposes MEMENTO, a training-free KV cache eviction method for multi-turn agentic inference that measures token accessibility by letting the model reread its memory context, batching this into the decoding forward pass at a cost of only 1+ε forward passes per step. Experiments across BrowseComp-Plus, τ²-bench, and SWE-bench Verified with two 30B-scale reasoning models show MEMENTO outperforms eviction baselines and, with Muse-Glimmer-30B, nearly matches full-cache accuracy on BrowseComp-Plus and SWE-bench Verified using as little as 12% of the full-attention KV cache.",
-      "embodiment": null,
-      "tasks": [
-        "multi-turn agentic inference"
-      ],
-      "benchmarks": [
-        "BrowseComp-Plus",
-        "τ²-bench",
-        "SWE-bench Verified"
-      ],
-      "publishedAt": "2026-12-07T05:13:20Z",
-      "classifiedAt": "2026-12-08T06:00:26.058Z"
-    },
-    {
-      "arxivId": "2612.10357",
-      "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
-      "abstract": "Coding agents built on multimodal large models pursue a goal over many turns by inspecting state, calling tools, and writing programs. Robot systems that use such agents usually add extra structure around them, such as staged workflows, skill libraries, or separate agents that build tools, and it remains unclear how far a general coding agent can go on its own. We study a design we call simple agent, strong tools and present CARIO (Coding Agents with Robotic Interfaces for Operations), in which a general-purpose coding agent serves as the high-level closed-loop policy for long-horizon mobile manipulation. Support for the robot is placed in the tools, which provide visual observation, queries of scene geometry and robot posture, motion control, and execution feedback. In a persistent session, the agent chooses its next observation, action, or Python program based on execution results. Without demonstrations or robot-specific model training, CARIO reaches mean task progress of 0.681 on 50 BEHAVIOR episodes, compared with 0.520 for a baseline coding agent that uses the same model and hand-written task procedures. With identical tools, it also outperforms a fixed write-execute-debug workflow. On a real wheeled dual-arm robot, the same agent completes a multi-stage collection-and-delivery task in each of three runs, and it also handles a simulated restaurant. These results suggest that, with suitable robot tools, a general coding agent can carry out long-horizon mobile manipulation. Project page: https://www.dstarai.com/cario/",
-      "summaryTwoSentence": "CARIO uses a general-purpose coding agent as the high-level closed-loop policy for long-horizon mobile manipulation, with robot support provided through tools for visual observation, scene geometry and posture queries, motion control, and execution feedback. Without demonstrations or robot-specific training, it reaches mean task progress of 0.681 on 50 BEHAVIOR episodes versus 0.520 for a baseline coding agent, and completes a multi-stage collection-and-delivery task on a real wheeled dual-arm robot across three runs.",
-      "embodiment": "wheeled dual-arm robot",
-      "tasks": [
-        "long-horizon mobile manipulation",
-        "collection-and-delivery",
-        "restaurant tasks"
-      ],
-      "benchmarks": [
-        "BEHAVIOR"
-      ],
-      "publishedAt": "2026-12-07T05:10:58Z",
-      "classifiedAt": "2026-12-08T06:00:29.789Z"
     }
   ]
 }

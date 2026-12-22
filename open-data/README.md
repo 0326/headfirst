@@ -4,9 +4,9 @@
 
 > Auto-updated daily snapshot from **[headfirst.tech](https://headfirst.tech)** (*First in Embodied AI*).
 >
-> **Last updated:** `2026-12-21` (`2026-12-21T08:02:20.085Z`) · **License:** CC-BY-4.0
+> **Last updated:** `2026-12-22` (`2026-12-22T08:09:48.987Z`) · **License:** CC-BY-4.0
 
-- **Tracked:** 202 benchmark rows · 194 models · 160 datasets · 200 papers
+- **Tracked:** 202 benchmark rows · 194 models · 163 datasets · 200 papers
 - **Live Feeds & Agent Discovery:** [`/llms.txt`](https://headfirst.tech/llms.txt) · [`/api/v1/hot`](https://headfirst.tech/api/v1/hot) · [`/api/v1/news`](https://headfirst.tech/api/v1/news) · [`/feed.xml`](https://headfirst.tech/feed.xml)
 - **Found a wrong score or missing model?** Open a GitHub Issue or use the report button on [headfirst.tech](https://headfirst.tech/leaderboards).
 
@@ -16,16 +16,16 @@
 
 | # | Story | Sources | AI Score | Date |
 | ---: | :--- | ---: | ---: | :--- |
-| 1 | [Boston Dynamics Atlas Completes One-Week Hyundai Factory Test: 98% Part Sequencing Completion but Still Too Slow for Real Production](https://www.ithome.com/1/043/732.htm) | 3 | 82 | 2026-12-20 |
-| 2 | [Beijing Humanoid Robotics Unveils Wheeled Humanoid Robot Tianyi 3.0 with Thousand-Hour MTBF](https://www.ithome.com/1/044/595.htm) | 2 | 82 | 2026-12-20 |
-| 3 | [UBTech Releases Thinker-RSI Self-Evolution Framework, Real-Robot Pick-and-Place Success Rate Rises from 6% to 44%](https://www.ithome.com/1/044/790.htm) | 2 | 86 | 2026-12-20 |
-| 4 | [贾跃亭透露汽车业务及资产出售进展良好，宣布 FFR 将参展 CES 发布教育大脑、ProToken 等](https://www.ithome.com/1/044/870.htm) | 1 | 58 | 2026-12-21 |
-| 5 | [Nexxis raises A$10.5 million to expand industrial inspection robotics business](https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171) | 1 | 62 | 2026-12-20 |
-| 6 | [7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”](https://www.ithome.com/1/044/835.htm) | 1 | 78 | 2026-12-20 |
-| 7 | [Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027](https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170) | 1 | 62 | 2026-12-20 |
-| 8 | [European construction trials assess robots, exoskeletons and digital twins on worker safety](https://roboticsandautomationnews.com/2026/12/20/european-construction-trials-assess-the-impact-of-robots-exoskeletons-and-digital-twins-on-worker-safety/109163) | 1 | 62 | 2026-12-20 |
-| 9 | [Agility Robotics to demonstrate next-generation Digit humanoid at CES](https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122) | 1 | 68 | 2026-12-20 |
-| 10 | [Fanuc introduces high-accuracy robots for machining large metal components](https://roboticsandautomationnews.com/2026/12/20/fanuc-introduces-high-accuracy-robots-for-machining-large-metal-components/109101) | 1 | 68 | 2026-12-20 |
+| 1 | [OpenAI Launches Voyager Program, First Model GPT-Ada Covers Robotics and Chip Design](https://www.ithome.com/1/045/391.htm) | 2 | 70 | 2026-12-22 |
+| 2 | [X Square Robot Launches XCOCOBOT Service Robot with WALL-B Model](https://www.ifanr.com/1703310) | 1 | 82 | 2026-12-22 |
+| 3 | [对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI](https://www.ifanr.com/1703599) | 1 | 64 | 2026-12-22 |
+| 4 | [Anthropic Releases Claude 5.6 with Major Gains in Spatial Reasoning and Simulated Robot Manipulation](https://www.ifanr.com/1703387) | 1 | 76 | 2026-12-21 |
+| 5 | [天奇股份以高质量多模态数据，破解具身智能落地痛点](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTSnp4VWkweGJhekxUMWM5YlNUUVFyemZQcXBIbnZzdkFaTGhaYWlwZngzM2F4S2ROcFhMNUlCR1RqY3RJR0pQMk01M0VERC1kLU1rWjBxeEJ5Ujk4X0tZemN3?oc=5) | 1 | 58 | 2026-12-22 |
+| 6 | [报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？](https://www.qbitai.com/2026/12/518687.html) | 1 | 66 | 2026-12-22 |
+| 7 | [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) | 1 | 68 | 2026-12-21 |
+| 8 | [消息称追觅紧急寻找融资：已与京东深入接触，后者仍在谨慎考虑](https://www.ithome.com/1/045/480.htm) | 1 | 66 | 2026-12-22 |
+| 9 | [Jensen Huang's Year-End Letter to Nvidia Staff: Apology and GR00T Physical AI Models](https://www.ithome.com/1/045/538.htm) | 1 | 62 | 2026-12-22 |
+| 10 | [AI 取代打工人，英国研究对人工智能征税](https://www.ithome.com/1/045/447.htm) | 1 | 62 | 2026-12-22 |
 
 > Full clustered feed & daily digest: **[headfirst.tech/hot](https://headfirst.tech/hot)** · **[headfirst.tech/digest](https://headfirst.tech/digest)**
 
@@ -39,27 +39,27 @@
 
 | Rank | Model | Metric | Score / SR | Evaluated | Source |
 | ---: | :--- | :--- | ---: | :--- | :--- |
-| #1 | [Spirit v1.6](https://headfirst.tech/models/spirit-v16) | elo | 1788.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #2 | [DreamZero](https://headfirst.tech/models/dreamzero) | elo | 1735.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #3 | [Apricot](https://headfirst.tech/models/roboarena-apricot) | elo | 1661.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #4 | [ReDROID-0.0](https://headfirst.tech/models/roboarena-redroid-0-0) | elo | 1634.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #5 | [π0.5](https://headfirst.tech/models/pi05) | elo | 1608.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #6 | [π0-FAST](https://headfirst.tech/models/pi0-fast) | elo | 1582.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #7 | [allenai/MolmoAct2-DROID](https://headfirst.tech/models/roboarena-allenai-molmoact2-droid) | elo | 1579.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
-| #8 | [floppy_bagel_195k_temp1p0](https://headfirst.tech/models/roboarena-floppy-bagel-195k-temp1p0) | elo | 1573.00 | 2026-12-21 | [Link](https://robo-arena.github.io/leaderboard) |
+| #1 | [Spirit v1.6](https://headfirst.tech/models/spirit-v16) | elo | 1788.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #2 | [DreamZero](https://headfirst.tech/models/dreamzero) | elo | 1735.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #3 | [Apricot](https://headfirst.tech/models/roboarena-apricot) | elo | 1661.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #4 | [ReDROID-0.0](https://headfirst.tech/models/roboarena-redroid-0-0) | elo | 1634.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #5 | [π0.5](https://headfirst.tech/models/pi05) | elo | 1608.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #6 | [π0-FAST](https://headfirst.tech/models/pi0-fast) | elo | 1582.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #7 | [allenai/MolmoAct2-DROID](https://headfirst.tech/models/roboarena-allenai-molmoact2-droid) | elo | 1579.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
+| #8 | [floppy_bagel_195k_temp1p0](https://headfirst.tech/models/roboarena-floppy-bagel-195k-temp1p0) | elo | 1573.00 | 2026-12-22 | [Link](https://robo-arena.github.io/leaderboard) |
 
 ### RoboChallenge Table30 (`Real-World`)
 
 | Rank | Model | Metric | Score / SR | Evaluated | Source |
 | ---: | :--- | :--- | ---: | :--- | :--- |
-| #1 | [Era0](https://headfirst.tech/models/robochallenge-robotera-era0) | success_rate | 64.3% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #2 | [DM0](https://headfirst.tech/models/robochallenge-dexmal-dm0) | success_rate | 62.0% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #3 | [GigaBrain-0.1](https://headfirst.tech/models/robochallenge-lyf-gigabrain-0-1) | success_rate | 51.7% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #4 | [Spirit v1.5](https://headfirst.tech/models/spirit-v15) | success_rate | 51.0% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #5 | [Lira_generalist](https://headfirst.tech/models/robochallenge-atlas-lira-generalist) | success_rate | 45.0% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #6 | [π0.5](https://headfirst.tech/models/pi05) | success_rate | 42.7% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #7 | [Atlas_generalist](https://headfirst.tech/models/robochallenge-atlas-atlas-generalist) | success_rate | 39.7% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
-| #8 | [DM0_generalist](https://headfirst.tech/models/robochallenge-dexmal-dm0-generalist) | success_rate | 37.3% | 2026-12-21 | [Link](https://robochallenge.ai/challenges) |
+| #1 | [Era0](https://headfirst.tech/models/robochallenge-robotera-era0) | success_rate | 64.3% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #2 | [DM0](https://headfirst.tech/models/robochallenge-dexmal-dm0) | success_rate | 62.0% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #3 | [GigaBrain-0.1](https://headfirst.tech/models/robochallenge-lyf-gigabrain-0-1) | success_rate | 51.7% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #4 | [Spirit v1.5](https://headfirst.tech/models/spirit-v15) | success_rate | 51.0% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #5 | [Lira_generalist](https://headfirst.tech/models/robochallenge-atlas-lira-generalist) | success_rate | 45.0% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #6 | [π0.5](https://headfirst.tech/models/pi05) | success_rate | 42.7% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #7 | [Atlas_generalist](https://headfirst.tech/models/robochallenge-atlas-atlas-generalist) | success_rate | 39.7% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
+| #8 | [DM0_generalist](https://headfirst.tech/models/robochallenge-dexmal-dm0-generalist) | success_rate | 37.3% | 2026-12-22 | [Link](https://robochallenge.ai/challenges) |
 
 ### RoboChallenge Table30 V2 (`Real-World`)
 
@@ -158,16 +158,16 @@
 
 | Dataset | Robot | Episodes | FPS | Downloads | License |
 | :--- | :--- | ---: | ---: | ---: | :--- |
-| [Franka-Datasets-v2](https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2) | — | — | — | 1,796,597 | — |
-| [PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim) | — | — | — | 1,258,266 | cc-by-4.0 |
-| [HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K) | — | — | — | 1,009,616 | cc-by-4.0 |
-| [SharpaDex-v1.0](https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0) | — | — | — | 743,897 | cc-by-nc-4.0 |
-| [autodex-gallery](https://huggingface.co/datasets/willi19/autodex-gallery) | — | — | — | 635,892 | — |
-| [robomocap](https://huggingface.co/datasets/BitRobot/robomocap) | — | — | — | 571,955 | cc-by-4.0 |
-| [ACE-Data-0](https://huggingface.co/datasets/ACERobotics/ACE-Data-0) | — | — | — | 523,209 | other |
-| [PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim) | — | — | — | 503,267 | cc-by-4.0 |
-| [challenge_data](https://huggingface.co/datasets/challenge-2026/challenge_data) | — | — | — | 475,519 | cc-by-sa-4.0 |
-| [vast3-mobilemanipbench-results](https://huggingface.co/datasets/yyoraa/vast3-mobilemanipbench-results) | — | — | — | 381,378 | — |
+| [PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim) | — | — | — | 1,830,986 | cc-by-4.0 |
+| [Franka-Datasets-v2](https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2) | — | — | — | 1,653,246 | — |
+| [HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K) | — | — | — | 981,481 | cc-by-4.0 |
+| [SharpaDex-v1.0](https://huggingface.co/datasets/Sharpa-Robotics/SharpaDex-v1.0) | — | — | — | 741,202 | cc-by-nc-4.0 |
+| [ACE-Data-0](https://huggingface.co/datasets/ACERobotics/ACE-Data-0) | — | — | — | 692,232 | other |
+| [autodex-gallery](https://huggingface.co/datasets/willi19/autodex-gallery) | — | — | — | 641,570 | — |
+| [robomocap](https://huggingface.co/datasets/BitRobot/robomocap) | — | — | — | 579,994 | cc-by-4.0 |
+| [PhysicalAI-Robotics-GR00T-X-Embodiment-Sim](https://huggingface.co/datasets/Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim) | — | — | — | 503,245 | cc-by-4.0 |
+| [challenge_data](https://huggingface.co/datasets/challenge-2026/challenge_data) | — | — | — | 476,685 | cc-by-sa-4.0 |
+| [vast3-mobilemanipbench-results](https://huggingface.co/datasets/yyoraa/vast3-mobilemanipbench-results) | — | — | — | 389,311 | — |
 
 > Filter by robot type, FPS, cameras & episodes: **[headfirst.tech/datasets](https://headfirst.tech/datasets)**
 
@@ -197,7 +197,7 @@
 | File | Dump | Rows |
 | :--- | :--- | ---: |
 | [`news.json`](./news.json) | news | 150 |
-| [`datasets.json`](./datasets.json) | datasets | 160 |
+| [`datasets.json`](./datasets.json) | datasets | 163 |
 | [`models.json`](./models.json) | models | 194 |
 | [`papers.json`](./papers.json) | papers | 200 |
 | [`leaderboard.json`](./leaderboard.json) | leaderboard | 202 |
