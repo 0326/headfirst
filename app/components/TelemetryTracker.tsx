@@ -6,6 +6,7 @@ interface PendingTelemetryEvent {
 	target: string;
 	slot?: string;
 	referrer?: string;
+	landing?: boolean;
 }
 
 const queue: PendingTelemetryEvent[] = [];
@@ -59,14 +60,15 @@ export function TelemetryTracker() {
 	const initialReferrerSent = useRef(false);
 
 	useEffect(() => {
+		const landing = !initialReferrerSent.current;
+		initialReferrerSent.current = true;
 		if (location.pathname.startsWith("/admin")) return;
 
 		enqueueTelemetry({
 			kind: "pageview",
 			target: location.pathname,
-			referrer: !initialReferrerSent.current ? document.referrer || undefined : undefined,
+			...(landing ? { landing: true, referrer: document.referrer || undefined } : {}),
 		});
-		initialReferrerSent.current = true;
 
 		const seenModules = new Set<string>();
 		const seenNews = new Set<string>();

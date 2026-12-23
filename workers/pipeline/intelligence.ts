@@ -72,6 +72,7 @@ export async function buildIntelligenceSnapshot(
 	db: D1Database,
 	now = new Date(),
 ): Promise<IntelligenceSnapshot> {
+	const endExclusive = now.toISOString().slice(0, 10);
 	const day7d = new Date(now.getTime() - 7 * 86_400_000).toISOString().slice(0, 10);
 	const day14d = new Date(now.getTime() - 14 * 86_400_000).toISOString().slice(0, 10);
 
@@ -81,9 +82,9 @@ export async function buildIntelligenceSnapshot(
 				.prepare(
 					`SELECT COALESCE(SUM(impressions), 0) AS pv, COALESCE(SUM(uv_count), 0) AS uv
 					 FROM telemetry_daily_metrics
-					 WHERE metric_kind = 'route' AND target_key = '__all__' AND day >= ?`,
+					 WHERE metric_kind = 'route' AND target_key = '__all__' AND day >= ? AND day < ?`,
 				)
-				.bind(day7d)
+				.bind(day7d, endExclusive)
 				.first()
 				.catch(() => ({ pv: 0, uv: 0 })),
 			db
@@ -99,46 +100,46 @@ export async function buildIntelligenceSnapshot(
 				.prepare(
 					`SELECT target_key, SUM(impressions) AS pv, SUM(uv_count) AS uv
 					 FROM telemetry_daily_metrics
-					 WHERE metric_kind = 'route' AND target_key != '__all__' AND day >= ?
+					 WHERE metric_kind = 'route' AND target_key != '__all__' AND day >= ? AND day < ?
 					 GROUP BY target_key
 					 ORDER BY uv DESC, pv DESC
 					 LIMIT 12`,
 				)
-				.bind(day7d)
+				.bind(day7d, endExclusive)
 				.all()
 				.catch(() => ({ results: [] })),
 			db
 				.prepare(
 					`SELECT target_key, SUM(impressions) AS pv, SUM(uv_count) AS uv
 					 FROM telemetry_daily_metrics
-					 WHERE metric_kind = 'referrer' AND day >= ?
+					 WHERE metric_kind = 'referrer_landing_v2' AND day >= ? AND day < ?
 					 GROUP BY target_key
 					 ORDER BY uv DESC, pv DESC`,
 				)
-				.bind(day7d)
+				.bind(day7d, endExclusive)
 				.all()
 				.catch(() => ({ results: [] })),
 			db
 				.prepare(
 					`SELECT target_key, SUM(impressions) AS imp, SUM(clicks) AS clk
 					 FROM telemetry_daily_metrics
-					 WHERE metric_kind = 'module' AND day >= ?
+					 WHERE metric_kind = 'module' AND day >= ? AND day < ?
 					 GROUP BY target_key
 					 ORDER BY clk DESC, imp DESC`,
 				)
-				.bind(day7d)
+				.bind(day7d, endExclusive)
 				.all()
 				.catch(() => ({ results: [] })),
 			db
 				.prepare(
 					`SELECT target_key, SUM(uv_count) AS cnt
 					 FROM telemetry_daily_metrics
-					 WHERE metric_kind = 'zero_query' AND day >= ?
+					 WHERE metric_kind = 'zero_query' AND day >= ? AND day < ?
 					 GROUP BY target_key
 					 ORDER BY cnt DESC
 					 LIMIT 10`,
 				)
-				.bind(day7d)
+				.bind(day7d, endExclusive)
 				.all()
 				.catch(() => ({ results: [] })),
 			listSourceRegistry(db).catch(() => []),
@@ -319,8 +320,8 @@ function deriveRecommendations(ctx: {
 		recs.push({
 			severity: "info",
 			area: "funnel",
-			title: `GEO 生效：近 7 天捕获来自生成式 AI 搜索引流 ${aiRef.uv} UV（占比 ${aiRef.sharePct}%）`,
-			detail: "ChatGPT / Perplexity / DeepSeek / Kimi 等 AI 答案引擎已开始实名引用并导流至 headfirst.tech。",
+			title: `近 7 个完整 UTC 日检测到 AI 平台来源落地 ${aiRef.uv} 渠道日去重访问（占比 ${aiRef.sharePct}%）`,
+			detail: "仅依据浏览器报告的首次落地来源；不代表已确认被 AI 答案引用。新归因序列可能不足 7 日。",
 		});
 	}
 
