@@ -34,7 +34,7 @@ const day14d = new Date(now.getTime() - 14 * 86_400_000).toISOString().slice(0, 
 const curTraffic = queryD1(
 	`SELECT COALESCE(SUM(impressions), 0) AS pv, COALESCE(SUM(uv_count), 0) AS uv
 	 FROM telemetry_daily_metrics
-	 WHERE metric_kind = 'route' AND target_key = '__all__' AND day >= '${day7d}';`,
+	 WHERE metric_kind = 'route' AND target_key = '__all__' AND day >= '${day7d}' AND day < '${day}';`,
 )[0] ?? { pv: 0, uv: 0 };
 
 const prevTraffic = queryD1(
@@ -46,7 +46,7 @@ const prevTraffic = queryD1(
 const referrers = queryD1(
 	`SELECT target_key AS channel, SUM(uv_count) AS uv, SUM(impressions) AS pv
 	 FROM telemetry_daily_metrics
-	 WHERE metric_kind = 'referrer' AND day >= '${day7d}'
+	 WHERE metric_kind = 'referrer_landing_v2' AND day >= '${day7d}' AND day < '${day}'
 	 GROUP BY target_key
 	 ORDER BY uv DESC, pv DESC;`,
 );
@@ -54,7 +54,7 @@ const referrers = queryD1(
 const modules = queryD1(
 	`SELECT target_key AS module, SUM(impressions) AS imp, SUM(clicks) AS clk
 	 FROM telemetry_daily_metrics
-	 WHERE metric_kind = 'module' AND day >= '${day7d}'
+	 WHERE metric_kind = 'module' AND day >= '${day7d}' AND day < '${day}'
 	 GROUP BY target_key
 	 ORDER BY clk DESC, imp DESC
 	 LIMIT 12;`,
@@ -86,7 +86,7 @@ const candidates = queryD1(
 const zeroQueries = queryD1(
 	`SELECT target_key AS query, SUM(uv_count) AS cnt
 	 FROM telemetry_daily_metrics
-	 WHERE metric_kind = 'zero_query' AND day >= '${day7d}'
+	 WHERE metric_kind = 'zero_query' AND day >= '${day7d}' AND day < '${day}'
 	 GROUP BY target_key
 	 ORDER BY cnt DESC
 	 LIMIT 6;`,
@@ -99,7 +99,7 @@ const wow = prevUv >= 10 ? ` (${uv7d >= prevUv ? "+" : ""}${(((uv7d - prevUv) / 
 
 const refRows = referrers.length
 	? referrers.map((r) => `| \`${r.channel}\` | ${r.uv} | ${r.pv} |`)
-	: ["| _(collecting human traffic)_ | 0 | 0 |"];
+	: ["| _(collecting new landing attribution)_ | 0 | 0 |"];
 
 const modRows = modules.length
 	? modules.map((m) => {
@@ -127,15 +127,16 @@ const candRows = candidates.length
 const lines = [
 	`### Growth, Funnel & Bayesian Source Loop — ${day}`,
 	"",
-	`- **7d Human Traffic (Bot-Filtered)**: **${uv7d} UV** / **${pv7d} PV**${wow}`,
+	`- **7 complete UTC days (Bot-Filtered; ${day7d} to ${day} exclusive)**: **${uv7d} summed daily UV** / **${pv7d} PV**${wow}`,
 	`- **Source Discovery Radar (Option A)**: **${candidates.filter((c) => c.probe_status === "ready_to_promote").length}** ready to one-click promote in \`/admin\` (${candidates.length} total pending)`,
 	`- **Canary / Noisy Sources**: ${throttledSources.length ? throttledSources.map((s) => `${s.source_name} (${s.status}, Δ=${s.threshold_delta})`).join(", ") : "0 throttled (all healthy)"}`,
 	...(zeroQueries.length
 		? [`- **Search Gap Signals**: ${zeroQueries.map((z) => `\`${z.query}\` (${z.cnt})`).join(", ")}`]
 		: []),
 	"",
-	"#### 1. Acquisition Channels (SEO vs GEO AI Search, 7d)",
-	"| Channel | Unique Visitors | Pageviews |",
+	"#### 1. Landing Referrers (v2, 7 complete UTC days)",
+	"Only explicitly marked document landings; unknown means no usable referrer. Legacy data excluded; the new series may initially cover fewer days. Daily UV is deduplicated per channel, not across channels.",
+	"| Channel | Summed daily channel UV | Landing events |",
 	"| :--- | :---: | :---: |",
 	...refRows,
 	"",

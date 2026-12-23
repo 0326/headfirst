@@ -26,7 +26,9 @@ describe("Edge Telemetry: bot filtering, referrer attribution & stateless UV has
 		expect(classifyReferrer("https://www.baidu.com/link?url=xyz")).toBe("baidu");
 		expect(classifyReferrer("https://news.ycombinator.com/item?id=1")).toBe("social_community");
 		expect(classifyReferrer("https://headfirst.tech/hot")).toBe("internal");
-		expect(classifyReferrer("")).toBe("direct");
+		expect(classifyReferrer("")).toBe("unknown");
+		expect(classifyReferrer("not a URL")).toBe("unknown");
+		expect(classifyReferrer("file:///example")).toBe("unknown");
 	});
 
 	it("blocks crawlers, SEO monitor probes, and browser prefetch requests", () => {

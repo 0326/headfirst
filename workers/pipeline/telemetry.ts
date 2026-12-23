@@ -30,6 +30,8 @@ export const TelemetryEvent = z.object({
 	target: z.string().trim().min(1).max(140),
 	slot: NewsSlot.optional(),
 	referrer: z.string().trim().max(500).optional(),
+	// Omitted by SPA navigations and older clients; absence must not imply direct traffic.
+	landing: z.boolean().optional(),
 });
 export type TelemetryEvent = z.infer<typeof TelemetryEvent>;
 
@@ -43,7 +45,7 @@ export type ReferrerBucket =
 	| "baidu"
 	| "ai_search"
 	| "social_community"
-	| "direct"
+	| "unknown"
 	| "other_referral";
 
 const AI_SEARCH_HOST_RE =
@@ -57,9 +59,10 @@ const SOCIAL_HOST_RE =
  */
 export function classifyReferrer(rawReferrer: string | undefined | null, selfHost = "headfirst.tech"): ReferrerBucket | "internal" {
 	const trimmed = rawReferrer?.trim();
-	if (!trimmed) return "direct";
+	if (!trimmed) return "unknown";
 	try {
 		const u = new URL(trimmed);
+		if (u.protocol !== "http:" && u.protocol !== "https:") return "unknown";
 		const host = u.hostname.toLowerCase().replace(/^www\./, "");
 		const cleanSelf = selfHost.toLowerCase().replace(/^www\./, "");
 		if (host === cleanSelf || host.endsWith(`.${cleanSelf}`) || host === "localhost" || host === "127.0.0.1") {
@@ -72,7 +75,7 @@ export function classifyReferrer(rawReferrer: string | undefined | null, selfHos
 		if (SOCIAL_HOST_RE.test(host)) return "social_community";
 		return "other_referral";
 	} catch {
-		return "direct";
+		return "unknown";
 	}
 }
 
@@ -182,9 +185,11 @@ export async function ingestTelemetryBatch(
 					.bind(day, isNewGlobalUv),
 			];
 
-			const refBucket = classifyReferrer(ev.referrer);
-			if (refBucket !== "internal") {
-				const refDedup = `ref:${visitor}:${refBucket}`;
+			// Use only explicit document landings. Old clients and in-app route views
+			// are still counted as route PV/UV, but cannot provide a v2 attribution.
+			const refBucket = ev.landing === true ? classifyReferrer(ev.referrer) : null;
+			if (refBucket !== null && refBucket !== "internal") {
+				const refDedup = `ref2:${visitor}:${refBucket}`;
 				const refIns = await db
 					.prepare("INSERT OR IGNORE INTO telemetry_dedup (day, dedup_key) VALUES (?, ?)")
 					.bind(day, refDedup)
@@ -194,7 +199,7 @@ export async function ingestTelemetryBatch(
 					db
 						.prepare(
 							`INSERT INTO telemetry_daily_metrics (day, metric_kind, target_key, impressions, uv_count, clicks)
-							 VALUES (?, 'referrer', ?, 1, ?, 0)
+							 VALUES (?, 'referrer_landing_v2', ?, 1, ?, 0)
 							 ON CONFLICT(day, metric_kind, target_key) DO UPDATE SET
 							   impressions = telemetry_daily_metrics.impressions + 1,
 							   uv_count = telemetry_daily_metrics.uv_count + excluded.uv_count`,

@@ -470,7 +470,7 @@ function AdminConsole({ email }: { email: string }) {
 							</div>
 							<div className="flex items-center gap-3 text-xs">
 								<span className="tnum rounded-md bg-surface-soft px-2.5 py-1 font-medium text-ink">
-									7d UV <strong>{intel.traffic.uv7d}</strong> / PV <strong>{intel.traffic.pv7d}</strong>
+									近 7 个完整 UTC 日 · 日去重 UV 累计 <strong>{intel.traffic.uv7d}</strong> / PV <strong>{intel.traffic.pv7d}</strong>
 									{intel.traffic.uvDeltaPct != null ? (
 										<span className={intel.traffic.uvDeltaPct >= 0 ? "ml-1.5 text-good" : "ml-1.5 text-warn"}>
 											({intel.traffic.uvDeltaPct >= 0 ? "+" : ""}
@@ -509,22 +509,23 @@ function AdminConsole({ email }: { email: string }) {
 						<div className="grid gap-4 lg:grid-cols-2">
 							<div className="rounded-lg border border-border p-3.5">
 								<h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-faint">
-									流量来源归因（SEO vs GEO AI 搜索）
+									首次落地来源归因（新口径）
 								</h3>
+								<p className="mb-2 text-xs text-faint">近 7 个完整 UTC 日内显式标记的落地；未知表示无可用来源。新口径不混入旧数据，初期可能不足 7 日。UV 按渠道每日去重后累加，占比按渠道 UV 合计计算。</p>
 								{intel.traffic.referrers.length > 0 ? (
 									<table className="w-full text-xs">
 										<thead>
 											<tr className="border-b border-border text-left text-faint">
 												<th className="pb-1.5">渠道</th>
-												<th className="pb-1.5 text-right">UV</th>
-												<th className="pb-1.5 text-right">PV</th>
+												<th className="pb-1.5 text-right">渠道UV</th>
+												<th className="pb-1.5 text-right">落地次数</th>
 												<th className="pb-1.5 text-right">占比</th>
 											</tr>
 										</thead>
 										<tbody className="divide-y divide-border/60">
 											{intel.traffic.referrers.map((r) => (
 												<tr key={r.channel}>
-													<td className="py-1.5 font-medium text-ink">{r.channel}</td>
+													<td className="py-1.5 font-medium text-ink">{r.channel === "unknown" ? "未知" : r.channel}</td>
 													<td className="tnum py-1.5 text-right text-ink">{r.uv}</td>
 													<td className="tnum py-1.5 text-right text-muted">{r.pv}</td>
 													<td className="tnum py-1.5 text-right text-accent">{r.sharePct}%</td>
