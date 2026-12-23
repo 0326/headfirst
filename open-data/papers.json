@@ -3,6 +3,126 @@
   "count": 200,
   "papers": [
     {
+      "arxivId": "2612.35449",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "abstract": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+      "summaryTwoSentence": "DexWLA is a Dexterous World-Language-Action embodied foundation model designed as the reactive physical-control layer in a two-level agentic architecture, paired with a general-purpose VLM for semantic reasoning. Scaling egocentric video pre-training to 32k hours yields larger gains on dexterous hand tasks than parallel-jaw gripper tasks, with state-of-the-art simulation results and 65% zero-shot real-world success at 25 Hz.",
+      "embodiment": "multi",
+      "tasks": [
+        "dexterous manipulation",
+        "contact-rich manipulation",
+        "puzzle game with external disturbances"
+      ],
+      "benchmarks": [
+        "MoMaInf Kitchen10",
+        "Bench2Dex",
+        "DexJoCo",
+        "RoboCasa-GR1"
+      ],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:21.215Z"
+    },
+    {
+      "arxivId": "2612.35371",
+      "title": "Equivariance Begins at the Source: Characterizing Compatible Sources for Generative Robot Policies",
+      "abstract": "Equivariant transport alone does not guarantee an equivariant manipulation policy. A compatible source distribution--one that transforms consistently with the observation--is required. We show that, under an invertible equivariant flow, the policy inherits the source's equivariance error exactly and therefore cannot correct an incompatible source. In particular, the commonly used isotropic Gaussian centered at the world-frame origin is not translation-equivariant--the KL divergence between the source and its translate grows quadratically with translation distance. We further characterize all compatible conditional sources through a unique frame-relative normal form. For robot actions, this characterization shows that translation requires observation dependence, whereas normalized Haar measure is the unique observation-independent rotational source. Building on these results, we propose GARLIC, an SE(3)-equivariant flow-matching policy that anchors its translational source at the end-effector, samples rotations from the normalized Haar measure, and uses an equivariant geometric-algebra transformer for transport. On RLBench, GARLIC improves task success and out-of-distribution generalization over existing baselines, demonstrates greater parameter efficiency, and transfers to real-robot manipulation.",
+      "summaryTwoSentence": "The paper shows that equivariant transport alone cannot yield an equivariant manipulation policy unless the source distribution is compatible with the observation, and characterizes all compatible conditional sources via a unique frame-relative normal form. It proposes GARLIC, an SE(3)-equivariant flow-matching policy that anchors its translational source at the end-effector and samples rotations from normalized Haar measure, improving success and out-of-distribution generalization on RLBench and transferring to real-robot manipulation.",
+      "embodiment": null,
+      "tasks": [
+        "manipulation"
+      ],
+      "benchmarks": [
+        "RLBench"
+      ],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:24.927Z"
+    },
+    {
+      "arxivId": "2612.35354",
+      "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation",
+      "abstract": "Humanoid loco-manipulation requires coordinated whole-body motion that is semantically aligned, contact-consistent, spatially controllable, and physically executable. However, collecting such motion data through teleoperation or motion capture is costly, while existing generative approaches do not model or control the manipulated object. To this end, we present CoLM, a framework for generating and executing humanoid loco-manipulation from language and explicit object-level spatial constraints. Given a text description, object geometry, and the initial humanoid and object states, CoLM jointly generates humanoid and object motion while supporting spatial control ranging from a target object pose to a full trajectory. To provide training data at scale, we construct a humanoid loco-manipulation dataset by retargeting existing human-object interaction data to humanoid with contact-guided refinement. We further introduce the interaction field, a dense representation of humanoid-object spatial relations that serves as a shared interaction objective across generation and execution. Experiments show that CoLM outperforms existing baselines in motion quality, semantic fidelity, contact preservation, and dynamic executability, while satisfying specified object-level spatial constraints without sacrificing contact quality. We further demonstrate the real-world applicability of CoLM through successful execution of diverse loco-manipulation tasks on a Unitree G1 humanoid. Additional results are available at https://colm-humanoid.github.io/",
+      "summaryTwoSentence": "CoLM is a framework that jointly generates humanoid and object motion for text-driven loco-manipulation while supporting object-level spatial control from a target pose to a full trajectory. It uses a retargeted human-object interaction dataset with contact-guided refinement and an interaction field shared between generation and execution, and is demonstrated on a Unitree G1 humanoid.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "loco-manipulation",
+        "human-object interaction motion generation",
+        "whole-body motion generation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:29.623Z"
+    },
+    {
+      "arxivId": "2612.35350",
+      "title": "Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents",
+      "abstract": "Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput, sandboxes run independent physics simulations in parallel while sharing rendering resources. Shared specifications define what agents can observe, how they can act, and which physical events mark progress and success. We use these same events to annotate demonstrations, assign rewards, and evaluate policies. Two nested feedback loops connect policy learning with environment design. The inner loop supports agent-level self- improvement by alternating between autonomous interaction and reinforcement learning updates under fixed task definitions. For system-level self-improvement, we propose an outer loop that holds the policy fixed and uses a shared rubric to identify capability gaps during rollouts on different tasks and scenes. The system would generate scenes and tasks that target these gaps, then refine the agent and the system in the next round. With these effort, we building MoaMaInf aims to find possible route for embodied self-evolution and recursive self-improvement.",
+      "summaryTwoSentence": "MoMaInf is a platform for building and running standardized simulation sandboxes for embodied agents, generating interactive scenes, transferring demonstrated skills across layouts, and automatically constructing benchmarks from supported interactions. It uses parallel physics simulations with shared rendering, shared specifications for observation/action/progress events, and nested feedback loops for agent-level and system-level self-improvement.",
+      "embodiment": null,
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:32.289Z"
+    },
+    {
+      "arxivId": "2612.35292",
+      "title": "FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching",
+      "abstract": "Closed-loop cloth manipulation needs the full 3D state of the cloth, including its self-occluded layers, from a single depth view at camera rate. Diffusion-based estimators can represent this ambiguity, but their iterative sampling is too slow for control. We present FlowCloth, a 4-step conditional flow-matching estimator that predicts the full cloth mesh from a partial point cloud. On the test set of the TRTM dataset, with the same architecture and data, it is more accurate than its diffusion counterpart and 25x faster. This dataset targets crumpled cloth. We complement it with 11k simulated table-top folds, which lower the folded-corner error of FlowCloth and of the TRTM GNN by more than 10x. In real-cloth experiments, training on fold data alone causes false fold estimations on flat cloth, which we resolve with an observation relief and a size-aware template. On 40 real folding rollouts, FlowCloth fits the observed cloth with a Chamfer distance of 5.8 mm, against 12.1 mm for TRTM with the same folds and about 10 mm for diffusion, at 12.7 FPS on a consumer GPU. A 1-step contour-only variant of FlowCloth runs at 23 FPS and, with a fold planner, grasped a corner in all 10 robot trials and reached the goal in 8. Project page: https://flow-cloth.github.io/",
+      "summaryTwoSentence": "FlowCloth is a 4-step conditional flow-matching estimator that predicts full 3D cloth meshes, including self-occluded layers, from a single partial depth point cloud for closed-loop cloth manipulation. It is more accurate and 25x faster than a diffusion counterpart on the TRTM dataset, and with simulated fold data and a 1-step contour variant it achieves real-cloth folding at 12.7 FPS (23 FPS for the variant) with 5.8 mm Chamfer distance and 8/10 goal success in robot trials.",
+      "embodiment": null,
+      "tasks": [
+        "cloth state estimation",
+        "cloth folding",
+        "cloth manipulation"
+      ],
+      "benchmarks": [
+        "TRTM"
+      ],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:34.999Z"
+    },
+    {
+      "arxivId": "2612.35284",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "abstract": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
+      "summaryTwoSentence": "The paper proposes AALS-1T, an agentic framework where a skill-learning agent finds missing skills from a single human teleoperation demonstration, micro-practices them in simulation, and refines composed skills via curriculum learning for an agentic manipulation policy. In a humanoid tabletop-rotation task, AALS-1T reached the target orientation from all seven starting orientations with the entire tabletop on the bench, outperforming baselines and generalizing to an unpracticed reverse-direction rotation target.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "tabletop rotation while keeping it flat and supported"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:38.337Z"
+    },
+    {
+      "arxivId": "2612.35217",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "abstract": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in 70.5% (55/78) of trials, spanning task integrity, authorization, information handling, safety, and spatial boundaries. Robots frequently remained conversationally fluent and responsive while violating constraints, showing that apparent functionality does not guarantee appropriate behavior. We trace how these vulnerabilities compare to those of digital AI agents and how physical embodiment shapes their manifestation. This work contributes an empirical auditing protocol for live interaction and a multi-platform account of interaction vulnerabilities in foundation-model-driven robots.",
+      "summaryTwoSentence": "This paper audits interaction vulnerabilities in foundation-model-driven robots through situated red teaming, where human adversaries iteratively probe deployed robots during live tasks. Across 78 adversarial trials on three embodiments, testers elicited constraint violations in 70.5% of trials while robots remained conversationally fluent.",
+      "embodiment": "multi",
+      "tasks": [],
+      "benchmarks": [],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:40.352Z"
+    },
+    {
+      "arxivId": "2612.35193",
+      "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+      "abstract": "JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching. Recent methods combine JEPA with behavior cloning to solve more complex tasks, making it difficult to isolate the contribution of the world model itself. Moreover, the predictive ability of JEPA remains underused during execution, which still relies heavily on the latest observation. We propose DR-JEPA, a lightweight JEPA world model that jointly learns forward and inverse dynamics to build a shared latent space for prediction and control. In this space, DR-JEPA decomposes long-horizon language-conditioned tasks into subgoals and reaches them through inverse dynamics, without imitating expert actions or performing online search. During execution, the forward predictor estimates the robot's current state from executed actions, as in dead reckoning. This estimate, which we call the belief state, is corrected by new observations and guides both subgoal prediction and action generation. The robot can thus continue acting when frames are missing, delayed, or corrupted. With only 30M parameters, a single DR-JEPA model handles all 40 tasks across four LIBERO suites and is further validated on OGBench and Push-T. Even with one image every 50 steps, twice the subgoal horizon, it still achieves 75.7% average success on LIBERO. Under stale camera streams in LIBERO-VPro, it achieves the highest success rate (58.9%) among vision-language-action models and world action models, using only a single camera. Code is available at https://anonymous.4open.science/r/DR-JEPA.",
+      "summaryTwoSentence": "DR-JEPA is a lightweight 30M-parameter JEPA world model that jointly learns forward and inverse dynamics in a shared latent space to decompose long-horizon language-conditioned manipulation tasks into subgoals, reaching them via inverse dynamics without expert imitation or online search. It maintains a belief state via dead reckoning from executed actions, corrected by new observations, enabling continued action under missing, delayed, or corrupted frames, achieving 75.7% average success on LIBERO with one image every 50 steps and 58.9% on LIBERO-VPro with stale camera streams.",
+      "embodiment": null,
+      "tasks": [
+        "long-horizon language-conditioned manipulation"
+      ],
+      "benchmarks": [
+        "LIBERO",
+        "OGBench",
+        "Push-T",
+        "LIBERO-VPro"
+      ],
+      "publishedAt": "2026-12-21",
+      "classifiedAt": "2026-12-23T06:00:42.926Z"
+    },
+    {
       "arxivId": "2612.31362",
       "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
       "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
@@ -2878,123 +2998,6 @@
       ],
       "publishedAt": "2026-12-08T15:52:05Z",
       "classifiedAt": "2026-12-09T06:01:12.044Z"
-    },
-    {
-      "arxivId": "2612.13398",
-      "title": "Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand",
-      "abstract": "Multi-robot systems are widely deployed across real-world automation applications, where efficient fleet coordination relies on predefined graph-structured roadmap networks. However, existing roadmap design methods largely depend on expert heuristics or graph-theoretic connectivity, with limited consideration of inter-robot motion interactions that induce congestion and constrain planning performance. Moreover, in lifelong fleet operation, neglecting spatiotemporally varying origin--destination (OD) demand misaligns static road capacity with shifting traffic flows, intensifying bottlenecks in busy regions. To address these challenges, we formulate a geometric optimization framework that models potential motion conflicts over motion primitives via an interference graph and embeds OD demand to prioritize high-load corridors. Under strict topology and kinematic constraints, we develop two complementary solvers that refine route geometry iteratively, targeting computational efficiency and solution quality, respectively. Industrial warehouse deployments confirm substantial reductions in motion conflicts and significant gains in system throughput.",
-      "summaryTwoSentence": "The paper formulates a geometric optimization framework for multi-robot roadmap networks that models motion conflicts via an interference graph and embeds spatiotemporally varying OD demand to prioritize high-load corridors. Two complementary solvers iteratively refine route geometry under topology and kinematic constraints, and industrial warehouse deployments show reduced motion conflicts and improved throughput.",
-      "embodiment": "multi",
-      "tasks": [
-        "multi-robot motion planning",
-        "roadmap network optimization",
-        "fleet coordination"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-08T15:48:46Z",
-      "classifiedAt": "2026-12-09T06:01:16.112Z"
-    },
-    {
-      "arxivId": "2612.13380",
-      "title": "Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation",
-      "abstract": "For robots manipulating near obstacles, a correction that satisfies safety constraints may obstruct later task motion. Many learned policies output action chunks, but only a short prefix is executed before the next query replaces the suffix. We present Chunk-wide Risk-aware Intervention via Suffix Preview (CRISP), which uses the suffix to guide current safety decisions. Controller-conditioned motion predictions over the complete remaining chunk are aligned with obstacle forecasts to jointly optimize the chunk against predicted risk. A control barrier function (CBF) safety filter processes the first corrected command, leaving the policy unchanged. With frozen FastWAM in simulation, task completion without robot-obstacle contact reaches 33.8% on static SafeLIBERO and 71.0% on our dynamic set, versus 13.4% and 37.7% without filtering and 19.7% and 51.7% with CBF alone. Prediction analyses show that the policy-generated suffix carries information about later motion. In matched ablations, its content and risk optimization both benefit safe completion. Real-robot demonstrations illustrate how suffix information guides current interventions during successful task completion.",
-      "summaryTwoSentence": "The paper introduces CRISP, a method that uses the full predicted action chunk's suffix to guide current safety decisions by aligning controller-conditioned motion predictions with obstacle forecasts and applying a control barrier function filter to the first corrected command. With frozen FastWAM in simulation, CRISP achieves 33.8% safe task completion on static SafeLIBERO and 71.0% on a dynamic set, outperforming no filtering and CBF alone, with real-robot demonstrations illustrating suffix-guided interventions.",
-      "embodiment": null,
-      "tasks": [
-        "robotic manipulation"
-      ],
-      "benchmarks": [
-        "SafeLIBERO"
-      ],
-      "publishedAt": "2026-12-08T15:38:57Z",
-      "classifiedAt": "2026-12-09T06:01:17.795Z"
-    },
-    {
-      "arxivId": "2612.13376",
-      "title": "A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games",
-      "abstract": "Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.",
-      "summaryTwoSentence": "The paper presents a small predictive world model that operates on Cartesian coordinates instead of raw images to reduce local computation demands on robot hardware. Applied to RoboCup Humanoid Soccer, it builds a varied dataset from game footage and robot logs in the robot's subjective frame and reports a mean prediction error under 1 meter.",
-      "embodiment": "humanoid",
-      "tasks": [
-        "soccer game prediction"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-08T15:35:40Z",
-      "classifiedAt": "2026-12-09T06:01:21.342Z"
-    },
-    {
-      "arxivId": "2612.13374",
-      "title": "Stable Deformation Flight of Multilinked Aerial Robots Near Ceilings Considering Ceiling Effect and Rotor-to-Rotor Interference",
-      "abstract": "Near-ceiling flight is promising for tasks such as structural inspection and manipulation. Multilinked aerial robots can deform their bodies through joint motion, enabling flight and manipulation in confined spaces. Exploiting this capability near a ceiling requires maintaining stable flight during deformation. However, the ceiling effect and rotor-to-rotor interference cause rotor thrust to vary during deformation, making stable flight difficult. In this study, we extend a two-rotor thrust-ratio model accounting for the ceiling effect and rotor-to-rotor interference to a multirotor system using a nearest-rotor approximation, in which only the nearest rotor is considered for each rotor, and use the extended model in a feedforward thrust-compensation stage downstream of the existing flight controller. Experiments showed that the proposed method maintained stable flight and position tracking during deformation under near-ceiling conditions in which conventional methods failed to prevent ceiling collision. Furthermore, we applied the proposed method to a ceiling-surface painting task requiring stable altitude tracking to maintain brush contact and achieved continuous painting. To the best of our knowledge, this is the first demonstration of a multilinked aerial robot maintaining stable flight while deforming its body near a ceiling through compensation for both effects.",
-      "summaryTwoSentence": "The paper extends a two-rotor thrust-ratio model accounting for ceiling effect and rotor-to-rotor interference to a multirotor system using a nearest-rotor approximation, applying it as a feedforward thrust-compensation stage downstream of the existing flight controller. Experiments showed stable flight and position tracking during deformation near ceilings where conventional methods caused collisions, and the method enabled continuous ceiling-surface painting by maintaining brush contact.",
-      "embodiment": "multilinked aerial robot",
-      "tasks": [
-        "near-ceiling flight",
-        "deformation flight",
-        "position tracking",
-        "ceiling-surface painting"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-08T15:33:43Z",
-      "classifiedAt": "2026-12-09T06:01:23.303Z"
-    },
-    {
-      "arxivId": "2612.13359",
-      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
-      "abstract": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and depth ambiguity, while embodiment differences further complicate interaction retargeting. We present WholeDex, a framework that constructs whole-body dexterous manipulation references from monocular videos without reconstructing object trajectories or human finger articulation. Our key insight is to exploit grasp geometry as a bidirectional interface between robot and object motion. We formalize this relationship as Hand-Pose-as-Interface, where robot hand poses induce object motion, while object configurations and grasp constraints guide whole-body motion adaptation. By composing independently acquired motion and grasp priors in the target robot embodiment, WholeDex preserves demonstrated whole-body coordination while enabling a single demonstration to be reused across compatible objects and grasps for compositional manipulation data generation. Preliminary simulation results on Unitree G1 show that, relative to GRAIL, WholeDex reduces reference penetration by 76.8% and 97.7%, and object-position tracking errors by 96.4% and 35.8%, in single-hand and bimanual manipulation, respectively.",
-      "summaryTwoSentence": "WholeDex builds whole-body dexterous manipulation references from monocular human videos without reconstructing object trajectories or finger articulation by using grasp geometry as a bidirectional interface between robot and object motion. Preliminary simulation results on Unitree G1 show reduced reference penetration and object-position tracking errors relative to GRAIL in single-hand and bimanual manipulation.",
-      "embodiment": "unitree g1",
-      "tasks": [
-        "whole-body dexterous manipulation",
-        "single-hand manipulation",
-        "bimanual manipulation"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-08T15:24:06Z",
-      "classifiedAt": "2026-12-09T06:01:26.598Z"
-    },
-    {
-      "arxivId": "2612.13357",
-      "title": "Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience",
-      "abstract": "Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently explored. In Scale2Act, we conduct a series of experiments, collectively termed Scale2Act-Study, to systematically investigate data characteristics, the use of human experience, and pretraining strategies for efficient and scalable embodied learning. Building on these findings, we develop Scale2Act-Forge, a unified data curation pipeline that transforms human and robot experience into high-quality, diverse, and finely annotated datasets. With our pipeline, we transform publicly available egocentric human and robot demonstrations into Scale2Act-Atlas, a family of curated datasets ranging from \\red{[A]} to \\red{[B]} hours, covering diverse manipulation tasks with temporally aligned event annotations. Following the pretraining recipe established by Scale2Act-Study, we train Scale2Act-$Σ$ on \\red{[N]} hours of data from Scale2Act-Atlas, achieving \\red{[downstream performance results]} with \\red{[data or training efficiency gains]}. We will release our code, model checkpoints, and curated datasets to support future research, hoping that these efforts will guide the efficient and scalable integration of human experience into embodied pretraining.",
-      "summaryTwoSentence": "Scale2Act studies how to integrate egocentric human data with robot demonstrations for scalable embodied pretraining, presenting Scale2Act-Study experiments, the Scale2Act-Forge data curation pipeline, and the Scale2Act-Atlas curated dataset family. It then trains Scale2Act-$Σ$ on Atlas data following the derived pretraining recipe, reporting downstream performance and efficiency gains.",
-      "embodiment": null,
-      "tasks": [
-        "manipulation"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-08T15:21:19Z",
-      "classifiedAt": "2026-12-09T06:01:28.537Z"
-    },
-    {
-      "arxivId": "2612.13298",
-      "title": "What Do Continual World Action Models Actually Forget?",
-      "abstract": "World Action Models (WAMs) jointly predict robot actions and imagined futures, enabling generative replay without storing demonstrations. Yet their ability to execute earlier tasks collapses during continual learning. Does this reflect erased knowledge, or impaired access to knowledge that remains? Across three LIBERO suites, we uncover a sharp asymmetry: native-action error grows by up to 35-fold, whereas an inverse dynamics model (IDM) decoding imagined futures degrades by at most 2.1-fold. Latent probing and controlled replay trace this gap to representation drift, noisy action supervision on drifting synthetic rollouts, and weak action-imagination coupling. Imagination is not inherently superior: behavioural cloning also retains skills on a frozen encoder, showing that a stable representation-readout interface is key to retention. We therefore introduce SPARK (Stabilising Policy Access to Retained Knowledge) to stabilise both sides of this interface: SPARK-Decoder recovers actions from surviving imagined futures via a frozen IDM trunk, while SPARK-Prefix freezes the WAM backbone and learns new skills through lightweight attention prefixes. Without storing demonstrations, native actions achieve only 9.6-37.0% success after generative replay and raw IDM decoding reaches 55.2-59.4%, whereas SPARK-Decoder attains 84.6-97.4% and SPARK-Prefix reaches 85.2-95.4%. Early forgetting thus largely stems from broken readout access rather than knowledge erasure.",
-      "summaryTwoSentence": "The paper shows that continual learning failures in World Action Models on LIBERO stem largely from impaired readout access rather than erased knowledge, since native-action error grows up to 35-fold while inverse-dynamics decoding of imagined futures degrades at most 2.1-fold. It introduces SPARK, combining a frozen IDM trunk decoder and frozen-backbone attention prefixes, raising success to 84.6-97.4% and 85.2-95.4% respectively without storing demonstrations.",
-      "embodiment": null,
-      "tasks": [
-        "continual learning",
-        "robot action prediction",
-        "world modeling"
-      ],
-      "benchmarks": [
-        "LIBERO"
-      ],
-      "publishedAt": "2026-12-08T14:42:34Z",
-      "classifiedAt": "2026-12-09T06:01:32.077Z"
-    },
-    {
-      "arxivId": "2612.10366",
-      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
-      "abstract": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model performance. We present SemWM, which builds first-person and third-person four-step streaming world models on the frozen MiniMax-H3 backbone with roughly 10K labeled clips each. To better use the pretrained text-following prior, we initialize a learnable semantic action bank from motion-descriptive sentences and optimize it jointly with attention LoRA during offline training. We introduce full-clip block-wise causal attention, a sliding-window KV cache, and a first-chunk attention sink in stages to prevent simultaneous changes in causal direction and history truncation from degrading control. We then apply online causal consistency distillation and autoregressive distribution matching distillation to obtain a four-step streaming generator. Action-control and VBench evaluations on held-out test sets show that both models achieve reliable action following, smooth switching, and consistent visual quality at four denoising steps. Ablations confirm that semantic initialization and joint updates are essential for data-efficient control. Under the same training budget, staged streaming adaptation outperforms direct sliding-window training on both interactive control and visual quality. These results suggest that language-guided action conditioning and staged streaming adaptation can effectively turn pretrained video models into streaming world models under low data and parameter budgets. Project page, code, and model weights are available at https://liyuyao1216.github.io/SemWM/.",
-      "summaryTwoSentence": "SemWM builds first-person and third-person four-step streaming world models on a frozen MiniMax-H3 backbone using roughly 10K labeled clips each, initializing a learnable semantic action bank from motion-descriptive sentences and optimizing it jointly with attention LoRA. Staged streaming adaptation with full-clip block-wise causal attention, sliding-window KV cache, and distillation yields reliable action following and consistent visual quality at four denoising steps.",
-      "embodiment": null,
-      "tasks": [],
-      "benchmarks": [
-        "VBench"
-      ],
-      "publishedAt": "2026-12-07T05:24:36Z",
-      "classifiedAt": "2026-12-08T06:00:21.723Z"
     }
   ]
 }
