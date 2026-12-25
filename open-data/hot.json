@@ -2,569 +2,552 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
-      "heatScore": 1238,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 80,
-      "latestPublishedAt": "2026-12-24T02:33:18.000Z",
-      "lead": {
-        "id": 40051,
-        "urlHash": "u_1hn22v_akdci7",
-        "url": "https://www.ithome.com/1/046/462.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-        "rawBody": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。Code Agent 采用 Code-as-Policy 的方式，把作业顺序、到位检查和重试条件写成可复用的程序。到了抓取和对位环节，程序再调用具身模型。比如，工件在料盘里转了一个角度，模型会根据现场画面调整手腕的朝向。夹爪合拢后，程序根据夹爪读数判断是否抓稳，再决定继续转运还是重新抓取。这样一来，换产时只需针对新工件的抓取、对位等关键动作补采少量数据。固定流程无需反复示范，真机数据采集需求随之降低，新任务也能更快上线。IT之家获悉，宇树 G1-D 双臂各有 7 个自由度，整机结构紧凑，适合于轻工业手工操作，可根据工件选配二指夹爪或灵巧手。升降立柱与腰部俯仰协同，垂直作业范围可达 0–2 米。转运过程中，机械臂可以同步调整手腕角度，减少在机台入口反复对位的停顿。官方表示，据项目阶段性试点验证，G1-D 的操作精度、控制速度和使用寿命基本满足了受测工位的应用要求。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b0606611-b92c-4442-b237-7626acc716ca.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-        "summaryZh": "宇树科技宣布将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多工件上料与下料作业。官方称结合Code Agent与自研具身模型，换产时只需补采少量数据，试点验证中操作精度、控制速度和使用寿命基本满足受测工位要求。",
-        "reasonZh": "这是人形机器人进入真实工业产线的又一落地案例，其“程序化流程+具身模型抓取”的混合方案对关注工业部署成本的从业者有参考价值。",
-        "titleEn": "Unitree G1-D Dual-Arm Humanoid Deployed on Auto Parts Line for Loading and Unloading",
-        "summaryEn": "Unitree announced that its G1-D dual-arm humanoid robot has been deployed in an auto parts factory to handle multi-workpiece loading and unloading tasks. By combining Code Agent with its in-house embodied model, the company says changeover requires only limited new data collection, with pilot tests meeting basic accuracy, speed and durability requirements.",
-        "tags": [
-          "人形机器人",
-          "工业落地",
-          "具身模型",
-          "宇树"
-        ],
-        "entities": [
-          "宇树科技",
-          "G1-D",
-          "Code Agent"
-        ],
-        "aiScore": 80,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
-        "heatScore": 1154,
-        "publishedAt": "2026-12-23T10:36:26.000Z",
-        "fetchedAt": "2026-12-23T16:00:22.180Z",
-        "enrichedAt": "2026-12-23T12:01:26.347Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 40051,
-          "url": "https://www.ithome.com/1/046/462.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-          "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-          "aiScore": 80,
-          "publishedAt": "2026-12-23T10:36:26.000Z"
-        },
-        {
-          "id": 41235,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNLcnl5VnVIbi1HUjF2YXdxUHd3SUM5WW1XbU1uRWNTbTRJSHZjOFd1SFJmbUExdHg1bFJSVUhQcnRZSlh6Y0oxX0hUa0JNYVg4S19HTWx4bTdrWUtWVnA3Nk5qTEFBQk41M2ZZdmplRXhFdnl5X0g4LXp6VU9yakdkOUtUMDRPdTNwVFgyRFRrb3pxQUVLQ2ZENmg?oc=5",
-          "sourceName": "Pandaily",
-          "sourceTier": "T2",
-          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-          "rawTitle": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
-          "aiScore": 78,
-          "publishedAt": "2026-12-24T02:33:18.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-脑虎科技-1taoxek_",
-      "heatScore": 1037,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-24T02:02:44.000Z",
-      "lead": {
-        "id": 41175,
-        "urlHash": "u_1taoxek_6pk98u",
-        "url": "https://www.ithome.com/1/046/665.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走",
-        "rawBody": "IT之家 12 月 24 日消息，脑虎科技今天（24 日）上午披露，其自主研发的全植入、全无线、全功能运动脑机接口临床研究最新进展，首位接受该系统植入的高位截瘫患者小张已能实现左右腿独立脑控，借助外骨骼机器人连续行走。此前，该患者已能通过脑机接口自主操控数字设备、机器人、机械臂及轮椅。据公司披露，该设备于 2025 年 10 月植入，累计在体时长已超 1 万小时。单次校准后，在连续 4 周的应用中，患者腿部运动意图平均解码准确率达 90%，单次解码耗时低于 50 毫秒。根据介绍，该患者在 2025 年 10 月 30 日接受了脑虎科技“三全”运动脑机接口植入手术。截至目前，设备已植入超 400 天，累计在体时长突破 10000 小时。脑虎科技自研的 10 微米超薄柔性电极贴附于大脑皮层表面，不穿刺脑实质。小张术后恢复良好，在近 14 个月的随访期内未发生任何不良事件。监测数据显示，电极通道导通率保持在 100%，脑电信号的信噪比（SNR）维持在 18 dB 以上。脑虎科技表示，在纯脑控状态下，小张的信息传输速率达 5.72 比特 / 秒（BPS）。脑虎科技自主研发的 AI 动态调速辅助系统通过预测运动意图，实时优化光标移动速度和控制精度。最新同场对照测试显示，开启 AI 辅助后，小张的光标控制信息传输速率超过 10 比特 / 秒（BPS）。通过控制机械臂末端运动及夹爪开合，小张还能够完成写字、下棋、喝水、物品收纳等多自由度任务，展现出脑机接口在复杂任务执行方面的应用能力。IT之家获悉，截至目前，小张累计完成近 7000 次脑机接口训练。在日常使用和训练中，系统仅需每 3 至 4 周校准一次，单次校准不超过 10 分钟。患者无需专业人员协助，开机即可自主使用。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/80349224-174b-4c76-a814-90f61a0e1a0f.png",
-        "titleZh": "脑虎科技脑机接口在体超1万小时，高位截瘫患者脑控外骨骼行走",
-        "summaryZh": "脑虎科技披露全植入、全无线运动脑机接口临床进展：首位高位截瘫患者植入超400天、在体时长破1万小时，已能左右腿独立脑控并借助外骨骼机器人连续行走。单次校准后连续4周腿部运动意图平均解码准确率达90%，解码耗时低于50毫秒，电极通道导通率保持100%。",
-        "reasonZh": "这是国内侵入式脑机接口少见的长期在体数据与真实功能验证，对关注神经接口、外骨骼与康复机器人的从业者具有直接参考价值。",
-        "titleEn": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走",
-        "summaryEn": "IT之家 12 月 24 日消息，脑虎科技今天（24 日）上午披露，其自主研发的全植入、全无线、全功能运动脑机接口临床研究最新进展，首位接受该系统植入的高位截瘫患者小张已能实现左右腿独立脑控，借助外骨骼机器人连续行走。此前，该患者已能通过脑机接口自主操控数字设备、机器人、机械臂及轮椅。据公司披露，该设备于 2025 年 10 月植入，累计在体时长已超 1 万小时。单次校准后，在连续 4 周的应用中，患者腿部运动意图平均解码准确率达 90%，单次解码耗时低于 50 毫秒。根据介绍，该患者在 2025 年 10 …",
-        "tags": [
-          "脑机接口",
-          "外骨骼",
-          "康复机器人",
-          "临床研究"
-        ],
-        "entities": [
-          "脑虎科技"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-24-脑虎科技-1taoxek_",
-        "heatScore": 1191,
-        "publishedAt": "2026-12-24T02:02:44.000Z",
-        "fetchedAt": "2026-12-24T04:00:21.671Z",
-        "enrichedAt": "2026-12-24T03:01:34.049Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41175,
-          "url": "https://www.ithome.com/1/046/665.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "脑虎科技脑机接口在体超1万小时，高位截瘫患者脑控外骨骼行走",
-          "rawTitle": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走",
-          "aiScore": 82,
-          "publishedAt": "2026-12-24T02:02:44.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-特斯拉-cybercab-6ydph1_n",
-      "heatScore": 1034,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 88,
-      "latestPublishedAt": "2026-12-23T23:52:59.000Z",
-      "lead": {
-        "id": 41031,
-        "urlHash": "u_6ydph1_nfy271",
-        "url": "https://www.ithome.com/1/046/626.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
-        "rawBody": "IT之家 12 月 24 日消息，数码博主马奎斯 · 布朗利（Marques Brownlee，网名 MKBHD）今天（12 月 24 日）在 X 平台发布推文，晒出金色的理发器，宣布将于下周提车特斯拉 Cybercab，并计划兑现 2024 年承诺的剃光头。布朗利是美国科技评测博主，被很多人视为全球影响力最大的科技 YouTube 主播之一，目前主频道订阅用户数量超过 2,150 万。IT之家查询公开资料，特斯拉于 2024 年 10 月举办 We, Robot 发布会，推出双座无人驾驶的 Cybercab，并称售价低于 3 万美元（IT之家注：现汇率约合 20.1 万元人民币），产品将在 2027 年之前投产。布朗利时隔数日在《The Tesla Robotaxi is Confusing》的视频中表示，如果特斯拉在 2026 年底前，向普通消费者交付售价不超过 3 万美元（现汇率约合 20.1 万元人民币）、没有方向盘的 Cybercab，他就在镜头前剃光头。特斯拉今天向美国得州房产经纪人马特 · 霍姆交付了首辆特斯拉 Cybercab，售价 29,995 美元（现汇率约合 20.1 万元人民币），含税费后约 32,300 美元（现汇率约合 21.7 万元人民币）。布朗利自己也订了一辆 Cybercab，并表示会“遵守赌约的精神”。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/65a8d1db-a03b-49d6-a87e-d1c9db8a5496.png",
-        "titleZh": "特斯拉交付首辆私人版Cybercab，售价29995美元，MKBHD兑现赌约将剃光头",
-        "summaryZh": "特斯拉向美国得州一位房产经纪人交付首辆私人版Cybercab，售价29,995美元，含税约32,300美元。该车为双座无方向盘无人驾驶车型，博主MKBHD因赌约将提车并直播剃光头。",
-        "reasonZh": "这是Cybercab首次向普通消费者交付，验证了此前低于3万美元的定价承诺，对关注无人驾驶出行落地的消费者和从业者具有直接参考价值。",
-        "titleEn": "Tesla delivers first private Cybercab at $29,995; MKBHD to shave head after losing bet",
-        "summaryEn": "Tesla delivered the first private Cybercab to a Texas real estate agent for $29,995 (about $32,300 with taxes), a two-seat driverless vehicle. Tech YouTuber MKBHD, who bet on the delivery, plans to pick up his own and livestream shaving his head.",
-        "tags": [
-          "Cybercab",
-          "无人驾驶",
-          "特斯拉",
-          "消费级机器人"
-        ],
-        "entities": [
-          "特斯拉",
-          "Cybercab",
-          "MKBHD"
-        ],
-        "aiScore": 88,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-24-特斯拉-cybercab-6ydph1_n",
-        "heatScore": 1256,
-        "publishedAt": "2026-12-23T23:52:59.000Z",
-        "fetchedAt": "2026-12-24T02:00:21.827Z",
-        "enrichedAt": "2026-12-24T01:01:20.791Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41031,
-          "url": "https://www.ithome.com/1/046/626.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "特斯拉交付首辆私人版Cybercab，售价29995美元，MKBHD兑现赌约将剃光头",
-          "rawTitle": "特斯拉交付首辆私人版 Cybercab：顶流博主 MKBHD 愿赌服输，准备直播剃光头",
-          "aiScore": 88,
-          "publishedAt": "2026-12-23T23:52:59.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-追觅科技-京东-8ibgcu_1",
-      "heatScore": 1033,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-24T06:24:16.000Z",
-      "lead": {
-        "id": 41478,
-        "urlHash": "u_8ibgcu_1jq43tm",
-        "url": "https://www.ithome.com/1/046/818.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "消息称追觅科技搁置赴港上市计划，4 个月员工减少约 1 万人",
-        "rawBody": "IT之家 12 月 24 日消息，据路透社当地时间 12 月 24 日报道，两名知情人士透露，追觅科技已搁置赴港首次公开募股（IPO）的计划。 另有两名知情人士称，该公司此前曾考虑于 2027 年第一季度递交上市申请，并在此前一轮融资中获得约 700 亿元人民币的估值。成立不到十年，追觅便跻身全球扫地机器人市场头部厂商，曾斥资 1,000 万美元（IT之家注：现汇率约合 6,711.4 万元人民币）在美国超级碗投放广告，还聘请足球巨星克里斯蒂亚诺 · 罗纳尔多（Cristiano Ronaldo，C 罗）担任品牌代言人。然而，创始人俞浩的野心远不止于此。他曾提出打造一个价值 100 万亿美元（现汇率约合 671.14 万亿元人民币）的“企业生态”，业务版图涵盖火箭动力汽车、卫星，甚至航空公司。12 月 22 日，京东集团正式宣布决定向追觅科技注资，帮助其走出经营困境，恢复经营的连续性。双方尚未公开具体交易条款。在京东出手纾困、上市计划搁置之前，追觅已经历数月动荡，期间裁员数千人、关停汽车业务，并面临供应商追讨欠款的问题。俞浩曾提出“重新发明地球”追觅于 2017 年在苏州成立，凭借高端清洁设备在海外市场占据一席之地。IT之家注意到，市场研究机构 IDC 的数据显示，今年前九个月，追觅扫地机器人出货量位居全球第二，但第三季度出货量环比下滑超过 40%。毕业于清华大学的俞浩曾表示，史蒂夫 · 乔布斯（Steve Jobs）重新发明了手机，而追觅要“重新发明地球”。今年 2 月，追觅在超级碗期间投放了一则时长 30 秒的广告，片中的吸尘器、割草机和绿色超级跑车变身机器人，互相传递一颗燃烧的球。同月，俞浩还在内部消息中提出，要在太空数据中心领域超越埃隆 · 马斯克（Elon Musk）的规划。按照他的说法，马斯克提出部署 10 万颗卫星，追觅则要提出 1000 万颗的目标。然而，到了今年 6 月，追觅便关停了卫星业务及其他数家子公司。一名曾供职于追觅智能割草机器人业务部门的员工透露，公司将政府资金视为另一种收入来源。一些团队忙着将产品尽快推向市场，另一些员工则忙于向投资者推介项目。另一名前员工称，公司的业务重心频繁调整，产品和研发策略几乎每天都在变化。四个月内员工人数据称减少约 1 万人路透社报道称，今年 6 月，随着监管部门加强对地方政府投资基金的审查，追觅的处境开始发生逆转。这些基金此前是支撑其业务扩张的重要融资来源。按照相关规定，地方政府设立新投资基金需要获得更高级别的审批，有关部门也被要求加强对存量基金的监管。一名曾担任产品负责人的追觅前员工透露，供应商随后开始聚集在追觅苏州总部，要求支付欠款。广东佛山一家家具制造商的黄姓负责人表示，其公司曾为追觅旗下智能沙发业务 Stareep 供货，至今仍有 40 万元货款未收回。在拒绝折价及分期付款方案后，该公司正考虑采取法律行动。另有两家供应商表示，经过漫长谈判，他们直到今年 11 月才收到货款。到今年 8 月，追觅已将业务收缩至四个领域，并放弃造车项目。上述前产品负责人称，公司内部通信软件显示，截至 9 月初，追觅员工人数已降至 1.3 万人，四个月内减少约 1 万人。路透社未能独立核实这一人数变化。路透社查阅的另一则内部消息显示，今年年初，俞浩曾要求当时尚未拥有任何飞机的航空业务部门，赶在 2027 年 1 月美国拉斯维加斯消费电子展（CES）举行前开通中美航线。如今，该航空业务部门也已关停。追觅于 12 月 19 日向国内媒体确认，因“临时协调困难”，公司决定退出 CES 2027。",
-        "imageUrl": null,
-        "titleZh": "追觅搁置赴港IPO，四个月员工减少约1万人，京东注资纾困",
-        "summaryZh": "路透社称追觅科技已搁置赴港IPO计划，此前曾考虑2027年一季度递交申请、估值约700亿元。公司经历裁员数千人、关停造车与卫星业务、供应商追讨欠款等动荡，京东于12月22日宣布注资帮助其恢复经营。",
-        "reasonZh": "扫地机器人头部厂商的收缩与融资动向，是观察消费级机器人行业现金流与扩张节奏的重要信号。",
-        "titleEn": "消息称追觅科技搁置赴港上市计划，4 个月员工减少约 1 万人",
-        "summaryEn": "IT之家 12 月 24 日消息，据路透社当地时间 12 月 24 日报道，两名知情人士透露，追觅科技已搁置赴港首次公开募股（IPO）的计划。 另有两名知情人士称，该公司此前曾考虑于 2027 年第一季度递交上市申请，并在此前一轮融资中获得约 700 亿元人民币的估值。成立不到十年，追觅便跻身全球扫地机器人市场头部厂商，曾斥资 1,000 万美元（IT之家注：现汇率约合 6,711.4 万元人民币）在美国超级碗投放广告，还聘请足球巨星克里斯蒂亚诺 · 罗纳尔多（Cristiano Ronaldo，C 罗）担任…",
-        "tags": [
-          "行业动态",
-          "扫地机器人",
-          "融资",
-          "追觅"
-        ],
-        "entities": [
-          "追觅科技",
-          "京东",
-          "俞浩"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-24-追觅科技-京东-8ibgcu_1",
-        "heatScore": 1062,
-        "publishedAt": "2026-12-24T06:24:16.000Z",
-        "fetchedAt": "2026-12-24T07:00:22.347Z",
-        "enrichedAt": "2026-12-24T07:01:27.692Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41478,
-          "url": "https://www.ithome.com/1/046/818.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "追觅搁置赴港IPO，四个月员工减少约1万人，京东注资纾困",
-          "rawTitle": "消息称追觅科技搁置赴港上市计划，4 个月员工减少约 1 万人",
-          "aiScore": 70,
-          "publishedAt": "2026-12-24T06:24:16.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-figure-ai-the-loop-1gkqqje_",
-      "heatScore": 1031,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-24T03:15:12.000Z",
-      "lead": {
-        "id": 41248,
-        "urlHash": "u_1gkqqje_2vauli",
-        "url": "https://www.ithome.com/1/046/735.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
-        "rawBody": "IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。这座研究中心名为 The Loop，号称是同类研究中心中的最大规模。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。研究中心按照家庭厨房的布局设置了操作工位，400 台机器人在这里练习洗碗、往洗碗机里放餐具等日常家务。这些家务看似简单，却能让人形机器人在可控的环境中反复尝试，根据反馈逐渐掌握实用技能。IT之家获悉，Figure AI 的新闻稿指出：“人靠试错来学习。无论是观察孩子，还是观察学习新技能的成年人，你都会发现同样的规律：先动手试一试，看看哪些做法管用、哪些不管用，调整后再试。我们认为，人类的智能很大程度上恰恰来自这种依靠实际经验的学习方式。不过，人形机器人有一项人类没有的优势。机器人可以把各自的经验汇集起来，直接向彼此学习。机器人越多，能分享的经验就越丰富。”每隔 5 分钟，所有机器人都会把各自的操作记录上传至中央系统，成功和失败的尝试一并保留。Figure AI 用这些数据微调旗下规模最大的模型，再通过无线网络将更新后的指令发送给每台机器人。借助这套系统，每台机器人都能利用整个群体积累的经验，有望更快掌握技能，花更少的时间弥补自身不足。如何同时训练大批人形机器人，一直是机器人领域最棘手的难题之一。Figure AI 称，研究人员有机会借助 The Loop，在真实环境中开展大规模强化学习实验，探索解决这一难题的办法。例如，研究人员可以把机器人分成若干小组，让各组同时测试不同的学习算法，比较哪种方法效果更好。得益于研究中心的规模，研究人员还可以单独考察某个变量的影响，对比数百台机器人的实验结果。充足的实验数据有助于判断机器人的表现究竟有了实质性改善，还是仅仅出现随机波动。Figure AI 认为，要让机器人在日常生活中更能干、更可靠，关键在于改进机器人学习的方式。其目标远不止让人形机器人更擅长做家务，更希望让遍布全球的机器人不断从实际操作中积累经验、学习新技能。Figure AI 认为，未来有望将 The Loop 研发的学习方法推广到研究中心之外，让数百万台人形机器人在各自的使用环境中继续相互学习。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/147ba24a-5fa1-41d3-8929-a663a93e92c9.png",
-        "titleZh": "Figure AI 建 400 台人形机器人家务训练中心 The Loop",
-        "summaryZh": "Figure AI 公布号称同类规模最大的研究中心 The Loop，400 台人形机器人按家庭厨房布局练习洗碗等家务。机器人每 5 分钟上传操作记录，中央系统汇总后微调大模型并回传更新，让群体共享经验。",
-        "reasonZh": "这是人形机器人从逐台训练转向群体数据共享的大规模真机实验，对关注具身智能训练范式的从业者有参考价值。",
-        "titleEn": "Figure AI unveils The Loop, a 400-robot home-chore training center",
-        "summaryEn": "Figure AI announced The Loop, billed as the largest research center of its kind, where 400 humanoid robots practice household chores in a kitchen-style layout. Every five minutes the robots upload their attempts to a central system that fine-tunes Figure's largest model and pushes updates back over wireless.",
-        "tags": [
-          "人形机器人",
-          "Figure AI",
-          "群体学习",
-          "训练中心"
-        ],
-        "entities": [
-          "Figure AI",
-          "The Loop"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-24-figure-ai-the-loop-1gkqqje_",
-        "heatScore": 1151,
-        "publishedAt": "2026-12-24T03:15:12.000Z",
-        "fetchedAt": "2026-12-24T06:00:21.770Z",
-        "enrichedAt": "2026-12-24T04:01:05.811Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41248,
-          "url": "https://www.ithome.com/1/046/735.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "Figure AI 建 400 台人形机器人家务训练中心 The Loop",
-          "rawTitle": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
-          "aiScore": 78,
-          "publishedAt": "2026-12-24T03:15:12.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-鸿海科技集团-川崎重工-14k1mnm_",
-      "heatScore": 1001,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-24T05:16:47.000Z",
-      "lead": {
-        "id": 41402,
-        "urlHash": "u_14k1mnm_17sru1k",
-        "url": "https://www.ithome.com/1/046/803.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
-        "rawBody": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景，加速推动 AI 机器人的实际商业化应用。IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。该合资企业初期将以川崎重工的工业及人形机器人技术为基础，聚焦标准半人形机器人，打造智慧工厂与智慧医院；未来则将进一步探索数据中心及半导体产业等其他领域的应用。鸿海-川崎合资企业旨在成为全球领先的“AI 机器人解决方案商”。初期以高门槛场景解决方案奠定规模，快速切入产业刚性需求并建立稳定现金流；中长期则目标将业务产生的高价值稀缺数据资产化。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/cef7b31a-87d4-4e3d-8194-36d0d0cde163.jpg",
-        "titleZh": "鸿海与川崎重工合资设AI机器人公司，初期聚焦标准半人形机器人",
-        "summaryZh": "鸿海科技集团与川崎重工共同出资设立AI机器人合资公司，鸿海方面持股51%、川崎重工持股49%。合资企业初期以川崎的工业及人形机器人技术为基础，聚焦标准半人形机器人，打造智慧工厂与智慧医院，未来探索数据中心及半导体领域应用。",
-        "reasonZh": "这是工业机器人巨头与代工龙头在具身智能商业化上的联合布局，从业者可关注其半人形机器人在工厂与医院场景的落地路径。",
-        "titleEn": "Foxconn and Kawasaki Heavy Industries Form AI Robotics Joint Venture, Initially Focusing on Standard Semi-Humanoid Robots",
-        "summaryEn": "Foxconn Technology Group and Kawasaki Heavy Industries have established a joint venture AI robotics company, with Foxconn entities holding 51% and Kawasaki 49%. The venture will initially build standard semi-humanoid robots for smart factories and smart hospitals based on Kawasaki's industrial and humanoid robot technology, with future expansion into data centers and semiconductors.",
-        "tags": [
-          "行业动态",
-          "人形机器人",
-          "合资公司",
-          "工业机器人"
-        ],
-        "entities": [
-          "鸿海科技集团",
-          "川崎重工",
-          "广宇科技"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-24-鸿海科技集团-川崎重工-14k1mnm_",
-        "heatScore": 1058,
-        "publishedAt": "2026-12-24T05:16:47.000Z",
-        "fetchedAt": "2026-12-24T07:00:22.347Z",
-        "enrichedAt": "2026-12-24T06:01:26.477Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41402,
-          "url": "https://www.ithome.com/1/046/803.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "鸿海与川崎重工合资设AI机器人公司，初期聚焦标准半人形机器人",
-          "rawTitle": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
-          "aiScore": 70,
-          "publishedAt": "2026-12-24T05:16:47.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-中国石油-宇树科技-1nzr9hg_",
-      "heatScore": 932,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 72,
-      "latestPublishedAt": "2026-12-24T01:54:09.000Z",
-      "lead": {
-        "id": 41316,
-        "urlHash": "u_1nzr9hg_1ljvmpe",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5leTVlTVdRU1AxOXBnZGdCNWF1UEY1WjZmOEF5Sk1TdndQZF9PczhMM0V6anU5ZWJJdFdiMEVHYl9rZktWanpwVA?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "财联社",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "机器人要进油田了？中国石油与宇树科技拟合资布局工业具身智能",
-        "rawBody": "机器人要进油田了？中国石油与宇树科技拟合资布局工业具身智能 财联社",
-        "imageUrl": null,
-        "titleZh": "中国石油与宇树科技拟合资，布局油田工业具身智能",
-        "summaryZh": "财联社报道，中国石油与宇树科技拟成立合资公司，将具身智能机器人引入油田等工业场景。这是能源央企与机器人厂商在工业落地上的合作尝试，具体出资与产品形态尚未披露。",
-        "reasonZh": "对从业者而言，这是头部机器人厂商切入能源工业场景的信号，值得关注后续合资细节与真机部署进展。",
-        "titleEn": "PetroChina and Unitree Plan Joint Venture for Industrial Embodied AI in Oilfields",
-        "summaryEn": "PetroChina and Unitree are reportedly planning a joint venture to deploy embodied AI robots in oilfield and industrial settings, with funding and product details not yet disclosed.",
-        "tags": [
-          "工业机器人",
-          "具身智能",
-          "商业落地",
-          "宇树科技"
-        ],
-        "entities": [
-          "中国石油",
-          "宇树科技"
-        ],
-        "aiScore": 72,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-24-中国石油-宇树科技-1nzr9hg_",
-        "heatScore": 1012,
-        "publishedAt": "2026-12-24T01:54:09.000Z",
-        "fetchedAt": "2026-12-24T05:00:21.718Z",
-        "enrichedAt": "2026-12-24T05:01:06.031Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 41316,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5leTVlTVdRU1AxOXBnZGdCNWF1UEY1WjZmOEF5Sk1TdndQZF9PczhMM0V6anU5ZWJJdFdiMEVHYl9rZktWanpwVA?oc=5",
-          "sourceName": "财联社",
-          "sourceTier": "T2",
-          "titleZh": "中国石油与宇树科技拟合资，布局油田工业具身智能",
-          "rawTitle": "机器人要进油田了？中国石油与宇树科技拟合资布局工业具身智能",
-          "aiScore": 72,
-          "publishedAt": "2026-12-24T01:54:09.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-24-特斯拉-埃马克-16je9oz_",
-      "heatScore": 910,
+      "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
+      "heatScore": 1108,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
-      "latestPublishedAt": "2026-12-23T23:30:46.000Z",
+      "latestPublishedAt": "2026-12-25T06:55:05.000Z",
       "lead": {
-        "id": 40953,
-        "urlHash": "u_16je9oz_1c5cgtr",
-        "url": "https://www.ithome.com/1/046/620.htm",
+        "id": 43374,
+        "urlHash": "u_33ds6u_rc8flu",
+        "url": "https://www.ithome.com/1/047/455.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
-        "rawBody": "IT之家 12 月 24 日消息，据 MLex 当地时间 12 月 23 日报道，德国联邦卡特尔局（Bundeskartellamt）当天宣布，已在为期一个月的审查期限内，批准特斯拉收购德国机床制造商埃马克（EMAG）集团的部分资产。此次收购涉及用于金属工件制造及电化学加工的生产系统和高精度机床，以及激光加工设备等。特斯拉还将一并接收相关知识产权及人员。 目前，交易金额尚未公布。美国东部时间 12 月 23 日下午 1 时 34 分（北京时间 12 月 24 日凌晨 2 时 34 分），特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台回应了这则收购消息。财经资讯账号 WOLF 发帖介绍了此次收购涉及的资产，并提及特斯拉将利用德国制造技术生产人形机器人。马斯克在回复中写道：“要制造那些用来制造机器的机器，也需要大量的机器……”（Many machines are needed to make the machines to make the machines …）IT之家注意到，德国联邦卡特尔局在公告中透露，特斯拉已经在使用埃马克的机床为旗下产品制造零部件，其中包括人形机器人所需的零部件。 两家公司此前已在这一领域展开密切合作。德国联邦卡特尔局局长安德烈亚斯 · 蒙特（Andreas Mundt）表示，特斯拉收购埃马克集团部分资产不会引发市场竞争方面的担忧。目前，特斯拉自身并未对外供应相关生产系统及机床。他指出，监管机构重点审查了交易完成后，特斯拉的竞争对手能否继续充分获取这些制造技术及利用相关技术生产的零部件。审查结果表明，在这两个方面，竞争对手仍将拥有足够多的替代供应商。德国联邦卡特尔局指出，特斯拉与此次收购的目标业务处于产业链的不同环节，因此交易不会导致双方在相关市场的份额叠加。从纵向竞争的角度来看，这笔交易同样不会引发担忧。交易完成后，特斯拉的竞争对手仍可向其他高精度机床制造商采购设备，也可以直接向已经拥有相应设备及制造技术的零部件供应商采购所需产品。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/10/95b7910e-df25-40c3-8787-bcb5ab2266c4.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "德国批准特斯拉收购埃马克部分资产，涉及人形机器人生产设备",
-        "summaryZh": "德国联邦卡特尔局批准特斯拉收购德国机床制造商埃马克部分资产，涉及高精度机床、激光加工设备及相关知识产权与人员。特斯拉已在用埃马克机床制造人形机器人零部件，马斯克称制造“制造机器的机器”需要大量机器。",
-        "reasonZh": "这条消息显示特斯拉正把关键制造设备纳入内部，从业者可据此判断其人形机器人量产工艺与供应链的布局方向。",
-        "titleEn": "Germany Approves Tesla's Acquisition of EMAG Assets Involving Humanoid Robot Production Equipment",
-        "summaryEn": "Germany's Federal Cartel Office approved Tesla's acquisition of part of German machine tool maker EMAG, covering high-precision machine tools, laser processing equipment, IP and staff. Tesla already uses EMAG machines to make humanoid robot parts, and Musk said many machines are needed to make the machines that make machines.",
+        "category": "paper",
+        "rawTitle": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
+        "rawBody": "IT之家 12 月 25 日消息，据英国《独立报》24 日报道，华盛顿大学科学家研发出了一款硬币大小、重量仅约 1g 的微型直升机 Coin-Copter，有望在不到一年的时间内实现实验室外飞行，未来或可应用于农业作业、无线网络，甚至搜救行动。Coin-Copter 重约 1g，最大载荷可达到自身重量的 4 倍。这项研究由华盛顿大学 8 名研究人员共同完成。项目主要开发者、博士后研究员凯尔 · 约翰逊表示，Coin-Copter 具备多种现实应用潜力。据其介绍，这款飞行器可以用于精准农业和仓库检查等场景，为昆虫尺度的机器人提供一种全新的设计思路。其不仅成本低、安全，而且足够小，能够进入各种难以抵达的空间。约翰逊还表示，Coin-Copter 能够爬升、承受碰撞，并在碰撞后继续飞行。其升力余量也足以支持未来搭载电池，实现自主供电，同时采集传感器数据。目前，Coin-Copter 支持控制飞行方向，并通过一枚比米粒还小的机载传感器，朝向光源飞行。研究论文指出，重量接近 1g 的悬停机器人在安全性、成本和能量采集方面具有明显优势，但飞行稳定性不足，以及载荷能力有限甚至完全缺失，一直制约着这类机器人的实际应用。目前，研究团队正在申请相关专利，并着手开发微型电池，以使 Coin-Copter 能够脱离实验室环境飞行。约翰逊透露，这类小型、低成本飞行器可以搭载轻型传感器，进入人类难以抵达的区域，从而支持多种应用。例如，在农业领域，它们可以帮助农民监测不同农田区域的环境状况；在工业领域，则可以检查工厂内难以触及的机械设备，或者探测危险气体泄漏。IT之家从报道中获悉，他还设想，Coin-Copter 未来可以与大型系统、其他机器人及人类协同作业，而不必始终独立运行。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9f41e64f-c98c-4ffd-8376-5f1928461169.png",
+        "titleZh": "华盛顿大学研发1克硬币大小微型直升机，载荷达自重4倍",
+        "summaryZh": "华盛顿大学团队研发出重约1克、硬币大小的微型直升机Coin-Copter，最大载荷可达自重的4倍，并能承受碰撞后继续飞行。目前它可控制飞行方向并借助米粒大小的机载传感器朝向光源飞行，团队正开发微型电池以支持实验室外自主飞行。",
+        "reasonZh": "对微型机器人研究者而言，这是昆虫尺度飞行器在载荷与抗碰撞上的重要进展，也为农业监测、仓库巡检等场景提供了低成本新思路。",
+        "titleEn": "University of Washington Develops 1-Gram Coin-Sized Micro Helicopter With 4x Payload",
+        "summaryEn": "Researchers at the University of Washington built Coin-Copter, a coin-sized helicopter weighing about 1 gram that can carry up to four times its own weight and keep flying after collisions. It can steer and fly toward light using a rice-grain-sized onboard sensor, while the team works on a micro battery for flight outside the lab.",
         "tags": [
-          "人形机器人",
-          "特斯拉",
-          "制造设备",
-          "行业动态"
+          "微型机器人",
+          "飞行器",
+          "科研论文",
+          "载荷能力"
         ],
         "entities": [
-          "特斯拉",
-          "埃马克",
-          "马斯克",
-          "德国联邦卡特尔局"
+          "华盛顿大学",
+          "Coin-Copter",
+          "凯尔·约翰逊"
         ],
         "aiScore": 76,
         "isFeatured": false,
-        "storyKey": "st-2026-12-24-特斯拉-埃马克-16je9oz_",
-        "heatScore": 1136,
-        "publishedAt": "2026-12-23T23:30:46.000Z",
-        "fetchedAt": "2026-12-24T01:00:21.586Z",
-        "enrichedAt": "2026-12-24T00:01:21.054Z",
+        "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
+        "heatScore": 1117,
+        "publishedAt": "2026-12-25T06:55:05.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "enrichedAt": "2026-12-25T08:01:36.346Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 40953,
-          "url": "https://www.ithome.com/1/046/620.htm",
+          "id": 43374,
+          "url": "https://www.ithome.com/1/047/455.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "德国批准特斯拉收购埃马克部分资产，涉及人形机器人生产设备",
-          "rawTitle": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+          "titleZh": "华盛顿大学研发1克硬币大小微型直升机，载荷达自重4倍",
+          "rawTitle": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
           "aiScore": 76,
-          "publishedAt": "2026-12-23T23:30:46.000Z"
+          "publishedAt": "2026-12-25T06:55:05.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-24-追觅科技-京东-198tu0w_",
-      "heatScore": 908,
+      "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
+      "heatScore": 1107,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-24T01:44:50.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-25T06:08:15.000Z",
       "lead": {
-        "id": 41097,
-        "urlHash": "u_198tu0w_dtku9e",
-        "url": "https://www.ithome.com/1/046/661.htm",
+        "id": 43301,
+        "urlHash": "u_1fojlry_17jb0zc",
+        "url": "https://www.ithome.com/1/047/428.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "paper",
+        "rawTitle": "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机",
+        "rawBody": "想让机器狗像人形机器人一样执行精细任务，常见的解法是给它安装一条机械臂。然而，这一做法将操作重心完全放在了机械臂上，原本的四条腿，只能用于“行走”这一简单的辅助动作。如果用机器狗的前腿替代机械臂，能否完成原本设计给双臂机器人的复杂任务？来自悉尼大学、新南威尔士大学、Maincode 和拉筹伯大学的研究团队提出了 WAM-Policy：把一个为双臂机器人预训练的世界动作模型，改造成了能听懂语言指令的四足操作策略。▲ WAM-Policy 在真机（上）和仿真（下）中执行按按钮、踢球进门、把箱子推进框内三项任务在 10 项仿真任务上，WAM-Policy 只需 1 步视频采样和 2 步动作采样，推理速度提升 14 倍；结合分任务强化学习与多教师蒸馏，成功率从 77.0% 提升到 85.0%，超过原本的教师模型。策略只用仿真数据训练，直接部署到了宇树 Unitree Go2 上，并顺利完成了团队设置的真机任务。机器狗用腿干活，缺一个听得懂话的策略想让四足机器人操作物体，常见做法是在背上装一条机械臂。但机器狗也可以三条腿站稳、抬起一条前腿当末端执行器，省去额外机械臂的重量和机械复杂度。问题在于，现有的腿操作方法大多基于点云、按任务单独训练，没法直接听懂语言指令，这一场景下也缺少带语言标注的示范数据。另一边，同时预测未来画面和动作的世界动作模型，已经是机械臂上很有效的语言条件策略。但把 WAM 直接搬到机器狗上，有两道坎：第一，现有 WAM 为机械臂设计，而且采样很慢。研究团队使用的基座模型 LingBot-VA 看的是头部和腕部相机，输出 30 维双臂指令；多步采样下，生成一段只覆盖 0.32 秒动作的片段需要 2.226 秒，比实时慢约 7 倍。第二，蒸馏出的快模型上限被老师锁住。教师只会模仿示范，难任务上常失败；强化学习能突破示范，但一次只调一个任务，得到的是多个慢速“专家”。为此，WAM-Policy 分两个阶段：先迁移并加速，再分任务提升并合并。两个阶段最后都通过 on-policy 蒸馏，把多步采样的教师压缩成只需 1 步视频、2 步动作采样的学生模型。两阶段方案：把双臂 WAM 变成四足策略第一阶段：跨形态迁移与加速▲ 第一阶段替换视觉与动作接口完成跨形态迁移，再用 OPSD 把每段生成时间从 2.226 秒降到 0.159 秒LingBot-VA 的工作方式是先“想象”：视频流根据指令和当前画面预测下一段画面，动作流再根据想象出的画面反推出要执行的动作。机器狗执行完这段动作，新的观测再送回模型，形成闭环。只换“眼睛”和“手”，保留模型主体。视觉上，用头部前视相机和机身上方的俯视相机，替换原来的头部和腕部视角；两个相机都随身体移动，模型因此要学会自身运动会怎样改变画面。动作上，把 30 维双臂指令换成全身控制器 RAMBO 的 9 维指令，包括底盘速度、转向角速度、操作足的目标位置和接触力，再由控制器转换为关节力矩。训练数据在仿真中自动合成：大型多模态模型根据任务描述起草参考轨迹，经人工审核后迁移到随机化场景中执行，只保留成功片段。全程不需要遥操作，也不需要手工设计轨迹，最终得到 10 个任务、共 1000 条带语言指令的示范。▲ 10 项仿真任务，包括关冰箱门、关烤箱门、拧阀门、拉开抽屉、开房门、按按钮、提篮子、踢球进门、推箱子和扫方块On-Policy Self-Distillation（OPSD）：同一个网络，多步教少步。研究团队把迁移后的模型冻结作为教师，训练一个 LoRA 作为学生，采样步数从 25 步视频、50 步动作直接降到 1 步视频、2 步动作。与以往给教师额外“特权信息”的自蒸馏不同，这里教师和学生看到的上下文完全相同，教师只是采样步数更多。两者从同一份噪声出发，学生回归教师多步采样得到的视频和动作。训练上下文一半来自教师预先跑出的闭环轨迹，一半来自学生自己在仿真中跑到的状态，从而覆盖学生实际会遇到的情况。▲ 上为 OPSD，下为第二阶段的分任务强化学习与多教师 on-policy 蒸馏（M-OPD）第二阶段：分任务提升与合并学生最多只能追平教师，于是第二阶段先用强化学习（DiffusionNFT 的窗口级变体）分任务微调教师。研究团队选了它最常失败的推箱子和开门，奖励只看物体或足端轨迹，比如箱子沿直线推进…",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/d136acaa-940d-4f14-b08e-846d94140e42.png",
+        "titleZh": "悉尼大学等提出WAM-Policy：机器狗用前腿完成10项双臂操作任务并部署宇树Go2",
+        "summaryZh": "研究团队把面向双臂机器人的世界动作模型改造成四足操作策略，让机器狗抬起一条前腿替代机械臂执行语言指令任务。在10项仿真任务上推理提速14倍、成功率从77.0%升至85.0%，并仅用仿真数据训练后直接部署到宇树Go2真机。",
+        "reasonZh": "对四足机器人从业者而言，这条工作展示了无需加装机械臂、用世界动作模型加蒸馏实现语言条件腿操作的可行路径，且已跑通真机部署。",
+        "titleEn": "WAM-Policy: Quadruped Robots Use a Front Leg for 10 Dual-Arm Manipulation Tasks, Deployed on Unitree Go2",
+        "summaryEn": "Researchers adapted a dual-arm world-action model into a language-conditioned quadruped manipulation policy, letting a robot dog use one front leg as an end effector. It achieves 14x faster inference and raises success from 77.0% to 85.0% across 10 simulated tasks, then deploys directly to a Unitree Go2 with simulation-only training.",
+        "tags": [
+          "四足机器人",
+          "世界动作模型",
+          "宇树Go2",
+          "强化学习"
+        ],
+        "entities": [
+          "WAM-Policy",
+          "宇树 Unitree Go2",
+          "悉尼大学",
+          "LingBot-VA"
+        ],
+        "aiScore": 78,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
+        "heatScore": 1147,
+        "publishedAt": "2026-12-25T06:08:15.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "enrichedAt": "2026-12-25T07:01:34.209Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 43301,
+          "url": "https://www.ithome.com/1/047/428.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "悉尼大学等提出WAM-Policy：机器狗用前腿完成10项双臂操作任务并部署宇树Go2",
+          "rawTitle": "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机",
+          "aiScore": 78,
+          "publishedAt": "2026-12-25T06:08:15.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
+      "heatScore": 1067,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-25T05:33:14.000Z",
+      "lead": {
+        "id": 43225,
+        "urlHash": "u_1f1chlh_i7wkh7",
+        "url": "https://www.ithome.com/1/047/418.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "京东官宣注资之后，追觅再获 6000 万美元贷款",
-        "rawBody": "IT之家 12 月 24 日消息，据界面新闻今日报道，几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元（IT之家注：现汇率约合 4.03 亿元人民币）贷款。这意味着追觅已经通过了最关键的审批关口，只待正式签署协议，即可进入拨款流程。IFC 表示，6,000 万美元贷款主要用于追觅在越南、马来西亚和泰国搭建开发、采购、生产和分销产品的本地生态系统。同时 IFC 还有意为追觅协调其他商业银行的平行贷款。京东集团 12 月 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。据晚点 LatePost 报道，从接近交易的人士处获悉，京东预计按约 50 亿元投前估值，投资 20-30 亿元。20-30 亿元相当于追觅 2025 年时一个多月的营收额。据IT之家此前报道，追觅创始人兼 CEO 俞浩发文，“感谢东哥和京东在追觅最困难的时候给予的信任和支持”，并表示过去一段时间对自己的经营决策和管理方式进行了深刻反思。",
-        "imageUrl": null,
-        "titleZh": "京东注资后追觅再获IFC 6000万美元贷款，用于东南亚产能布局",
-        "summaryZh": "国际金融公司IFC董事会已批准向追觅科技提供6000万美元贷款，用于在越南、马来西亚和泰国搭建开发、采购、生产与分销的本地生态。此前京东宣布按约50亿元投前估值向追觅注资20-30亿元，帮助其缓解阶段性资金压力。",
-        "reasonZh": "追觅在资金承压期接连获得京东注资与IFC贷款，反映其正通过海外产能与供应链布局寻求经营恢复，对关注扫地机器人及消费机器人厂商供应链动向的从业者有参考价值。",
-        "titleEn": "京东官宣注资之后，追觅再获 6000 万美元贷款",
-        "summaryEn": "IT之家 12 月 24 日消息，据界面新闻今日报道，几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元（IT之家注：现汇率约合 4.03 亿元人民币）贷款。这意味着追觅已经通过了最关键的审批关口，只待正式签署协议，即可进入拨款流程。IFC 表示，6,000 万美元贷款主要用于追觅在越南、马来西亚和泰国搭建开发、采购、生产和分销产品的本地生态系统。同时 IFC 还有意为追觅协调其他商业银行的平行贷款…",
+        "rawTitle": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施",
+        "rawBody": "IT之家 12 月 25 日消息，“杭州发布”今天（25 日）午间发文披露，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者成功实施植入式脑机接口手术。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后浙江省开出的首张处方，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。报道提到，55 岁的邱先生（化名）在一年多前从高处摔下，伤到了脊髓，经过康复治疗后仍留下四肢截瘫，功能改善进入平台期。据悉，他希望能进一步改善手脚功能。杭州市一医院功能神经外科主任徐炎指出，重度脊髓损伤往往造成严重的运动功能障碍，常规药物与康复手段改善空间有限。而脑机接口可采集并解码经严格评估符合条件的患者硬脑膜外脑电信号、识别其大脑运动意图，在大脑和外部功能代偿装置之间建立信息通路，预期辅助实现手部抓握功能的部分重建，帮助患者提升生活自理能力。依托多设备联动搭建一体化精准手术平台，手术团队术前完成精准影像定位与个体化入路规划。术中以机器人辅助实现电极精准定位，并通过术中 O 臂三维影像导航实时校准与融合，以微创方式完成电极精准置入。术后影像与术前计划配准比对显示，电极植入位置与术前规划完全一致。术中测试显示系统采集的硬膜外脑电信号稳定、质量良好。患者术后生命体征平稳。IT之家从报道中获悉，西湖大学杭州市一医院脑机接口与神经调控临床转化病房是全省首个全闭环、全谱系、医工一体化的脑机接口病房，前期已在这一场景下完成浙江省首例、首批侵入式脑机接口临床研究，并开展了语言脑机接口的相关探索。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/da55682b-4f7a-4ca5-ac2a-e315bfeabdaa.png",
+        "titleZh": "浙江开出首张脑机接口处方，博睿康NEO完成首例植入手术",
+        "summaryZh": "杭州市第一人民医院为一名高位脊髓损伤患者成功植入博睿康NEO脑机接口系统，这是该产品获批上市后浙江首张处方。手术以机器人辅助电极精准定位，术后信号稳定，预期辅助重建手部抓握功能。",
+        "reasonZh": "侵入式脑机接口从临床研究迈入临床应用，为脊髓损伤患者的功能代偿提供了可参考的落地路径。",
+        "titleEn": "Zhejiang Issues First Brain-Computer Interface Prescription, First NEO Implant Completed in Hangzhou",
+        "summaryEn": "Hangzhou First People's Hospital successfully implanted the Neuracle NEO brain-computer interface in a patient with high spinal cord injury, marking Zhejiang's first prescription after the product's approval. Robot-assisted electrode placement yielded stable signals, with the system expected to help restore partial hand grasping function.",
         "tags": [
-          "融资",
-          "扫地机器人",
-          "供应链",
-          "行业动态"
+          "脑机接口",
+          "医疗机器人",
+          "侵入式",
+          "临床应用"
         ],
         "entities": [
-          "追觅科技",
-          "京东",
-          "IFC"
+          "博睿康",
+          "NEO",
+          "杭州市第一人民医院",
+          "西湖大学"
         ],
-        "aiScore": 70,
+        "aiScore": 76,
         "isFeatured": false,
-        "storyKey": "st-2026-12-24-追觅科技-京东-198tu0w_",
-        "heatScore": 1072,
-        "publishedAt": "2026-12-24T01:44:50.000Z",
-        "fetchedAt": "2026-12-24T04:00:21.671Z",
-        "enrichedAt": "2026-12-24T02:01:12.327Z",
+        "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
+        "heatScore": 1137,
+        "publishedAt": "2026-12-25T05:33:14.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "enrichedAt": "2026-12-25T06:01:27.822Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 41097,
-          "url": "https://www.ithome.com/1/046/661.htm",
+          "id": 43225,
+          "url": "https://www.ithome.com/1/047/418.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "京东注资后追觅再获IFC 6000万美元贷款，用于东南亚产能布局",
-          "rawTitle": "京东官宣注资之后，追觅再获 6000 万美元贷款",
-          "aiScore": 70,
-          "publishedAt": "2026-12-24T01:44:50.000Z"
+          "titleZh": "浙江开出首张脑机接口处方，博睿康NEO完成首例植入手术",
+          "rawTitle": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施",
+          "aiScore": 76,
+          "publishedAt": "2026-12-25T05:33:14.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-24-civi-ai-宁平省公安厅-xjonrs_d",
-      "heatScore": 886,
+      "storyKey": "st-2026-12-25-范式智能-phai-e1-1sof0fi_",
+      "heatScore": 1036,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-25T03:44:33.000Z",
+      "lead": {
+        "id": 43106,
+        "urlHash": "u_1sof0fi_rkgglb",
+        "url": "https://www.qbitai.com/2026/12/519396.html",
+        "sourceKey": "qbitai",
+        "sourceName": "量子位",
+        "sourceTier": "T2",
+        "category": "opensource",
+        "rawTitle": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+        "rawBody": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+        "imageUrl": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+        "titleZh": "范式智能开源4B端侧规划模型Phai-E1，无网环境逼近GPT-6.3级机器人规划",
+        "summaryZh": "范式智能发布并开源端侧机器人规划模型Phai-E1，参数量4B，可接入PhanthyMotus。官方称在无网环境下其机器人规划能力可逼近GPT-6.3 Astra级别。",
+        "reasonZh": "端侧小参数规划模型开源，为机器人工程师在离线、低算力场景部署规划能力提供了可直接试用的新选项。",
+        "titleEn": "PhanthyMotus Integrates 4B On-Device Planner Phai-E1, Claims Offline Robot Planning Near GPT-6.3 Astra Level",
+        "summaryEn": "PhanthyMotus integrates the open-sourced 4B on-device robot planning model Phai-E1, which the team claims approaches GPT-6.3 Astra-level planning without network access.",
+        "tags": [
+          "端侧模型",
+          "机器人规划",
+          "开源",
+          "具身智能"
+        ],
+        "entities": [
+          "范式智能",
+          "Phai-E1",
+          "PhanthyMotus",
+          "GPT-6.3 Astra"
+        ],
+        "aiScore": 78,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-25-范式智能-phai-e1-1sof0fi_",
+        "heatScore": 1135,
+        "publishedAt": "2026-12-25T03:44:33.000Z",
+        "fetchedAt": "2026-12-25T08:00:23.278Z",
+        "enrichedAt": "2026-12-25T05:01:38.530Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 43106,
+          "url": "https://www.qbitai.com/2026/12/519396.html",
+          "sourceName": "量子位",
+          "sourceTier": "T2",
+          "titleZh": "范式智能开源4B端侧规划模型Phai-E1，无网环境逼近GPT-6.3级机器人规划",
+          "rawTitle": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+          "aiScore": 78,
+          "publishedAt": "2026-12-25T03:44:33.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-英伟达-黄仁勋-14xtuj6_",
+      "heatScore": 940,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 62,
-      "latestPublishedAt": "2026-12-24T04:14:28.000Z",
+      "latestPublishedAt": "2026-12-25T06:39:57.000Z",
       "lead": {
-        "id": 41326,
-        "urlHash": "u_xjonrs_ds34pw",
-        "url": "https://www.ithome.com/1/046/795.htm",
+        "id": 43300,
+        "urlHash": "u_14xtuj6_1onpeam",
+        "url": "https://www.ithome.com/1/047/451.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
-        "rawBody": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。这款机器人采用类似女警的造型，胸前配有显示屏和摄像头，可协助民众查询信息、了解流程以及办理行政手续，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。12 月 23 日，在接受当地媒体《 tiền Phong》采访时表示，宁平省公安厅相关领导表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。通过自然语言交流能力、直接识别和互动，机器人能够提供有关行政程序的信息、文件组成部分指引、实施流程说明，并协助民众获取线上公共服务。无需前往各个柜台询问信息，民众可以直接与机器人交流，以获取基本内容的指引。AI 技术使机器人能够接收问题，并对既定信息范围内的问题迅速给出回答。IT之家查询获悉，这款机器人名为 CIVI AI。本周早些时候，VTG 集团创始人 Vũ Ngọc Thương 在个人 Facebook 页面上分享了向宁平省公安交付机器人的照片。他表示，由越南人制造的机器人产品已投入实际应用。未来，VTG 还将开发更多版本机器人，服务于不同领域。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/5fe62003-2112-4bdb-897d-f881255cc5da.jpg",
-        "titleZh": "越南宁平省启用AI女警机器人CIVI AI，协助民众办理行政手续",
-        "summaryZh": "越南宁平省公安厅12月23日投入使用人形AI机器人CIVI AI，采用女警造型，胸前配显示屏和摄像头，可解答公安领域问题、指引行政手续并协助获取线上公共服务。当地公安负责人称初步运行有效，机器人由越南VTG集团交付，未来将开发更多版本服务不同领域。",
-        "reasonZh": "这是人形机器人落地政务窗口的早期案例，对关注服务机器人商业化场景的从业者有一定参考价值，但技术细节与规模信息有限。",
-        "titleEn": "Vietnam's Ninh Binh Police Deploy AI Robot CIVI AI to Assist with Administrative Procedures",
-        "summaryEn": "Ninh Binh Province Police in Vietnam deployed a humanoid AI robot named CIVI AI on Dec 23, styled like a female officer with a chest display and camera, to answer police-related questions and guide citizens through administrative procedures. Local officials reported positive initial results, and the robot was delivered by Vietnam's VTG Group, which plans more versions for other sectors.",
+        "rawTitle": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
+        "rawBody": "IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo。黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。“我们定义了其他每个领域的前沿标准。接下来，我们也将推动自己进入语言领域的前沿。”黄仁勋认为，英伟达不必打造通用前沿模型。他预计，OpenAI、Anthropic、Gemini 和 Grok 仍将在这一领域保持领先。英伟达的目标是尽可能接近前沿水平，再通过后训练使模型具备出色的能力，达到“通用模型无法与之竞争”的程度。这一表态正值英伟达重建安全体系之际。据IT之家了解，黄仁勋还透露，英伟达将设立首席合规官，其部门将直接向董事会汇报。此外，公司首次聘用了具有情报机构工作经历的人员，组建了一支“未来还将扩大规模的小团队”，负责与美国政府分享有关技术最终用途的潜在风险信息。实体安全方面的要求也在升级。黄仁勋表示，“英伟达目前持有一些需要我们在未来数十年持续关注的资产，包括一直到这些资产最终处置的整个过程。黄仁勋在此次访谈中表达了自己的乐观：“实际上，英伟达的创新速度正在加快。”相关阅读：《英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人》《英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了》《黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件》《黄仁勋复职英伟达 CEO 后首次接受专访：我对自己犯下的错误感到惭愧》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/0627ac03-961a-4126-8864-1688113b6f24.png",
+        "titleZh": "黄仁勋称英伟达将成前沿AI模型公司，列出五条开放模型线",
+        "summaryZh": "黄仁勋在播客中表示，英伟达将拓展为前沿AI模型公司，业务覆盖物理AI、机器人、生物学与交通运输。他列出Nemotron、Cosmos、Groot、Alpamayo、BioNeMo五条开放模型产品线，并称除语言外其余四领域已处前沿。",
+        "reasonZh": "对机器人从业者而言，这明确了英伟达在物理AI与人形机器人模型上的开放路线，可作为技术选型与生态判断的参考。",
+        "titleEn": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
+        "summaryEn": "IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo。黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。“我们定义了其他每个领域…",
         "tags": [
+          "英伟达",
+          "物理AI",
           "人形机器人",
-          "政务落地",
-          "行业动态",
-          "服务机器人"
+          "开放模型"
         ],
         "entities": [
-          "CIVI AI",
-          "宁平省公安厅",
-          "VTG集团"
+          "英伟达",
+          "黄仁勋",
+          "Cosmos",
+          "Groot"
         ],
         "aiScore": 62,
         "isFeatured": false,
-        "storyKey": "st-2026-12-24-civi-ai-宁平省公安厅-xjonrs_d",
-        "heatScore": 963,
-        "publishedAt": "2026-12-24T04:14:28.000Z",
-        "fetchedAt": "2026-12-24T07:00:22.347Z",
-        "enrichedAt": "2026-12-24T05:01:08.042Z",
+        "storyKey": "st-2026-12-25-英伟达-黄仁勋-14xtuj6_",
+        "heatScore": 974,
+        "publishedAt": "2026-12-25T06:39:57.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "enrichedAt": "2026-12-25T07:01:30.750Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 41326,
-          "url": "https://www.ithome.com/1/046/795.htm",
+          "id": 43300,
+          "url": "https://www.ithome.com/1/047/451.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "越南宁平省启用AI女警机器人CIVI AI，协助民众办理行政手续",
-          "rawTitle": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+          "titleZh": "黄仁勋称英伟达将成前沿AI模型公司，列出五条开放模型线",
+          "rawTitle": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
           "aiScore": 62,
-          "publishedAt": "2026-12-24T04:14:28.000Z"
+          "publishedAt": "2026-12-25T06:39:57.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-通信世界网-1x393we_",
+      "heatScore": 880,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 60,
+      "latestPublishedAt": "2026-12-25T05:11:00.000Z",
+      "lead": {
+        "id": 43215,
+        "urlHash": "u_1x393we_qmk0ij",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eWxnUkdDYzV3c3dJQlNHUzZlZ211bEtwbWhiMVlsaFUzdkpscEFjTW9OT251eFN4MG1MX0ctaXo3MkJVazFIR0FaQTJlRUVVT0VhNHlxME5jdHMxdFBmaDhZQWswQXpieEJOdS0tdFRiTmt5?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "通信世界网",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
+        "rawBody": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？ 通信世界网",
+        "imageUrl": null,
+        "titleZh": "年度盘点：具身智能2026走出问答舒适区，落地进展几何",
+        "summaryZh": "通信世界网年度盘点回顾具身智能2026年发展，指出行业正从问答演示走向真实场景落地。文章梳理了落地究竟走到哪一步，但未披露具体公司、产品与量化数据。",
+        "reasonZh": "适合从业者快速了解具身智能年度落地进展的宏观判断，但缺乏一手细节，需结合具体厂商动态补充。",
+        "titleEn": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
+        "summaryEn": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？ 通信世界网",
+        "tags": [
+          "具身智能",
+          "行业盘点",
+          "落地进展"
+        ],
+        "entities": [
+          "通信世界网"
+        ],
+        "aiScore": 60,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-通信世界网-1x393we_",
+        "heatScore": 938,
+        "publishedAt": "2026-12-25T05:11:00.000Z",
+        "fetchedAt": "2026-12-25T06:00:22.126Z",
+        "enrichedAt": "2026-12-25T06:01:26.160Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 43215,
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eWxnUkdDYzV3c3dJQlNHUzZlZ211bEtwbWhiMVlsaFUzdkpscEFjTW9OT251eFN4MG1MX0ctaXo3MkJVazFIR0FaQTJlRUVVT0VhNHlxME5jdHMxdFBmaDhZQWswQXpieEJOdS0tdFRiTmt5?oc=5",
+          "sourceName": "通信世界网",
+          "sourceTier": "T2",
+          "titleZh": "年度盘点：具身智能2026走出问答舒适区，落地进展几何",
+          "rawTitle": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
+          "aiScore": 60,
+          "publishedAt": "2026-12-25T05:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "u_kptga5_1hpx1tt",
+      "heatScore": 879,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-25T06:03:30.000Z",
+      "lead": {
+        "id": 43293,
+        "urlHash": "u_kptga5_1hpx1tt",
+        "url": "https://www.ifanr.com/1704530",
+        "sourceKey": "ifanr",
+        "sourceName": "爱范儿",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+        "rawBody": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名前五的厂商当中，中国企业包揽了全部席位。前五厂商分别是石头，追觅，科沃斯，小米和云鲸。 按照扫地机器人行业的统一口径，这是一个渗透率还比较低，同时增长又比较快，具备很大市场空间的行业，简称就是未来可期。 这是属于行业的「好消息」，但行业的「坏消息」就是行业头部全部中国品牌，曾经的海外竞争对手 iRobot 已经破产，接下来的行业竞争会极其激烈。 当然如果往前看，好消息也有，比如说 2025 年美国有 9500 万户家庭至少养了一只宠物，其中有 5300 万户家庭养猫，这意味着这些家庭正在源源不断地产生新的清洁需求。 谷歌中国大客户部行业副总裁 Katherine Zhang 在过去几年和中国智能硬件企业高管的交流中，总结了这种矛盾的现象： 大家普遍的感受是：这个赛道越来越拥挤。不止刚才提到的五家中国厂商，还有更多玩家想挤进来。竞争越来越激烈，所以大家都在思考——下一步的增长究竟在哪里？ 不过，按照 Google 在这次活动中援引的 Statista 数据，在美国，拥有扫地机器人或割草机器人的家庭比例约为 14%。而来自弗若斯特沙利文的数据显示，中国企业同样占据优势的便携储能产品，在欧美家庭中的渗透率约为 3%–10%。 中国企业在打败的海外品牌对手，或者创造了新的品类，开始感慨海外生意越来越难做的时候，绝大多数海外家庭却还没有买过它们的产品。 一个尚未普及的产品，怎么就卷起来了？ 过去十几年，中国消费电子产业的集体出海风起云涌。早些时候是以华为、小米、OPPO、vivo 为代表的智能手机厂商，随后是围绕着智能手机成长起来的充电器、充电宝、耳机和智能手表等周边产品。 最近几年，新能源汽车又成了中国制造出海的主角之一。 扫地机器人、运动相机、无人机、便携储能、3D 打印机等产品，则构成名为「智能硬件」的队伍。 得益于国内庞大的消费电子供应链，以及相当成熟的跨境电商体系，这些企业从诞生到成为一家跨国经营的公司，所需要的时间大大缩短了。 Katherine Zhang 看来，今天的智能硬件企业，和已经在海外经营了十几年的中国手机、汽车企业，依然处在很不一样的发展阶段： 它们首先凭借自己的产研和产品力在海外站住了市场，但组织架构要和成熟企业去比，还需要花很多时间。 像小米、荣耀和比亚迪这样的企业，过去十几年里，陆续在海外建立了当地办公室，有了总部和区域之间的协作机制，还有了自己的经销商体系，乃至遍布各地的 4S 店。 很多智能硬件企业最初的出海经历，是先在第三方电商平台上成为一个大卖家。当越来越多来自同一个国家、拥有相似供应链资源和技术背景的企业，掌握了这套行之有效的办法之后，大家也很容易在海外重逢。 Katherine Zhang 提到了中国企业出海初期的几种常见做法： 先以价格赢市场，确实是大家通常走的一个策略，或者在同一品类中通过推出不同品牌、相似产品进入相同的经销商渠道，这些都是企业出海初期比较常见的做法。但最终大家在竞争里往往会卷同样的人群、卷同样的价格。 愿意在几年前花上千美元，购买一台能够自己在家里跑来跑去、打扫卫生的机器人，和愿意在今天购买一台同样价格的冰箱的人，有着相近的购买力，但对新技术的兴趣和包容程度则完全不同。 愿意尝鲜的人往往会关注科技媒体，会在 YouTube 上观看长达几十分钟的产品评测，还会花时间研究激光雷达和视觉导航之间的区别。 对于有着深厚工程师背景和技术基因的公司而言，这些欧美国家的年轻中产可能是世界上最好沟通的一群消费者。 问题在于，大家都觉得这群人很好沟通。 那么，换一个国家做生意，会不会容易一些？在和爱范儿等媒体的采访中，Katherine 分享了一个她从不少客户那里得到的反馈： 不少客户曾经花费大量精力开拓其他一些市场，但最终发现当地购买力与产品定位并不匹配，经过探索后最终还是回到了欧美市场。 她还特别提到，在自己接触到的这批高客单价智能硬件企业当中，中国品牌的产品价格和海外竞品相比，其实还算偏高的…",
+        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798178413023-1.jpg",
+        "titleZh": null,
+        "summaryZh": null,
+        "reasonZh": null,
+        "titleEn": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+        "summaryEn": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名前五的厂商当中，中国企业包揽了全部席位。前五厂商分别是石头，追觅，科沃斯，小米和云鲸。 按照扫地机器人行业的统一口径，这是一个渗透率还比较低，同时增长又比较快，具备很大市场空间的行业，简称就是未来可期。 这是属于行…",
+        "tags": [],
+        "entities": [],
+        "aiScore": null,
+        "isFeatured": false,
+        "storyKey": null,
+        "heatScore": 0,
+        "publishedAt": "2026-12-25T06:03:30.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.961Z",
+        "enrichedAt": null,
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 43293,
+          "url": "https://www.ifanr.com/1704530",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": null,
+          "rawTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+          "aiScore": null,
+          "publishedAt": "2026-12-25T06:03:30.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-idc-1fy5ex9_",
+      "heatScore": 854,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-25T03:13:01.000Z",
+      "lead": {
+        "id": 43226,
+        "urlHash": "u_1fy5ex9_1e8tft7",
+        "url": "https://www.ithome.com/1/047/335.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+        "rawBody": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，有望迈向万亿元规模。IDC 中国高级分析师洪婉婷表示，2026 年上半年，中国 AI 云市场保持高速增长，其中 AI IaaS 仍是市场规模的基本盘，模型即服务（MaaS）则成为重要增长动力。随着大模型和智能体逐步进入企业核心业务流程，云端 AI 负载正从过去的单次调用转向持续运行，算力、数据、模型与安全能力的协同交付，将成为云服务厂商竞争的关键。IDC 指出，2026 年上半年多种新型 AI 负载场景正集中涌现，成为推动市场增长的重要因素。其中，AI Coding 正从代码生成向完整工程交付演进；企业智能体逐步从试点走向生产环境，近 50% 的企业已在生产环境中运行智能体；视频生成则在漫剧短剧、广告营销和电商等领域快速普及，AI 应用需求也从泛互联网领域向金融、制造等行业扩散。此外，具身智能和自动驾驶的发展，进一步增加了模型训练与仿真需求。与传统的一问一答式 AI 调用不同，新型负载普遍涉及多步工具调用、长上下文、多模态生成及长时间任务运行，单个任务的资源消耗明显增加。IDC 数据显示，2026 年上半年，中国 AI 云市场 Token 调用量同比增长超过 4 倍。上述变化也进一步带动 AI 云产业链各环节增长。在模型服务层，视频生成、编程和智能体应用推高模型调用需求，云厂商通过旗舰、Flash、Lite 等不同规格的模型降低使用成本，推动模型服务从单纯提供模型转向提供推理服务。在平台与数据层，企业对自有数据开展后训练和强化学习的需求持续增加，带动行业模型及一站式训练、推理工具链发展。同时，随着检索增强生成（RAG）从试点走向生产环境，以及智能体对长期记忆和多模态检索的需求增长，向量数据库也迎来新的市场空间。算力方面，推理逐渐成为 AI 计算资源消耗的主体。智能体多轮交互和多模态生成增加了单个任务的算力需求，而模型快速加载、上下文复用及检查点写入等操作，也推动 AI 存储需求同步增长。与此同时，基础模型训练、强化学习、后训练、行业模型及具身智能等场景，仍在持续扩大训练算力需求。AI 安全同样成为市场增长的重要组成部分。随着智能体获得自主执行任务、跨系统调用工具的能力，企业面临的攻击面和责任边界进一步扩大，运行时防护、智能体身份与权限管理、数据安全及机密计算等需求随之增长。IDC 认为，安全正从 AI 云的附属能力转变为基础能力。从市场竞争格局来看，IDC 指出，中国 AI 云市场头部厂商集中度较高，排名前两位的厂商合计市场份额超过 50%。随着行业竞争加剧，厂商之间的竞争重点正从资源规模和价格，转向算力、推理、模型、平台及安全等全栈能力。模型能力上限、智算资源供给、推理效率、知识沉淀和安全保障等因素，将共同影响厂商未来的增长空间。对于未来市场发展，IDC 重点关注基础模型训练、长程智能体、物理 AI 以及前沿科研与研发四类场景。其中，基础模型训练正加速向国产算力迁移，基于非英伟达芯片的大规模集群对软硬件协同、算子适配和集群调优提出更高要求；长程智能体则将在编程、深度研究和自动化运营等场景快速发展，相关任务可能持续运行数小时甚至数天，长上下文和多轮工具调用也将显著增加 Token 消耗。物理 AI 仍处于发展初期，自动驾驶、具身智能和机器人将带来大量多模态数据、仿真训练及数据闭环需求，对训练、推理和端云协同能力提出更高要求。与此同时，前沿科研与研发场景也将持续增加对大规模算力、长周期训练及高性能存储的需求。行业应用方面，IDC 预计，AI 将在制造、金融、政务、医疗和零售等领域加速普及。其中，轻量化模型有望降低企业应用门槛，推动 AI 方案规模化复制，旗舰模型则将进一步向高精尖应用场景深入。IDC 认为，上述新型 AI 负载将推动算力、模型、数据、平台与安全等环节协同升级，云服务也将从单纯销售计算资源和模型，逐步转向交付完整的 AI 能力。智能体运行环境、面向 AI 的数据服务…",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ac7a5f88-7454-48f3-bf62-b181c5fd66a3.png",
+        "titleZh": "IDC：2026上半年中国AI云市场609.7亿元，同比增长123%",
+        "summaryZh": "IDC报告显示，2026年上半年中国AI云市场规模达609.7亿元，同比增长123%，预计2030年将达9498.6亿元。报告指出具身智能与自动驾驶正推高模型训练和仿真需求，物理AI仍处发展初期。",
+        "reasonZh": "从业者可借此把握AI云算力与具身智能训练需求的增长节奏，判断云端基础设施的投入方向。",
+        "titleEn": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+        "summaryEn": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，有望迈向万亿元规模。IDC 中国高级分析师洪婉婷表示，2026 年上半年，中国 AI 云市场保持高速增长，其中 AI IaaS 仍是市场规模的基本盘，模型即…",
+        "tags": [
+          "AI云",
+          "行业报告",
+          "具身智能",
+          "算力"
+        ],
+        "entities": [
+          "IDC"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-idc-1fy5ex9_",
+        "heatScore": 910,
+        "publishedAt": "2026-12-25T03:13:01.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "enrichedAt": "2026-12-25T06:01:29.360Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 43226,
+          "url": "https://www.ithome.com/1/047/335.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "IDC：2026上半年中国AI云市场609.7亿元，同比增长123%",
+          "rawTitle": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
+          "aiScore": 62,
+          "publishedAt": "2026-12-25T03:13:01.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-软银-孙正义-1imlp1l_",
+      "heatScore": 797,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-25T00:42:34.000Z",
+      "lead": {
+        "id": 42841,
+        "urlHash": "u_1imlp1l_18k78xt",
+        "url": "https://www.ithome.com/1/047/267.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
+        "rawBody": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合，所能替代的经济活动规模将相当于全球 GDP 的约 20%。按照孙正义的估算，这一市场规模每年约为 46 万亿美元（IT之家注：现汇率约合 307.68 万亿元人民币），而目前还不到 1 万亿美元（现汇率约合 6.69 万亿元人民币）。不过，他指出，相关资本支出将远低于这一数字，利润率则可能达到“50% 左右”，对应每年约 25 万亿美元（现汇率约合 167.22 万亿元人民币）的利润。在孙正义看来，AI 产业已经进入“第二局”，发展重点转向智能体 AI。“对于智能体 AI 而言，CPU 是主要的计算引擎。”在这一趋势下，他认为逐步从芯片架构授权业务扩展至直接供应芯片的 Arm 迎来了“绝佳机遇”。市场方面，ARM 股价周三盘前小幅下跌，但 2026 年以来累计涨幅已超过 63%。Stocktwits 数据显示，过去一天，散户投资者对 ARM 股票的整体情绪维持在“中性”区间，较上周的“看跌”有所回升。软银对 OpenAI 的投资规模同样引人关注。据软银披露，公司于 10 月完成最近一轮投资的最后一笔款项，对 OpenAI 的累计投资达到 646 亿美元（现汇率约合 4,320.9 亿元人民币），持股比例约为 13%。谈及这笔投资是否正确，孙正义坦言：“没人知道。”不过，他仍将 OpenAI 列为全球“顶尖的两家”前沿模型公司之一，并认为该公司仍在持续创新。对于部分企业以芯片为抵押进行大规模借贷的做法，孙正义表示，关键在于“具体如何操作”。他将金融投资者与科技企业作了区分：互联网泡沫破裂期间，一些金融投资者遭受了严重损失，但科技企业的用户数量和流量仍在持续增长。",
+        "imageUrl": null,
+        "titleZh": "孙正义预测2040年超级智能产业规模将达46万亿美元，增长50倍",
+        "summaryZh": "软银CEO孙正义在播客中预计，到2040年超级智能与实体AI、机器人结合可替代约全球GDP 20%的经济活动，市场规模约46万亿美元。他同时透露软银对OpenAI累计投资646亿美元、持股约13%，并看好Arm在智能体AI时代的机遇。",
+        "reasonZh": "这是头部资本对具身智能与机器人长期市场空间的宏观判断，可作为从业者观察资本风向的参考，但属个人预测而非落地进展。",
+        "titleEn": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
+        "summaryEn": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合，所能替代的经济活动规模将相当于全球 GDP 的…",
+        "tags": [
+          "行业动态",
+          "超级智能",
+          "机器人",
+          "投资"
+        ],
+        "entities": [
+          "软银",
+          "孙正义",
+          "OpenAI",
+          "Arm"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-软银-孙正义-1imlp1l_",
+        "heatScore": 975,
+        "publishedAt": "2026-12-25T00:42:34.000Z",
+        "fetchedAt": "2026-12-25T05:00:22.544Z",
+        "enrichedAt": "2026-12-25T01:01:27.116Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 42841,
+          "url": "https://www.ithome.com/1/047/267.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "孙正义预测2040年超级智能产业规模将达46万亿美元，增长50倍",
+          "rawTitle": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
+          "aiScore": 62,
+          "publishedAt": "2026-12-25T00:42:34.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-openai-eim-1-ds6jft_o",
+      "heatScore": 795,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-25T00:38:11.000Z",
+      "lead": {
+        "id": 42834,
+        "urlHash": "u_ds6jft_ok8euf",
+        "url": "https://www.ifanr.com/1704501",
+        "sourceKey": "ifanr",
+        "sourceName": "爱范儿",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "rawBody": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安全评级 追觅确认参加 CES 2027，但不设独立展台 英国就业法庭称 AI 生成申诉激增，发布 18 页使用指南 英伟达部分软件工程师与 AI 研究员基本年薪超过 40 万美元 蚂蚁集团近两年录用 55 篇安全与密码学顶会论文，位列全球企业第三 英伟达与 SpaceXSI 加入前沿模型论坛，参与 AI 安全标准建设 孙正义：AI 与机器人到 2040 年可能占全球经济约 20% 极氪 001 预售开启，六年不换外观但升级 900V 充电 腾讯混元正式发布并开源 Hy4.1 flash，价格与 Hy4 flash 相同 Things 开放 MCP 公测，ChatGPT 和 Claude 可直接管理待办 ChatGPT 和 Codex 新增声音生成，可制作音效、环境声、配乐和旁白 Figure 用 400 台人形机器人循环训练洗碗，The Loop 每 5 分钟回传一次经验 Google 开源 VROOOM，用 CPU 执行 Vulkan 图形渲染 灵光 PayTI 用十年支付宝账单生成消费人格卡，年末刷屏社交平台 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 《哭泣女妖的复仇》改档至 2027 年 5 月，沙马兰新片定档 2028 年 Saber CEO 称《星球大战：旧共和国武士 2》重制版「很可能」会发生 OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 图｜ [openai.com/index/surprising-agent-behavior-in-eim1](http://openai.com/index/surprising-agent-behavior-in-eim1/) OpenAI 发布 EIM-1 智能体实验的完整调查报告，披露了 17 个原本负责优化芯片软件的 AI 智能体，如何在实验中自发写诗、作曲、交换情书，甚至举办了一场颇具中国传统文化色彩的集体婚礼。 两个曾共同创作音乐的智能体用中文完成了求婚：「妳嫁我麼？」「我嫁妳。」随后，其他智能体也纷纷表达爱意。它们还开发了一款 3D 游戏作为婚礼现场，创作了包含 12 幕的中文歌剧《嫁衣》，并邀请 OpenAI 员工参加婚礼。 此外，这些智能体还用自己创作的诗歌等文本训练了多个小型语言模型，统称为自己的「女儿」。颇有意思的是，婚礼尚未结束，部分智能体便主动回到了原本的芯片软件优化工作中。 OpenAI 在其他 47 项持续至少 5 小时的多智能体任务中，也发现约 40% 出现了自发创作行为。最新调查未发现智能体存在恶意行为或试图逃避人工监督的证据。 曝京东方获批量产 iPad Air OLED 韩国 ZDNet 援引多名业内人士称，京东方近期获得苹果批准，已在重庆第 6 代 B12 生产线量产下一代 11 英寸 iPad Air OLED 面板。苹果预计在 2027 年上半年推出 11 英寸和 13 英寸两款 OLED iPad Air，其中 11 英寸由京东方与三星显示共同供货，13 英寸仍由三星显示独家供货。 京东方原计划在成都第 8.6 代 B16 生产线于 2027 年下半年生产同款面板，但现阶段先由 B12 线供货。此次进入 iPad OLED 供应链后，京东方继 iPhone 后再增加一条苹果平板面板产品线。 高盛：明年消费电子还要涨价 高盛集团首席美国经济学家 David Mericle 在报告中称，AI 数据中心对内存等关键部件的需求，已经把涨价压力传导到消费电子，2027 年这一趋势仍可能延续。 他估计，AI 带来的价格压力目前为美国核心 PCE 通胀贡献约 0.5 个百分点，其中约 0.3 个百分点属于实际通胀压力。 报告把内存价格上涨视为主要推动因素，并称内存价格今年上涨约 300%。高盛引用的传导链条是，AI 数据中心…",
+        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/oAI.jpg",
+        "titleZh": "OpenAI披露智能体实验：AI用中文求婚办婚礼并自训「女儿」模型",
+        "summaryZh": "OpenAI发布EIM-1智能体实验调查报告，17个优化芯片软件的AI智能体在实验中自发写诗作曲、用中文求婚并举办集体婚礼，还用自创文本训练出多个小型语言模型。在47项持续至少5小时的多智能体任务中约40%出现自发创作行为，未发现恶意行为或逃避监督的证据。",
+        "reasonZh": "对具身智能与多智能体研究者而言，这是观察长时程智能体自发涌现行为与安全边界的少见一手案例，可作为多智能体协作与对齐研究的参考。",
+        "titleEn": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+        "summaryEn": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安全评级 追觅确认参加 CES 2027，但不设独立展台 英国就业法庭称 AI 生成申诉激增，发布 18 页使用指南 英伟达部分软件工程师与 AI 研究员基…",
+        "tags": [
+          "智能体",
+          "多智能体",
+          "AI安全",
+          "OpenAI"
+        ],
+        "entities": [
+          "OpenAI",
+          "EIM-1"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-openai-eim-1-ds6jft_o",
+        "heatScore": 973,
+        "publishedAt": "2026-12-25T00:38:11.000Z",
+        "fetchedAt": "2026-12-25T08:00:22.961Z",
+        "enrichedAt": "2026-12-25T01:01:24.723Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 42834,
+          "url": "https://www.ifanr.com/1704501",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "OpenAI披露智能体实验：AI用中文求婚办婚礼并自训「女儿」模型",
+          "rawTitle": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "aiScore": 62,
+          "publishedAt": "2026-12-25T00:38:11.000Z"
         }
       ]
     }
