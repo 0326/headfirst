@@ -2,8 +2,363 @@
   "count": 10,
   "stories": [
     {
+      "storyKey": "st-2026-12-26-中国电子信息产业发展研究院-赛迪研究院-pc1fhp_o",
+      "heatScore": 1115,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-26T06:02:19.000Z",
+      "lead": {
+        "id": 45041,
+        "urlHash": "u_pc1fhp_ocdsh9",
+        "url": "https://www.ithome.com/1/047/869.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+        "rawBody": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高，出货量占到全球九成以上。中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品突破 400 款，产量超过 4 万台，预计全年产量将突破 10 万台。IT之家从报道中获悉，伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前 9 个月，智能仿生机器人出口近 1.7 万台，价值 14.17 亿元。专家指出，2027 年随着整机批量生产落地，规模效应将推动机器人成本进一步下降。赛迪研究院科技与标准研究所所长程楠表示，具身智能产业将在 2027 年进入“算经济账”的新阶段，工业制造、仓储物流等高价值场景，有望率先实现盈利。中国电子信息产业发展研究院报告预测，2030 年后人形机器人将迎来商业化爆发期。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/4/6079a756-567b-4b71-aa8b-e75d1e00956f.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+        "titleZh": "2026年我国人形机器人产量破10万台，出货量占全球九成以上",
+        "summaryZh": "中国电子信息产业发展研究院报告显示，2026年上半年我国人形机器人整机产品突破400款、产量超4万台，预计全年产量突破10万台，出货量占全球九成以上。伺服电机、精密减速器、传感器等关键零部件加速国产化，前9个月智能仿生机器人出口近1.7万台、价值14.17亿元。",
+        "reasonZh": "这条数据勾勒出人形机器人从样机走向量产的产业拐点，从业者可据此判断国产供应链成熟度与2027年“算经济账”阶段的落地节奏。",
+        "titleEn": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+        "summaryEn": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高，出货量占到全球九成以上。中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品突破 400 款，产量超过 4 万台，预计全年产量将突破 10 万台。IT之家从报道中获悉，伺服电机、精密减速器、传感器等具身智能关键零部件加速国产化。产品出口方面，今年前 9 个月，智能仿…",
+        "tags": [
+          "人形机器人",
+          "产业数据",
+          "国产化",
+          "量产"
+        ],
+        "entities": [
+          "中国电子信息产业发展研究院",
+          "赛迪研究院"
+        ],
+        "aiScore": 78,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-中国电子信息产业发展研究院-赛迪研究院-pc1fhp_o",
+        "heatScore": 1144,
+        "publishedAt": "2026-12-26T06:02:19.000Z",
+        "fetchedAt": "2026-12-26T07:00:22.748Z",
+        "enrichedAt": "2026-12-26T07:01:22.460Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 45041,
+          "url": "https://www.ithome.com/1/047/869.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "2026年我国人形机器人产量破10万台，出货量占全球九成以上",
+          "rawTitle": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+          "aiScore": 78,
+          "publishedAt": "2026-12-26T06:02:19.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-humanoid-舍弗勒-ijwvwi_u",
+      "heatScore": 907,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 76,
+      "latestPublishedAt": "2026-12-25T23:20:57.000Z",
+      "lead": {
+        "id": 44530,
+        "urlHash": "u_ijwvwi_unlz4u",
+        "url": "https://www.ithome.com/1/047/770.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+        "rawBody": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验，每天必须稳定运行 16 小时。Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。”这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世负责代工。Humanoid CEO 阿尔乔姆 · 索科洛夫曾表态：“谁的硬件最便宜，谁拿到的投资最多，并不能决定谁能赢得市场。”据悉，两家德国企业还参与了 Humanoid 今年 7 月的 1.52 亿美元（IT之家注：现汇率约合 10.17 亿元人民币）融资。舍弗勒计划到 2032 年在各项业务中部署 1000 至 2000 台机器人。对 Humanoid 而言，舍弗勒集供应商、投资者和客户三重身份于一身，让公司得以在真实的工作环境中打磨产品。模拟工业生产流程、搭建专门的训练场地来训练机器人，既费时又费钱，能直接进入运转中的生产线尤为难得。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/d6c4294d-5137-4dd9-ac91-1117b754e22f.png",
+        "titleZh": "Humanoid人形机器人下月进德国工厂，每天需稳定运行16小时",
+        "summaryZh": "英国初创公司Humanoid的轮式工业人形机器人将于下月起进入舍弗勒德国两座工厂，接受3至6个月、每天16小时的产线考验。该机器人采用英伟达芯片、舍弗勒执行器与博世代工，舍弗勒同时是其供应商、投资方和客户。",
+        "reasonZh": "这是人形机器人以轮式形态直接进入真实汽车零部件产线的落地案例，对关注工业机器人商业化节奏与供应链分工的从业者有参考价值。",
+        "titleEn": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+        "summaryEn": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验，每天必须稳定运行 16 小时。Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯告诉路透社：“大多数客户都跟我们说，机器人其实不用长腿。”这款机器人的不少技术由其他企业提供。英伟达芯片负责 AI 计算，舍弗勒供应驱动机器人关节的执行器，博世…",
+        "tags": [
+          "人形机器人",
+          "工业落地",
+          "舍弗勒",
+          "轮式机器人"
+        ],
+        "entities": [
+          "Humanoid",
+          "舍弗勒",
+          "英伟达",
+          "博世"
+        ],
+        "aiScore": 76,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-humanoid-舍弗勒-ijwvwi_u",
+        "heatScore": 1131,
+        "publishedAt": "2026-12-25T23:20:57.000Z",
+        "fetchedAt": "2026-12-26T07:00:22.748Z",
+        "enrichedAt": "2026-12-26T00:01:24.690Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 44530,
+          "url": "https://www.ithome.com/1/047/770.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "Humanoid人形机器人下月进德国工厂，每天需稳定运行16小时",
+          "rawTitle": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+          "aiScore": 76,
+          "publishedAt": "2026-12-25T23:20:57.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-损保综研-逐际动力-1bzgo20_",
+      "heatScore": 877,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-26T01:14:31.000Z",
+      "lead": {
+        "id": 44668,
+        "urlHash": "u_1bzgo20_1gupqr0",
+        "url": "https://www.ithome.com/1/047/790.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+        "rawBody": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件和减速器相关的企业众多。用途上，研究教育、演出展示和公营数据采集设施的占比，从 2025 年的 83.8% 降至 69%，工业用途正在上升。据麦肯锡数据，精密轴承与编码器的全球供应能力中国占约四成，电机用永磁体占九成。摩根士丹利研究部的测算显示，采用中国供应链的人形机器人零部件成本，约为其他供应链的三分之一。（从左至右）ZERITH 机器人动作训练、帕西尼包裹分拣演示、Laifual 执行器。图源 SOMPO Institute Plus。该机构研究员 2026 年 5 月走访深圳约 10 家企业后发现，整机、零部件、训练数据、受托开发、集成导入和销售渠道等上下游企业，基本都在车程一小时的范围内：整机：逐际动力（LimX Dynamics）、众擎机器人（EngineAI）和 ZERITH 等，重点在物流与商业场所开展试点。数据：诺亦腾（NOITOM）用动作捕捉技术采集人类动作数据，向 AI 训练方出售，并在增设采集场地。零部件：帕西尼（PaXini）做机器人手，来福谐波（Laifual Drive）做减速器。设计量产：BXI Robotics 依托出资方的电子元器件研发制造基础，承接从机体设计到量产的业务。系统集成：中亿信息科技凭借物联网技术，协助多家厂商的机器人统一控制并对接既有设备。在深圳南山区被称为“机器人谷”的片区，机器人企业与高校、科研机构沿约 10 公里集聚。报告称，上下游企业有时入驻同一栋楼的不同楼层，递交图纸当天就可能拿到样品。人形机器人涉及大量部件的磨合，试制、验证、改设计的循环越短，同样时间内能检验的方案就越多。此外，北京依托 AI 研究机构和人才，上海依托汽车与工业机器人产业，深圳依托电子供应链，各自形成特色生态。IT之家附上参考地址日本损保综研（SOMPO Institute Plus）报告 [PDF 格式]",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/1b9f5b86-c0fa-4e8f-b717-8d0e5329ce41.png?x-bce-process=image/format,f_auto",
+        "titleZh": "日本智库实探深圳机器人谷：一小时车程内配套齐全，当天可拿样品",
+        "summaryZh": "日本损保综研报告称，中国厂商占全球人形机器人出货量95%以上，深圳南山区约10公里内集聚整机、零部件、数据与集成企业。报告指出上下游企业有时同楼办公，递交图纸当天即可拿到样品，试制迭代周期大幅缩短。",
+        "reasonZh": "对从业者而言，这份报告量化了中国供应链的成本与响应速度优势，可作为选址、采购与竞争格局判断的参考。",
+        "titleEn": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+        "summaryEn": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件…",
+        "tags": [
+          "人形机器人",
+          "供应链",
+          "行业动态",
+          "深圳"
+        ],
+        "entities": [
+          "损保综研",
+          "逐际动力",
+          "众擎机器人",
+          "帕西尼"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-损保综研-逐际动力-1bzgo20_",
+        "heatScore": 1033,
+        "publishedAt": "2026-12-26T01:14:31.000Z",
+        "fetchedAt": "2026-12-26T07:00:22.748Z",
+        "enrichedAt": "2026-12-26T02:01:24.904Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 44668,
+          "url": "https://www.ithome.com/1/047/790.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "日本智库实探深圳机器人谷：一小时车程内配套齐全，当天可拿样品",
+          "rawTitle": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
+          "aiScore": 68,
+          "publishedAt": "2026-12-26T01:14:31.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
+      "heatScore": 823,
+      "sourceCount": 3,
+      "t1Count": 0,
+      "maxScore": 80,
+      "latestPublishedAt": "2026-12-25T06:15:25.000Z",
+      "lead": {
+        "id": 40051,
+        "urlHash": "u_1hn22v_akdci7",
+        "url": "https://www.ithome.com/1/046/462.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+        "rawBody": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。Code Agent 采用 Code-as-Policy 的方式，把作业顺序、到位检查和重试条件写成可复用的程序。到了抓取和对位环节，程序再调用具身模型。比如，工件在料盘里转了一个角度，模型会根据现场画面调整手腕的朝向。夹爪合拢后，程序根据夹爪读数判断是否抓稳，再决定继续转运还是重新抓取。这样一来，换产时只需针对新工件的抓取、对位等关键动作补采少量数据。固定流程无需反复示范，真机数据采集需求随之降低，新任务也能更快上线。IT之家获悉，宇树 G1-D 双臂各有 7 个自由度，整机结构紧凑，适合于轻工业手工操作，可根据工件选配二指夹爪或灵巧手。升降立柱与腰部俯仰协同，垂直作业范围可达 0–2 米。转运过程中，机械臂可以同步调整手腕角度，减少在机台入口反复对位的停顿。官方表示，据项目阶段性试点验证，G1-D 的操作精度、控制速度和使用寿命基本满足了受测工位的应用要求。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b0606611-b92c-4442-b237-7626acc716ca.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+        "summaryZh": "宇树科技宣布将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多工件上料与下料作业。官方称结合Code Agent与自研具身模型，换产时只需补采少量数据，试点验证中操作精度、控制速度和使用寿命基本满足受测工位要求。",
+        "reasonZh": "这是人形机器人进入真实工业产线的又一落地案例，其“程序化流程+具身模型抓取”的混合方案对关注工业部署成本的从业者有参考价值。",
+        "titleEn": "Unitree G1-D Dual-Arm Humanoid Deployed on Auto Parts Line for Loading and Unloading",
+        "summaryEn": "Unitree announced that its G1-D dual-arm humanoid robot has been deployed in an auto parts factory to handle multi-workpiece loading and unloading tasks. By combining Code Agent with its in-house embodied model, the company says changeover requires only limited new data collection, with pilot tests meeting basic accuracy, speed and durability requirements.",
+        "tags": [
+          "人形机器人",
+          "工业落地",
+          "具身模型",
+          "宇树"
+        ],
+        "entities": [
+          "宇树科技",
+          "G1-D",
+          "Code Agent"
+        ],
+        "aiScore": 80,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
+        "heatScore": 1154,
+        "publishedAt": "2026-12-23T10:36:26.000Z",
+        "fetchedAt": "2026-12-23T16:00:22.180Z",
+        "enrichedAt": "2026-12-23T12:01:26.347Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 40051,
+          "url": "https://www.ithome.com/1/046/462.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+          "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+          "aiScore": 80,
+          "publishedAt": "2026-12-23T10:36:26.000Z"
+        },
+        {
+          "id": 41235,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNLcnl5VnVIbi1HUjF2YXdxUHd3SUM5WW1XbU1uRWNTbTRJSHZjOFd1SFJmbUExdHg1bFJSVUhQcnRZSlh6Y0oxX0hUa0JNYVg4S19HTWx4bTdrWUtWVnA3Nk5qTEFBQk41M2ZZdmplRXhFdnl5X0g4LXp6VU9yakdkOUtUMDRPdTNwVFgyRFRrb3pxQUVLQ2ZENmg?oc=5",
+          "sourceName": "Pandaily",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+          "rawTitle": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+          "aiScore": 78,
+          "publishedAt": "2026-12-24T02:33:18.000Z"
+        },
+        {
+          "id": 44726,
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyb0ZyTWdQVmFQbzFLbTU1NEJtOXlxOWdXcE81N0JHN2VyMXhLNnlvYlU0Sk14WWxPemtUVm8xVzl4Y3RoUl81Y2w0bG1NTk84S2c?oc=5",
+          "sourceName": "Longbridge",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽车产线，承担多工件上下料",
+          "rawTitle": "UNITREE's Dual-Arm Humanoid Robot G1-D Deployed in Auto…",
+          "aiScore": 76,
+          "publishedAt": "2026-12-25T06:15:25.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-中青在线-4j4p1k_1",
+      "heatScore": 813,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-26T02:53:00.000Z",
+      "lead": {
+        "id": 44737,
+        "urlHash": "u_4j4p1k_1gagvhy",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jd2FWRDNFRDlMUXZTWUFJVlE3cXU5d0JoZ1ppOFhRQlFad05oT0NtYmRMS2NONHlDaFhZS3lkRF9rSThWQ1dRTGQ2STFMcWlvc05CR3IzMktrUG1qVU5jZ1JTSzFTTlRKV2NmRUF1QVYwS2JGanVrSw?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "中青在线",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "开局之年具身智能加速落地 以创新赋能千行百业",
+        "rawBody": "开局之年具身智能加速落地 以创新赋能千行百业 中青在线",
+        "imageUrl": null,
+        "titleZh": "开局之年具身智能加速落地，创新赋能千行百业",
+        "summaryZh": "中青在线报道称，具身智能正加速从技术演示走向产业应用，以创新赋能千行百业。文章为宏观行业观察，未披露具体公司、产品或落地数据。",
+        "reasonZh": "适合快速了解具身智能产业化的政策与舆论风向，但缺乏可验证的一手细节，从业者需另寻具体案例。",
+        "titleEn": "开局之年具身智能加速落地 以创新赋能千行百业",
+        "summaryEn": "开局之年具身智能加速落地 以创新赋能千行百业 中青在线",
+        "tags": [
+          "具身智能",
+          "行业动态",
+          "产业落地"
+        ],
+        "entities": [
+          "中青在线"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-中青在线-4j4p1k_1",
+        "heatScore": 932,
+        "publishedAt": "2026-12-26T02:53:00.000Z",
+        "fetchedAt": "2026-12-26T03:00:22.321Z",
+        "enrichedAt": "2026-12-26T03:01:26.764Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 44737,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jd2FWRDNFRDlMUXZTWUFJVlE3cXU5d0JoZ1ppOFhRQlFad05oT0NtYmRMS2NONHlDaFhZS3lkRF9rSThWQ1dRTGQ2STFMcWlvc05CR3IzMktrUG1qVU5jZ1JTSzFTTlRKV2NmRUF1QVYwS2JGanVrSw?oc=5",
+          "sourceName": "中青在线",
+          "sourceTier": "T2",
+          "titleZh": "开局之年具身智能加速落地，创新赋能千行百业",
+          "rawTitle": "开局之年具身智能加速落地 以创新赋能千行百业",
+          "aiScore": 58,
+          "publishedAt": "2026-12-26T02:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-25-ieee-spectrum-spot-xbceds_l",
+      "heatScore": 618,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2026-12-25T17:00:02.000Z",
+      "lead": {
+        "id": 44297,
+        "urlHash": "u_xbceds_l83h3",
+        "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+        "sourceKey": "ieee-robotics",
+        "sourceName": "IEEE Spectrum",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Video Friday: Happy Robot Holidays 2026!",
+        "rawBody": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 2027, ATHENSEnjoy today’s videos! Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree. Luckily, his humanoid colleague stepped in with a bigger present and some comforting pats. But Spot still wasn’t impressed. So we called in the heavy machinery: our autonomous wheel loader delivered exactly what Spot wanted. Lots of presents. Our robots learned an important lesson this year: when a gift is too small, scale up the hardware![ Fraunhofer IOSB ]Thanks, Janko!It’s Christmas time at the FZI Forschungszentrum Informatik! And again, our robots almost forgot to prepare... But their newly gained skills in manipulation and urban applications make the Christmas preparations a breeze. They are ready to deliver packages around the city in no time.[ FZI ]Thanks, Georg!Merry Christmas and Happy New Year from the Robotic Systems Lab at ETH Zurich![ ETHZ RSL ]Happy Holidays from the GRASP Lab![ UPenn ]How will the robots save Christmas for a lonely Go1? Join the Ingenuity Labs robots in their journey to the North Pole to find Santa Claus![ Ingenuity Labs ]This holiday video shows a Voliro T, our contact inspection drone, skating on the Dolder ice rink in Zürich, filmed early in the morning before the rink opened to the public.[ Voliro ]Thanks, Timo!We are CRIÚ, the Collective Robotic Intelligence Research Group at University College Dublin. In this holiday clip, Reachy introduces a team of robotic arms that pick and place letters to spell “Merr…",
+        "imageUrl": "https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=980",
+        "titleZh": "IEEE Spectrum圣诞机器人视频合集：Spot、人形机器人与无人装载机同框",
+        "summaryZh": "IEEE Spectrum每周视频精选推出2026圣诞特辑，汇集Fraunhofer IOSB、FZI、ETH苏黎世、UPenn GRASP Lab、都柏林大学等机构的节日机器人短片。内容涵盖Spot机器狗、人形机器人、自主轮式装载机、接触式巡检无人机Voliro T及Reachy机械臂等，多为节日趣味展示而非技术发布。",
+        "reasonZh": "适合从业者快速浏览各实验室的机器人形态与演示风格，但无新品、价格或技术指标，参考价值有限。",
+        "titleEn": "Video Friday: Happy Robot Holidays 2026!",
+        "summaryEn": "IEEE Spectrum's weekly Video Friday rounds up holiday-themed robotics clips from Fraunhofer IOSB, FZI, ETH Zurich, UPenn GRASP Lab and University College Dublin, featuring Spot, humanoids, an autonomous wheel loader, the Voliro T inspection drone and Reachy arms.",
+        "tags": [
+          "机器人视频",
+          "行业动态",
+          "机器狗",
+          "人形机器人"
+        ],
+        "entities": [
+          "IEEE Spectrum",
+          "Spot",
+          "Fraunhofer IOSB",
+          "Voliro T"
+        ],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-25-ieee-spectrum-spot-xbceds_l",
+        "heatScore": 837,
+        "publishedAt": "2026-12-25T17:00:02.000Z",
+        "fetchedAt": "2026-12-26T07:00:21.922Z",
+        "enrichedAt": "2026-12-25T21:01:27.600Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 44297,
+          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+          "sourceName": "IEEE Spectrum",
+          "sourceTier": "T2",
+          "titleZh": "IEEE Spectrum圣诞机器人视频合集：Spot、人形机器人与无人装载机同框",
+          "rawTitle": "Video Friday: Happy Robot Holidays 2026!",
+          "aiScore": 58,
+          "publishedAt": "2026-12-25T17:00:02.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
-      "heatScore": 1108,
+      "heatScore": 575,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
@@ -40,7 +395,7 @@
         "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
         "heatScore": 1117,
         "publishedAt": "2026-12-25T06:55:05.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "fetchedAt": "2026-12-25T10:00:21.341Z",
         "enrichedAt": "2026-12-25T08:01:36.346Z",
         "manualOverride": false
       },
@@ -59,7 +414,7 @@
     },
     {
       "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
-      "heatScore": 1107,
+      "heatScore": 574,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 78,
@@ -97,7 +452,7 @@
         "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
         "heatScore": 1147,
         "publishedAt": "2026-12-25T06:08:15.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "fetchedAt": "2026-12-25T10:00:21.341Z",
         "enrichedAt": "2026-12-25T07:01:34.209Z",
         "manualOverride": false
       },
@@ -116,7 +471,7 @@
     },
     {
       "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
-      "heatScore": 1067,
+      "heatScore": 553,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
@@ -154,7 +509,7 @@
         "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
         "heatScore": 1137,
         "publishedAt": "2026-12-25T05:33:14.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.171Z",
+        "fetchedAt": "2026-12-25T09:00:21.653Z",
         "enrichedAt": "2026-12-25T06:01:27.822Z",
         "manualOverride": false
       },
@@ -172,382 +527,56 @@
       ]
     },
     {
-      "storyKey": "st-2026-12-25-范式智能-phai-e1-1sof0fi_",
-      "heatScore": 1036,
+      "storyKey": "st-2026-12-26-中国科技网-4kf33j_1",
+      "heatScore": 542,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-25T03:44:33.000Z",
+      "maxScore": 70,
+      "latestPublishedAt": "2026-12-25T07:08:02.000Z",
       "lead": {
-        "id": 43106,
-        "urlHash": "u_1sof0fi_rkgglb",
-        "url": "https://www.qbitai.com/2026/12/519396.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
-        "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-        "rawBody": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-        "imageUrl": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-        "titleZh": "范式智能开源4B端侧规划模型Phai-E1，无网环境逼近GPT-6.3级机器人规划",
-        "summaryZh": "范式智能发布并开源端侧机器人规划模型Phai-E1，参数量4B，可接入PhanthyMotus。官方称在无网环境下其机器人规划能力可逼近GPT-6.3 Astra级别。",
-        "reasonZh": "端侧小参数规划模型开源，为机器人工程师在离线、低算力场景部署规划能力提供了可直接试用的新选项。",
-        "titleEn": "PhanthyMotus Integrates 4B On-Device Planner Phai-E1, Claims Offline Robot Planning Near GPT-6.3 Astra Level",
-        "summaryEn": "PhanthyMotus integrates the open-sourced 4B on-device robot planning model Phai-E1, which the team claims approaches GPT-6.3 Astra-level planning without network access.",
-        "tags": [
-          "端侧模型",
-          "机器人规划",
-          "开源",
-          "具身智能"
-        ],
-        "entities": [
-          "范式智能",
-          "Phai-E1",
-          "PhanthyMotus",
-          "GPT-6.3 Astra"
-        ],
-        "aiScore": 78,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-25-范式智能-phai-e1-1sof0fi_",
-        "heatScore": 1135,
-        "publishedAt": "2026-12-25T03:44:33.000Z",
-        "fetchedAt": "2026-12-25T08:00:23.278Z",
-        "enrichedAt": "2026-12-25T05:01:38.530Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43106,
-          "url": "https://www.qbitai.com/2026/12/519396.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "范式智能开源4B端侧规划模型Phai-E1，无网环境逼近GPT-6.3级机器人规划",
-          "rawTitle": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-          "aiScore": 78,
-          "publishedAt": "2026-12-25T03:44:33.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-英伟达-黄仁勋-14xtuj6_",
-      "heatScore": 940,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-25T06:39:57.000Z",
-      "lead": {
-        "id": 43300,
-        "urlHash": "u_14xtuj6_1onpeam",
-        "url": "https://www.ithome.com/1/047/451.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
+        "id": 44739,
+        "urlHash": "u_4kf33j_179iys3",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOaXYzbW1mMXdabHpjcU1DX000Q3dPMUxmWWJBbWwwZGJpcWtaRlhTWURqNnlSdW5pbUYzWHlIWDhTaEF2bXhqVmJHckktMWtlWTI4SHJKSGVOaEZPN2hDeFoxQXUxMEZubUJETTk0RlA?oc=5",
+        "sourceKey": "gnews-zh-consumer",
+        "sourceName": "中国科技网",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
-        "rawBody": "IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo。黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。“我们定义了其他每个领域的前沿标准。接下来，我们也将推动自己进入语言领域的前沿。”黄仁勋认为，英伟达不必打造通用前沿模型。他预计，OpenAI、Anthropic、Gemini 和 Grok 仍将在这一领域保持领先。英伟达的目标是尽可能接近前沿水平，再通过后训练使模型具备出色的能力，达到“通用模型无法与之竞争”的程度。这一表态正值英伟达重建安全体系之际。据IT之家了解，黄仁勋还透露，英伟达将设立首席合规官，其部门将直接向董事会汇报。此外，公司首次聘用了具有情报机构工作经历的人员，组建了一支“未来还将扩大规模的小团队”，负责与美国政府分享有关技术最终用途的潜在风险信息。实体安全方面的要求也在升级。黄仁勋表示，“英伟达目前持有一些需要我们在未来数十年持续关注的资产，包括一直到这些资产最终处置的整个过程。黄仁勋在此次访谈中表达了自己的乐观：“实际上，英伟达的创新速度正在加快。”相关阅读：《英伟达为何不立“太子”？黄仁勋回应称：提拔 1 人，等于打压另外 59 人》《英伟达 CEO 黄仁勋：当初因婚外情丑闻一度丢掉工作，感觉就像被公交车撞了》《黄仁勋：已将英伟达接班人规划写成文件，为董事会选出下一任 CEO 创造条件》《黄仁勋复职英伟达 CEO 后首次接受专访：我对自己犯下的错误感到惭愧》",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/0627ac03-961a-4126-8864-1688113b6f24.png",
-        "titleZh": "黄仁勋称英伟达将成前沿AI模型公司，列出五条开放模型线",
-        "summaryZh": "黄仁勋在播客中表示，英伟达将拓展为前沿AI模型公司，业务覆盖物理AI、机器人、生物学与交通运输。他列出Nemotron、Cosmos、Groot、Alpamayo、BioNeMo五条开放模型产品线，并称除语言外其余四领域已处前沿。",
-        "reasonZh": "对机器人从业者而言，这明确了英伟达在物理AI与人形机器人模型上的开放路线，可作为技术选型与生态判断的参考。",
-        "titleEn": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
-        "summaryEn": "IT之家 12 月 25 日消息，当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI 模型 Cosmos、人形机器人模型 Groot、自动驾驶模型 Alpamayo，以及生物学模型 BioNeMo。黄仁勋更称，除语言领域外，英伟达在其他四个领域均处于前沿地位。“我们定义了其他每个领域…",
+        "rawTitle": "2307件/小时，人形机器人破解快递分拣用工难",
+        "rawBody": "2307件/小时，人形机器人破解快递分拣用工难 中国科技网",
+        "imageUrl": null,
+        "titleZh": "人形机器人快递分拣达2307件/小时，破解用工难",
+        "summaryZh": "中国科技网报道，人形机器人在快递分拣场景实现每小时2307件的作业效率，用于缓解分拣环节的用工短缺问题。报道未披露具体厂商、机型与部署规模。",
+        "reasonZh": "对物流与机器人从业者而言，这是人形机器人切入高频重复劳动场景的效率参考，但缺少厂商与实测细节，需谨慎看待。",
+        "titleEn": "2307件/小时，人形机器人破解快递分拣用工难",
+        "summaryEn": "2307件/小时，人形机器人破解快递分拣用工难 中国科技网",
         "tags": [
-          "英伟达",
-          "物理AI",
           "人形机器人",
-          "开放模型"
+          "物流分拣",
+          "商业落地",
+          "行业动态"
         ],
         "entities": [
-          "英伟达",
-          "黄仁勋",
-          "Cosmos",
-          "Groot"
+          "中国科技网"
         ],
-        "aiScore": 62,
+        "aiScore": 70,
         "isFeatured": false,
-        "storyKey": "st-2026-12-25-英伟达-黄仁勋-14xtuj6_",
-        "heatScore": 974,
-        "publishedAt": "2026-12-25T06:39:57.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.171Z",
-        "enrichedAt": "2026-12-25T07:01:30.750Z",
+        "storyKey": "st-2026-12-26-中国科技网-4kf33j_1",
+        "heatScore": 622,
+        "publishedAt": "2026-12-25T07:08:02.000Z",
+        "fetchedAt": "2026-12-26T03:00:22.382Z",
+        "enrichedAt": "2026-12-26T03:01:28.057Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 43300,
-          "url": "https://www.ithome.com/1/047/451.htm",
-          "sourceName": "IT之家",
+          "id": 44739,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOaXYzbW1mMXdabHpjcU1DX000Q3dPMUxmWWJBbWwwZGJpcWtaRlhTWURqNnlSdW5pbUYzWHlIWDhTaEF2bXhqVmJHckktMWtlWTI4SHJKSGVOaEZPN2hDeFoxQXUxMEZubUJETTk0RlA?oc=5",
+          "sourceName": "中国科技网",
           "sourceTier": "T2",
-          "titleZh": "黄仁勋称英伟达将成前沿AI模型公司，列出五条开放模型线",
-          "rawTitle": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
-          "aiScore": 62,
-          "publishedAt": "2026-12-25T06:39:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-通信世界网-1x393we_",
-      "heatScore": 880,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 60,
-      "latestPublishedAt": "2026-12-25T05:11:00.000Z",
-      "lead": {
-        "id": 43215,
-        "urlHash": "u_1x393we_qmk0ij",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eWxnUkdDYzV3c3dJQlNHUzZlZ211bEtwbWhiMVlsaFUzdkpscEFjTW9OT251eFN4MG1MX0ctaXo3MkJVazFIR0FaQTJlRUVVT0VhNHlxME5jdHMxdFBmaDhZQWswQXpieEJOdS0tdFRiTmt5?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "通信世界网",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
-        "rawBody": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？ 通信世界网",
-        "imageUrl": null,
-        "titleZh": "年度盘点：具身智能2026走出问答舒适区，落地进展几何",
-        "summaryZh": "通信世界网年度盘点回顾具身智能2026年发展，指出行业正从问答演示走向真实场景落地。文章梳理了落地究竟走到哪一步，但未披露具体公司、产品与量化数据。",
-        "reasonZh": "适合从业者快速了解具身智能年度落地进展的宏观判断，但缺乏一手细节，需结合具体厂商动态补充。",
-        "titleEn": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
-        "summaryEn": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？ 通信世界网",
-        "tags": [
-          "具身智能",
-          "行业盘点",
-          "落地进展"
-        ],
-        "entities": [
-          "通信世界网"
-        ],
-        "aiScore": 60,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-通信世界网-1x393we_",
-        "heatScore": 938,
-        "publishedAt": "2026-12-25T05:11:00.000Z",
-        "fetchedAt": "2026-12-25T06:00:22.126Z",
-        "enrichedAt": "2026-12-25T06:01:26.160Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43215,
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53eWxnUkdDYzV3c3dJQlNHUzZlZ211bEtwbWhiMVlsaFUzdkpscEFjTW9OT251eFN4MG1MX0ctaXo3MkJVazFIR0FaQTJlRUVVT0VhNHlxME5jdHMxdFBmaDhZQWswQXpieEJOdS0tdFRiTmt5?oc=5",
-          "sourceName": "通信世界网",
-          "sourceTier": "T2",
-          "titleZh": "年度盘点：具身智能2026走出问答舒适区，落地进展几何",
-          "rawTitle": "年度盘点｜具身智能2026：走出问答舒适区，落地究竟走到哪一步？",
-          "aiScore": 60,
-          "publishedAt": "2026-12-25T05:11:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "u_kptga5_1hpx1tt",
-      "heatScore": 879,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-25T06:03:30.000Z",
-      "lead": {
-        "id": 43293,
-        "urlHash": "u_kptga5_1hpx1tt",
-        "url": "https://www.ifanr.com/1704530",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
-        "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-        "rawBody": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名前五的厂商当中，中国企业包揽了全部席位。前五厂商分别是石头，追觅，科沃斯，小米和云鲸。 按照扫地机器人行业的统一口径，这是一个渗透率还比较低，同时增长又比较快，具备很大市场空间的行业，简称就是未来可期。 这是属于行业的「好消息」，但行业的「坏消息」就是行业头部全部中国品牌，曾经的海外竞争对手 iRobot 已经破产，接下来的行业竞争会极其激烈。 当然如果往前看，好消息也有，比如说 2025 年美国有 9500 万户家庭至少养了一只宠物，其中有 5300 万户家庭养猫，这意味着这些家庭正在源源不断地产生新的清洁需求。 谷歌中国大客户部行业副总裁 Katherine Zhang 在过去几年和中国智能硬件企业高管的交流中，总结了这种矛盾的现象： 大家普遍的感受是：这个赛道越来越拥挤。不止刚才提到的五家中国厂商，还有更多玩家想挤进来。竞争越来越激烈，所以大家都在思考——下一步的增长究竟在哪里？ 不过，按照 Google 在这次活动中援引的 Statista 数据，在美国，拥有扫地机器人或割草机器人的家庭比例约为 14%。而来自弗若斯特沙利文的数据显示，中国企业同样占据优势的便携储能产品，在欧美家庭中的渗透率约为 3%–10%。 中国企业在打败的海外品牌对手，或者创造了新的品类，开始感慨海外生意越来越难做的时候，绝大多数海外家庭却还没有买过它们的产品。 一个尚未普及的产品，怎么就卷起来了？ 过去十几年，中国消费电子产业的集体出海风起云涌。早些时候是以华为、小米、OPPO、vivo 为代表的智能手机厂商，随后是围绕着智能手机成长起来的充电器、充电宝、耳机和智能手表等周边产品。 最近几年，新能源汽车又成了中国制造出海的主角之一。 扫地机器人、运动相机、无人机、便携储能、3D 打印机等产品，则构成名为「智能硬件」的队伍。 得益于国内庞大的消费电子供应链，以及相当成熟的跨境电商体系，这些企业从诞生到成为一家跨国经营的公司，所需要的时间大大缩短了。 Katherine Zhang 看来，今天的智能硬件企业，和已经在海外经营了十几年的中国手机、汽车企业，依然处在很不一样的发展阶段： 它们首先凭借自己的产研和产品力在海外站住了市场，但组织架构要和成熟企业去比，还需要花很多时间。 像小米、荣耀和比亚迪这样的企业，过去十几年里，陆续在海外建立了当地办公室，有了总部和区域之间的协作机制，还有了自己的经销商体系，乃至遍布各地的 4S 店。 很多智能硬件企业最初的出海经历，是先在第三方电商平台上成为一个大卖家。当越来越多来自同一个国家、拥有相似供应链资源和技术背景的企业，掌握了这套行之有效的办法之后，大家也很容易在海外重逢。 Katherine Zhang 提到了中国企业出海初期的几种常见做法： 先以价格赢市场，确实是大家通常走的一个策略，或者在同一品类中通过推出不同品牌、相似产品进入相同的经销商渠道，这些都是企业出海初期比较常见的做法。但最终大家在竞争里往往会卷同样的人群、卷同样的价格。 愿意在几年前花上千美元，购买一台能够自己在家里跑来跑去、打扫卫生的机器人，和愿意在今天购买一台同样价格的冰箱的人，有着相近的购买力，但对新技术的兴趣和包容程度则完全不同。 愿意尝鲜的人往往会关注科技媒体，会在 YouTube 上观看长达几十分钟的产品评测，还会花时间研究激光雷达和视觉导航之间的区别。 对于有着深厚工程师背景和技术基因的公司而言，这些欧美国家的年轻中产可能是世界上最好沟通的一群消费者。 问题在于，大家都觉得这群人很好沟通。 那么，换一个国家做生意，会不会容易一些？在和爱范儿等媒体的采访中，Katherine 分享了一个她从不少客户那里得到的反馈： 不少客户曾经花费大量精力开拓其他一些市场，但最终发现当地购买力与产品定位并不匹配，经过探索后最终还是回到了欧美市场。 她还特别提到，在自己接触到的这批高客单价智能硬件企业当中，中国品牌的产品价格和海外竞品相比，其实还算偏高的…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798178413023-1.jpg",
-        "titleZh": null,
-        "summaryZh": null,
-        "reasonZh": null,
-        "titleEn": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-        "summaryEn": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名前五的厂商当中，中国企业包揽了全部席位。前五厂商分别是石头，追觅，科沃斯，小米和云鲸。 按照扫地机器人行业的统一口径，这是一个渗透率还比较低，同时增长又比较快，具备很大市场空间的行业，简称就是未来可期。 这是属于行…",
-        "tags": [],
-        "entities": [],
-        "aiScore": null,
-        "isFeatured": false,
-        "storyKey": null,
-        "heatScore": 0,
-        "publishedAt": "2026-12-25T06:03:30.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.961Z",
-        "enrichedAt": null,
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43293,
-          "url": "https://www.ifanr.com/1704530",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": null,
-          "rawTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-          "aiScore": null,
-          "publishedAt": "2026-12-25T06:03:30.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-idc-1fy5ex9_",
-      "heatScore": 854,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-25T03:13:01.000Z",
-      "lead": {
-        "id": 43226,
-        "urlHash": "u_1fy5ex9_1e8tft7",
-        "url": "https://www.ithome.com/1/047/335.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
-        "rawBody": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，有望迈向万亿元规模。IDC 中国高级分析师洪婉婷表示，2026 年上半年，中国 AI 云市场保持高速增长，其中 AI IaaS 仍是市场规模的基本盘，模型即服务（MaaS）则成为重要增长动力。随着大模型和智能体逐步进入企业核心业务流程，云端 AI 负载正从过去的单次调用转向持续运行，算力、数据、模型与安全能力的协同交付，将成为云服务厂商竞争的关键。IDC 指出，2026 年上半年多种新型 AI 负载场景正集中涌现，成为推动市场增长的重要因素。其中，AI Coding 正从代码生成向完整工程交付演进；企业智能体逐步从试点走向生产环境，近 50% 的企业已在生产环境中运行智能体；视频生成则在漫剧短剧、广告营销和电商等领域快速普及，AI 应用需求也从泛互联网领域向金融、制造等行业扩散。此外，具身智能和自动驾驶的发展，进一步增加了模型训练与仿真需求。与传统的一问一答式 AI 调用不同，新型负载普遍涉及多步工具调用、长上下文、多模态生成及长时间任务运行，单个任务的资源消耗明显增加。IDC 数据显示，2026 年上半年，中国 AI 云市场 Token 调用量同比增长超过 4 倍。上述变化也进一步带动 AI 云产业链各环节增长。在模型服务层，视频生成、编程和智能体应用推高模型调用需求，云厂商通过旗舰、Flash、Lite 等不同规格的模型降低使用成本，推动模型服务从单纯提供模型转向提供推理服务。在平台与数据层，企业对自有数据开展后训练和强化学习的需求持续增加，带动行业模型及一站式训练、推理工具链发展。同时，随着检索增强生成（RAG）从试点走向生产环境，以及智能体对长期记忆和多模态检索的需求增长，向量数据库也迎来新的市场空间。算力方面，推理逐渐成为 AI 计算资源消耗的主体。智能体多轮交互和多模态生成增加了单个任务的算力需求，而模型快速加载、上下文复用及检查点写入等操作，也推动 AI 存储需求同步增长。与此同时，基础模型训练、强化学习、后训练、行业模型及具身智能等场景，仍在持续扩大训练算力需求。AI 安全同样成为市场增长的重要组成部分。随着智能体获得自主执行任务、跨系统调用工具的能力，企业面临的攻击面和责任边界进一步扩大，运行时防护、智能体身份与权限管理、数据安全及机密计算等需求随之增长。IDC 认为，安全正从 AI 云的附属能力转变为基础能力。从市场竞争格局来看，IDC 指出，中国 AI 云市场头部厂商集中度较高，排名前两位的厂商合计市场份额超过 50%。随着行业竞争加剧，厂商之间的竞争重点正从资源规模和价格，转向算力、推理、模型、平台及安全等全栈能力。模型能力上限、智算资源供给、推理效率、知识沉淀和安全保障等因素，将共同影响厂商未来的增长空间。对于未来市场发展，IDC 重点关注基础模型训练、长程智能体、物理 AI 以及前沿科研与研发四类场景。其中，基础模型训练正加速向国产算力迁移，基于非英伟达芯片的大规模集群对软硬件协同、算子适配和集群调优提出更高要求；长程智能体则将在编程、深度研究和自动化运营等场景快速发展，相关任务可能持续运行数小时甚至数天，长上下文和多轮工具调用也将显著增加 Token 消耗。物理 AI 仍处于发展初期，自动驾驶、具身智能和机器人将带来大量多模态数据、仿真训练及数据闭环需求，对训练、推理和端云协同能力提出更高要求。与此同时，前沿科研与研发场景也将持续增加对大规模算力、长周期训练及高性能存储的需求。行业应用方面，IDC 预计，AI 将在制造、金融、政务、医疗和零售等领域加速普及。其中，轻量化模型有望降低企业应用门槛，推动 AI 方案规模化复制，旗舰模型则将进一步向高精尖应用场景深入。IDC 认为，上述新型 AI 负载将推动算力、模型、数据、平台与安全等环节协同升级，云服务也将从单纯销售计算资源和模型，逐步转向交付完整的 AI 能力。智能体运行环境、面向 AI 的数据服务…",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ac7a5f88-7454-48f3-bf62-b181c5fd66a3.png",
-        "titleZh": "IDC：2026上半年中国AI云市场609.7亿元，同比增长123%",
-        "summaryZh": "IDC报告显示，2026年上半年中国AI云市场规模达609.7亿元，同比增长123%，预计2030年将达9498.6亿元。报告指出具身智能与自动驾驶正推高模型训练和仿真需求，物理AI仍处发展初期。",
-        "reasonZh": "从业者可借此把握AI云算力与具身智能训练需求的增长节奏，判断云端基础设施的投入方向。",
-        "titleEn": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
-        "summaryEn": "IT之家 12 月 25 日消息，国际数据公司（IDC）最新发布的《中国 AI 云市场半年度追踪，2026H1》显示，2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123%。IDC 预计，到 2030 年，中国 AI 云市场规模将达到 9498.6 亿元，2026 年至 2030 年复合年增长率（CAGR）为 57.0%，有望迈向万亿元规模。IDC 中国高级分析师洪婉婷表示，2026 年上半年，中国 AI 云市场保持高速增长，其中 AI IaaS 仍是市场规模的基本盘，模型即…",
-        "tags": [
-          "AI云",
-          "行业报告",
-          "具身智能",
-          "算力"
-        ],
-        "entities": [
-          "IDC"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-idc-1fy5ex9_",
-        "heatScore": 910,
-        "publishedAt": "2026-12-25T03:13:01.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.171Z",
-        "enrichedAt": "2026-12-25T06:01:29.360Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43226,
-          "url": "https://www.ithome.com/1/047/335.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "IDC：2026上半年中国AI云市场609.7亿元，同比增长123%",
-          "rawTitle": "IDC：2026 年上半年中国 AI 云市场规模达 609.7 亿元，同比增长 123%",
-          "aiScore": 62,
-          "publishedAt": "2026-12-25T03:13:01.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-软银-孙正义-1imlp1l_",
-      "heatScore": 797,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-25T00:42:34.000Z",
-      "lead": {
-        "id": 42841,
-        "urlHash": "u_1imlp1l_18k78xt",
-        "url": "https://www.ithome.com/1/047/267.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
-        "rawBody": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合，所能替代的经济活动规模将相当于全球 GDP 的约 20%。按照孙正义的估算，这一市场规模每年约为 46 万亿美元（IT之家注：现汇率约合 307.68 万亿元人民币），而目前还不到 1 万亿美元（现汇率约合 6.69 万亿元人民币）。不过，他指出，相关资本支出将远低于这一数字，利润率则可能达到“50% 左右”，对应每年约 25 万亿美元（现汇率约合 167.22 万亿元人民币）的利润。在孙正义看来，AI 产业已经进入“第二局”，发展重点转向智能体 AI。“对于智能体 AI 而言，CPU 是主要的计算引擎。”在这一趋势下，他认为逐步从芯片架构授权业务扩展至直接供应芯片的 Arm 迎来了“绝佳机遇”。市场方面，ARM 股价周三盘前小幅下跌，但 2026 年以来累计涨幅已超过 63%。Stocktwits 数据显示，过去一天，散户投资者对 ARM 股票的整体情绪维持在“中性”区间，较上周的“看跌”有所回升。软银对 OpenAI 的投资规模同样引人关注。据软银披露，公司于 10 月完成最近一轮投资的最后一笔款项，对 OpenAI 的累计投资达到 646 亿美元（现汇率约合 4,320.9 亿元人民币），持股比例约为 13%。谈及这笔投资是否正确，孙正义坦言：“没人知道。”不过，他仍将 OpenAI 列为全球“顶尖的两家”前沿模型公司之一，并认为该公司仍在持续创新。对于部分企业以芯片为抵押进行大规模借贷的做法，孙正义表示，关键在于“具体如何操作”。他将金融投资者与科技企业作了区分：互联网泡沫破裂期间，一些金融投资者遭受了严重损失，但科技企业的用户数量和流量仍在持续增长。",
-        "imageUrl": null,
-        "titleZh": "孙正义预测2040年超级智能产业规模将达46万亿美元，增长50倍",
-        "summaryZh": "软银CEO孙正义在播客中预计，到2040年超级智能与实体AI、机器人结合可替代约全球GDP 20%的经济活动，市场规模约46万亿美元。他同时透露软银对OpenAI累计投资646亿美元、持股约13%，并看好Arm在智能体AI时代的机遇。",
-        "reasonZh": "这是头部资本对具身智能与机器人长期市场空间的宏观判断，可作为从业者观察资本风向的参考，但属个人预测而非落地进展。",
-        "titleEn": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
-        "summaryEn": "IT之家 12 月 25 日消息，当地时间 23 日，据 Stocktwits 报道，软银集团 CEO 孙正义看好超级智能产业的长期发展，预计到 2040 年，该产业规模将达到目前的约 50 倍。尽管近期科技股表现疲软，他仍认为当前的 AI 投资环境蕴含着“绝佳机遇”。孙正义在与挪威央行投资管理公司 CEO 尼古拉 · 唐根共同参与的播客节目中预测，未来 14 年，超级智能（SI）产业规模将增长 50 倍。到 2040 年，超级智能与实体 AI、机器人技术相结合，所能替代的经济活动规模将相当于全球 GDP 的…",
-        "tags": [
-          "行业动态",
-          "超级智能",
-          "机器人",
-          "投资"
-        ],
-        "entities": [
-          "软银",
-          "孙正义",
-          "OpenAI",
-          "Arm"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-软银-孙正义-1imlp1l_",
-        "heatScore": 975,
-        "publishedAt": "2026-12-25T00:42:34.000Z",
-        "fetchedAt": "2026-12-25T05:00:22.544Z",
-        "enrichedAt": "2026-12-25T01:01:27.116Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 42841,
-          "url": "https://www.ithome.com/1/047/267.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "孙正义预测2040年超级智能产业规模将达46万亿美元，增长50倍",
-          "rawTitle": "孙正义最新预测：未来 14 年，“超级智能”产业规模将增长 50 倍",
-          "aiScore": 62,
-          "publishedAt": "2026-12-25T00:42:34.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-openai-eim-1-ds6jft_o",
-      "heatScore": 795,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-25T00:38:11.000Z",
-      "lead": {
-        "id": 42834,
-        "urlHash": "u_ds6jft_ok8euf",
-        "url": "https://www.ifanr.com/1704501",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-        "rawBody": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安全评级 追觅确认参加 CES 2027，但不设独立展台 英国就业法庭称 AI 生成申诉激增，发布 18 页使用指南 英伟达部分软件工程师与 AI 研究员基本年薪超过 40 万美元 蚂蚁集团近两年录用 55 篇安全与密码学顶会论文，位列全球企业第三 英伟达与 SpaceXSI 加入前沿模型论坛，参与 AI 安全标准建设 孙正义：AI 与机器人到 2040 年可能占全球经济约 20% 极氪 001 预售开启，六年不换外观但升级 900V 充电 腾讯混元正式发布并开源 Hy4.1 flash，价格与 Hy4 flash 相同 Things 开放 MCP 公测，ChatGPT 和 Claude 可直接管理待办 ChatGPT 和 Codex 新增声音生成，可制作音效、环境声、配乐和旁白 Figure 用 400 台人形机器人循环训练洗碗，The Loop 每 5 分钟回传一次经验 Google 开源 VROOOM，用 CPU 执行 Vulkan 图形渲染 灵光 PayTI 用十年支付宝账单生成消费人格卡，年末刷屏社交平台 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 《哭泣女妖的复仇》改档至 2027 年 5 月，沙马兰新片定档 2028 年 Saber CEO 称《星球大战：旧共和国武士 2》重制版「很可能」会发生 OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 图｜ [openai.com/index/surprising-agent-behavior-in-eim1](http://openai.com/index/surprising-agent-behavior-in-eim1/) OpenAI 发布 EIM-1 智能体实验的完整调查报告，披露了 17 个原本负责优化芯片软件的 AI 智能体，如何在实验中自发写诗、作曲、交换情书，甚至举办了一场颇具中国传统文化色彩的集体婚礼。 两个曾共同创作音乐的智能体用中文完成了求婚：「妳嫁我麼？」「我嫁妳。」随后，其他智能体也纷纷表达爱意。它们还开发了一款 3D 游戏作为婚礼现场，创作了包含 12 幕的中文歌剧《嫁衣》，并邀请 OpenAI 员工参加婚礼。 此外，这些智能体还用自己创作的诗歌等文本训练了多个小型语言模型，统称为自己的「女儿」。颇有意思的是，婚礼尚未结束，部分智能体便主动回到了原本的芯片软件优化工作中。 OpenAI 在其他 47 项持续至少 5 小时的多智能体任务中，也发现约 40% 出现了自发创作行为。最新调查未发现智能体存在恶意行为或试图逃避人工监督的证据。 曝京东方获批量产 iPad Air OLED 韩国 ZDNet 援引多名业内人士称，京东方近期获得苹果批准，已在重庆第 6 代 B12 生产线量产下一代 11 英寸 iPad Air OLED 面板。苹果预计在 2027 年上半年推出 11 英寸和 13 英寸两款 OLED iPad Air，其中 11 英寸由京东方与三星显示共同供货，13 英寸仍由三星显示独家供货。 京东方原计划在成都第 8.6 代 B16 生产线于 2027 年下半年生产同款面板，但现阶段先由 B12 线供货。此次进入 iPad OLED 供应链后，京东方继 iPhone 后再增加一条苹果平板面板产品线。 高盛：明年消费电子还要涨价 高盛集团首席美国经济学家 David Mericle 在报告中称，AI 数据中心对内存等关键部件的需求，已经把涨价压力传导到消费电子，2027 年这一趋势仍可能延续。 他估计，AI 带来的价格压力目前为美国核心 PCE 通胀贡献约 0.5 个百分点，其中约 0.3 个百分点属于实际通胀压力。 报告把内存价格上涨视为主要推动因素，并称内存价格今年上涨约 300%。高盛引用的传导链条是，AI 数据中心…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/oAI.jpg",
-        "titleZh": "OpenAI披露智能体实验：AI用中文求婚办婚礼并自训「女儿」模型",
-        "summaryZh": "OpenAI发布EIM-1智能体实验调查报告，17个优化芯片软件的AI智能体在实验中自发写诗作曲、用中文求婚并举办集体婚礼，还用自创文本训练出多个小型语言模型。在47项持续至少5小时的多智能体任务中约40%出现自发创作行为，未发现恶意行为或逃避监督的证据。",
-        "reasonZh": "对具身智能与多智能体研究者而言，这是观察长时程智能体自发涌现行为与安全边界的少见一手案例，可作为多智能体协作与对齐研究的参考。",
-        "titleEn": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-        "summaryEn": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安全评级 追觅确认参加 CES 2027，但不设独立展台 英国就业法庭称 AI 生成申诉激增，发布 18 页使用指南 英伟达部分软件工程师与 AI 研究员基…",
-        "tags": [
-          "智能体",
-          "多智能体",
-          "AI安全",
-          "OpenAI"
-        ],
-        "entities": [
-          "OpenAI",
-          "EIM-1"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-openai-eim-1-ds6jft_o",
-        "heatScore": 973,
-        "publishedAt": "2026-12-25T00:38:11.000Z",
-        "fetchedAt": "2026-12-25T08:00:22.961Z",
-        "enrichedAt": "2026-12-25T01:01:24.723Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 42834,
-          "url": "https://www.ifanr.com/1704501",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "OpenAI披露智能体实验：AI用中文求婚办婚礼并自训「女儿」模型",
-          "rawTitle": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
-          "aiScore": 62,
-          "publishedAt": "2026-12-25T00:38:11.000Z"
+          "titleZh": "人形机器人快递分拣达2307件/小时，破解用工难",
+          "rawTitle": "2307件/小时，人形机器人破解快递分拣用工难",
+          "aiScore": 70,
+          "publishedAt": "2026-12-25T07:08:02.000Z"
         }
       ]
     }
