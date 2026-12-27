@@ -2,8 +2,330 @@
   "count": 10,
   "stories": [
     {
+      "storyKey": "st-2026-12-26-优必选-16uyp87_",
+      "heatScore": 1313,
+      "sourceCount": 2,
+      "t1Count": 0,
+      "maxScore": 82,
+      "latestPublishedAt": "2026-12-27T04:01:00.000Z",
+      "lead": {
+        "id": 46587,
+        "urlHash": "u_4mk9n1_hf8yhb",
+        "url": "https://www.ithome.com/1/048/097.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+        "rawBody": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年。IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。2026 年 9 月，优必选万台级工业人形机器人超级智慧工厂投产，多款机型并行量产。如今在优必选柳州超级智慧工厂，数十台 Walker S3 可以同步自主出箱，一台 Walker S3 跑步登场，接过工牌。作为参考，优必选 Walker S3 发布于今年 11 月末，其身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。Walker S3 采用模块化快拆设计，手臂和末端执行器快拆快换，故障修复时间下降 76 %；采用车规级零部件标准，总装复杂度降低 40%；供应链全链条国产化率超 93%。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ad20b607-b086-475d-a813-06d5492e0774.png",
+        "titleZh": "优必选工业人形机器人累计下线破5000台，一年内从1000台增至5000台",
+        "summaryZh": "优必选柳州超级智慧工厂已实现多款工业人形机器人并行量产，第1000台到第5000台仅用一年。最新Walker S3身高174cm、重59.3kg，全身51个自由度，支持2m/s拟人行走，供应链国产化率超93%。",
+        "reasonZh": "这是国内工业人形机器人从样机走向规模量产的标志性节点，量产节奏、成本与国产化数据对关注落地进度的从业者具有直接参考价值。",
+        "titleEn": "UBTech Industrial Humanoid Robot Cumulative Output Surpasses 5,000 Units in One Year",
+        "summaryEn": "UBTech's Liuzhou super smart factory has ramped parallel production of multiple industrial humanoid models, growing from 1,000 to 5,000 units in exactly one year. The latest Walker S3 stands 174cm tall, weighs 59.3kg, has 51 DoF, walks at 2 m/s, and uses over 93% domestically sourced supply chain components.",
+        "tags": [
+          "人形机器人",
+          "工业机器人",
+          "量产",
+          "优必选"
+        ],
+        "entities": [
+          "优必选",
+          "Walker S3",
+          "Walker S2",
+          "柳州超级智慧工厂"
+        ],
+        "aiScore": 82,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-26-优必选-16uyp87_",
+        "heatScore": 1424,
+        "publishedAt": "2026-12-27T04:01:00.000Z",
+        "fetchedAt": "2026-12-27T07:00:22.170Z",
+        "enrichedAt": "2026-12-27T05:01:25.530Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 46587,
+          "url": "https://www.ithome.com/1/048/097.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "优必选工业人形机器人累计下线破5000台，一年内从1000台增至5000台",
+          "rawTitle": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
+          "aiScore": 82,
+          "publishedAt": "2026-12-27T04:01:00.000Z"
+        },
+        {
+          "id": 45460,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcmxzM3hyUS1UelFmUXhqUktNR3d0dXBBNV9aS0lnNFhVRkNDU2JMN1djMk0yNG1BZ0RnbkwyaExPQ0p0eVRJUGFKb0g1dml5R2VtMkRjclpVd0Z4a1VaUw?oc=5",
+          "sourceName": "东方财富",
+          "sourceTier": "T2",
+          "titleZh": "优必选工业人形机器人累计下线突破5000台",
+          "rawTitle": "优必选工业人形机器人累计下线突破5000台",
+          "aiScore": 78,
+          "publishedAt": "2026-12-26T12:09:12.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
+      "heatScore": 1124,
+      "sourceCount": 4,
+      "t1Count": 0,
+      "maxScore": 80,
+      "latestPublishedAt": "2026-12-26T12:39:42.000Z",
+      "lead": {
+        "id": 40051,
+        "urlHash": "u_1hn22v_akdci7",
+        "url": "https://www.ithome.com/1/046/462.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+        "rawBody": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。Code Agent 采用 Code-as-Policy 的方式，把作业顺序、到位检查和重试条件写成可复用的程序。到了抓取和对位环节，程序再调用具身模型。比如，工件在料盘里转了一个角度，模型会根据现场画面调整手腕的朝向。夹爪合拢后，程序根据夹爪读数判断是否抓稳，再决定继续转运还是重新抓取。这样一来，换产时只需针对新工件的抓取、对位等关键动作补采少量数据。固定流程无需反复示范，真机数据采集需求随之降低，新任务也能更快上线。IT之家获悉，宇树 G1-D 双臂各有 7 个自由度，整机结构紧凑，适合于轻工业手工操作，可根据工件选配二指夹爪或灵巧手。升降立柱与腰部俯仰协同，垂直作业范围可达 0–2 米。转运过程中，机械臂可以同步调整手腕角度，减少在机台入口反复对位的停顿。官方表示，据项目阶段性试点验证，G1-D 的操作精度、控制速度和使用寿命基本满足了受测工位的应用要求。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b0606611-b92c-4442-b237-7626acc716ca.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+        "summaryZh": "宇树科技宣布将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多工件上料与下料作业。官方称结合Code Agent与自研具身模型，换产时只需补采少量数据，试点验证中操作精度、控制速度和使用寿命基本满足受测工位要求。",
+        "reasonZh": "这是人形机器人进入真实工业产线的又一落地案例，其“程序化流程+具身模型抓取”的混合方案对关注工业部署成本的从业者有参考价值。",
+        "titleEn": "Unitree G1-D Dual-Arm Humanoid Deployed on Auto Parts Line for Loading and Unloading",
+        "summaryEn": "Unitree announced that its G1-D dual-arm humanoid robot has been deployed in an auto parts factory to handle multi-workpiece loading and unloading tasks. By combining Code Agent with its in-house embodied model, the company says changeover requires only limited new data collection, with pilot tests meeting basic accuracy, speed and durability requirements.",
+        "tags": [
+          "人形机器人",
+          "工业落地",
+          "具身模型",
+          "宇树"
+        ],
+        "entities": [
+          "宇树科技",
+          "G1-D",
+          "Code Agent"
+        ],
+        "aiScore": 80,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
+        "heatScore": 1154,
+        "publishedAt": "2026-12-23T10:36:26.000Z",
+        "fetchedAt": "2026-12-23T16:00:22.180Z",
+        "enrichedAt": "2026-12-23T12:01:26.347Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 40051,
+          "url": "https://www.ithome.com/1/046/462.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+          "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+          "aiScore": 80,
+          "publishedAt": "2026-12-23T10:36:26.000Z"
+        },
+        {
+          "id": 46428,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTmhqdXZkVlRDZUhZV3BOQWJaQ0RtUUFDVXR0RE9NcllicXY4RWRwNG1tcnA3SnRqb3MzLXZhQXJnc21fMlBjWHpUQkdJZW1DWWw2OUFKSXMzLWl1N0Q2OHZ3SEhSbGc2WlBDOG9keFM1aEJveXhIMF9nempTa2tHYjRHak1zUEJXNGZtUXJSNTBUX3A3clBmV0V0bnBoaDh6SkpTSWl5a1VIVFJtZEdkSC1R?oc=5",
+          "sourceName": "Foro3D",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D人形机器人落地汽车零部件工厂，承担多工件上下料",
+          "rawTitle": "Unitree deploys its G1-D humanoid at an automotive components factory",
+          "aiScore": 78,
+          "publishedAt": "2026-12-26T12:39:42.000Z"
+        },
+        {
+          "id": 41235,
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNLcnl5VnVIbi1HUjF2YXdxUHd3SUM5WW1XbU1uRWNTbTRJSHZjOFd1SFJmbUExdHg1bFJSVUhQcnRZSlh6Y0oxX0hUa0JNYVg4S19HTWx4bTdrWUtWVnA3Nk5qTEFBQk41M2ZZdmplRXhFdnl5X0g4LXp6VU9yakdkOUtUMDRPdTNwVFgyRFRrb3pxQUVLQ2ZENmg?oc=5",
+          "sourceName": "Pandaily",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
+          "rawTitle": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+          "aiScore": 78,
+          "publishedAt": "2026-12-24T02:33:18.000Z"
+        },
+        {
+          "id": 44726,
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyb0ZyTWdQVmFQbzFLbTU1NEJtOXlxOWdXcE81N0JHN2VyMXhLNnlvYlU0Sk14WWxPemtUVm8xVzl4Y3RoUl81Y2w0bG1NTk84S2c?oc=5",
+          "sourceName": "Longbridge",
+          "sourceTier": "T2",
+          "titleZh": "宇树G1-D双臂人形机器人落地汽车产线，承担多工件上下料",
+          "rawTitle": "UNITREE's Dual-Arm Humanoid Robot G1-D Deployed in Auto…",
+          "aiScore": 76,
+          "publishedAt": "2026-12-25T06:15:25.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-27-华擎-rbk-100-p0oqh9_1",
+      "heatScore": 829,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-26T23:13:02.000Z",
+      "lead": {
+        "id": 46234,
+        "urlHash": "u_p0oqh9_1987ml3",
+        "url": "https://www.ithome.com/1/047/999.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+        "rawBody": "IT之家 12 月 27 日消息，华擎近日推出 RBK-100 物理 AI 开发套件，这款产品主打开箱即用，可简化机械臂操作流程，帮助企业用户降低机器人开发门槛。据介绍，这款产品附带两条六自由度机械臂、RGB-D 摄像头和 NUC BOX-358H 迷你主机。其中机械臂采用主从式设计，用户只需手动操控主机械臂演示所需动作，从机械臂便会同步复现相应动作。系统还可记录相关数据，用于 AI 模型训练。同时该套件还带有 RGB-D 摄像头，可同时采集色彩及深度信息，帮助机器人感知周围环境。包装内还带有支持 5V 辅助供电的四口 USB 集线器、摄像头安装配件，以及 6 个训练用软质积木。IT之家注意到，该套件采用华擎 NUC BOX-358H 迷你主机作为计算平台。该迷你主机搭载英特尔酷睿 Ultra X7 358H 处理器，标准版配备 32GB DDR5-5600 内存，高级版 64GB，均配备 512GB M.2 2280 PCIe 4.0 SSD，运行 Debian 13 操作系统。软件方面，该套件预装 AiRoboStarter 开发平台，支持从遥操作、动作演示录制、数据集审查到 AI 模型训练及机械臂执行任务的完整开发流程，支持 ACT、π0.5 等模型，后续还将支持 SmolVLA。动作录制、模型训练和推理均可在本地完成，无需连接云端或注册账号。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/eacd5359-3ab0-4cb8-ae38-b06431685e84.png",
+        "titleZh": "华擎推出RBK-100物理AI开发套件：双六轴机械臂配NUC迷你主机",
+        "summaryZh": "华擎RBK-100套件包含两条六自由度主从式机械臂、RGB-D摄像头和搭载酷睿Ultra X7 358H的NUC BOX-358H迷你主机，可手动演示动作并同步复现。套件预装AiRoboStarter平台，支持ACT、π0.5等模型，动作录制、训练与推理均可在本地完成。",
+        "reasonZh": "面向企业降低机器人开发门槛的开箱即用套件，适合想快速搭建遥操作与模仿学习流程的机器人工程师参考。",
+        "titleEn": "ASRock Launches RBK-100 Physical AI Dev Kit with Dual 6-DOF Arms and NUC Mini PC",
+        "summaryEn": "ASRock's RBK-100 kit bundles two 6-DOF master-slave robotic arms, an RGB-D camera, and a NUC BOX-358H mini PC powered by Intel Core Ultra X7 358H. It ships with the AiRoboStarter platform supporting ACT and π0.5 models, with local data recording, training, and inference.",
+        "tags": [
+          "开发套件",
+          "机械臂",
+          "遥操作",
+          "边缘计算"
+        ],
+        "entities": [
+          "华擎",
+          "RBK-100",
+          "NUC BOX-358H",
+          "AiRoboStarter"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-27-华擎-rbk-100-p0oqh9_1",
+        "heatScore": 1033,
+        "publishedAt": "2026-12-26T23:13:02.000Z",
+        "fetchedAt": "2026-12-27T01:00:22.440Z",
+        "enrichedAt": "2026-12-27T00:01:25.208Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 46234,
+          "url": "https://www.ithome.com/1/047/999.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "华擎推出RBK-100物理AI开发套件：双六轴机械臂配NUC迷你主机",
+          "rawTitle": "华擎推出 RBK-100 物理 AI 开发套件：自带 NUC BOX-358H 迷你主机、两条机械臂",
+          "aiScore": 68,
+          "publishedAt": "2026-12-26T23:13:02.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-27-特斯拉-optimus-7tq06u_1",
+      "heatScore": 618,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-26T15:12:32.000Z",
+      "lead": {
+        "id": 46424,
+        "urlHash": "u_7tq06u_1msg8qu",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcXJDR3R3elFscjlnNkk3cGc3R3VNcGZGZHFuZDROUjc5ODE2bTI0TGJYSS1pUGlpQnlMMWRUNFdsd0czVHpTQnF3NmktQldmTnNWYVRuTHJTU2pVM0xncW8wMU0xak1HclhvcU02SmR4cWNLemgyd1JmT2RhRkU5V2dhQmRNOGMyNWx2ZGV5RDNNNmJrZEZZYnRUM0Q3Zm1Hc3BOOWFFTzh2dGphb0gzdGNxVWU1ZzYwb3pMMW0wYVRmZWVpZ3MwS2VjOUtvbkVsRFpFczFWWVR3d0dMeEZBWjhXQzBVN0MyQnhIck51b09qYUItX3lFRjNka2ZRUlMxVlJ6YTVaRUtVaUVVVkd0MDB5cU5Vdw?oc=5",
+        "sourceKey": "gnews-en-consumer",
+        "sourceName": "IEEE Spectrum",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "What Robotics Experts Think of Tesla’s Optimus Robot",
+        "rawBody": "What Robotics Experts Think of Tesla’s Optimus Robot IEEE Spectrum",
+        "imageUrl": null,
+        "titleZh": "IEEE Spectrum 汇总机器人专家对特斯拉 Optimus 的评价",
+        "summaryZh": "IEEE Spectrum 采访多位机器人领域专家，集中点评特斯拉 Optimus 人形机器人的技术路线与工程进展。文章以专家视角梳理 Optimus 的亮点与待解难题，属于行业观点汇总而非新发布。",
+        "reasonZh": "适合关注人形机器人技术路线的从业者了解业内对 Optimus 的客观评价与争议点。",
+        "titleEn": "What Robotics Experts Think of Tesla's Optimus Robot",
+        "summaryEn": "IEEE Spectrum gathers robotics experts' assessments of Tesla's Optimus humanoid robot, reviewing its technical approach and engineering progress.",
+        "tags": [
+          "人形机器人",
+          "行业观点",
+          "特斯拉"
+        ],
+        "entities": [
+          "特斯拉",
+          "Optimus",
+          "IEEE Spectrum"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-27-特斯拉-optimus-7tq06u_1",
+        "heatScore": 709,
+        "publishedAt": "2026-12-26T15:12:32.000Z",
+        "fetchedAt": "2026-12-27T03:00:21.772Z",
+        "enrichedAt": "2026-12-27T03:01:01.363Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 46424,
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcXJDR3R3elFscjlnNkk3cGc3R3VNcGZGZHFuZDROUjc5ODE2bTI0TGJYSS1pUGlpQnlMMWRUNFdsd0czVHpTQnF3NmktQldmTnNWYVRuTHJTU2pVM0xncW8wMU0xak1HclhvcU02SmR4cWNLemgyd1JmT2RhRkU5V2dhQmRNOGMyNWx2ZGV5RDNNNmJrZEZZYnRUM0Q3Zm1Hc3BOOWFFTzh2dGphb0gzdGNxVWU1ZzYwb3pMMW0wYVRmZWVpZ3MwS2VjOUtvbkVsRFpFczFWWVR3d0dMeEZBWjhXQzBVN0MyQnhIck51b09qYUItX3lFRjNka2ZRUlMxVlJ6YTVaRUtVaUVVVkd0MDB5cU5Vdw?oc=5",
+          "sourceName": "IEEE Spectrum",
+          "sourceTier": "T2",
+          "titleZh": "IEEE Spectrum 汇总机器人专家对特斯拉 Optimus 的评价",
+          "rawTitle": "What Robotics Experts Think of Tesla’s Optimus Robot",
+          "aiScore": 62,
+          "publishedAt": "2026-12-26T15:12:32.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-天马微电子-ai机器人智面屏-obp3n3_1",
+      "heatScore": 575,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-26T12:35:39.000Z",
+      "lead": {
+        "id": 45538,
+        "urlHash": "u_obp3n3_1ae6fed",
+        "url": "https://www.ithome.com/1/047/975.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+        "rawBody": "IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–180° 随型贴合机器人头部曲面造型；配备 5–8 英寸眉眼专用屏，横置适配机器人核心交互区域，搭配 OLED 轻量化支架。据电子发烧友网，该屏幕可呈现眼神微动、自然眨眼、情绪变化等动态表情；经过高低温冷热冲击循环测试，全温域稳定运行，机身轻薄、抗振冲击、低发热，适配机器人头部紧凑空间与高频精细运动场景。据悉，天马本次携 50 余项显示演示参展，围绕智能生活、智能办公、智能出行三大方向，包括 13.2 英寸平板 AMOLED（165Hz）、14 英寸平板自适应屏（1–120Hz）、18.5 英寸船 / 航空显示（2000nits）、27 英寸户外交互屏（1500nits）、27 英寸 2D/3D 医疗显示（144Hz）、14 英寸可切换隐私车载屏与 15.6 英寸 RGB Mini-LED 车载屏。据IT之家 12 月 13 日报道，LG Display 也将于 CES 2027 展示专为人形机器人打造的 Real-Face Display 面部屏。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/f59f273d-e0ec-4c14-92b7-a7903a1d133d.png",
+        "titleZh": "天马AI机器人智面屏CES 2027首发，柔性曲面OLED适配头部造型",
+        "summaryZh": "天马微电子宣布机器人专用柔性曲面OLED智面屏将于CES 2027全球首发，可0°–180°贴合机器人头部曲面，配备5–8英寸眉眼专用屏呈现眨眼与情绪表情。该屏通过高低温冷热冲击测试，主打轻薄、抗振与低发热，适配机器人头部紧凑空间。",
+        "reasonZh": "机器人面部交互屏正成为人形机器人差异化卖点，从业者可关注柔性OLED在头部造型与表情交互上的落地进展。",
+        "titleEn": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+        "summaryEn": "IT之家 12 月 26 日消息，据天马微电子官方微博 12 月 24 日消息，天马 AI 机器人智面屏即将全球首发，该屏为机器人专用柔性曲面 OLED 显示屏，将在 2027 年 1 月 6 日–9 日举办的 CES 2027 上亮相。官方海报显示，智面屏采用柔性曲面 OLED 方案，可实现 0°–180° 随型贴合机器人头部曲面造型；配备 5–8 英寸眉眼专用屏，横置适配机器人核心交互区域，搭配 OLED 轻量化支架。据电子发烧友网，该屏幕可呈现眼神微动、自然眨眼、情绪变化等动态表情；经过高低温冷热冲击循…",
+        "tags": [
+          "机器人屏幕",
+          "柔性OLED",
+          "人形机器人",
+          "CES 2027"
+        ],
+        "entities": [
+          "天马微电子",
+          "AI机器人智面屏",
+          "CES 2027",
+          "LG Display"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-天马微电子-ai机器人智面屏-obp3n3_1",
+        "heatScore": 946,
+        "publishedAt": "2026-12-26T12:35:39.000Z",
+        "fetchedAt": "2026-12-27T04:00:22.056Z",
+        "enrichedAt": "2026-12-26T14:01:24.967Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 45538,
+          "url": "https://www.ithome.com/1/047/975.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "天马AI机器人智面屏CES 2027首发，柔性曲面OLED适配头部造型",
+          "rawTitle": "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
+          "aiScore": 62,
+          "publishedAt": "2026-12-26T12:35:39.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2026-12-26-中国电子信息产业发展研究院-赛迪研究院-pc1fhp_o",
-      "heatScore": 1115,
+      "heatScore": 573,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 78,
@@ -39,7 +361,7 @@
         "storyKey": "st-2026-12-26-中国电子信息产业发展研究院-赛迪研究院-pc1fhp_o",
         "heatScore": 1144,
         "publishedAt": "2026-12-26T06:02:19.000Z",
-        "fetchedAt": "2026-12-26T07:00:22.748Z",
+        "fetchedAt": "2026-12-26T12:00:21.768Z",
         "enrichedAt": "2026-12-26T07:01:22.460Z",
         "manualOverride": false
       },
@@ -57,8 +379,174 @@
       ]
     },
     {
+      "storyKey": "st-2026-12-26-三星电子-he-1ik1und_",
+      "heatScore": 543,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-26T10:32:20.000Z",
+      "lead": {
+        "id": 45393,
+        "urlHash": "u_1ik1und_y7lrpl",
+        "url": "https://www.ithome.com/1/047/960.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+        "rawBody": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国偶像团体的音乐，同步表演舞蹈。据悉，三星在选曲上下足了功夫，旨在吸引全球参观者的目光与关注。IT之家注：三星被曝目前正在筹备两款机器人：一款是结构紧凑但构造复杂、能够完成高难度动作的“HE”（Human Extreme）型机器人；另一款则是与真人大小相当、力量强劲，专为制造和物流环境设计的“HR”（Human Reference）型机器人。报道推测，负责表演 K-POP 舞蹈的将是体型较小的“HE”型机器人。三星还专门聘请了曾与各大偶像团体合作的专业编舞师，来指导机器人学习这些舞蹈动作。尽管三星电子在开发人形机器人时，主要侧重于其在工业环境中执行实际任务的能力（而非跳舞能力），但该公司还是准备了一场舞蹈演示，旨在展示其机器人同样能够完成娱乐领域所需的动态动作。相关阅读：《消息称三星电子计划在 CES 2027 发布 2 款人形机器人》《三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力》《消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相》《消息称三星人形机器人将采用双电池组设计，续航 2-4 小时》",
+        "imageUrl": null,
+        "titleZh": "三星人形机器人将在CES 2027跳K-POP舞，聘专业编舞师训练",
+        "summaryZh": "据韩媒报道，三星计划在CES 2027上让多台自研人形机器人随韩国偶像团体音乐同步跳舞，并聘请曾与偶像团体合作的专业编舞师指导训练。三星目前筹备HE与HR两款机器人，跳舞演示预计由体型较小的HE型完成，但公司开发重心仍是工业场景的实际作业能力。",
+        "reasonZh": "这条消息显示三星人形机器人进入公开演示阶段，但舞蹈表演更多是营销展示，从业者更应关注其工业定位与后续真机能力披露。",
+        "titleEn": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+        "summaryEn": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国偶像团体的音乐，同步表演舞蹈。据悉，三星在选曲上下足了功夫，旨在吸引全球参观者的目光与关注。IT之家注：三星被曝目前正在筹备两款机器人：一款是结构紧凑但构造复杂、能够完成高难度动作的“HE”（Human Ex…",
+        "tags": [
+          "人形机器人",
+          "三星",
+          "CES 2027",
+          "行业动态"
+        ],
+        "entities": [
+          "三星电子",
+          "HE",
+          "HR",
+          "CES 2027"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-三星电子-he-1ik1und_",
+        "heatScore": 944,
+        "publishedAt": "2026-12-26T10:32:20.000Z",
+        "fetchedAt": "2026-12-27T02:00:22.022Z",
+        "enrichedAt": "2026-12-26T12:01:26.268Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 45393,
+          "url": "https://www.ithome.com/1/047/960.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "三星人形机器人将在CES 2027跳K-POP舞，聘专业编舞师训练",
+          "rawTitle": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+          "aiScore": 62,
+          "publishedAt": "2026-12-26T10:32:20.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-runway-luma-ai-1mnuv7m_",
+      "heatScore": 541,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 60,
+      "latestPublishedAt": "2026-12-26T11:17:03.000Z",
+      "lead": {
+        "id": 45461,
+        "urlHash": "u_1mnuv7m_gi8bxy",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Rzlab0RHMmZDODdiSUNpZmdHcjBwVUdIT3NPNERhWVJ1ODgyNDlwNHNJcUpIVk9PVmd6NVh5MEZIN2VHc2tkQURxYVFlcnhpaWNXaA?oc=5",
+        "sourceKey": "gnews-zh-consumer",
+        "sourceName": "虎嗅网",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长",
+        "rawBody": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长 虎嗅网",
+        "imageUrl": null,
+        "titleZh": "AI视频独角兽Runway、Luma AI转向机器人赛道寻新增长",
+        "summaryZh": "首批AI视频独角兽Runway、Luma AI等公司正将业务重心转向具身智能与机器人赛道，寻求新的增长空间。报道指出，这批视频生成公司希望借助其在视觉与生成模型上的积累切入机器人领域。",
+        "reasonZh": "对从业者而言，这反映出视频生成模型与具身智能在视觉表征上的技术同源性，也提示机器人赛道正吸引更多跨界玩家入场。",
+        "titleEn": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长",
+        "summaryEn": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长 虎嗅网",
+        "tags": [
+          "行业动态",
+          "具身智能",
+          "AI视频",
+          "融资"
+        ],
+        "entities": [
+          "Runway",
+          "Luma AI"
+        ],
+        "aiScore": 60,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-runway-luma-ai-1mnuv7m_",
+        "heatScore": 915,
+        "publishedAt": "2026-12-26T11:17:03.000Z",
+        "fetchedAt": "2026-12-26T18:00:21.894Z",
+        "enrichedAt": "2026-12-26T13:01:33.944Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 45461,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82Rzlab0RHMmZDODdiSUNpZmdHcjBwVUdIT3NPNERhWVJ1ODgyNDlwNHNJcUpIVk9PVmd6NVh5MEZIN2VHc2tkQURxYVFlcnhpaWNXaA?oc=5",
+          "sourceName": "虎嗅网",
+          "sourceTier": "T2",
+          "titleZh": "AI视频独角兽Runway、Luma AI转向机器人赛道寻新增长",
+          "rawTitle": "首批AI视频独角兽转向机器人赛道：Runway、Luma AI等寻求具身智能新增长",
+          "aiScore": 60,
+          "publishedAt": "2026-12-26T11:17:03.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-26-深圳奶茶店-1ccwtcs_",
+      "heatScore": 480,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-26T06:07:51.000Z",
+      "lead": {
+        "id": 45251,
+        "urlHash": "u_1ccwtcs_1yccpms",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSlFITHVUZnBUNXQ5SnlxOS05cFFhdVpwT21JeDNlRUU1RU1POWFtM1F1aHQ0RHU1cmhwRE5tQnVtajZNVXhISWRjNjd0bFZaN3czeGktYXNJTWtiX0VoYmhOQTlPdmNjZTdXdjlFa1hlc2owOVBfLWRTd2NGYVVpbTVMNU93TktuMkRmbQ?oc=5",
+        "sourceKey": "gnews-zh-consumer",
+        "sourceName": "搜狐网",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "机器人“组团”上岗 深圳奶茶店试水“人机协同”",
+        "rawBody": "机器人“组团”上岗 深圳奶茶店试水“人机协同” 搜狐网",
+        "imageUrl": null,
+        "titleZh": "深圳奶茶店试水机器人“组团”上岗，探索人机协同制茶",
+        "summaryZh": "深圳一家奶茶店引入多台机器人协同作业，尝试“人机协同”模式完成制茶流程。该案例展示了具身智能在餐饮服务场景的落地探索，但具体机型与效率数据尚未披露。",
+        "reasonZh": "可作为餐饮从业者观察服务机器人落地形态的参考，但信息量有限，暂难判断实际效率与成本。",
+        "titleEn": "机器人“组团”上岗 深圳奶茶店试水“人机协同”",
+        "summaryEn": "机器人“组团”上岗 深圳奶茶店试水“人机协同” 搜狐网",
+        "tags": [
+          "服务机器人",
+          "人机协同",
+          "餐饮落地",
+          "行业动态"
+        ],
+        "entities": [
+          "深圳奶茶店"
+        ],
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-26-深圳奶茶店-1ccwtcs_",
+        "heatScore": 883,
+        "publishedAt": "2026-12-26T06:07:51.000Z",
+        "fetchedAt": "2026-12-26T10:00:21.905Z",
+        "enrichedAt": "2026-12-26T10:01:33.593Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 45251,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSlFITHVUZnBUNXQ5SnlxOS05cFFhdVpwT21JeDNlRUU1RU1POWFtM1F1aHQ0RHU1cmhwRE5tQnVtajZNVXhISWRjNjd0bFZaN3czeGktYXNJTWtiX0VoYmhOQTlPdmNjZTdXdjlFa1hlc2owOVBfLWRTd2NGYVVpbTVMNU93TktuMkRmbQ?oc=5",
+          "sourceName": "搜狐网",
+          "sourceTier": "T2",
+          "titleZh": "深圳奶茶店试水机器人“组团”上岗，探索人机协同制茶",
+          "rawTitle": "机器人“组团”上岗 深圳奶茶店试水“人机协同”",
+          "aiScore": 62,
+          "publishedAt": "2026-12-26T06:07:51.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2026-12-26-humanoid-舍弗勒-ijwvwi_u",
-      "heatScore": 907,
+      "heatScore": 466,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 76,
@@ -110,473 +598,6 @@
           "rawTitle": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
           "aiScore": 76,
           "publishedAt": "2026-12-25T23:20:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-26-损保综研-逐际动力-1bzgo20_",
-      "heatScore": 877,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-26T01:14:31.000Z",
-      "lead": {
-        "id": 44668,
-        "urlHash": "u_1bzgo20_1gupqr0",
-        "url": "https://www.ithome.com/1/047/790.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-        "rawBody": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件和减速器相关的企业众多。用途上，研究教育、演出展示和公营数据采集设施的占比，从 2025 年的 83.8% 降至 69%，工业用途正在上升。据麦肯锡数据，精密轴承与编码器的全球供应能力中国占约四成，电机用永磁体占九成。摩根士丹利研究部的测算显示，采用中国供应链的人形机器人零部件成本，约为其他供应链的三分之一。（从左至右）ZERITH 机器人动作训练、帕西尼包裹分拣演示、Laifual 执行器。图源 SOMPO Institute Plus。该机构研究员 2026 年 5 月走访深圳约 10 家企业后发现，整机、零部件、训练数据、受托开发、集成导入和销售渠道等上下游企业，基本都在车程一小时的范围内：整机：逐际动力（LimX Dynamics）、众擎机器人（EngineAI）和 ZERITH 等，重点在物流与商业场所开展试点。数据：诺亦腾（NOITOM）用动作捕捉技术采集人类动作数据，向 AI 训练方出售，并在增设采集场地。零部件：帕西尼（PaXini）做机器人手，来福谐波（Laifual Drive）做减速器。设计量产：BXI Robotics 依托出资方的电子元器件研发制造基础，承接从机体设计到量产的业务。系统集成：中亿信息科技凭借物联网技术，协助多家厂商的机器人统一控制并对接既有设备。在深圳南山区被称为“机器人谷”的片区，机器人企业与高校、科研机构沿约 10 公里集聚。报告称，上下游企业有时入驻同一栋楼的不同楼层，递交图纸当天就可能拿到样品。人形机器人涉及大量部件的磨合，试制、验证、改设计的循环越短，同样时间内能检验的方案就越多。此外，北京依托 AI 研究机构和人才，上海依托汽车与工业机器人产业，深圳依托电子供应链，各自形成特色生态。IT之家附上参考地址日本损保综研（SOMPO Institute Plus）报告 [PDF 格式]",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/1b9f5b86-c0fa-4e8f-b717-8d0e5329ce41.png?x-bce-process=image/format,f_auto",
-        "titleZh": "日本智库实探深圳机器人谷：一小时车程内配套齐全，当天可拿样品",
-        "summaryZh": "日本损保综研报告称，中国厂商占全球人形机器人出货量95%以上，深圳南山区约10公里内集聚整机、零部件、数据与集成企业。报告指出上下游企业有时同楼办公，递交图纸当天即可拿到样品，试制迭代周期大幅缩短。",
-        "reasonZh": "对从业者而言，这份报告量化了中国供应链的成本与响应速度优势，可作为选址、采购与竞争格局判断的参考。",
-        "titleEn": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-        "summaryEn": "IT之家 12 月 26 日消息，日本智库日本损保综研（SOMPO Institute Plus）昨日（12 月 25 日）发布报告，指出人形机器人正依托各国既有产业基础加速形成产业，数据飞轮能否转得更快更大，将成为各方共同的竞争焦点。报告指出中国凭借制造业集群和政策推动已抢占先机。据 IDC 数据，2026 年上半年全球人形机器人出货量约 2.5 万台，中国厂商占 95% 以上，出货目的地中国占 77.9%。在供应链方面，报告称在“造机器人身体”环节，中国已形成强大的资源优势，电机、传感器、电池、电子元器件…",
-        "tags": [
-          "人形机器人",
-          "供应链",
-          "行业动态",
-          "深圳"
-        ],
-        "entities": [
-          "损保综研",
-          "逐际动力",
-          "众擎机器人",
-          "帕西尼"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-26-损保综研-逐际动力-1bzgo20_",
-        "heatScore": 1033,
-        "publishedAt": "2026-12-26T01:14:31.000Z",
-        "fetchedAt": "2026-12-26T07:00:22.748Z",
-        "enrichedAt": "2026-12-26T02:01:24.904Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 44668,
-          "url": "https://www.ithome.com/1/047/790.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "日本智库实探深圳机器人谷：一小时车程内配套齐全，当天可拿样品",
-          "rawTitle": "日本智库实探深圳机器人产业链：一小时车程内配套齐全，有时当天就能拿到样品",
-          "aiScore": 68,
-          "publishedAt": "2026-12-26T01:14:31.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
-      "heatScore": 823,
-      "sourceCount": 3,
-      "t1Count": 0,
-      "maxScore": 80,
-      "latestPublishedAt": "2026-12-25T06:15:25.000Z",
-      "lead": {
-        "id": 40051,
-        "urlHash": "u_1hn22v_akdci7",
-        "url": "https://www.ithome.com/1/046/462.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-        "rawBody": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托自研具身模型能力及具身工业解决方案，在上下料技能跨工位复用方面取得突破。结合少量数采数据和仿真与真机自进化能力，团队在较短时间内完成了多个上下料场景的部署与验证。▲ G1-D 从边缘提起柔性片材，夹持位置和抬升方向共同影响片材姿态据介绍，宇树将 Code Agent 与宇树具身模型 结合，让机器人既能按流程作业，也能根据现场变化灵活调整动作。Code Agent 采用 Code-as-Policy 的方式，把作业顺序、到位检查和重试条件写成可复用的程序。到了抓取和对位环节，程序再调用具身模型。比如，工件在料盘里转了一个角度，模型会根据现场画面调整手腕的朝向。夹爪合拢后，程序根据夹爪读数判断是否抓稳，再决定继续转运还是重新抓取。这样一来，换产时只需针对新工件的抓取、对位等关键动作补采少量数据。固定流程无需反复示范，真机数据采集需求随之降低，新任务也能更快上线。IT之家获悉，宇树 G1-D 双臂各有 7 个自由度，整机结构紧凑，适合于轻工业手工操作，可根据工件选配二指夹爪或灵巧手。升降立柱与腰部俯仰协同，垂直作业范围可达 0–2 米。转运过程中，机械臂可以同步调整手腕角度，减少在机台入口反复对位的停顿。官方表示，据项目阶段性试点验证，G1-D 的操作精度、控制速度和使用寿命基本满足了受测工位的应用要求。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b0606611-b92c-4442-b237-7626acc716ca.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-        "summaryZh": "宇树科技宣布将G1-D双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多工件上料与下料作业。官方称结合Code Agent与自研具身模型，换产时只需补采少量数据，试点验证中操作精度、控制速度和使用寿命基本满足受测工位要求。",
-        "reasonZh": "这是人形机器人进入真实工业产线的又一落地案例，其“程序化流程+具身模型抓取”的混合方案对关注工业部署成本的从业者有参考价值。",
-        "titleEn": "Unitree G1-D Dual-Arm Humanoid Deployed on Auto Parts Line for Loading and Unloading",
-        "summaryEn": "Unitree announced that its G1-D dual-arm humanoid robot has been deployed in an auto parts factory to handle multi-workpiece loading and unloading tasks. By combining Code Agent with its in-house embodied model, the company says changeover requires only limited new data collection, with pilot tests meeting basic accuracy, speed and durability requirements.",
-        "tags": [
-          "人形机器人",
-          "工业落地",
-          "具身模型",
-          "宇树"
-        ],
-        "entities": [
-          "宇树科技",
-          "G1-D",
-          "Code Agent"
-        ],
-        "aiScore": 80,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-23-宇树科技-g1-d-1hn22v_a",
-        "heatScore": 1154,
-        "publishedAt": "2026-12-23T10:36:26.000Z",
-        "fetchedAt": "2026-12-23T16:00:22.180Z",
-        "enrichedAt": "2026-12-23T12:01:26.347Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 40051,
-          "url": "https://www.ithome.com/1/046/462.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-          "rawTitle": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
-          "aiScore": 80,
-          "publishedAt": "2026-12-23T10:36:26.000Z"
-        },
-        {
-          "id": 41235,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNLcnl5VnVIbi1HUjF2YXdxUHd3SUM5WW1XbU1uRWNTbTRJSHZjOFd1SFJmbUExdHg1bFJSVUhQcnRZSlh6Y0oxX0hUa0JNYVg4S19HTWx4bTdrWUtWVnA3Nk5qTEFBQk41M2ZZdmplRXhFdnl5X0g4LXp6VU9yakdkOUtUMDRPdTNwVFgyRFRrb3pxQUVLQ2ZENmg?oc=5",
-          "sourceName": "Pandaily",
-          "sourceTier": "T2",
-          "titleZh": "宇树G1-D双臂人形机器人落地汽配产线，承担多工件上下料",
-          "rawTitle": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
-          "aiScore": 78,
-          "publishedAt": "2026-12-24T02:33:18.000Z"
-        },
-        {
-          "id": 44726,
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyb0ZyTWdQVmFQbzFLbTU1NEJtOXlxOWdXcE81N0JHN2VyMXhLNnlvYlU0Sk14WWxPemtUVm8xVzl4Y3RoUl81Y2w0bG1NTk84S2c?oc=5",
-          "sourceName": "Longbridge",
-          "sourceTier": "T2",
-          "titleZh": "宇树G1-D双臂人形机器人落地汽车产线，承担多工件上下料",
-          "rawTitle": "UNITREE's Dual-Arm Humanoid Robot G1-D Deployed in Auto…",
-          "aiScore": 76,
-          "publishedAt": "2026-12-25T06:15:25.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-26-中青在线-4j4p1k_1",
-      "heatScore": 813,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-26T02:53:00.000Z",
-      "lead": {
-        "id": 44737,
-        "urlHash": "u_4j4p1k_1gagvhy",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jd2FWRDNFRDlMUXZTWUFJVlE3cXU5d0JoZ1ppOFhRQlFad05oT0NtYmRMS2NONHlDaFhZS3lkRF9rSThWQ1dRTGQ2STFMcWlvc05CR3IzMktrUG1qVU5jZ1JTSzFTTlRKV2NmRUF1QVYwS2JGanVrSw?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "中青在线",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "开局之年具身智能加速落地 以创新赋能千行百业",
-        "rawBody": "开局之年具身智能加速落地 以创新赋能千行百业 中青在线",
-        "imageUrl": null,
-        "titleZh": "开局之年具身智能加速落地，创新赋能千行百业",
-        "summaryZh": "中青在线报道称，具身智能正加速从技术演示走向产业应用，以创新赋能千行百业。文章为宏观行业观察，未披露具体公司、产品或落地数据。",
-        "reasonZh": "适合快速了解具身智能产业化的政策与舆论风向，但缺乏可验证的一手细节，从业者需另寻具体案例。",
-        "titleEn": "开局之年具身智能加速落地 以创新赋能千行百业",
-        "summaryEn": "开局之年具身智能加速落地 以创新赋能千行百业 中青在线",
-        "tags": [
-          "具身智能",
-          "行业动态",
-          "产业落地"
-        ],
-        "entities": [
-          "中青在线"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-26-中青在线-4j4p1k_1",
-        "heatScore": 932,
-        "publishedAt": "2026-12-26T02:53:00.000Z",
-        "fetchedAt": "2026-12-26T03:00:22.321Z",
-        "enrichedAt": "2026-12-26T03:01:26.764Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 44737,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jd2FWRDNFRDlMUXZTWUFJVlE3cXU5d0JoZ1ppOFhRQlFad05oT0NtYmRMS2NONHlDaFhZS3lkRF9rSThWQ1dRTGQ2STFMcWlvc05CR3IzMktrUG1qVU5jZ1JTSzFTTlRKV2NmRUF1QVYwS2JGanVrSw?oc=5",
-          "sourceName": "中青在线",
-          "sourceTier": "T2",
-          "titleZh": "开局之年具身智能加速落地，创新赋能千行百业",
-          "rawTitle": "开局之年具身智能加速落地 以创新赋能千行百业",
-          "aiScore": 58,
-          "publishedAt": "2026-12-26T02:53:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-ieee-spectrum-spot-xbceds_l",
-      "heatScore": 618,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-25T17:00:02.000Z",
-      "lead": {
-        "id": 44297,
-        "urlHash": "u_xbceds_l83h3",
-        "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-        "sourceKey": "ieee-robotics",
-        "sourceName": "IEEE Spectrum",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Video Friday: Happy Robot Holidays 2026!",
-        "rawBody": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 2027, ATHENSEnjoy today’s videos! Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree. Luckily, his humanoid colleague stepped in with a bigger present and some comforting pats. But Spot still wasn’t impressed. So we called in the heavy machinery: our autonomous wheel loader delivered exactly what Spot wanted. Lots of presents. Our robots learned an important lesson this year: when a gift is too small, scale up the hardware![ Fraunhofer IOSB ]Thanks, Janko!It’s Christmas time at the FZI Forschungszentrum Informatik! And again, our robots almost forgot to prepare... But their newly gained skills in manipulation and urban applications make the Christmas preparations a breeze. They are ready to deliver packages around the city in no time.[ FZI ]Thanks, Georg!Merry Christmas and Happy New Year from the Robotic Systems Lab at ETH Zurich![ ETHZ RSL ]Happy Holidays from the GRASP Lab![ UPenn ]How will the robots save Christmas for a lonely Go1? Join the Ingenuity Labs robots in their journey to the North Pole to find Santa Claus![ Ingenuity Labs ]This holiday video shows a Voliro T, our contact inspection drone, skating on the Dolder ice rink in Zürich, filmed early in the morning before the rink opened to the public.[ Voliro ]Thanks, Timo!We are CRIÚ, the Collective Robotic Intelligence Research Group at University College Dublin. In this holiday clip, Reachy introduces a team of robotic arms that pick and place letters to spell “Merr…",
-        "imageUrl": "https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=980",
-        "titleZh": "IEEE Spectrum圣诞机器人视频合集：Spot、人形机器人与无人装载机同框",
-        "summaryZh": "IEEE Spectrum每周视频精选推出2026圣诞特辑，汇集Fraunhofer IOSB、FZI、ETH苏黎世、UPenn GRASP Lab、都柏林大学等机构的节日机器人短片。内容涵盖Spot机器狗、人形机器人、自主轮式装载机、接触式巡检无人机Voliro T及Reachy机械臂等，多为节日趣味展示而非技术发布。",
-        "reasonZh": "适合从业者快速浏览各实验室的机器人形态与演示风格，但无新品、价格或技术指标，参考价值有限。",
-        "titleEn": "Video Friday: Happy Robot Holidays 2026!",
-        "summaryEn": "IEEE Spectrum's weekly Video Friday rounds up holiday-themed robotics clips from Fraunhofer IOSB, FZI, ETH Zurich, UPenn GRASP Lab and University College Dublin, featuring Spot, humanoids, an autonomous wheel loader, the Voliro T inspection drone and Reachy arms.",
-        "tags": [
-          "机器人视频",
-          "行业动态",
-          "机器狗",
-          "人形机器人"
-        ],
-        "entities": [
-          "IEEE Spectrum",
-          "Spot",
-          "Fraunhofer IOSB",
-          "Voliro T"
-        ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-ieee-spectrum-spot-xbceds_l",
-        "heatScore": 837,
-        "publishedAt": "2026-12-25T17:00:02.000Z",
-        "fetchedAt": "2026-12-26T07:00:21.922Z",
-        "enrichedAt": "2026-12-25T21:01:27.600Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 44297,
-          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-          "sourceName": "IEEE Spectrum",
-          "sourceTier": "T2",
-          "titleZh": "IEEE Spectrum圣诞机器人视频合集：Spot、人形机器人与无人装载机同框",
-          "rawTitle": "Video Friday: Happy Robot Holidays 2026!",
-          "aiScore": 58,
-          "publishedAt": "2026-12-25T17:00:02.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
-      "heatScore": 575,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-25T06:55:05.000Z",
-      "lead": {
-        "id": 43374,
-        "urlHash": "u_33ds6u_rc8flu",
-        "url": "https://www.ithome.com/1/047/455.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "paper",
-        "rawTitle": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
-        "rawBody": "IT之家 12 月 25 日消息，据英国《独立报》24 日报道，华盛顿大学科学家研发出了一款硬币大小、重量仅约 1g 的微型直升机 Coin-Copter，有望在不到一年的时间内实现实验室外飞行，未来或可应用于农业作业、无线网络，甚至搜救行动。Coin-Copter 重约 1g，最大载荷可达到自身重量的 4 倍。这项研究由华盛顿大学 8 名研究人员共同完成。项目主要开发者、博士后研究员凯尔 · 约翰逊表示，Coin-Copter 具备多种现实应用潜力。据其介绍，这款飞行器可以用于精准农业和仓库检查等场景，为昆虫尺度的机器人提供一种全新的设计思路。其不仅成本低、安全，而且足够小，能够进入各种难以抵达的空间。约翰逊还表示，Coin-Copter 能够爬升、承受碰撞，并在碰撞后继续飞行。其升力余量也足以支持未来搭载电池，实现自主供电，同时采集传感器数据。目前，Coin-Copter 支持控制飞行方向，并通过一枚比米粒还小的机载传感器，朝向光源飞行。研究论文指出，重量接近 1g 的悬停机器人在安全性、成本和能量采集方面具有明显优势，但飞行稳定性不足，以及载荷能力有限甚至完全缺失，一直制约着这类机器人的实际应用。目前，研究团队正在申请相关专利，并着手开发微型电池，以使 Coin-Copter 能够脱离实验室环境飞行。约翰逊透露，这类小型、低成本飞行器可以搭载轻型传感器，进入人类难以抵达的区域，从而支持多种应用。例如，在农业领域，它们可以帮助农民监测不同农田区域的环境状况；在工业领域，则可以检查工厂内难以触及的机械设备，或者探测危险气体泄漏。IT之家从报道中获悉，他还设想，Coin-Copter 未来可以与大型系统、其他机器人及人类协同作业，而不必始终独立运行。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9f41e64f-c98c-4ffd-8376-5f1928461169.png",
-        "titleZh": "华盛顿大学研发1克硬币大小微型直升机，载荷达自重4倍",
-        "summaryZh": "华盛顿大学团队研发出重约1克、硬币大小的微型直升机Coin-Copter，最大载荷可达自重的4倍，并能承受碰撞后继续飞行。目前它可控制飞行方向并借助米粒大小的机载传感器朝向光源飞行，团队正开发微型电池以支持实验室外自主飞行。",
-        "reasonZh": "对微型机器人研究者而言，这是昆虫尺度飞行器在载荷与抗碰撞上的重要进展，也为农业监测、仓库巡检等场景提供了低成本新思路。",
-        "titleEn": "University of Washington Develops 1-Gram Coin-Sized Micro Helicopter With 4x Payload",
-        "summaryEn": "Researchers at the University of Washington built Coin-Copter, a coin-sized helicopter weighing about 1 gram that can carry up to four times its own weight and keep flying after collisions. It can steer and fly toward light using a rice-grain-sized onboard sensor, while the team works on a micro battery for flight outside the lab.",
-        "tags": [
-          "微型机器人",
-          "飞行器",
-          "科研论文",
-          "载荷能力"
-        ],
-        "entities": [
-          "华盛顿大学",
-          "Coin-Copter",
-          "凯尔·约翰逊"
-        ],
-        "aiScore": 76,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-华盛顿大学-coin-copter-33ds6u_r",
-        "heatScore": 1117,
-        "publishedAt": "2026-12-25T06:55:05.000Z",
-        "fetchedAt": "2026-12-25T10:00:21.341Z",
-        "enrichedAt": "2026-12-25T08:01:36.346Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43374,
-          "url": "https://www.ithome.com/1/047/455.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "华盛顿大学研发1克硬币大小微型直升机，载荷达自重4倍",
-          "rawTitle": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
-          "aiScore": 76,
-          "publishedAt": "2026-12-25T06:55:05.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
-      "heatScore": 574,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-25T06:08:15.000Z",
-      "lead": {
-        "id": 43301,
-        "urlHash": "u_1fojlry_17jb0zc",
-        "url": "https://www.ithome.com/1/047/428.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "paper",
-        "rawTitle": "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机",
-        "rawBody": "想让机器狗像人形机器人一样执行精细任务，常见的解法是给它安装一条机械臂。然而，这一做法将操作重心完全放在了机械臂上，原本的四条腿，只能用于“行走”这一简单的辅助动作。如果用机器狗的前腿替代机械臂，能否完成原本设计给双臂机器人的复杂任务？来自悉尼大学、新南威尔士大学、Maincode 和拉筹伯大学的研究团队提出了 WAM-Policy：把一个为双臂机器人预训练的世界动作模型，改造成了能听懂语言指令的四足操作策略。▲ WAM-Policy 在真机（上）和仿真（下）中执行按按钮、踢球进门、把箱子推进框内三项任务在 10 项仿真任务上，WAM-Policy 只需 1 步视频采样和 2 步动作采样，推理速度提升 14 倍；结合分任务强化学习与多教师蒸馏，成功率从 77.0% 提升到 85.0%，超过原本的教师模型。策略只用仿真数据训练，直接部署到了宇树 Unitree Go2 上，并顺利完成了团队设置的真机任务。机器狗用腿干活，缺一个听得懂话的策略想让四足机器人操作物体，常见做法是在背上装一条机械臂。但机器狗也可以三条腿站稳、抬起一条前腿当末端执行器，省去额外机械臂的重量和机械复杂度。问题在于，现有的腿操作方法大多基于点云、按任务单独训练，没法直接听懂语言指令，这一场景下也缺少带语言标注的示范数据。另一边，同时预测未来画面和动作的世界动作模型，已经是机械臂上很有效的语言条件策略。但把 WAM 直接搬到机器狗上，有两道坎：第一，现有 WAM 为机械臂设计，而且采样很慢。研究团队使用的基座模型 LingBot-VA 看的是头部和腕部相机，输出 30 维双臂指令；多步采样下，生成一段只覆盖 0.32 秒动作的片段需要 2.226 秒，比实时慢约 7 倍。第二，蒸馏出的快模型上限被老师锁住。教师只会模仿示范，难任务上常失败；强化学习能突破示范，但一次只调一个任务，得到的是多个慢速“专家”。为此，WAM-Policy 分两个阶段：先迁移并加速，再分任务提升并合并。两个阶段最后都通过 on-policy 蒸馏，把多步采样的教师压缩成只需 1 步视频、2 步动作采样的学生模型。两阶段方案：把双臂 WAM 变成四足策略第一阶段：跨形态迁移与加速▲ 第一阶段替换视觉与动作接口完成跨形态迁移，再用 OPSD 把每段生成时间从 2.226 秒降到 0.159 秒LingBot-VA 的工作方式是先“想象”：视频流根据指令和当前画面预测下一段画面，动作流再根据想象出的画面反推出要执行的动作。机器狗执行完这段动作，新的观测再送回模型，形成闭环。只换“眼睛”和“手”，保留模型主体。视觉上，用头部前视相机和机身上方的俯视相机，替换原来的头部和腕部视角；两个相机都随身体移动，模型因此要学会自身运动会怎样改变画面。动作上，把 30 维双臂指令换成全身控制器 RAMBO 的 9 维指令，包括底盘速度、转向角速度、操作足的目标位置和接触力，再由控制器转换为关节力矩。训练数据在仿真中自动合成：大型多模态模型根据任务描述起草参考轨迹，经人工审核后迁移到随机化场景中执行，只保留成功片段。全程不需要遥操作，也不需要手工设计轨迹，最终得到 10 个任务、共 1000 条带语言指令的示范。▲ 10 项仿真任务，包括关冰箱门、关烤箱门、拧阀门、拉开抽屉、开房门、按按钮、提篮子、踢球进门、推箱子和扫方块On-Policy Self-Distillation（OPSD）：同一个网络，多步教少步。研究团队把迁移后的模型冻结作为教师，训练一个 LoRA 作为学生，采样步数从 25 步视频、50 步动作直接降到 1 步视频、2 步动作。与以往给教师额外“特权信息”的自蒸馏不同，这里教师和学生看到的上下文完全相同，教师只是采样步数更多。两者从同一份噪声出发，学生回归教师多步采样得到的视频和动作。训练上下文一半来自教师预先跑出的闭环轨迹，一半来自学生自己在仿真中跑到的状态，从而覆盖学生实际会遇到的情况。▲ 上为 OPSD，下为第二阶段的分任务强化学习与多教师 on-policy 蒸馏（M-OPD）第二阶段：分任务提升与合并学生最多只能追平教师，于是第二阶段先用强化学习（DiffusionNFT 的窗口级变体）分任务微调教师。研究团队选了它最常失败的推箱子和开门，奖励只看物体或足端轨迹，比如箱子沿直线推进…",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/d136acaa-940d-4f14-b08e-846d94140e42.png",
-        "titleZh": "悉尼大学等提出WAM-Policy：机器狗用前腿完成10项双臂操作任务并部署宇树Go2",
-        "summaryZh": "研究团队把面向双臂机器人的世界动作模型改造成四足操作策略，让机器狗抬起一条前腿替代机械臂执行语言指令任务。在10项仿真任务上推理提速14倍、成功率从77.0%升至85.0%，并仅用仿真数据训练后直接部署到宇树Go2真机。",
-        "reasonZh": "对四足机器人从业者而言，这条工作展示了无需加装机械臂、用世界动作模型加蒸馏实现语言条件腿操作的可行路径，且已跑通真机部署。",
-        "titleEn": "WAM-Policy: Quadruped Robots Use a Front Leg for 10 Dual-Arm Manipulation Tasks, Deployed on Unitree Go2",
-        "summaryEn": "Researchers adapted a dual-arm world-action model into a language-conditioned quadruped manipulation policy, letting a robot dog use one front leg as an end effector. It achieves 14x faster inference and raises success from 77.0% to 85.0% across 10 simulated tasks, then deploys directly to a Unitree Go2 with simulation-only training.",
-        "tags": [
-          "四足机器人",
-          "世界动作模型",
-          "宇树Go2",
-          "强化学习"
-        ],
-        "entities": [
-          "WAM-Policy",
-          "宇树 Unitree Go2",
-          "悉尼大学",
-          "LingBot-VA"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-wam-policy-宇树-unitree-go2-1fojlry_",
-        "heatScore": 1147,
-        "publishedAt": "2026-12-25T06:08:15.000Z",
-        "fetchedAt": "2026-12-25T10:00:21.341Z",
-        "enrichedAt": "2026-12-25T07:01:34.209Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43301,
-          "url": "https://www.ithome.com/1/047/428.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "悉尼大学等提出WAM-Policy：机器狗用前腿完成10项双臂操作任务并部署宇树Go2",
-          "rawTitle": "机器狗不用加装机械臂：一条前腿搞定 10 项双臂操作任务，还能直接部署宇树 Go2 真机",
-          "aiScore": 78,
-          "publishedAt": "2026-12-25T06:08:15.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
-      "heatScore": 553,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 76,
-      "latestPublishedAt": "2026-12-25T05:33:14.000Z",
-      "lead": {
-        "id": 43225,
-        "urlHash": "u_1f1chlh_i7wkh7",
-        "url": "https://www.ithome.com/1/047/418.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施",
-        "rawBody": "IT之家 12 月 25 日消息，“杭州发布”今天（25 日）午间发文披露，西湖大学医学院附属杭州市第一人民医院为一名高位脊髓损伤患者成功实施植入式脑机接口手术。这是博睿康植入式脑机接口手部运动功能代偿系统（NEO）获批上市后浙江省开出的首张处方，也是该产品在浙江的首次临床应用，标志着浙江省侵入式脑机接口已经从临床研究阶段进入临床应用阶段。报道提到，55 岁的邱先生（化名）在一年多前从高处摔下，伤到了脊髓，经过康复治疗后仍留下四肢截瘫，功能改善进入平台期。据悉，他希望能进一步改善手脚功能。杭州市一医院功能神经外科主任徐炎指出，重度脊髓损伤往往造成严重的运动功能障碍，常规药物与康复手段改善空间有限。而脑机接口可采集并解码经严格评估符合条件的患者硬脑膜外脑电信号、识别其大脑运动意图，在大脑和外部功能代偿装置之间建立信息通路，预期辅助实现手部抓握功能的部分重建，帮助患者提升生活自理能力。依托多设备联动搭建一体化精准手术平台，手术团队术前完成精准影像定位与个体化入路规划。术中以机器人辅助实现电极精准定位，并通过术中 O 臂三维影像导航实时校准与融合，以微创方式完成电极精准置入。术后影像与术前计划配准比对显示，电极植入位置与术前规划完全一致。术中测试显示系统采集的硬膜外脑电信号稳定、质量良好。患者术后生命体征平稳。IT之家从报道中获悉，西湖大学杭州市一医院脑机接口与神经调控临床转化病房是全省首个全闭环、全谱系、医工一体化的脑机接口病房，前期已在这一场景下完成浙江省首例、首批侵入式脑机接口临床研究，并开展了语言脑机接口的相关探索。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/da55682b-4f7a-4ca5-ac2a-e315bfeabdaa.png",
-        "titleZh": "浙江开出首张脑机接口处方，博睿康NEO完成首例植入手术",
-        "summaryZh": "杭州市第一人民医院为一名高位脊髓损伤患者成功植入博睿康NEO脑机接口系统，这是该产品获批上市后浙江首张处方。手术以机器人辅助电极精准定位，术后信号稳定，预期辅助重建手部抓握功能。",
-        "reasonZh": "侵入式脑机接口从临床研究迈入临床应用，为脊髓损伤患者的功能代偿提供了可参考的落地路径。",
-        "titleEn": "Zhejiang Issues First Brain-Computer Interface Prescription, First NEO Implant Completed in Hangzhou",
-        "summaryEn": "Hangzhou First People's Hospital successfully implanted the Neuracle NEO brain-computer interface in a patient with high spinal cord injury, marking Zhejiang's first prescription after the product's approval. Robot-assisted electrode placement yielded stable signals, with the system expected to help restore partial hand grasping function.",
-        "tags": [
-          "脑机接口",
-          "医疗机器人",
-          "侵入式",
-          "临床应用"
-        ],
-        "entities": [
-          "博睿康",
-          "NEO",
-          "杭州市第一人民医院",
-          "西湖大学"
-        ],
-        "aiScore": 76,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-25-博睿康-neo-1f1chlh_",
-        "heatScore": 1137,
-        "publishedAt": "2026-12-25T05:33:14.000Z",
-        "fetchedAt": "2026-12-25T09:00:21.653Z",
-        "enrichedAt": "2026-12-25T06:01:27.822Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 43225,
-          "url": "https://www.ithome.com/1/047/418.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "浙江开出首张脑机接口处方，博睿康NEO完成首例植入手术",
-          "rawTitle": "浙江开出首张脑机接口处方，首例植入手术在杭州成功实施",
-          "aiScore": 76,
-          "publishedAt": "2026-12-25T05:33:14.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-26-中国科技网-4kf33j_1",
-      "heatScore": 542,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-25T07:08:02.000Z",
-      "lead": {
-        "id": 44739,
-        "urlHash": "u_4kf33j_179iys3",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOaXYzbW1mMXdabHpjcU1DX000Q3dPMUxmWWJBbWwwZGJpcWtaRlhTWURqNnlSdW5pbUYzWHlIWDhTaEF2bXhqVmJHckktMWtlWTI4SHJKSGVOaEZPN2hDeFoxQXUxMEZubUJETTk0RlA?oc=5",
-        "sourceKey": "gnews-zh-consumer",
-        "sourceName": "中国科技网",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "2307件/小时，人形机器人破解快递分拣用工难",
-        "rawBody": "2307件/小时，人形机器人破解快递分拣用工难 中国科技网",
-        "imageUrl": null,
-        "titleZh": "人形机器人快递分拣达2307件/小时，破解用工难",
-        "summaryZh": "中国科技网报道，人形机器人在快递分拣场景实现每小时2307件的作业效率，用于缓解分拣环节的用工短缺问题。报道未披露具体厂商、机型与部署规模。",
-        "reasonZh": "对物流与机器人从业者而言，这是人形机器人切入高频重复劳动场景的效率参考，但缺少厂商与实测细节，需谨慎看待。",
-        "titleEn": "2307件/小时，人形机器人破解快递分拣用工难",
-        "summaryEn": "2307件/小时，人形机器人破解快递分拣用工难 中国科技网",
-        "tags": [
-          "人形机器人",
-          "物流分拣",
-          "商业落地",
-          "行业动态"
-        ],
-        "entities": [
-          "中国科技网"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-26-中国科技网-4kf33j_1",
-        "heatScore": 622,
-        "publishedAt": "2026-12-25T07:08:02.000Z",
-        "fetchedAt": "2026-12-26T03:00:22.382Z",
-        "enrichedAt": "2026-12-26T03:01:28.057Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 44739,
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOaXYzbW1mMXdabHpjcU1DX000Q3dPMUxmWWJBbWwwZGJpcWtaRlhTWURqNnlSdW5pbUYzWHlIWDhTaEF2bXhqVmJHckktMWtlWTI4SHJKSGVOaEZPN2hDeFoxQXUxMEZubUJETTk0RlA?oc=5",
-          "sourceName": "中国科技网",
-          "sourceTier": "T2",
-          "titleZh": "人形机器人快递分拣达2307件/小时，破解用工难",
-          "rawTitle": "2307件/小时，人形机器人破解快递分拣用工难",
-          "aiScore": 70,
-          "publishedAt": "2026-12-25T07:08:02.000Z"
         }
       ]
     }
