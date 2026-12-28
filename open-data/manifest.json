@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:56:41.528Z",
+  "generatedAt": "2026-12-28T08:59:10.996Z",
   "siteUrl": "https://headfirst.tech",
   "license": "CC-BY-4.0",
   "files": [
@@ -11,12 +11,12 @@
     {
       "name": "datasets",
       "file": "datasets.json",
-      "count": 167
+      "count": 169
     },
     {
       "name": "models",
       "file": "models.json",
-      "count": 202
+      "count": 203
     },
     {
       "name": "papers",
@@ -26,7 +26,7 @@
     {
       "name": "leaderboard",
       "file": "leaderboard.json",
-      "count": 210
+      "count": 211
     },
     {
       "name": "hot",
