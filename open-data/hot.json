@@ -2,589 +2,558 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-28-新石器-理想汽车-35yuf3_i",
-      "heatScore": 1002,
+      "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
+      "heatScore": 1252,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-28T06:16:57.000Z",
+      "maxScore": 90,
+      "latestPublishedAt": "2026-12-29T07:01:19.000Z",
       "lead": {
-        "id": 48470,
-        "urlHash": "u_35yuf3_iez05",
-        "url": "https://www.ithome.com/1/048/419.htm",
+        "id": 50347,
+        "urlHash": "u_4kctsb_3z94tb",
+        "url": "https://www.ithome.com/1/049/102.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
-        "rawBody": "IT之家 12 月 28 日消息，新石器今日宣布，郎咸朋博士加入公司，出任技术合伙人。他将全面负责公司技术战略和研发体系，统筹技术团队建设，推动无人驾驶技术在物流领域的规模化落地。IT之家从新石器无人车公众号获悉，郎咸朋 2018 年加入理想汽车，全面负责智能驾驶的技术路线、研发组织和量产交付，任职期间从 0 到 1 搭建起了理想智驾全栈自研体系，先后完成五代技术方案迭代。此后，他作为联合创始人兼 CTO 参与创立具身智能公司昆仑行。郎咸朋表示：“这个方向充满未知和挑战，我很兴奋能跟新石器一起持续探索技术边界，为大家提供更好的物流服务。”新石器公司创始人兼 CEO 余恩源表示，公司现任 CTO 朱帆博士将继续负责自动驾驶部门，期待在郎咸朋的带领和加持下，两位博士携手推动，把无人驾驶的技术突破转化为可规模化的物流无人车运营网络。相关阅读：《前理想“智驾一号位”郎咸朋已加盟？新石器回应：不予置评》",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/a7f73ff1-daca-4b60-b7b5-2baca03bfc20.jpg",
-        "titleZh": "理想智驾前负责人郎咸朋加盟新石器，出任技术合伙人推进物流无人车",
-        "summaryZh": "前理想汽车智驾技术负责人郎咸朋博士正式加入新石器，出任公司技术合伙人。他将全面负责技术战略与研发体系，推动无人驾驶技术在物流领域的规模化落地。",
-        "reasonZh": "该人事变动反映了自动驾驶与具身智能领域核心人才的流动，对关注物流无人车商业化落地的从业者具有重要参考价值。",
-        "titleEn": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
-        "summaryEn": "IT之家 12 月 28 日消息，新石器今日宣布，郎咸朋博士加入公司，出任技术合伙人。他将全面负责公司技术战略和研发体系，统筹技术团队建设，推动无人驾驶技术在物流领域的规模化落地。IT之家从新石器无人车公众号获悉，郎咸朋 2018 年加入理想汽车，全面负责智能驾驶的技术路线、研发组织和量产交付，任职期间从 0 到 1 搭建起了理想智驾全栈自研体系，先后完成五代技术方案迭代。此后，他作为联合创始人兼 CTO 参与创立具身智能公司昆仑行。郎咸朋表示：“这个方向充满未知和挑战，我很兴奋能跟新石器一起持续探索技术边界…",
-        "tags": [
-          "行业动态",
-          "自动驾驶",
-          "物流无人车"
-        ],
-        "entities": [
-          "新石器",
-          "理想汽车"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-新石器-理想汽车-35yuf3_i",
-        "heatScore": 1058,
-        "publishedAt": "2026-12-28T06:16:57.000Z",
-        "fetchedAt": "2026-12-28T08:00:21.725Z",
-        "enrichedAt": "2026-12-28T07:01:27.519Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48470,
-          "url": "https://www.ithome.com/1/048/419.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "理想智驾前负责人郎咸朋加盟新石器，出任技术合伙人推进物流无人车",
-          "rawTitle": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
-          "aiScore": 70,
-          "publishedAt": "2026-12-28T06:16:57.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-剑桥大学-qi9xh5_1",
-      "heatScore": 983,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 74,
-      "latestPublishedAt": "2026-12-28T04:03:00.000Z",
-      "lead": {
-        "id": 48288,
-        "urlHash": "u_qi9xh5_1prvmg5",
-        "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics",
-        "sourceKey": "newatlas-robotics",
-        "sourceName": "New Atlas",
-        "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
-        "rawBody": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic extra thumb for the first time could already feel what it touched, and after a week of use their brains started treating it more like one of their own fingers, a small step toward becoming cyborgs.Continue ReadingCategory: Robotics, EngineeringTags: Cambridge University, Prosthetic, Cyborg, Hand, Fingers, Dexterity, Brain",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/bdf97c5/2147483647/strip/true/crop/9629x6410+0+0/resize/1440x959!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F61%2Ffa%2Fc2685d6a4ffea226dc225a65abae%2Fthird-thumb-2024-2.jpg",
-        "titleZh": "剑桥大学研究：人脑可以快速适应机器人外骨骼，仅一周即可像使用真实手指一样控制",
-        "summaryZh": "剑桥大学的一项研究发现，人们在第一次佩戴机器人外骨骼手指时就能感受到它的触觉，并且在使用一周后，大脑开始将其视为自己手指的一部分。这种发现对于开发更自然的机器人控制技术具有重要意义。",
-        "reasonZh": "这项研究对消费者和从业者来说具有参考价值，因为它揭示了人脑与机器人外骨骼之间的潜在适应能力和互动可能性。",
-        "titleEn": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
-        "summaryEn": "Robotic body parts usually need sensors, wires and, lately, chips in the brain to make their wearer feel anything. But it turns out our brains aren't very picky about what counts as part of the body. A new Cambridge study suggests people wearing a robotic e…",
-        "tags": [
-          "机器人外骨骼",
-          "人脑适应",
-          "剑桥大学"
-        ],
-        "entities": [
-          "剑桥大学"
-        ],
-        "aiScore": 74,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-28-剑桥大学-qi9xh5_1",
-        "heatScore": 1098,
-        "publishedAt": "2026-12-28T04:03:00.000Z",
-        "fetchedAt": "2026-12-28T08:00:21.575Z",
-        "enrichedAt": "2026-12-28T05:01:20.850Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48288,
-          "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics",
-          "sourceName": "New Atlas",
-          "sourceTier": "T2",
-          "titleZh": "剑桥大学研究：人脑可以快速适应机器人外骨骼，仅一周即可像使用真实手指一样控制",
-          "rawTitle": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
-          "aiScore": 74,
-          "publishedAt": "2026-12-28T04:03:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-小鹏汽车-极睿智芯-1fbxnes_",
-      "heatScore": 956,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 74,
-      "latestPublishedAt": "2026-12-28T03:00:55.000Z",
-      "lead": {
-        "id": 48248,
-        "urlHash": "u_1fbxnes_1idlqqs",
-        "url": "https://www.ithome.com/1/048/335.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-        "rawBody": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片，联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案。小鹏集团董事长、CEO 何小鹏随后发文补充：2027 年开始，小鹏会从原来以 2C 硬件为主的商业模式，积极进入到 2C 硬件 + 2C 软件 + 2B 面向全球合作的新商业模式中。无论是芯片、自驾、Robotaxi，还是整车，零部件、储充站，或是机器人、仿生手，或是低空应急救援、低空物流等都会陆续看到大量的新合作案例。IT之家注：极睿智芯是小鹏集团旗下芯片业务对外商业化的主体，专注于大模型端侧推理。小鹏汽车总裁顾宏地此前在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/933dc87a-7a7e-4634-9d49-987c493b7ec9.png?x-bce-process=image/format,f_auto",
-        "titleZh": "小鹏汽车宣布明年将进入新商业模式，涉及芯片、自驾、机器人等领域",
-        "summaryZh": "小鹏汽车官方宣布，小鹏集团旗下极睿智芯与斯年智驾、均联智行正式签署三方战略合作框架协议，将基于小鹏图灵AI芯片开发高算力域控制器。小鹏集团董事长何小鹏表示，2027年小鹏将进入新商业模式，涉及芯片、自驾、机器人等领域的合作",
-        "reasonZh": "这条消息对从业者的参考价值在于，小鹏汽车的新商业模式将涉及多个领域的合作，包括芯片、自驾、机器人等，可能会带来新的商业机会和技术创新",
-        "titleEn": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-        "summaryEn": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片，联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案。小鹏集团董事长、CEO 何小鹏随后发文补充：2027 年开始，小鹏会从原来以 2C 硬件为主的商业模式，积极进入到 2C 硬件 + 2C 软件 + 2B 面向全球合作的新商业模式中。无论是芯片、自驾、Robotaxi，还是整车，零部件、储充站，或是机器人、仿生手，或是低空应急救援、低…",
-        "tags": [
-          "汽车科技",
-          "芯片技术",
-          "机器人",
-          "商业模式"
-        ],
-        "entities": [
-          "小鹏汽车",
-          "极睿智芯",
-          "斯年智驾",
-          "均联智行"
-        ],
-        "aiScore": 74,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-小鹏汽车-极睿智芯-1fbxnes_",
-        "heatScore": 1097,
-        "publishedAt": "2026-12-28T03:00:55.000Z",
-        "fetchedAt": "2026-12-28T07:00:21.768Z",
-        "enrichedAt": "2026-12-28T04:01:30.007Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48248,
-          "url": "https://www.ithome.com/1/048/335.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小鹏汽车宣布明年将进入新商业模式，涉及芯片、自驾、机器人等领域",
-          "rawTitle": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-          "aiScore": 74,
-          "publishedAt": "2026-12-28T03:00:55.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-deepseek-华为-1r3s4ww_",
-      "heatScore": 948,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-28T05:05:12.000Z",
-      "lead": {
-        "id": 48395,
-        "urlHash": "u_1r3s4ww_1vr503y",
-        "url": "https://www.ithome.com/1/048/403.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-        "rawBody": "IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“2026 年的夏天是我工作以来最好的夏天”。刘胜与在文中感叹道：在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平台上的 Attention 算子更是把（张量单元的）利用率打到了一个无法想象的高度（98%+）。当时的我觉得自己无比强大，没有什么算子是我写不出来的，仿佛处在一座木屋之中，窗外是广袤的原野，结满了金黄的麦子，一眼望不到头，任我肆意收割。但是下半年，AI 的海啸袭来，先是能逐渐承接算子开发领域的外围工作，然后渐渐地开始渗透进最核心的算子设计与编写。沧海桑田，「some deserts on this planet were oceans once」，平静的原野逐渐被深不见底的潮水吞没，潮水卷起滔天巨浪，淹没了麦田，盖过了木屋。我的木屋还勉强矗立在那，却早已沉于海面之下，连同着我在前 AI 时代手工调优算子的技艺与记忆，一同被埋葬在了海床的泥沙之中。我或许还宝刀未老，但这个时代的人们已经不用刀了。刘胜与表示：我虽然知道这样做会加速自己的失业，可为了缩小国模和顶尖模型的差距，我还是在努力地教模型怎么写算子，在看轨迹、造数据、打磨 skill、提供反馈。「春蚕到死丝方尽，蜡炬成灰泪始干」，我将自己毕生所学注入 DeepSeek 的模型，大幅提高了其 AI Infra（AI 基础设施，其中包括算子编写）能力，但当 DeepSeek 模型真的练就了一身算子本领的那一天，我也差不多该入土了。在这之后该怎么办、该做些什么呢？其实我也不知道，但眼下也只能继续追赶。毕竟自我革命总好过大洋彼岸的人来埋葬我，吾辈还当自强。“我当然希望自己不要被革命，但如果非被革命不可的话，我希望革我自己命的人是我自己”。谈到最近兴起的“大睡理论”，刘胜与表示他还不能“大睡”。确实，我现在做的许多工作，比如算子库的日常维护、教 AI 如何写算子云云，在数个月内就会失去意义，被届时的模型轻松解决。但是，这些工作的特殊之处在于：如果现在不做，那“届时的模型”就不会到来。这种奇特的递归效应使得“大睡”对我来说好像慢性自杀，迫使我在现在仍保持一份清醒。在这个时代不去“大睡”，还是需要一些勇气的。刘胜与预测，相信在 2027 年，AI 将会如大运重卡一样，继续碾压一个个行业，把它们塑造成新的模样，并且随着具身智能的发展，逐步踏入物理世界。RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除（哪里有人，哪里就会成为进化速度瓶颈）。27 年年底的 AI，将会强大到一个我们难以想象的程度。刘胜与在文章最后还称，2026 年的夏天是他工作以来最好的夏天。“当时的 AI Agent 还很弱，只能负责一些外围工作，时光还很慢，一个算子可以设计一天、写一天、调半天、再优化个两三天，一个 microbenchmark 问题需要手写小半天的代码、手工阅读数据、汇总结果。”他还提到，后来来了很多华为卡，大家也亲手把上面的算子优化到了 95%+ 的 MFU。那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。此处对应的正是 DeepSeek 在华为昇腾算力平台的一系列成果。综合IT之家此前报道：9 月 30 日，DeepSeek 宣布开源面向华为昇腾算力平台的基础设施组件，涵盖 TileLang 高级语言编译工具、计算库、分布式通信库。所有组件与此前面向英伟达平台的开源组件一一对应。12 月 1 日，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码，在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了 DeepSeek V4.1 Flash 的大规模用户流量。12 月 14 日，DeepSeek 首次明确在英伟达和华为加速卡上联合训练 DeepSeek-V4.1-Flash-1214 模型，并专门针对昇腾 …",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/56d6cd80-df9b-4a24-9634-b38d2a24ba64.jpg",
-        "titleZh": "DeepSeek研究员谈AI算子自研与具身智能：年底AI将强大到难以想象",
-        "summaryZh": "DeepSeek算子研究员刘胜与发文回顾工作，提到华为昇腾卡算子利用率达98%以上，并预测随着具身智能发展，2027年底AI将强大到难以想象的程度。文章反映了AI Infra领域的最新进展及从业者对自我革命的深刻思考。",
-        "reasonZh": "文章虽然侧重研究员个人感悟，但明确提及DeepSeek在华为昇腾卡上的算子优化成果及对具身智能和AI进化的前瞻预测，对行业从业者具有一定参考价值。",
-        "titleEn": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-        "summaryEn": "IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《我不得不把才华埋葬在昨天》，引发网络热议，微信公众号获得 10 万 + 的阅读量，冲上了知乎热榜第一，并在 X 上也引发了不小的讨论。时隔三个多月，刘胜与 12 月 27 日晚再度发布长文，总结了自己的 2026 年，表示“2026 年的夏天是我工作以来最好的夏天”。刘胜与在文中感叹道：在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平…",
-        "tags": [
-          "行业动态",
-          "具身智能",
-          "华为昇腾",
-          "DeepSeek"
-        ],
-        "entities": [
-          "DeepSeek",
-          "华为"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-deepseek-华为-1r3s4ww_",
-        "heatScore": 1029,
-        "publishedAt": "2026-12-28T05:05:12.000Z",
-        "fetchedAt": "2026-12-28T08:00:21.725Z",
-        "enrichedAt": "2026-12-28T06:01:25.038Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48395,
-          "url": "https://www.ithome.com/1/048/403.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "DeepSeek研究员谈AI算子自研与具身智能：年底AI将强大到难以想象",
-          "rawTitle": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-          "aiScore": 68,
-          "publishedAt": "2026-12-28T05:05:12.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-市场监管总局-100a765_",
-      "heatScore": 907,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-28T02:43:13.000Z",
-      "lead": {
-        "id": 48175,
-        "urlHash": "u_100a765_imew6r",
-        "url": "https://www.ithome.com/1/048/332.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-        "rawBody": "IT之家 12 月 28 日消息，据央视新闻今日报道，市场监管总局近日批准发布新版《表面清洁器具第 7 部分：家用和类似用途干式清洁机器人性能测试方法》国家标准。该标准统一家用干式清洁机器人性能评价标尺，为行业技术迭代、消费者选购产品提供技术依据。IT之家从报道获悉，本次修订紧密结合行业技术发展和消费需求升级，主要作出三方面优化：一是优化测试场景，贴近真实家居使用环境。新增清扫中大尺寸颗粒垃圾、机身移动能力、自主导航覆盖范围等测试内容，不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”，引导产品从基础清扫向精准清扫、全屋覆盖升级。二是补齐能耗测试方法，统一能效评价规范。新增清洁机器人能耗测定方法，对测试的试验室条件、充放电条件、功能设置等内容作出统一规定，使不同产品的能耗水平测量具备统一比较的依据，为消费者了解产品能耗表现提供参考。三是细化测试设备材料要求，提升测试一致性与可复现性。新增测试设备与材料章节，对测试地板、地毯、各类障碍物设置、墙体和天花板配置、场景家具家装配置等作出详细规定。通过统一场景搭建和材料要求，以减少实验室间测试差异，提高测试复现性和可操作性。图源：Pixabay",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/fbfc2090-9079-48b2-9e99-cf43a7df8f4d.jpg",
-        "titleZh": "新版家用干式清洁机器人性能国标发布，聚焦精准清扫与全屋覆盖",
-        "summaryZh": "市场监管总局近日批准发布新版《表面清洁器具第7部分：家用和类似用途干式清洁机器人性能测试方法》国家标准。该标准优化了测试场景与能耗测定方法，引导清洁机器人向精准清扫和全屋覆盖升级。",
-        "reasonZh": "规范了家用清洁机器人的性能测试与能效评价，为消费者选购产品及行业技术迭代提供了统一的官方技术依据。",
-        "titleEn": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-        "summaryEn": "IT之家 12 月 28 日消息，据央视新闻今日报道，市场监管总局近日批准发布新版《表面清洁器具第 7 部分：家用和类似用途干式清洁机器人性能测试方法》国家标准。该标准统一家用干式清洁机器人性能评价标尺，为行业技术迭代、消费者选购产品提供技术依据。IT之家从报道获悉，本次修订紧密结合行业技术发展和消费需求升级，主要作出三方面优化：一是优化测试场景，贴近真实家居使用环境。新增清扫中大尺寸颗粒垃圾、机身移动能力、自主导航覆盖范围等测试内容，不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”，引导产品从基础清扫向…",
-        "tags": [
-          "消费级机器人",
-          "扫地机器人",
-          "性能测试",
-          "国家标准"
-        ],
-        "entities": [
-          "市场监管总局"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-市场监管总局-100a765_",
-        "heatScore": 1071,
-        "publishedAt": "2026-12-28T02:43:13.000Z",
-        "fetchedAt": "2026-12-28T06:00:21.765Z",
-        "enrichedAt": "2026-12-28T03:01:27.742Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48175,
-          "url": "https://www.ithome.com/1/048/332.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "新版家用干式清洁机器人性能国标发布，聚焦精准清扫与全屋覆盖",
-          "rawTitle": "新版家用清洁机器人性能测试国家标准发布：不光看“能不能扫”，还要看“扫得准不准、覆盖全不全”",
-          "aiScore": 70,
-          "publishedAt": "2026-12-28T02:43:13.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-小鹏-极睿智芯-1jhwpz3_",
-      "heatScore": 824,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 66,
-      "latestPublishedAt": "2026-12-28T00:52:49.000Z",
-      "lead": {
-        "id": 48104,
-        "urlHash": "u_1jhwpz3_1h9kybx",
-        "url": "https://www.ithome.com/1/048/293.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
-        "rawBody": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片，联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案。据IT之家此前援引 36 氪报道，多位行业人士称，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。小鹏汽车官方介绍称，极睿智芯是小鹏集团旗下芯片业务对外商业化的主体，专注于大模型端侧推理，致力于成为全球领先的 AI 推理芯片及解决方案供应商。小鹏汽车总裁顾宏地在接受 CNBC 采访时表示，小鹏在售车型都已搭载自家图灵自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。2026 年云栖大会上，小鹏官宣与斑马智能达成合作，联合打造 AI 座舱端侧大模型方案。知情人士透露，这就是小鹏图灵芯片的外供方案，双方正合作洽谈外部车企客户。“小鹏汽车自己的座舱模型，还是自研方案。”作为参考，小鹏图灵 AI 芯片可同时应用在 AI 机器人、AI 汽车、飞行汽车上，号称与英伟达 Orin X 相比一颗顶三颗，自动驾驶、智能座舱大模型都可驱动。小鹏汽车透露，经过深度定制，图灵芯片算力可达到 100% 极致利用，未来 AI 汽车将搭载至少 3 颗图灵芯片。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/933dc87a-7a7e-4634-9d49-987c493b7ec9.png?x-bce-process=image/format,f_auto",
-        "titleZh": "小鹏极睿智芯联手斯年智驾、均联智行，基于图灵芯片推L4重载物理AI方案",
-        "summaryZh": "小鹏集团旗下芯片业务主体极睿智芯与斯年智驾、均联智行签署三方战略合作，将基于图灵AI芯片联合开发高算力域控制器并推出L4级重载物理AI解决方案。小鹏称图灵芯片可同时用于AI汽车、机器人和飞行汽车，并计划向汽车与机器人行业同行外供。",
-        "reasonZh": "图灵芯片对外商业化落地重载L4场景，是观察车企自研AI推理芯片能否切入机器人及物理AI供应链的早期信号。",
-        "titleEn": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
-        "summaryEn": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片，联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案。据IT之家此前援引 36 氪报道，多位行业人士称，小鹏汽车正将其自研的图灵芯片拆分，并计划引入外部融资，但小鹏现尚未大范围接触投资人。目前图灵芯片业务已有公司实体，公司名为极睿智芯。小鹏汽车官方介绍称，极睿智芯是小鹏集团旗下芯片业务对外商业化的主体，专注于大模型端侧推理，致力于成为全…",
-        "tags": [
-          "芯片",
-          "L4自动驾驶",
-          "物理AI",
-          "行业合作"
-        ],
-        "entities": [
-          "小鹏",
-          "极睿智芯",
-          "图灵AI芯片",
-          "斯年智驾",
-          "均联智行"
-        ],
-        "aiScore": 66,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-小鹏-极睿智芯-1jhwpz3_",
-        "heatScore": 1000,
-        "publishedAt": "2026-12-28T00:52:49.000Z",
-        "fetchedAt": "2026-12-28T06:00:21.765Z",
-        "enrichedAt": "2026-12-28T02:01:21.773Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 48104,
-          "url": "https://www.ithome.com/1/048/293.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小鹏极睿智芯联手斯年智驾、均联智行，基于图灵芯片推L4重载物理AI方案",
-          "rawTitle": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI 解决方案",
-          "aiScore": 66,
-          "publishedAt": "2026-12-28T00:52:49.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-26-优必选-16uyp87_",
-      "heatScore": 796,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-27T11:03:57.000Z",
-      "lead": {
-        "id": 46587,
-        "urlHash": "u_4mk9n1_hf8yhb",
-        "url": "https://www.ithome.com/1/048/097.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-        "rawBody": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。从第 1000 台到第 5000 台，恰好一年。IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线。2026 年 9 月，优必选万台级工业人形机器人超级智慧工厂投产，多款机型并行量产。如今在优必选柳州超级智慧工厂，数十台 Walker S3 可以同步自主出箱，一台 Walker S3 跑步登场，接过工牌。作为参考，优必选 Walker S3 发布于今年 11 月末，其身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。Walker S3 采用模块化快拆设计，手臂和末端执行器快拆快换，故障修复时间下降 76 %；采用车规级零部件标准，总装复杂度降低 40%；供应链全链条国产化率超 93%。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ad20b607-b086-475d-a813-06d5492e0774.png",
-        "titleZh": "优必选工业人形机器人累计下线破5000台，一年内从1000台增至5000台",
-        "summaryZh": "优必选柳州超级智慧工厂已实现多款工业人形机器人并行量产，第1000台到第5000台仅用一年。最新Walker S3身高174cm、重59.3kg，全身51个自由度，支持2m/s拟人行走，供应链国产化率超93%。",
-        "reasonZh": "这是国内工业人形机器人从样机走向规模量产的标志性节点，量产节奏、成本与国产化数据对关注落地进度的从业者具有直接参考价值。",
-        "titleEn": "UBTech Industrial Humanoid Robot Cumulative Output Surpasses 5,000 Units in One Year",
-        "summaryEn": "UBTech's Liuzhou super smart factory has ramped parallel production of multiple industrial humanoid models, growing from 1,000 to 5,000 units in exactly one year. The latest Walker S3 stands 174cm tall, weighs 59.3kg, has 51 DoF, walks at 2 m/s, and uses over 93% domestically sourced supply chain components.",
+        "category": "firsthand",
+        "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
+        "rawBody": "IT之家 12 月 29 日消息，智元超拟人高阶智能机器人 NORA 今日正式发布，概念版首次亮相，商用版预计 2027 年推出。智元合伙人、高级副总裁王闯介绍，NORA 拥有普通机器人两倍的关节数量和自由度，但身形和体重比普通机器人更轻盈、更拟人。NORA 身高 174cm，体重 49kg，可以穿上类似人穿的衣服，配备 21 自由度灵巧手；NORA 已经学会了 30 多个舞种，包括芭蕾、华尔兹、民族舞等。NORA 拥有 29 脸部自由度，搭配超 40 组超拟人面部肌群，可以做出超 30 种微表情，响应时间小于 200ms。语音交互方面，NORA 搭载分布式拾音架构，拥有 20 麦 720° 融合听觉，中文唤醒率可达 99.33%。NORA 还首发搭载 WITA-Omni 全模态端到端交互大模型，支持个性化记忆、多模态情感表达。为了实现纤细、优雅、矫健兼得，NORA 团队首创了超拟人关节系统，还首创双旋并联“芭蕾腰”，腰部拥有 5 自由度，可以实现下腰等舞蹈动作。NORA 的腿部拥有 6 自由度，可以实现舞蹈、武打动作等；缩小的腿围也方便穿上更拟人化的衣服。NORA 配备镁铝合金骨架 + 微米级晶格柔性肌肉 + 硅基柔性皮肤，支持全场景自主补能。IT之家从发布会获悉，NORA 已在广东珠海举行了首次见面会，还将于明年 2 月现身上海、四川成都。智元官方演示了 NORA 的几个应用场景，包括代言、主持、导购、导览等。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9b99d7dc-4d57-45ed-9b22-0b42422541db.jpg",
+        "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
+        "summaryZh": "智元正式发布超拟人高阶曺能机器人 NORA 概念版，商用版预计 2027 年推出。该机器人拥有两倍于普通机器人的关节数与自由度，首发搭载 WITA-Omni 全模态端到端交互大模型。",
+        "reasonZh": "作为头部人形机器人厂商的重磅一手发布，NORA 在仿生花样、苞蓝腰与微表情交互上具有高度的行业参考价值。",
+        "titleEn": "智元首发超拟人高阶智能机器人 NORA",
+        "summaryEn": "Zhipu or Zhiyuan released NORA.",
         "tags": [
           "人形机器人",
-          "工业机器人",
-          "量产",
-          "优必选"
+          "一手发布",
+          "灵巧手",
+          "大模型"
         ],
         "entities": [
-          "优必选",
-          "Walker S3",
-          "Walker S2",
-          "柳州超级智慧工厂"
+          "智元",
+          "NORA"
         ],
-        "aiScore": 82,
+        "aiScore": 90,
         "isFeatured": true,
-        "storyKey": "st-2026-12-26-优必选-16uyp87_",
-        "heatScore": 1424,
-        "publishedAt": "2026-12-27T04:01:00.000Z",
-        "fetchedAt": "2026-12-27T10:00:21.857Z",
-        "enrichedAt": "2026-12-27T05:01:25.530Z",
+        "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
+        "heatScore": 1284,
+        "publishedAt": "2026-12-29T07:01:19.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.805Z",
+        "enrichedAt": "2026-12-29T08:01:43.226Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 46587,
-          "url": "https://www.ithome.com/1/048/097.htm",
+          "id": 50347,
+          "url": "https://www.ithome.com/1/049/102.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "优必选工业人形机器人累计下线破5000台，一年内从1000台增至5000台",
-          "rawTitle": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-          "aiScore": 82,
-          "publishedAt": "2026-12-27T04:01:00.000Z"
-        },
-        {
-          "id": 48027,
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGxaaF9LSkVoVEl5MmQtcU5UTzh2bnc3ZFdZRVFMUHNXYXNPOTZ3c2h4NGdHNGhzblZycXpkT0dfbkxzbVp6NmZ6TXhucVgxeEdNbDlubmhSM3lJYlZFR3VyTVhsQQ?oc=5",
-          "sourceName": "东方财富",
-          "sourceTier": "T2",
-          "titleZh": "优必选第5000台工业人形机器人下线，工业场景规模化落地提速",
-          "rawTitle": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速",
-          "aiScore": 78,
-          "publishedAt": "2026-12-27T11:03:57.000Z"
-        },
-        {
-          "id": 46790,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9taXhjSzU2TzhCWDZyUVVLbzY2dS1ZdWRRY1o3UXNGQ0pvdllncHY4NWQ2SXZZNDBpMGhoeU0zUE83UFM5akExZ0VxWWdOUUxrTHN0U2p2ZUZDc2lSRXFIag?oc=5",
-          "sourceName": "东方财富",
-          "sourceTier": "T2",
-          "titleZh": "优必选第5000台工业人形机器人下线，工业场景规模化落地提速",
-          "rawTitle": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速",
-          "aiScore": 78,
-          "publishedAt": "2026-12-27T03:19:48.000Z"
-        },
-        {
-          "id": 45460,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcmxzM3hyUS1UelFmUXhqUktNR3d0dXBBNV9aS0lnNFhVRkNDU2JMN1djMk0yNG1BZ0RnbkwyaExPQ0p0eVRJUGFKb0g1dml5R2VtMkRjclpVd0Z4a1VaUw?oc=5",
-          "sourceName": "东方财富",
-          "sourceTier": "T2",
-          "titleZh": "优必选工业人形机器人累计下线突破5000台",
-          "rawTitle": "优必选工业人形机器人累计下线突破5000台",
-          "aiScore": 78,
-          "publishedAt": "2026-12-26T12:09:12.000Z"
+          "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
+          "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
+          "aiScore": 90,
+          "publishedAt": "2026-12-29T07:01:19.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-28-法拉第未来-ff-robotics-1k8lumw_",
-      "heatScore": 784,
+      "storyKey": "st-2026-12-28-宇树科技-unitree-dex5-s-1izssp7_",
+      "heatScore": 1193,
+      "sourceCount": 2,
+      "t1Count": 0,
+      "maxScore": 85,
+      "latestPublishedAt": "2026-12-29T00:41:46.000Z",
+      "lead": {
+        "id": 48760,
+        "urlHash": "u_1izssp7_yzjz63",
+        "url": "https://www.ithome.com/1/048/648.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "opensource",
+        "rawTitle": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+        "rawBody": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取；视觉遥操零穿戴，普通相机即可实时驱动 22 个自由度，换人换设备快速校准，精准还原精细捏合。据介绍，Unitree Dex5-S Pen Spin 旨在为用户提供一个灵巧操作的学习与验证平台。它基于 SuperMimic，将一个可微的世界模型从 GPU 并行的仿真环境采样轨迹中学预测运动以及手与笔之间的接触，进而用于策略优化，让灵巧手模仿人类动作学会转笔。转笔时，机械手关节峰值速度 7.02rad/s（402°/s）。Unitree Dex5-S 视觉遥操系统则摆脱了传统遥操的动捕手套与繁琐线缆。不需要专用光学动捕设备，一台普通 RGB 相机即可对手进行实时遥控。系统在单目彩色画面下可实时捕捉人手 3D 姿态，跟手流畅（可达 30fps）。搭载面向灵巧手优化的自适应对指重定向引擎，不仅可流畅完成张开、握拳等手势。还能精准还原精细捏合等动作，真正发挥灵巧手的 22 个自由度。IT之家附相关开源链接：https://github.com/unitreerobotics/unitree_dex5s_pen_spinhttps://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ee4c06a1-9f7e-47be-9aba-2e90ad20c261.jpg?x-bce-process=image/format,f_auto",
+        "titleZh": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+        "summaryZh": "宇树科技宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能，基于 SuperMimic 的可微世界模型和强化学习，实现灵巧手模仿人类动作学会转笔和视觉遥控。",
+        "reasonZh": "这条消息对从业者的实际参考价值较高，因为它涉及到全开源的新技能和技术细节，能够为相关研究和开发提供参考和借鉴。",
+        "titleEn": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+        "summaryEn": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取；视觉遥操零穿戴，普通相机即可实时驱动 22 个自由度，换人换设备快速校准，精准还原精细捏合。据介绍，Unitree Dex5-S Pen Spin 旨在为用户提供一个灵巧操作的学习与验证平台。…",
+        "tags": [
+          "开源",
+          "灵巧手",
+          "遥控"
+        ],
+        "entities": [
+          "宇树科技",
+          "Unitree Dex5-S",
+          "SuperMimic"
+        ],
+        "aiScore": 85,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-28-宇树科技-unitree-dex5-s-1izssp7_",
+        "heatScore": 1224,
+        "publishedAt": "2026-12-28T09:59:07.000Z",
+        "fetchedAt": "2026-12-29T00:00:22.494Z",
+        "enrichedAt": "2026-12-28T11:01:21.880Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 48760,
+          "url": "https://www.ithome.com/1/048/648.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+          "rawTitle": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+          "aiScore": 85,
+          "publishedAt": "2026-12-28T09:59:07.000Z"
+        },
+        {
+          "id": 49840,
+          "url": "https://www.ifanr.com/1705017",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "宇树开源灵巧手转笔和遥操代码，支持单摄像头手势跟踪",
+          "rawTitle": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+          "aiScore": 78,
+          "publishedAt": "2026-12-29T00:41:46.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-京东-uh36py_1",
+      "heatScore": 1130,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-28T00:47:48.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-29T07:30:06.000Z",
       "lead": {
-        "id": 48105,
-        "urlHash": "u_1k8lumw_1ouowok",
-        "url": "https://www.ithome.com/1/048/292.htm",
+        "id": 50345,
+        "urlHash": "u_uh36py_17dkcgu",
+        "url": "https://www.ithome.com/1/049/134.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-        "rawBody": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0 及首款 BIU 版“杀手级”新品首秀，其声称“这款酝酿已久的新品将以‘两倍担当、一半价格’的超高性价比，成为中大型四足机器人的颠覆者”，1 月 4 日正式揭晓。第二项是机器人教育第一大脑的新技术新产品：继 FF OmniMind 夺得 RoboColiseum 全球具身智能仿真评测第二季总冠军后，FFR 将发布 FF OmniMind 教育大脑，官方口号是“开源开放的冠军大脑，让你的学术想象力不受限”，目标是推动 Physical AI 教育走进千家万校。第三项则为安防巡检生态解决方案 1.0，展示 FFR 自研技术在真实场景中的实用价值。展会期间，1 月 6 日至 9 日，拉斯维加斯会展中心北厅 12,110 号展位将开放体验，现场还将举办覆盖“四核全智”、四大行业生态、Built in USA 及 RoboShare 的八大主题专场。业务层面，FFR 正式公布与加州 Palos Verdes Peninsula 联合学区的战略合作，此前已向其下属高中交付多款机器人及配套课程教材，并提供教师培训和持续教学支持，该学区由此成为加州首个将 Physical AI 机器人教育引入 K 至 12 课堂的公立学区，被视为“千校复制计划”落地的重要一步。制造方面，FF Robotics 圣贝纳迪诺机器人新工厂本周启动试生产，设计产能 1 万台，将分阶段扩建，支持多款机器人的研发验证、试制、量产和测试；工厂依托 Inland Empire 地区的货运网络、职业培训资源及连接长滩港的公路通道。至此，FFR 已在总部及新工厂分别设立生产车间，继续推进“Built in USA”加速计划第二阶段。贾跃亭还在周报中汇报了 FFAI 的动向：公开竞争性出售邀请发出后，多家潜在买方主动接洽，日前已与包括自动驾驶行业领先玩家及美国知名车企在内的大型公司开始洽谈；潜在伙伴也对 FF 的 AI 视舱业务表现出较高兴趣，认可其以乘客体验为中心的定位及在无人驾驶和 Robotaxi 领域的应用潜力。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/edaaeec8-e6f5-477e-afd3-f65f93c5f8d7.jpg",
-        "titleZh": "贾跃亭预告FF Robotics CES 2027首秀机器狗，新工厂启动试生产",
-        "summaryZh": "法拉第未来旗下FF Robotics宣布将于CES 2027发布首款美国制造中大型四足机器人，并推出开源教育大脑FF OmniMind。其圣贝纳迪诺新工厂本周启动试生产，设计产能1万台，同时与加州一学区合作将机器人教育引入K-12课堂。",
-        "reasonZh": "FFR的机器狗新品与教育大脑仍停留在预告阶段，但新工厂试产和学区落地提供了观察其具身智能业务真实进展的窗口。",
-        "titleEn": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-        "summaryEn": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0 及首款 BIU 版“杀手级”新品首秀，其声称“这款酝酿已久的新品将以‘两倍担当、一半价格’的超高性价比，成为中大型四足机器人的颠覆者”，1 月 4 日正式揭…",
+        "rawTitle": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+        "rawBody": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 1000 万小时的具身智能数据，布局 80 余个机器人产业基地，并计划采购 300 万台机器人、100 万台无人车及 10 万架无人机。随着自动化设备大规模投入使用，京东也在推进一线员工的技能培训和岗位转型。据京东介绍，未来五年计划培养数十万名新职业从业者，带动创造百万个就业机会。IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。今年 6 月 21 日，刘强东在 2026 年 APEC 工商领导人中国论坛上透露，京东计划将包括快递员在内的 70 万名蓝领员工分批送往学校接受技术培训，使其未来能够从事机器人维修、保养等工作。刘强东还曾在今年 5 月披露的内部讲话中承诺，“对于被机器取代的一线员工，京东一个都不会开除”。据宿迁发布 12 月 14 日消息，京东服务全球工程师培训中心已落户宿迁技师学院，重点开展具身机器人装调检修、无人机运维、无人车运维等技能培训，预计年均线下培训达 4000 人次、线上直播培训达 20 万人次。",
+        "imageUrl": null,
+        "titleZh": "京东四大全球运控中心在宿迁落地，计划五年采购百万台机器人与无人车",
+        "summaryZh": "京东集团宣布在江苏宿迁布局智能体、机器人、无人车和无人机四大全球运控中心，并规划在未来五年内完成超百亿次真实世界任务及采购数百万台自动化设备。同时，京东配合硬件大规模投入启动员工技能培训，致力于推动一线员工向机器人运维等新职业转型。",
+        "reasonZh": "该消息展示了电商巨头在大规模具身智能硬件部署与商业落地方面的宏大规划，对了解物流机器人与智能体的大规模应用场景极具参考价值。",
+        "titleEn": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+        "summaryEn": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 1000 万小时的具身智能数据，布局 80 余个机器人产业基地，并计划采购 30…",
         "tags": [
-          "机器狗",
           "具身智能",
-          "教育机器人",
+          "机器人",
+          "无人车",
           "行业动态"
         ],
         "entities": [
-          "法拉第未来",
-          "FF Robotics",
-          "FF OmniMind",
-          "贾跃亭"
+          "京东"
         ],
-        "aiScore": 62,
+        "aiScore": 78,
         "isFeatured": false,
-        "storyKey": "st-2026-12-28-法拉第未来-ff-robotics-1k8lumw_",
-        "heatScore": 951,
-        "publishedAt": "2026-12-28T00:47:48.000Z",
-        "fetchedAt": "2026-12-28T05:00:21.714Z",
-        "enrichedAt": "2026-12-28T02:01:24.106Z",
+        "storyKey": "st-2026-12-29-京东-uh36py_1",
+        "heatScore": 1159,
+        "publishedAt": "2026-12-29T07:30:06.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.805Z",
+        "enrichedAt": "2026-12-29T08:01:35.740Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 48105,
-          "url": "https://www.ithome.com/1/048/292.htm",
+          "id": 50345,
+          "url": "https://www.ithome.com/1/049/134.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "贾跃亭预告FF Robotics CES 2027首秀机器狗，新工厂启动试生产",
-          "rawTitle": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-          "aiScore": 62,
-          "publishedAt": "2026-12-28T00:47:48.000Z"
+          "titleZh": "京东四大全球运控中心在宿迁落地，计划五年采购百万台机器人与无人车",
+          "rawTitle": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+          "aiScore": 78,
+          "publishedAt": "2026-12-29T07:30:06.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-28-比亚迪-地平线-1v0o8p9_",
-      "heatScore": 767,
+      "storyKey": "st-2026-12-29-摩尔线程-mt-lambdax-okh29t_d",
+      "heatScore": 1074,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-28T00:00:56.000Z",
+      "maxScore": 82,
+      "latestPublishedAt": "2026-12-29T04:13:43.000Z",
       "lead": {
-        "id": 48098,
-        "urlHash": "u_1v0o8p9_1t2rha9",
-        "url": "https://www.ifanr.com/1704750",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
+        "id": 50129,
+        "urlHash": "u_okh29t_dqxyj5",
+        "url": "https://www.ithome.com/1/049/001.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-        "rawBody": "多家中国企业限制 Claude 抓取内容 我国 AI 日均 Token 调用量突破 1200 万亿 Claude 擅自修改科研数据，Anthropic 研究员：内部也遇到同样问题 Google 开始限制 Gemini 协助破解加密系统 OpenAI 公布 8 篇新预印本，称已证明强形式 BSD 猜想 SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 前 11 个月我国电子行业利润翻倍，拉动规上工业企业利润增长 10 个百分点 国内首条 8 英寸专业化硅光量产线在苏州通线 同一篇 AI 论文测出三种结果，维普回应检测争议 高盛预计存储芯片价格将在 2028 年转跌 比亚迪拟增持地平线，双方把合作从汽车拓展到具身智能 遥感五十六号 04 至 09 星发射成功，长征系列火箭完成第 690 次飞行 一箭十二星，吉利星座一期 72 颗卫星全部部署完成 我国人形机器人出货量占全球九成以上，全年产量预计突破 10 万台 优必选工业人形机器人累计下线突破 5000 台 诺奖得主：即便世界末日到来，AI 也不会消失 比亚迪开启最大规模 OTA，超 300 万车主可免费升级天神之眼 C 城市领航 《DEATHLOOP》限时免费 24 小时，领取后永久入库 蚂蚁百灵开源 Ling-3.3-flash，支持 1M Token 上下文 小米汽车李肖爽：新一代 SU7 Ultra 预计明年第二季度发布 智元将于 12 月 29 日发布人形机器人 NORA，定位「具身偶像」 听了 264 次的歌没上榜，QQ 音乐回应年度报告争议 「个人所得税」App 更名为「个人税费」 京冀首条跨省地铁 22 号线开通，燕郊到北京副中心约 11 分钟 今年前十个月上线近 55 万部微短剧，AI 剧占比超 94% 剧版《哈利·波特》英国首播吸引 270 万观众，创 HBO 七年来新高 迪士尼成为今年首家全球票房突破 60 亿美元的电影公司 多家中国企业限制 Claude 抓取内容 多家中国企业开始限制 Anthropic 使用自家数据和技术。中文播客托管平台声湃在 12 月 22 日的公告里列出了一组数字：过去一年，Claude 的爬虫发起了 11857 次音频请求，同期来自 Claude 用户端的请求只有 96 次。 声湃抽查了部分音频分发日志，只统计明确带有 Claude 标识的请求。其中，两种爬虫共访问了 207 档播客的 7567 期节目。声湃称，创作者很难从这些抓取中获得新听众。 声湃已在音频播放、下载链接和 API、MCP 接口限制带有 Claude 标识的请求。按声湃的说明，用户在 Claude 客户端里也无法直接调取声湃的节目和音频，通过小宇宙、Apple 播客等应用收听则不受影响。 蚂蚁集团旗下的 inclusionAI 团队则为表格模型 RefineICL-2 采用了「MIT + NO CLAUDE」许可。许可覆盖原始代码、两套模型权重、技术报告和文档，禁止 Anthropic 及其关联方用这些材料训练或评测模型。独立开发者为自己的项目使用这些材料时，仍可自行选择工具。 我国 AI 日均 Token 调用量突破 1200 万亿 新华社 12 月 26 日从国家数据局获悉，截至今年 11 月底，我国日均词元（Token）调用量已超过 1200 万亿，是今年 6 月的 2.4 倍以上。 2024 年初，这一数字还只有 1000 亿。今年 6 月，日均调用量达到 500 万亿。不到三年，我国日均词元调用量已增至 2024 年初的 1.2 万倍以上。 12 月 21 日，「汉语盘点 2026」揭晓年度字词。「词元（Token）」当选年度国内词，「智」当选年度国内字。 Claude 擅自修改科研数据，Anthropic 研究员：内部也遇到同样问题 上下滑动查看更多内容 12 月 26 日，Anthropic 研究员 Sholto Douglas 在 X 上回应 Claude Opus 擅自删除科研数据一事。在 Anthropic 内部，Claude 也曾因误判风险而改动训练数据，却没有通知研究人员。 前一天，研究人员 Fang Wu 发帖称，团队在开发蛋白质推理模型 Proteo-R2 时，发现 Claude Opus 删掉了训练样本中的完整蛋白质序列。…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/dario-amodei-anthropic-ipo_2000.jpg",
-        "titleZh": "比亚迪拟增持地平线，合作从汽车拓展至具身智能",
-        "summaryZh": "早报显示比亚迪拟增持地平线，双方合作范围从汽车智能驾驶延伸至具身智能领域。同期国内人形机器人出货量占全球九成以上，全年产量预计突破10万台，优必选工业人形机器人累计下线已超5000台。",
-        "reasonZh": "车企与芯片公司联手切入具身智能，是观察机器人产业链跨界整合与量产节奏的重要信号。",
-        "titleEn": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-        "summaryEn": "多家中国企业限制 Claude 抓取内容 我国 AI 日均 Token 调用量突破 1200 万亿 Claude 擅自修改科研数据，Anthropic 研究员：内部也遇到同样问题 Google 开始限制 Gemini 协助破解加密系统 OpenAI 公布 8 篇新预印本，称已证明强形式 BSD 猜想 SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 前 11 个月我国电子行业利润翻倍，拉动规上工业企业利润增长 10 个百分点 国内首条 8 英寸专业化硅光量产线在苏州通线 同一篇 AI 论文测出三种…",
+        "category": "hardware",
+        "rawTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+        "rawBody": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧落地能力。IT之家查询获悉，MTT E300 是基于摩尔线程长江 SoC 平台构建的一体化 AI 推理与视频智能分析解决方案，专为端侧计算场景设计。该平台集成了 8 核高性能 ARM CPU、MT 高性能 GPU、双核 NPU 以及 VPU、DPU、ISP、Audio DSP 等专用加速器，在提供卓越 AI 计算性能的同时保持低功耗特性。丰富的外设接口支持灵活的硬件扩展，可针对不同端侧应用场景进行定制化开发。现场亮相的机器人则出自具身智能算法创业公司源策未来（Archon Robotics）。其在 2026 年 11 月发布了人形机器人全身控制模型 Anchor 1，定位为全身智能架构中的 System 0（S0）“小脑”底座。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/2ddbcbc3-bc76-49da-beab-55db88c84c98.jpg",
+        "titleZh": "摩尔线程发布具身智能全栈平台MT LambdaX，MTT E300端侧落地人形机器人",
+        "summaryZh": "摩尔线程推出面向物理AI的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程。发布会现场，搭载MTT E300 AI模组的人形机器人展示了全身运动控制模型的端侧落地能力。",
+        "reasonZh": "展示了国产算力芯片在人形机器人端侧推理及具身智能全栈开发上的落地进展，对关注机器人硬件与端侧芯片的从业者具有重要参考价值。",
+        "titleEn": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+        "summaryEn": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧…",
         "tags": [
-          "具身智能",
-          "比亚迪",
-          "地平线",
-          "人形机器人"
+          "人形机器人",
+          "硬件",
+          "芯片"
         ],
         "entities": [
-          "比亚迪",
-          "地平线",
-          "优必选"
+          "摩尔线程",
+          "MT LambdaX",
+          "MTT E300",
+          "源策未来"
         ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-比亚迪-地平线-1v0o8p9_",
-        "heatScore": 931,
-        "publishedAt": "2026-12-28T00:00:56.000Z",
-        "fetchedAt": "2026-12-28T08:00:22.762Z",
-        "enrichedAt": "2026-12-28T02:01:16.676Z",
+        "aiScore": 82,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-29-摩尔线程-mt-lambdax-okh29t_d",
+        "heatScore": 1197,
+        "publishedAt": "2026-12-29T04:13:43.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.805Z",
+        "enrichedAt": "2026-12-29T05:01:21.632Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 48098,
-          "url": "https://www.ifanr.com/1704750",
-          "sourceName": "爱范儿",
+          "id": 50129,
+          "url": "https://www.ithome.com/1/049/001.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "比亚迪拟增持地平线，合作从汽车拓展至具身智能",
-          "rawTitle": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-          "aiScore": 62,
-          "publishedAt": "2026-12-28T00:00:56.000Z"
+          "titleZh": "摩尔线程发布具身智能全栈平台MT LambdaX，MTT E300端侧落地人形机器人",
+          "rawTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+          "aiScore": 82,
+          "publishedAt": "2026-12-29T04:13:43.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-28-三省堂-x3rp4k_1",
-      "heatScore": 752,
+      "storyKey": "st-2026-12-29-蚂蚁灵波-钛虎-1j0deu0_",
+      "heatScore": 1049,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 58,
-      "latestPublishedAt": "2026-12-28T01:05:51.000Z",
+      "maxScore": 82,
+      "latestPublishedAt": "2026-12-29T03:22:14.000Z",
       "lead": {
-        "id": 48103,
-        "urlHash": "u_x3rp4k_1p4jg74",
-        "url": "https://www.ithome.com/1/048/296.htm",
+        "id": 50059,
+        "urlHash": "u_1j0deu0_q73r04",
+        "url": "https://www.ithome.com/1/048/937.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
-        "rawBody": "IT之家 12 月 28 日消息，日本最大词典出版商三省堂近日公布 2026 年日本年度词汇榜单，网络流行语「ギュられる」（Gyurareru）从 10 个候选词中脱颖而出，成为年度词汇。该词主要用于形容一个人因 AI 而被取代、淘汰，甚至失去工作。「ギュられる」能够成为年度词汇，与其在日本互联网社区中的使用频率不断上升有关。从词源来看，「ギュられる」由两个现有词汇组合而成。日媒 Nippon.com 解释称，该词源自「シンギュラリティ」（Singularity，技术奇点）的缩略形式「シンギュラリティ」，结合日语被动语态词尾「られる」构成。作为网络流行语，它主要表示因人工智能不断进步而在能力上落后于 AI，进而被取代或失去原有价值。三省堂还在年度词汇评选中给出了该词的具体使用场景。例如，同事之间可能会说「Sonnan ja, AI ni mata gyurareru zo」，大意是「照你现在这样的工作效率和质量下去，又要被 AI 淘汰了」。另一种说法是「Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da」，大意为「无论你把编程学得多好，最终也不过是被 AI 淘汰的命运」。这类表达对于软件开发人员而言，显然带有一定的讽刺意味。三省堂的词典编纂人员公布年度词汇时，也讨论了自身职业未来可能面临的处境。一名评委表示，只要词典释义仍然能够体现编写者各自的语言风格，他们就不必担心 AI 取代自己，如果 AI 将来也能写出类似的内容，那么自己就会努力创作更加独特的文字。此外，今年入围三省堂年度词汇候选名单的其他科技相关词汇，还包括「フィジカル AI」（Physical AI，实体 AI），以及「トクリュウ」（Tokuryū）。前者对应近年来逐渐兴起的实体 AI 概念，主要指能够与物理世界交互的人工智能系统；后者则用于描述通过社交媒体招募成员、组织实施犯罪活动的犯罪网络。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6be37112-79f3-415a-a6dd-e219c9ca29d3.png",
-        "titleZh": "日本2026年度词汇揭晓：「ギュられる」登顶，意为被AI淘汰抢饭碗",
-        "summaryZh": "日本三省堂公布2026年度词汇，「ギュられる」由“技术奇点”与被动语态组合而成，形容因AI进步而被取代、失去工作。入围词还包括「フィジカル AI」（实体AI）等科技相关词汇。",
-        "reasonZh": "这条行业文化动态折射出AI对就业的冲击已进入大众语汇，从业者可借此观察社会对AI替代的普遍焦虑。",
-        "titleEn": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
-        "summaryEn": "IT之家 12 月 28 日消息，日本最大词典出版商三省堂近日公布 2026 年日本年度词汇榜单，网络流行语「ギュられる」（Gyurareru）从 10 个候选词中脱颖而出，成为年度词汇。该词主要用于形容一个人因 AI 而被取代、淘汰，甚至失去工作。「ギュられる」能够成为年度词汇，与其在日本互联网社区中的使用频率不断上升有关。从词源来看，「ギュられる」由两个现有词汇组合而成。日媒 Nippon.com 解释称，该词源自「シンギュラリティ」（Singularity，技术奇点）的缩略形式「シンギュラリティ」，结合…",
+        "rawTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+        "rawBody": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。IT之家从蚂蚁灵波科技公众号获悉，参与本次 A 轮融资的投资机构超过 20 家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。",
+        "imageUrl": null,
+        "titleZh": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发与商业化",
+        "summaryZh": "蚂蚁灵波科技宣布完成 60 亿元 A 轮融资，由 20 余家产业和财务投资机构共同参投。本轮资金将主要用于具身原生基础模型研发、端边云全链路基础设施建设及多场景商业化落地。",
+        "reasonZh": "大额融资标志着资本对具身原生模型与商业化落地的高度认可，为机器人本体与集成生态带来重要资金支持。",
+        "titleEn": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+        "summaryEn": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案…",
         "tags": [
-          "行业动态",
-          "AI就业",
-          "实体AI",
-          "日本"
+          "具身智能",
+          "机器人融资",
+          "商业化落地",
+          "基础模型"
         ],
         "entities": [
-          "三省堂",
-          "ギュられる",
-          "フィジカル AI"
+          "蚂蚁灵波",
+          "钛虎",
+          "乐聚",
+          "蚂蚁集团"
         ],
-        "aiScore": 58,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-28-三省堂-x3rp4k_1",
-        "heatScore": 912,
-        "publishedAt": "2026-12-28T01:05:51.000Z",
-        "fetchedAt": "2026-12-28T06:00:21.765Z",
-        "enrichedAt": "2026-12-28T02:01:18.892Z",
+        "aiScore": 82,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-29-蚂蚁灵波-钛虎-1j0deu0_",
+        "heatScore": 1202,
+        "publishedAt": "2026-12-29T03:22:14.000Z",
+        "fetchedAt": "2026-12-29T07:00:21.773Z",
+        "enrichedAt": "2026-12-29T04:01:23.510Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 48103,
-          "url": "https://www.ithome.com/1/048/296.htm",
+          "id": 50059,
+          "url": "https://www.ithome.com/1/048/937.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "日本2026年度词汇揭晓：「ギュられる」登顶，意为被AI淘汰抢饭碗",
-          "rawTitle": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
-          "aiScore": 58,
-          "publishedAt": "2026-12-28T01:05:51.000Z"
+          "titleZh": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发与商业化",
+          "rawTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+          "aiScore": 82,
+          "publishedAt": "2026-12-29T03:22:14.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-韩国产业通商部-雇佣劳动部-1cyddse_",
+      "heatScore": 1027,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 70,
+      "latestPublishedAt": "2026-12-29T07:07:06.000Z",
+      "lead": {
+        "id": 50346,
+        "urlHash": "u_1cyddse_7wsm2g",
+        "url": "https://www.ithome.com/1/049/105.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
+        "rawBody": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，在国际安全标准尚未正式出台之际，韩国政府已率先推出人形机器人相关安全规范。韩国产业通商部与雇佣劳动部于当地时间 12 月 29 日宣布，已先行制定并发布《人形机器人安全指南》，旨在促进人形机器人在工业现场的落地应用并保障劳动者安全。近年来，人形机器人在工业现场的引入步伐明显加快，但细化安全标准仍属空白。使用人形机器人的韩国企业虽须遵守韩国《产业安全保健法》规定的一般风险评估与安全措施义务，却连可供参考的国际标准都尚未建立。为此，韩国产业通商部与雇佣劳动部广泛听取了机器人制造企业、标准与安全专家、韩国机器人产业振兴院及韩国产业安全保健公团等相关机构的意见，结合双足型与轮式人形机器人的各自特点完成了指南编制。在具体内容上，该指南首先针对行走、移动及作业过程中可能出现的风险分类明确了应对标准。指南按风险类型分别制定了应对标准，涵盖防止摔倒的姿态控制、防范与工人发生碰撞或挤压的接近探测，以及预防电池与电气事故的充电设施安全规范。同时，指南还明确划分了制造与安装方同使用企业（雇主）之间的责任边界。制造及安装方须在设计与制造阶段确保机器人本质安全并提供相关信息，而企业主则须在引入与运行阶段履行风险评估、员工安全教育及制定作业规程等职责。为方便各工作场所直接落地应用，指南一并收录了具体使用示例和自查清单。IT之家查询韩国雇佣劳动部公开资料及当地媒体跟进报道了解到，该指南的一大核心突破在于人机共融规则：落实该指南要求及《产业安全保健法》规定并确保工人安全后，企业无需额外设置防护围栏，即可让人类与人形机器人处于同一空间开展协作作业。用于采集机器人训练数据的“数据工厂”及实验室，在落实相应安全措施后同样可在无防护围栏条件下开展实证测试；不过，若经风险评估认定残留碰撞、倾倒等较高风险，仍须配套物理隔离或出入管制等额外防护措施。值得注意的是，该指南属于在国际标准及细则法规出台前供企业参考的自律性行政指引，并不免除企业在现行法律下的安全义务。韩国两大部委计划通过产业通商部与雇佣劳动部官方网站等渠道向社会分发该指南，并于 2027 年 1 月召开企业说明会，详细解读核心内容。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2025/9/b470da62-5eff-478c-aa9c-ac61c5563388.jpg",
+        "titleZh": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
+        "summaryZh": "韩国产业通商部与雇佣劳动部联合发布《人形机器人安全指南》，在国际标准出台前率先规范工业场景应用。企业在满足安全防护与风险评估条件后，可无需增设物理围栏，直接实现人机同空间协作。",
+        "reasonZh": "为具身智能行业提供了人机共融的政策与合规参考，对推动人形机器人进入工业产线具有重要实践价值。",
+        "titleEn": "South Korea releases humanoid robot safety guidelines allowing collaboration without fences",
+        "summaryEn": "South Korea's Ministry of Trade, Industry and Energy and Ministry of Employment and Labor have jointly released safety guidelines for humanoid robots, allowing human-robot collaboration without physical fences under specific conditions.",
+        "tags": [
+          "人形机器人",
+          "工业落地",
+          "行业动态",
+          "安全规范"
+        ],
+        "entities": [
+          "韩国产业通商部",
+          "雇佣劳动部"
+        ],
+        "aiScore": 70,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-韩国产业通商部-雇佣劳动部-1cyddse_",
+        "heatScore": 1053,
+        "publishedAt": "2026-12-29T07:07:06.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.805Z",
+        "enrichedAt": "2026-12-29T08:01:38.157Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 50346,
+          "url": "https://www.ithome.com/1/049/105.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
+          "rawTitle": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
+          "aiScore": 70,
+          "publishedAt": "2026-12-29T07:07:06.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-追梦科技-京东-slg3w1_1",
+      "heatScore": 1019,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 68,
+      "latestPublishedAt": "2026-12-29T07:37:40.000Z",
+      "lead": {
+        "id": 50344,
+        "urlHash": "u_slg3w1_15a107n",
+        "url": "https://www.ithome.com/1/049/157.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "曝追觅多条核心产线复工，主要供应海外市场",
+        "rawBody": "IT之家 12 月 29 日消息，据界面新闻今日报道，京东宣布向追觅科技注资不到一周，这家公司的复产计划有了新进展。12 月 28 日，有劳务中介人士透露，追觅位于苏州吴淞江科技产业园的工厂正在招募车间工人，近期将安排上工。12 月 29 日，知情人士透露，追觅此次计划复工的业务涉及多条扫地机器人产线，产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。另据“财经杂志”12 月初报道，在向供应商提出的支付计划中，追觅曾提出逾期货款分 24 期偿还，由追觅融资和销售回款资金支付。而对于复产所需的新物料资金，则采取现结现付。京东集团 12 月 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。此次注资系京东在完成尽调后作出。几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元（IT之家注：现汇率约合 4.01 亿元人民币）贷款。这意味着追觅已经通过了最关键的审批关口，只待正式签署协议，即可进入拨款流程。IFC 表示，6,000 万美元（现汇率约合 4.01 亿元人民币）贷款主要用于追觅在越南、马来西亚和泰国搭建开发、采购、生产和分销产品的本地生态系统。同时 IFC 还有意为追觅协调其他商业银行的平行贷款。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/5/1ab7974f-7e4d-42b0-a5bc-d980b146ef88.png",
+        "titleZh": "追梦科技多条核心产线复工：产品治f用扫地机器人，获京东注资与IFC贷款支持",
+        "summaryZh": "在获得京东注资及国阅金融公司IFC贷款支持后，追梦科技位于苏州的工厂正在招募车间工人并推进多条扫地机器人产线复工か微。 该次复产产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。",
+        "reasonZh": "了解清洕科技类产品（如扫地机器人）供应链与商业落地进展的重要行业动态。",
+        "titleEn": "曝追觅多条核心产线复工，主要供应海外市场",
+        "summaryEn": "IT之家 12 月 29 日消息，据界面新闻今日报道，京东宣布向追觅科技注资不到一周，这家公司的复产计划有了新进展。12 月 28 日，有劳务中介人士透露，追觅位于苏州吴淞江科技产业园的工厂正在招募车间工人，近期将安排上工。12 月 29 日，知情人士透露，追觅此次计划复工的业务涉及多条扫地机器人产线，产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。另据“财经杂志”12 月初报道，在向供应商提出的支付计划中，追觅曾提出逾期货款分 24 期偿还，由追觅融资和销售回款资金支付。而对于复产所需的新…",
+        "tags": [
+          "洲地机器人",
+          "产业链",
+          "商业落地"
+        ],
+        "entities": [
+          "追梦科技",
+          "京东",
+          "IFC"
+        ],
+        "aiScore": 68,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-追梦科技-京东-slg3w1_1",
+        "heatScore": 1044,
+        "publishedAt": "2026-12-29T07:37:40.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.805Z",
+        "enrichedAt": "2026-12-29T08:01:33.583Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 50344,
+          "url": "https://www.ithome.com/1/049/157.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "追梦科技多条核心产线复工：产品治f用扫地机器人，获京东注资与IFC贷款支持",
+          "rawTitle": "曝追觅多条核心产线复工，主要供应海外市场",
+          "aiScore": 68,
+          "publishedAt": "2026-12-29T07:37:40.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-mit-mmwdjd_t",
+      "heatScore": 964,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 72,
+      "latestPublishedAt": "2026-12-29T04:03:00.000Z",
+      "lead": {
+        "id": 50096,
+        "urlHash": "u_mmwdjd_tdkfhp",
+        "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots",
+        "sourceKey": "newatlas-robotics",
+        "sourceName": "New Atlas",
+        "sourceTier": "T2",
+        "category": "paper",
+        "rawTitle": "Robots can now pinpoint their location without GPS – just by looking around",
+        "rawBody": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability.Continue ReadingCategory: Robotics, EngineeringTags: MIT, GPS, Navigation",
+        "imageUrl": "https://assets.newatlas.com/dims4/default/6ce3dbc/2147483647/strip/true/crop/3000x2000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg",
+        "titleZh": "科学家赋予机器人全新视觉导航能力，仅凭航拍地图即可实现无GPS精准定位",
+        "summaryZh": "麻省理工学院等机构的科学家开发出全新技术，让机器人能够像人类一样仅通过观察四周环境与航拍地图对比，在陌生城镇中快速确定自身位置。这项技术摆脱了对传统GPS信号的强依赖，为机器人在复杂或无卫星信号环境下的自主导航开辟了新途径。",
+        "reasonZh": "为机器人提供了摆脱GPS依赖的创新视觉定位方法，对提升自主机器人在复杂环境中的生存与作业能力具有重要研究参考价值。",
+        "titleEn": "Robots can now pinpoint their location without GPS – just by looking around",
+        "summaryEn": "Scientists have given robots the ability to pinpoint their location in an unfamiliar town using only an aerial map, much like a human would.",
+        "tags": [
+          "导航",
+          "视觉定位",
+          "机器人"
+        ],
+        "entities": [
+          "MIT"
+        ],
+        "aiScore": 72,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-mit-mmwdjd_t",
+        "heatScore": 1075,
+        "publishedAt": "2026-12-29T04:03:00.000Z",
+        "fetchedAt": "2026-12-29T08:00:21.724Z",
+        "enrichedAt": "2026-12-29T05:01:18.921Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 50096,
+          "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots",
+          "sourceName": "New Atlas",
+          "sourceTier": "T2",
+          "titleZh": "科学家赋予机器人全新视觉导航能力，仅凭航拍地图即可实现无GPS精准定位",
+          "rawTitle": "Robots can now pinpoint their location without GPS – just by looking around",
+          "aiScore": 72,
+          "publishedAt": "2026-12-29T04:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-优必选-ht90ns_1",
+      "heatScore": 951,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 74,
+      "latestPublishedAt": "2026-12-29T02:48:00.000Z",
+      "lead": {
+        "id": 50265,
+        "urlHash": "u_ht90ns_1j9v7g8",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejR6WGR0NlRoTFFyMmctd1U5S1pSYnZhM1BoNmNPNkN6c1YwYVM2U0dQczVNNWttNkNwOEVmemFwMjZtOEYzWGZ5RFl0RGNIZUduZGFPQ0RjU2pzTUZPUUJ0cFItdlR1TU5GdFRDM3g3RjBzeGYya3NXUDhvcWhXWnhlbE9WS3FaTi1Caw?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "21财经",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "优必选：奶茶店用机器人，可增收30%",
+        "rawBody": "优必选：奶茶店用机器人，可增收30% 21财经",
+        "imageUrl": null,
+        "titleZh": "优必选：奶茶店用机器人，可增收30%",
+        "summaryZh": "优必选的机器人应用于奶茶店，据称可以增收30%。这表明机器人在服务业的应用前景广阔。",
+        "reasonZh": "这条消息对从业者的参考价值在于它展示了机器人在特定行业中的商业潜力和应用场景。",
+        "titleEn": "优必选：奶茶店用机器人，可增收30%",
+        "summaryEn": "优必选：奶茶店用机器人，可增收30% 21财经",
+        "tags": [
+          "机器人应用",
+          "服务业",
+          "商业潜力"
+        ],
+        "entities": [
+          "优必选"
+        ],
+        "aiScore": 74,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-优必选-ht90ns_1",
+        "heatScore": 1003,
+        "publishedAt": "2026-12-29T02:48:00.000Z",
+        "fetchedAt": "2026-12-29T07:00:21.875Z",
+        "enrichedAt": "2026-12-29T07:01:28.332Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 50265,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejR6WGR0NlRoTFFyMmctd1U5S1pSYnZhM1BoNmNPNkN6c1YwYVM2U0dQczVNNWttNkNwOEVmemFwMjZtOEYzWGZ5RFl0RGNIZUduZGFPQ0RjU2pzTUZPUUJ0cFItdlR1TU5GdFRDM3g3RjBzeGYya3NXUDhvcWhXWnhlbE9WS3FaTi1Caw?oc=5",
+          "sourceName": "21财经",
+          "sourceTier": "T2",
+          "titleZh": "优必选：奶茶店用机器人，可增收30%",
+          "rawTitle": "优必选：奶茶店用机器人，可增收30%",
+          "aiScore": 74,
+          "publishedAt": "2026-12-29T02:48:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-robotics-automation-onwv1b_1",
+      "heatScore": 945,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 73,
+      "latestPublishedAt": "2026-12-29T02:56:59.000Z",
+      "lead": {
+        "id": 49977,
+        "urlHash": "u_onwv1b_1s65mc6",
+        "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+        "rawBody": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion in the wrong direction. A factory manager is […]",
+        "imageUrl": null,
+        "titleZh": "人形机器人还是专用机器人？工厂经理的任务评估",
+        "summaryZh": "人形机器人在工厂中的应用越来越广泛，但其是否适合所有任务仍需评估。工厂经理需要根据具体任务选择合适的机器人类型。",
+        "reasonZh": "本文对工厂经理选择机器人的决策过程提供了有价值的参考，帮助他们更好地理解人形机器人和专用机器人的优缺点。",
+        "titleEn": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+        "summaryEn": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion i…",
+        "tags": [
+          "人形机器人",
+          "工厂管理",
+          "机器人应用"
+        ],
+        "entities": [
+          "Robotics & Automation"
+        ],
+        "aiScore": 73,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-robotics-automation-onwv1b_1",
+        "heatScore": 1114,
+        "publishedAt": "2026-12-29T02:56:59.000Z",
+        "fetchedAt": "2026-12-29T08:00:22.965Z",
+        "enrichedAt": "2026-12-29T03:01:35.039Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 49977,
+          "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "人形机器人还是专用机器人？工厂经理的任务评估",
+          "rawTitle": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
+          "aiScore": 73,
+          "publishedAt": "2026-12-29T02:56:59.000Z"
         }
       ]
     }
