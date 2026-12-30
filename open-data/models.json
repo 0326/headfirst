@@ -1,7 +1,295 @@
 {
   "license": "CC-BY-4.0",
-  "count": 203,
+  "count": 204,
   "models": [
+    {
+      "slug": "roboarena-apricot",
+      "name": "Apricot",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Apricot",
+        "evaluations": 63
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-redroid-0-0",
+      "name": "ReDROID-0.0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "ReDROID-0.0",
+        "evaluations": 6
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-allenai-molmoact2-droid",
+      "name": "allenai/MolmoAct2-DROID",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "allenai/MolmoAct2-DROID",
+        "evaluations": 5
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-195k-temp1p0",
+      "name": "floppy_bagel_195k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_195k_temp1p0",
+        "evaluations": 8
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-g0-5-droid-ar",
+      "name": "G0.5-Droid-AR",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "G0.5-Droid-AR",
+        "evaluations": 45
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-525k-temp1p0",
+      "name": "floppy_bagel_525k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_525k_temp1p0",
+        "evaluations": 33
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-vq-droid",
+      "name": "paligemma_vq_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_vq_droid",
+        "evaluations": 952
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-diffusion-droid",
+      "name": "paligemma_diffusion_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_diffusion_droid",
+        "evaluations": 949
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-fast-specialist-droid",
+      "name": "paligemma_fast_specialist_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_fast_specialist_droid",
+        "evaluations": 1057
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-fast-droid",
+      "name": "paligemma_fast_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_fast_droid",
+        "evaluations": 1062
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-dam",
+      "name": "dam",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "dam",
+        "evaluations": 60
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-pi05-tta",
+      "name": "pi05_TTA",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "pi05_TTA",
+        "evaluations": 9
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-norm-droid",
+      "name": "paligemma_norm_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_norm_droid",
+        "evaluations": 28
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-420k",
+      "name": "floppy_bagel_420k",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_420k",
+        "evaluations": 29
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-285k-temp1p0",
+      "name": "floppy_bagel_285k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_285k_temp1p0",
+        "evaluations": 12
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-floppy-bagel-90k-temp1p0",
+      "name": "floppy_bagel_90k_temp1p0",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "floppy_bagel_90k_temp1p0",
+        "evaluations": 10
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-phoenix",
+      "name": "Phoenix",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Phoenix",
+        "evaluations": 8
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "roboarena-paligemma-binning-droid",
+      "name": "paligemma_binning_droid",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "paligemma_binning_droid",
+        "evaluations": 629
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "pi05",
+      "name": "π0.5",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2504.16054",
+      "specs": {
+        "policy": "pi05_droid",
+        "evaluations": 745
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "pi0",
+      "name": "π0",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2410.24164",
+      "specs": {
+        "policy": "pi0_droid",
+        "evaluations": 1120
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "spirit-v16",
+      "name": "Spirit v1.6",
+      "family": "Spirit",
+      "org": "Spirit AI",
+      "paperArxivId": null,
+      "specs": {
+        "policy": "j2-vla",
+        "evaluations": 25
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "dreamzero",
+      "name": "DreamZero",
+      "family": null,
+      "org": null,
+      "paperArxivId": null,
+      "specs": {
+        "policy": "dreaming_zebra",
+        "evaluations": 190
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "cosmos3-nano-policy",
+      "name": "Cosmos3-Nano-Policy",
+      "family": "Cosmos",
+      "org": "NVIDIA",
+      "paperArxivId": null,
+      "specs": {
+        "policy": "Cosmos3-Nano-Policy",
+        "evaluations": 2
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
+    {
+      "slug": "pi0-fast",
+      "name": "π0-FAST",
+      "family": "pi",
+      "org": "Physical Intelligence",
+      "paperArxivId": "2501.09747",
+      "specs": {
+        "policy": "pi0_fast_droid",
+        "evaluations": 941
+      },
+      "updatedAt": "2026-12-30T05:55:41.586800Z"
+    },
     {
       "slug": "robochallenge-robotera-era0",
       "name": "Era0",
@@ -147,36 +435,12 @@
       "updatedAt": "2026-12-29T06:01:25.774Z"
     },
     {
-      "slug": "pi05",
-      "name": "π0.5",
-      "family": "pi",
-      "org": "Physical Intelligence",
-      "paperArxivId": "2504.16054",
-      "specs": {
-        "policy": "pi05_droid",
-        "evaluations": 745
-      },
-      "updatedAt": "2026-12-29T06:01:25.774Z"
-    },
-    {
       "slug": "spirit-v15",
       "name": "Spirit v1.5",
       "family": "Spirit",
       "org": "Spirit AI",
       "paperArxivId": null,
       "specs": {},
-      "updatedAt": "2026-12-29T06:01:25.774Z"
-    },
-    {
-      "slug": "pi0",
-      "name": "π0",
-      "family": "pi",
-      "org": "Physical Intelligence",
-      "paperArxivId": "2410.24164",
-      "specs": {
-        "policy": "pi0_droid",
-        "evaluations": 1120
-      },
       "updatedAt": "2026-12-29T06:01:25.774Z"
     },
     {
@@ -207,268 +471,15 @@
       "updatedAt": "2026-12-29T06:01:25.774Z"
     },
     {
-      "slug": "roboarena-apricot",
-      "name": "Apricot",
+      "slug": "regicl",
+      "name": "regicl",
       "family": null,
       "org": null,
-      "paperArxivId": null,
+      "paperArxivId": "2612.46574",
       "specs": {
-        "policy": "Apricot",
-        "evaluations": 63
+        "source": "https://arxiv.org/abs/2612.46574"
       },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-redroid-0-0",
-      "name": "ReDROID-0.0",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "ReDROID-0.0",
-        "evaluations": 6
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-allenai-molmoact2-droid",
-      "name": "allenai/MolmoAct2-DROID",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "allenai/MolmoAct2-DROID",
-        "evaluations": 5
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-floppy-bagel-195k-temp1p0",
-      "name": "floppy_bagel_195k_temp1p0",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "floppy_bagel_195k_temp1p0",
-        "evaluations": 8
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-g0-5-droid-ar",
-      "name": "G0.5-Droid-AR",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "G0.5-Droid-AR",
-        "evaluations": 45
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-floppy-bagel-525k-temp1p0",
-      "name": "floppy_bagel_525k_temp1p0",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "floppy_bagel_525k_temp1p0",
-        "evaluations": 33
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-vq-droid",
-      "name": "paligemma_vq_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_vq_droid",
-        "evaluations": 952
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-diffusion-droid",
-      "name": "paligemma_diffusion_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_diffusion_droid",
-        "evaluations": 949
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-fast-specialist-droid",
-      "name": "paligemma_fast_specialist_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_fast_specialist_droid",
-        "evaluations": 1057
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-fast-droid",
-      "name": "paligemma_fast_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_fast_droid",
-        "evaluations": 1062
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-dam",
-      "name": "dam",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "dam",
-        "evaluations": 60
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-pi05-tta",
-      "name": "pi05_TTA",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "pi05_TTA",
-        "evaluations": 9
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-norm-droid",
-      "name": "paligemma_norm_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_norm_droid",
-        "evaluations": 28
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-floppy-bagel-420k",
-      "name": "floppy_bagel_420k",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "floppy_bagel_420k",
-        "evaluations": 29
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-floppy-bagel-285k-temp1p0",
-      "name": "floppy_bagel_285k_temp1p0",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "floppy_bagel_285k_temp1p0",
-        "evaluations": 12
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-floppy-bagel-90k-temp1p0",
-      "name": "floppy_bagel_90k_temp1p0",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "floppy_bagel_90k_temp1p0",
-        "evaluations": 10
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-phoenix",
-      "name": "Phoenix",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "Phoenix",
-        "evaluations": 8
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "roboarena-paligemma-binning-droid",
-      "name": "paligemma_binning_droid",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "paligemma_binning_droid",
-        "evaluations": 629
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "spirit-v16",
-      "name": "Spirit v1.6",
-      "family": "Spirit",
-      "org": "Spirit AI",
-      "paperArxivId": null,
-      "specs": {
-        "policy": "j2-vla",
-        "evaluations": 25
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "dreamzero",
-      "name": "DreamZero",
-      "family": null,
-      "org": null,
-      "paperArxivId": null,
-      "specs": {
-        "policy": "dreaming_zebra",
-        "evaluations": 190
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "cosmos3-nano-policy",
-      "name": "Cosmos3-Nano-Policy",
-      "family": "Cosmos",
-      "org": "NVIDIA",
-      "paperArxivId": null,
-      "specs": {
-        "policy": "Cosmos3-Nano-Policy",
-        "evaluations": 2
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
-    },
-    {
-      "slug": "pi0-fast",
-      "name": "π0-FAST",
-      "family": "pi",
-      "org": "Physical Intelligence",
-      "paperArxivId": "2501.09747",
-      "specs": {
-        "policy": "pi0_fast_droid",
-        "evaluations": 941
-      },
-      "updatedAt": "2026-12-29T05:53:12.611116Z"
+      "updatedAt": "2026-12-29"
     },
     {
       "slug": "w-wam",

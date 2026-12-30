@@ -2,558 +2,583 @@
   "count": 10,
   "stories": [
     {
-      "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
-      "heatScore": 1252,
+      "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
+      "heatScore": 1176,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 90,
-      "latestPublishedAt": "2026-12-29T07:01:19.000Z",
-      "lead": {
-        "id": 50347,
-        "urlHash": "u_4kctsb_3z94tb",
-        "url": "https://www.ithome.com/1/049/102.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "firsthand",
-        "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-        "rawBody": "IT之家 12 月 29 日消息，智元超拟人高阶智能机器人 NORA 今日正式发布，概念版首次亮相，商用版预计 2027 年推出。智元合伙人、高级副总裁王闯介绍，NORA 拥有普通机器人两倍的关节数量和自由度，但身形和体重比普通机器人更轻盈、更拟人。NORA 身高 174cm，体重 49kg，可以穿上类似人穿的衣服，配备 21 自由度灵巧手；NORA 已经学会了 30 多个舞种，包括芭蕾、华尔兹、民族舞等。NORA 拥有 29 脸部自由度，搭配超 40 组超拟人面部肌群，可以做出超 30 种微表情，响应时间小于 200ms。语音交互方面，NORA 搭载分布式拾音架构，拥有 20 麦 720° 融合听觉，中文唤醒率可达 99.33%。NORA 还首发搭载 WITA-Omni 全模态端到端交互大模型，支持个性化记忆、多模态情感表达。为了实现纤细、优雅、矫健兼得，NORA 团队首创了超拟人关节系统，还首创双旋并联“芭蕾腰”，腰部拥有 5 自由度，可以实现下腰等舞蹈动作。NORA 的腿部拥有 6 自由度，可以实现舞蹈、武打动作等；缩小的腿围也方便穿上更拟人化的衣服。NORA 配备镁铝合金骨架 + 微米级晶格柔性肌肉 + 硅基柔性皮肤，支持全场景自主补能。IT之家从发布会获悉，NORA 已在广东珠海举行了首次见面会，还将于明年 2 月现身上海、四川成都。智元官方演示了 NORA 的几个应用场景，包括代言、主持、导购、导览等。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9b99d7dc-4d57-45ed-9b22-0b42422541db.jpg",
-        "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
-        "summaryZh": "智元正式发布超拟人高阶曺能机器人 NORA 概念版，商用版预计 2027 年推出。该机器人拥有两倍于普通机器人的关节数与自由度，首发搭载 WITA-Omni 全模态端到端交互大模型。",
-        "reasonZh": "作为头部人形机器人厂商的重磅一手发布，NORA 在仿生花样、苞蓝腰与微表情交互上具有高度的行业参考价值。",
-        "titleEn": "智元首发超拟人高阶智能机器人 NORA",
-        "summaryEn": "Zhipu or Zhiyuan released NORA.",
-        "tags": [
-          "人形机器人",
-          "一手发布",
-          "灵巧手",
-          "大模型"
-        ],
-        "entities": [
-          "智元",
-          "NORA"
-        ],
-        "aiScore": 90,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
-        "heatScore": 1284,
-        "publishedAt": "2026-12-29T07:01:19.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.805Z",
-        "enrichedAt": "2026-12-29T08:01:43.226Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50347,
-          "url": "https://www.ithome.com/1/049/102.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
-          "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-          "aiScore": 90,
-          "publishedAt": "2026-12-29T07:01:19.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-28-宇树科技-unitree-dex5-s-1izssp7_",
-      "heatScore": 1193,
-      "sourceCount": 2,
-      "t1Count": 0,
       "maxScore": 85,
-      "latestPublishedAt": "2026-12-29T00:41:46.000Z",
+      "latestPublishedAt": "2026-12-30T06:18:54.000Z",
       "lead": {
-        "id": 48760,
-        "urlHash": "u_1izssp7_yzjz63",
-        "url": "https://www.ithome.com/1/048/648.htm",
+        "id": 52067,
+        "urlHash": "u_18ak26j_9op80z",
+        "url": "https://www.ithome.com/1/049/685.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
-        "rawBody": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取；视觉遥操零穿戴，普通相机即可实时驱动 22 个自由度，换人换设备快速校准，精准还原精细捏合。据介绍，Unitree Dex5-S Pen Spin 旨在为用户提供一个灵巧操作的学习与验证平台。它基于 SuperMimic，将一个可微的世界模型从 GPU 并行的仿真环境采样轨迹中学预测运动以及手与笔之间的接触，进而用于策略优化，让灵巧手模仿人类动作学会转笔。转笔时，机械手关节峰值速度 7.02rad/s（402°/s）。Unitree Dex5-S 视觉遥操系统则摆脱了传统遥操的动捕手套与繁琐线缆。不需要专用光学动捕设备，一台普通 RGB 相机即可对手进行实时遥控。系统在单目彩色画面下可实时捕捉人手 3D 姿态，跟手流畅（可达 30fps）。搭载面向灵巧手优化的自适应对指重定向引擎，不仅可流畅完成张开、握拳等手势。还能精准还原精细捏合等动作，真正发挥灵巧手的 22 个自由度。IT之家附相关开源链接：https://github.com/unitreerobotics/unitree_dex5s_pen_spinhttps://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/ee4c06a1-9f7e-47be-9aba-2e90ad20c261.jpg?x-bce-process=image/format,f_auto",
-        "titleZh": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
-        "summaryZh": "宇树科技宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能，基于 SuperMimic 的可微世界模型和强化学习，实现灵巧手模仿人类动作学会转笔和视觉遥控。",
-        "reasonZh": "这条消息对从业者的实际参考价值较高，因为它涉及到全开源的新技能和技术细节，能够为相关研究和开发提供参考和借鉴。",
-        "titleEn": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
-        "summaryEn": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取；视觉遥操零穿戴，普通相机即可实时驱动 22 个自由度，换人换设备快速校准，精准还原精细捏合。据介绍，Unitree Dex5-S Pen Spin 旨在为用户提供一个灵巧操作的学习与验证平台。…",
+        "category": "model",
+        "rawTitle": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
+        "rawBody": "IT之家 12 月 30 日消息，小米官方今日官宣发布国内首个“真实场景开箱即用”的具身模型 Xiaomi-Robotics-2。Xiaomi-Robotics-2 宣称在开放场景开箱即用、复杂新任务低成本适配以及真实场景长时间自主作业三个方面实现了重要突破。一个模型，一套权重，200+ 开放任务在训练中从未见过的环境里，仅凭自然语言指令，Xiaomi-Robotics-2 就能完成超过 200 个开放任务，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。仅凭自然语言指令，机器人就能从 3D 打印机中取物、推小推车、打开水龙头、为人梳头，还能使用热水壶、用拖把拖地、取快递。为了更全面地评估 Xiaomi-Robotics-2 在开放场景下的操作能力，小米选取了 48 项开放任务进行定量评测，涵盖物体移位（Relocation）、位置对齐（Alignment）、姿态调整（Reorientation）、关节机构操作（Articulation）、物体形状调整（Reshaping）和工具使用（Tool Use）六个维度。评测结果显示，Xiaomi-Robotics-2 在这些开放任务上的平均任务进度达到 78.1%，任务成功率达到 54.2%。仅需五分之一的微调数据，达到上一代模型的表现在六项复杂操作任务上，平均每项任务使用不足 2 小时的微调数据，Xiaomi-Robotics-2 的平均成功率超过同等数据量下最优基线模型的两倍，与使用 5 倍数据的 Xiaomi-Robotics-1 和 π0.5 持平。小米选取了六项复杂操作任务进行对比评测，分别是纸盒关闭、衣服翻面、手机装盒、电饭锅盛米、垃圾清理和工具箱装箱。给衣服翻面时，布料的形状会随着双臂的动作不断变化。把手机装进包装盒时，细微的位置和角度偏差就可能影响装配。清理垃圾、整理工具箱则需要连续完成多个步骤，每一步的结果都会影响下一步操作。各模型分别使用全量数据和其中的 20% 进行微调。两组实验中，平均每项任务的示范数据时长分别不足 10 小时和 2 小时。在两种设置下，Xiaomi-Robotics-2 在六项任务上的平均成功率均超过所有参评基线模型。当微调数据量降到 20% 时，Xiaomi-Robotics-2 的平均成功率仍超过同等数据量下最优基线模型的两倍。只用五分之一的微调数据，Xiaomi-Robotics-2 就达到了 Xiaomi-Robotics-1 和 π0.5 使用全量数据时的表现。连续自主作业 20 小时，完成 3,294 个料箱折叠在小米汽车超级工厂的拆料箱工位上，Xiaomi-Robotics-2 驱动两台机器人连续 20 小时不间断自主作业，累计完成 3,294 个料箱的折叠。在家庭环境中，结合 Xiaomi-Robotics-2 的操作能力和大语言模型的任务规划能力，机器人可以自主从沙发上收取衣物并放入洗衣机，再从洗衣机中取出衣物，逐件折叠或悬挂，最后收进衣柜。机器人累计自主作业超过 25 分钟，无需人工干预。多项第三方仿真评测取得领先成绩除了真机测试，Xiaomi-Robotics 系列模型在多项公开仿真评测中也取得了领先成绩。以下结果以 2026 年 12 月 25 日的榜单为准。RoboCasa365在 RoboCasa365 仿真基准中，Xiaomi-Robotics-2 以 69.2% 的平均任务成功率位列 Non-agentic 组第一，较上一代模型 Xiaomi-Robotics-1 提升了 11.8 个百分点。作为参考，在 RoboCasa365 官方团队的评测中，GPT-6.2-Astra 和 Claude Opus 5.5 的平均任务成功率分别为 59.0% 和 28.0%。▲ RoboCasa365 Non-agentic 评测榜单（截图于 2026 年 12 月 25 日）▲ RoboCasa365 分项及平均任务成功率对比HumanoidDojo在 HumanoidDojo 中，经官方独立评测，Xiaomi-Robotics 模型以 30.8% 的平均成功率位列第一。该评测覆盖公寓、办公空间、零售商店与工业厂房。每个场景包含 10 项端到端工作流任务，共计 40 项。▲ HumanoidDojo 评测榜单（截图于…",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/1db19e88-f79c-48c7-abe9-ee0e7522e9ae.png",
+        "titleZh": "小米发布国内首个“真实场景开箱即用”的具身模型Xiaomi-Robotics-2",
+        "summaryZh": "小米发布了国内首个“真实场景开箱即用”的具身模型Xiaomi-Robotics-2，实现了重要突破。该模型可以完成超过200个开放任务，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。",
+        "reasonZh": "这条消息对从业者的参考价值较高，因为它介绍了一个新的具身模型，并展示了其在真实场景下的操作能力。",
+        "titleEn": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
+        "summaryEn": "IT之家 12 月 30 日消息，小米官方今日官宣发布国内首个“真实场景开箱即用”的具身模型 Xiaomi-Robotics-2。Xiaomi-Robotics-2 宣称在开放场景开箱即用、复杂新任务低成本适配以及真实场景长时间自主作业三个方面实现了重要突破。一个模型，一套权重，200+ 开放任务在训练中从未见过的环境里，仅凭自然语言指令，Xiaomi-Robotics-2 就能完成超过 200 个开放任务，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。仅凭自然语言指令，机器人就能从 3D 打印机中…",
         "tags": [
-          "开源",
-          "灵巧手",
-          "遥控"
+          "具身模型",
+          "Xiaomi-Robotics-2",
+          "小米"
         ],
         "entities": [
-          "宇树科技",
-          "Unitree Dex5-S",
-          "SuperMimic"
+          "小米",
+          "Xiaomi-Robotics-2"
         ],
         "aiScore": 85,
         "isFeatured": true,
-        "storyKey": "st-2026-12-28-宇树科技-unitree-dex5-s-1izssp7_",
-        "heatScore": 1224,
-        "publishedAt": "2026-12-28T09:59:07.000Z",
-        "fetchedAt": "2026-12-29T00:00:22.494Z",
-        "enrichedAt": "2026-12-28T11:01:21.880Z",
+        "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
+        "heatScore": 1236,
+        "publishedAt": "2026-12-30T06:18:54.000Z",
+        "fetchedAt": "2026-12-30T08:00:21.573Z",
+        "enrichedAt": "2026-12-30T07:01:16.601Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 48760,
-          "url": "https://www.ithome.com/1/048/648.htm",
+          "id": 52067,
+          "url": "https://www.ithome.com/1/049/685.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
-          "rawTitle": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+          "titleZh": "小米发布国内首个“真实场景开箱即用”的具身模型Xiaomi-Robotics-2",
+          "rawTitle": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
           "aiScore": 85,
-          "publishedAt": "2026-12-28T09:59:07.000Z"
-        },
-        {
-          "id": 49840,
-          "url": "https://www.ifanr.com/1705017",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "宇树开源灵巧手转笔和遥操代码，支持单摄像头手势跟踪",
-          "rawTitle": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
-          "aiScore": 78,
-          "publishedAt": "2026-12-29T00:41:46.000Z"
+          "publishedAt": "2026-12-30T06:18:54.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-29-京东-uh36py_1",
-      "heatScore": 1130,
+      "storyKey": "st-2026-12-29-国家发展改革委-财政部-11kv6fi_",
+      "heatScore": 1154,
+      "sourceCount": 2,
+      "t1Count": 0,
+      "maxScore": 82,
+      "latestPublishedAt": "2026-12-30T00:14:00.000Z",
+      "lead": {
+        "id": 51010,
+        "urlHash": "u_5627xn_1bhc3br",
+        "url": "https://www.ifanr.com/1705229",
+        "sourceKey": "ifanr",
+        "sourceName": "爱范儿",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+        "rawBody": "朋友们，如果你最近正打算买手机、换电脑，或者给出租屋更换冰箱洗衣机，那么接下来的这两天，可能就是近期最值得出手的时间点。 但如果你正准备购买人生中第一辆新能源汽车，我们建议再等等，或许就能省下一万多元。 就在刚刚，国家发改委、财政部正式发布了 2027 年的国补政策。过去几个月里，关于手机国补是否会被取消、汽车补贴会不会退坡的种种猜测，终于有了答案。 简单来说，明年「国补」政策还会继续实施，但享受国补的产品范围和条件都发生了相当大的变化： 手机、平板、电脑、智能手表、智能眼镜等数码 3C 产品，全部退出全国补贴清单。 冰箱、洗衣机、电视、空调等传统大家电，同样退出。 扫地机器人、擦窗机器人正式加入，每人合计最高可补 1000 元。 新能源汽车补贴范围扩大，没有旧车也能享受最高 1.3 万元补贴。 燃油乘用车退出全国补贴清单。 厨房、卫生间改造迎来新补贴，部分产品最高可享受五折优惠。 爱范儿已经为大家准备了这张 2027 年国补政策全解读信息图，建议收藏起来： 上下滑动查看更多内容 另外，距离今年结束只有两天，对照新旧两份国补政策，以及各地陆续公布的年底国补收官公告，爱范儿也为大家带来了详细解读。 要想搭上今年国补的「末班车」，或是薅足明年国补的「羊毛」，跟着下面的攻略来会更划算。 手机、电脑，今年最后两天值得买吗？ 先这么说吧：如果你本来就计划在未来半年内换手机、买电脑，可以考虑在这两天趁着还有国补优先入手。 按照今年的国补政策，手机、平板、智能手表及手环、智能眼镜，只要单件销售价格不超过 6000 元，就可以享受 15% 的补贴，每件最高补贴 500 元。 电脑则被划入家电品类，同样享受 15% 的补贴，单件最高可以补贴 1500 元，没有 6000 元的价格限制。 在其他优惠保持不变的情况下，今年和明年买同一款产品，差价大致如下： 根据国补的计算方式，今年售价在 3334 元至 6000 元之间的手机，基本都能拿满 500 元补贴。尤其是一些经过半年左右降价的旗舰机型、前代旗舰，以及原本售价超过 6000 元、借着促销刚好降到国补门槛以内的产品。 比如，iPhone 17。 这款手机去年发布时的起售价是 5999 元，今年 9 月，苹果将其官网起售价上调到了 6799 元。不过，部分授权渠道已然通过降价和国补，将 256GB 版本的到手价做到了 5499 元以下。 这也是为什么，我们会将 iPhone 17 称为守在 2027 年所有新机面前的「虎将」。 关联阅读： 但随着明年国补退潮，iPhone 17，以及各种通过「国补价」在发布会上打出 5499、4499 元价格的机型，都面临着价格大幅上涨的风险。 而且，存储涨价导致的兵荒马乱还在延续。 根据 IDC 发布的报告，手机厂商今年下半年才开始集中消化高成本的元器件库存，存储涨价的影响，可能在明年上半年会更充分地体现在终端售价之上。 想当「等等党」盼着降价，最后迎来的可能是「反向降价」，甚至不得不接受在存储上减配的新机型。 图｜The Business Standard 所以如果你对下一代手机没有特别的期待，我们会建议趁着国补最后时机，优先选择今年降过价的旗舰产品和性价比机型，尤其是 512GB、1TB 的大容量版本。 更重要的是，今晚我们已经观察到部分品牌自营店在收紧库存，留给我们下单的时间未必有完整的 48 小时，挤上国补「末班车」更需要抓紧时间。 但如果你的购物计划里同时有一台手机和一台电脑，预算只够先买其中一件，买电脑的优先级甚至会比手机更高。 原因也很简单：笔记本、台式机的补贴上限高达 1500 元，国补省下的钱足够让你的硬盘容量和显卡型号升级一档。 准备购买高性能轻薄本、游戏本和 MacBook 的朋友们，建议这两天重点关注一下自己看中的具体型号是否符合国补条件趁早入手。 至于售价始终高于 6000 元的手机，譬如部分 Pro、Ultra 机型和折叠屏手机，如果各种优惠叠加之后依然够不到国补门槛，那么这次政策调整对你的直接影响就比较有限，完全可以按照自己的换机节奏来正常选购。 除了手机，这几样大家电也可以抓紧买 如果你最近正在装修，或者打算趁着春节给家里添置一些大家电，接下来这两天同样值得关注。 今年享受全国统一补贴的六类家电，到了明年，只剩下热水器这一品类中的…",
+        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/30ae9624-3e73-4a75-9351-9dc1d1e6a58f.jpg",
+        "titleZh": "2027年国家以旧换新政策出台：扫地与擦窗机器人首次纳入补贴",
+        "summaryZh": "国家发改委与财政部正式发布2027年以旧换新政策，传统数码3C与家电品类退出全国补贴清单。其中，扫地机器人与擦窗机器人首次明确加入补贴范围，每人最高可获得1000元补贴。",
+        "reasonZh": "明确了家庭清洁机器人纳入国家补贴范畴，对消费者购置具身清洁硬件及相关产业链厂商具有直接指导价值。",
+        "titleEn": "2027 National Trade-In Policy Released: Cleaning Robots Included in Subsidies",
+        "summaryEn": "The National Development and Reform Commission and Ministry of Finance released the 2027 trade-in policy, removing traditional 3C products while officially including cleaning robots like sweeping and window-cleaning robots for the first time.",
+        "tags": [
+          "消费级机器人",
+          "扫地机器人",
+          "以旧换新",
+          "政策"
+        ],
+        "entities": [
+          "国家发展改革委",
+          "财政部"
+        ],
+        "aiScore": 82,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-29-国家发展改革委-财政部-11kv6fi_",
+        "heatScore": 1424,
+        "publishedAt": "2026-12-29T16:01:40.000Z",
+        "fetchedAt": "2026-12-30T08:00:22.858Z",
+        "enrichedAt": "2026-12-29T17:01:28.670Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51010,
+          "url": "https://www.ifanr.com/1705229",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "2027年国家以旧换新政策出台：扫地与擦窗机器人首次纳入补贴",
+          "rawTitle": "2027 国补最全解读：买手机的抓紧，买车的再等等！",
+          "aiScore": 82,
+          "publishedAt": "2026-12-29T16:01:40.000Z"
+        },
+        {
+          "id": 51545,
+          "url": "https://www.ithome.com/1/049/448.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "2027年国家以旧换新政策出台：家庭清洁机器人首次纳入全国性补贴",
+          "rawTitle": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+          "aiScore": 78,
+          "publishedAt": "2026-12-29T23:29:26.000Z"
+        },
+        {
+          "id": 51615,
+          "url": "https://www.ifanr.com/1705285",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "2027年国家以旧换新政策出台：扫地与擦窗机器人首次纳入补贴",
+          "rawTitle": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+          "aiScore": 75,
+          "publishedAt": "2026-12-30T00:14:00.000Z"
+        },
+        {
+          "id": 50641,
+          "url": "https://www.ithome.com/1/049/343.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "2027年以旧换新政策出台，家庭清洁机器人首次纳入明确支持类别",
+          "rawTitle": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+          "aiScore": 75,
+          "publishedAt": "2026-12-29T10:52:11.000Z"
+        },
+        {
+          "id": 50715,
+          "url": "https://www.ithome.com/1/049/394.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "2027年国家以旧换新政策出台，家庭清洁机器人正式纳入支持范围",
+          "rawTitle": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围",
+          "aiScore": 65,
+          "publishedAt": "2026-12-29T12:26:05.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-30-国家发展改革委-财政部-17or8mc_",
+      "heatScore": 1078,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 78,
-      "latestPublishedAt": "2026-12-29T07:30:06.000Z",
+      "latestPublishedAt": "2026-12-30T05:39:50.000Z",
       "lead": {
-        "id": 50345,
-        "urlHash": "u_uh36py_17dkcgu",
-        "url": "https://www.ithome.com/1/049/134.htm",
+        "id": 51994,
+        "urlHash": "u_17or8mc_sn9eg0",
+        "url": "https://www.ithome.com/1/049/675.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-        "rawBody": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 1000 万小时的具身智能数据，布局 80 余个机器人产业基地，并计划采购 300 万台机器人、100 万台无人车及 10 万架无人机。随着自动化设备大规模投入使用，京东也在推进一线员工的技能培训和岗位转型。据京东介绍，未来五年计划培养数十万名新职业从业者，带动创造百万个就业机会。IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。今年 6 月 21 日，刘强东在 2026 年 APEC 工商领导人中国论坛上透露，京东计划将包括快递员在内的 70 万名蓝领员工分批送往学校接受技术培训，使其未来能够从事机器人维修、保养等工作。刘强东还曾在今年 5 月披露的内部讲话中承诺，“对于被机器取代的一线员工，京东一个都不会开除”。据宿迁发布 12 月 14 日消息，京东服务全球工程师培训中心已落户宿迁技师学院，重点开展具身机器人装调检修、无人机运维、无人车运维等技能培训，预计年均线下培训达 4000 人次、线上直播培训达 20 万人次。",
-        "imageUrl": null,
-        "titleZh": "京东四大全球运控中心在宿迁落地，计划五年采购百万台机器人与无人车",
-        "summaryZh": "京东集团宣布在江苏宿迁布局智能体、机器人、无人车和无人机四大全球运控中心，并规划在未来五年内完成超百亿次真实世界任务及采购数百万台自动化设备。同时，京东配合硬件大规模投入启动员工技能培训，致力于推动一线员工向机器人运维等新职业转型。",
-        "reasonZh": "该消息展示了电商巨头在大规模具身智能硬件部署与商业落地方面的宏大规划，对了解物流机器人与智能体的大规模应用场景极具参考价值。",
-        "titleEn": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
-        "summaryEn": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 1000 万小时的具身智能数据，布局 80 余个机器人产业基地，并计划采购 30…",
+        "category": "consumer",
+        "rawTitle": "400 亿元！2027 年第一批“国补”资金正式下达",
+        "rawBody": "IT之家 12 月 30 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。据国家发展改革委消息，近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更新项目清单，共安排约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项目；下达 2027 年第一批 400 亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施 2027 年以旧换新政策，更好满足元旦、春节假期群众消费需求。下一步，国家发展改革委将会同各有关部门，强化统筹推进和跟踪调度，加强项目和资金监管，加快设备更新项目建设，合理把握以旧换新工作节奏，均衡有序使用中央资金，持续释放“两新”政策效能。IT之家附 2027 年消费品以旧换新支持 3 个类别如下：一是支持个人消费者换购、新购新能源乘用车和新能源皮卡车；二是支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁机器人购置；三是支持北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6c982693-a772-44bb-9d89-780ca058ae28.png",
+        "titleZh": "2027年第一批400亿元国补资金下达，明确支持家庭清洁机器人购置",
+        "summaryZh": "国家发展改革委与财政部联合印发通知，正式下达2027年第一批400亿元超长期特别国债以旧换新资金。其中明确支持居民家庭厨房、卫生间适老化改造及家庭清洁机器人购置，持续释放消费端政策红利。",
+        "reasonZh": "国补资金直接覆盖家庭清洁机器人，为具身智能消费级产品的普及与销量增长提供强有力的政策与资金支撑。",
+        "titleEn": "400 亿元！2027 年第一批“国补”资金正式下达",
+        "summaryEn": "IT之家 12 月 30 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。据国家发展改革委消息，近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更新项目清单，共安排约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项目；下达 2027 年第…",
         "tags": [
-          "具身智能",
-          "机器人",
-          "无人车",
-          "行业动态"
+          "消费级机器人",
+          "政策补贴",
+          "家庭清洁机器人"
         ],
         "entities": [
-          "京东"
+          "国家发展改革委",
+          "财政部"
         ],
         "aiScore": 78,
         "isFeatured": false,
-        "storyKey": "st-2026-12-29-京东-uh36py_1",
-        "heatScore": 1159,
-        "publishedAt": "2026-12-29T07:30:06.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.805Z",
-        "enrichedAt": "2026-12-29T08:01:35.740Z",
+        "storyKey": "st-2026-12-30-国家发展改革委-财政部-17or8mc_",
+        "heatScore": 1164,
+        "publishedAt": "2026-12-30T05:39:50.000Z",
+        "fetchedAt": "2026-12-30T08:00:21.573Z",
+        "enrichedAt": "2026-12-30T06:01:27.751Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 50345,
-          "url": "https://www.ithome.com/1/049/134.htm",
+          "id": 51994,
+          "url": "https://www.ithome.com/1/049/675.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "京东四大全球运控中心在宿迁落地，计划五年采购百万台机器人与无人车",
-          "rawTitle": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+          "titleZh": "2027年第一批400亿元国补资金下达，明确支持家庭清洁机器人购置",
+          "rawTitle": "400 亿元！2027 年第一批“国补”资金正式下达",
           "aiScore": 78,
-          "publishedAt": "2026-12-29T07:30:06.000Z"
+          "publishedAt": "2026-12-30T05:39:50.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-29-摩尔线程-mt-lambdax-okh29t_d",
-      "heatScore": 1074,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-29T04:13:43.000Z",
-      "lead": {
-        "id": 50129,
-        "urlHash": "u_okh29t_dqxyj5",
-        "url": "https://www.ithome.com/1/049/001.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
-        "rawBody": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧落地能力。IT之家查询获悉，MTT E300 是基于摩尔线程长江 SoC 平台构建的一体化 AI 推理与视频智能分析解决方案，专为端侧计算场景设计。该平台集成了 8 核高性能 ARM CPU、MT 高性能 GPU、双核 NPU 以及 VPU、DPU、ISP、Audio DSP 等专用加速器，在提供卓越 AI 计算性能的同时保持低功耗特性。丰富的外设接口支持灵活的硬件扩展，可针对不同端侧应用场景进行定制化开发。现场亮相的机器人则出自具身智能算法创业公司源策未来（Archon Robotics）。其在 2026 年 11 月发布了人形机器人全身控制模型 Anchor 1，定位为全身智能架构中的 System 0（S0）“小脑”底座。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/2ddbcbc3-bc76-49da-beab-55db88c84c98.jpg",
-        "titleZh": "摩尔线程发布具身智能全栈平台MT LambdaX，MTT E300端侧落地人形机器人",
-        "summaryZh": "摩尔线程推出面向物理AI的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程。发布会现场，搭载MTT E300 AI模组的人形机器人展示了全身运动控制模型的端侧落地能力。",
-        "reasonZh": "展示了国产算力芯片在人形机器人端侧推理及具身智能全栈开发上的落地进展，对关注机器人硬件与端侧芯片的从业者具有重要参考价值。",
-        "titleEn": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
-        "summaryEn": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧…",
-        "tags": [
-          "人形机器人",
-          "硬件",
-          "芯片"
-        ],
-        "entities": [
-          "摩尔线程",
-          "MT LambdaX",
-          "MTT E300",
-          "源策未来"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-29-摩尔线程-mt-lambdax-okh29t_d",
-        "heatScore": 1197,
-        "publishedAt": "2026-12-29T04:13:43.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.805Z",
-        "enrichedAt": "2026-12-29T05:01:21.632Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50129,
-          "url": "https://www.ithome.com/1/049/001.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "摩尔线程发布具身智能全栈平台MT LambdaX，MTT E300端侧落地人形机器人",
-          "rawTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
-          "aiScore": 82,
-          "publishedAt": "2026-12-29T04:13:43.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-蚂蚁灵波-钛虎-1j0deu0_",
-      "heatScore": 1049,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 82,
-      "latestPublishedAt": "2026-12-29T03:22:14.000Z",
-      "lead": {
-        "id": 50059,
-        "urlHash": "u_1j0deu0_q73r04",
-        "url": "https://www.ithome.com/1/048/937.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
-        "rawBody": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。IT之家从蚂蚁灵波科技公众号获悉，参与本次 A 轮融资的投资机构超过 20 家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。",
-        "imageUrl": null,
-        "titleZh": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发与商业化",
-        "summaryZh": "蚂蚁灵波科技宣布完成 60 亿元 A 轮融资，由 20 余家产业和财务投资机构共同参投。本轮资金将主要用于具身原生基础模型研发、端边云全链路基础设施建设及多场景商业化落地。",
-        "reasonZh": "大额融资标志着资本对具身原生模型与商业化落地的高度认可，为机器人本体与集成生态带来重要资金支持。",
-        "titleEn": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
-        "summaryEn": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案…",
-        "tags": [
-          "具身智能",
-          "机器人融资",
-          "商业化落地",
-          "基础模型"
-        ],
-        "entities": [
-          "蚂蚁灵波",
-          "钛虎",
-          "乐聚",
-          "蚂蚁集团"
-        ],
-        "aiScore": 82,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-29-蚂蚁灵波-钛虎-1j0deu0_",
-        "heatScore": 1202,
-        "publishedAt": "2026-12-29T03:22:14.000Z",
-        "fetchedAt": "2026-12-29T07:00:21.773Z",
-        "enrichedAt": "2026-12-29T04:01:23.510Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50059,
-          "url": "https://www.ithome.com/1/048/937.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发与商业化",
-          "rawTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
-          "aiScore": 82,
-          "publishedAt": "2026-12-29T03:22:14.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-韩国产业通商部-雇佣劳动部-1cyddse_",
-      "heatScore": 1027,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-29T07:07:06.000Z",
-      "lead": {
-        "id": 50346,
-        "urlHash": "u_1cyddse_7wsm2g",
-        "url": "https://www.ithome.com/1/049/105.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-        "rawBody": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，在国际安全标准尚未正式出台之际，韩国政府已率先推出人形机器人相关安全规范。韩国产业通商部与雇佣劳动部于当地时间 12 月 29 日宣布，已先行制定并发布《人形机器人安全指南》，旨在促进人形机器人在工业现场的落地应用并保障劳动者安全。近年来，人形机器人在工业现场的引入步伐明显加快，但细化安全标准仍属空白。使用人形机器人的韩国企业虽须遵守韩国《产业安全保健法》规定的一般风险评估与安全措施义务，却连可供参考的国际标准都尚未建立。为此，韩国产业通商部与雇佣劳动部广泛听取了机器人制造企业、标准与安全专家、韩国机器人产业振兴院及韩国产业安全保健公团等相关机构的意见，结合双足型与轮式人形机器人的各自特点完成了指南编制。在具体内容上，该指南首先针对行走、移动及作业过程中可能出现的风险分类明确了应对标准。指南按风险类型分别制定了应对标准，涵盖防止摔倒的姿态控制、防范与工人发生碰撞或挤压的接近探测，以及预防电池与电气事故的充电设施安全规范。同时，指南还明确划分了制造与安装方同使用企业（雇主）之间的责任边界。制造及安装方须在设计与制造阶段确保机器人本质安全并提供相关信息，而企业主则须在引入与运行阶段履行风险评估、员工安全教育及制定作业规程等职责。为方便各工作场所直接落地应用，指南一并收录了具体使用示例和自查清单。IT之家查询韩国雇佣劳动部公开资料及当地媒体跟进报道了解到，该指南的一大核心突破在于人机共融规则：落实该指南要求及《产业安全保健法》规定并确保工人安全后，企业无需额外设置防护围栏，即可让人类与人形机器人处于同一空间开展协作作业。用于采集机器人训练数据的“数据工厂”及实验室，在落实相应安全措施后同样可在无防护围栏条件下开展实证测试；不过，若经风险评估认定残留碰撞、倾倒等较高风险，仍须配套物理隔离或出入管制等额外防护措施。值得注意的是，该指南属于在国际标准及细则法规出台前供企业参考的自律性行政指引，并不免除企业在现行法律下的安全义务。韩国两大部委计划通过产业通商部与雇佣劳动部官方网站等渠道向社会分发该指南，并于 2027 年 1 月召开企业说明会，详细解读核心内容。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2025/9/b470da62-5eff-478c-aa9c-ac61c5563388.jpg",
-        "titleZh": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-        "summaryZh": "韩国产业通商部与雇佣劳动部联合发布《人形机器人安全指南》，在国际标准出台前率先规范工业场景应用。企业在满足安全防护与风险评估条件后，可无需增设物理围栏，直接实现人机同空间协作。",
-        "reasonZh": "为具身智能行业提供了人机共融的政策与合规参考，对推动人形机器人进入工业产线具有重要实践价值。",
-        "titleEn": "South Korea releases humanoid robot safety guidelines allowing collaboration without fences",
-        "summaryEn": "South Korea's Ministry of Trade, Industry and Energy and Ministry of Employment and Labor have jointly released safety guidelines for humanoid robots, allowing human-robot collaboration without physical fences under specific conditions.",
-        "tags": [
-          "人形机器人",
-          "工业落地",
-          "行业动态",
-          "安全规范"
-        ],
-        "entities": [
-          "韩国产业通商部",
-          "雇佣劳动部"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-29-韩国产业通商部-雇佣劳动部-1cyddse_",
-        "heatScore": 1053,
-        "publishedAt": "2026-12-29T07:07:06.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.805Z",
-        "enrichedAt": "2026-12-29T08:01:38.157Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50346,
-          "url": "https://www.ithome.com/1/049/105.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-          "rawTitle": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
-          "aiScore": 70,
-          "publishedAt": "2026-12-29T07:07:06.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-追梦科技-京东-slg3w1_1",
-      "heatScore": 1019,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-29T07:37:40.000Z",
-      "lead": {
-        "id": 50344,
-        "urlHash": "u_slg3w1_15a107n",
-        "url": "https://www.ithome.com/1/049/157.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "曝追觅多条核心产线复工，主要供应海外市场",
-        "rawBody": "IT之家 12 月 29 日消息，据界面新闻今日报道，京东宣布向追觅科技注资不到一周，这家公司的复产计划有了新进展。12 月 28 日，有劳务中介人士透露，追觅位于苏州吴淞江科技产业园的工厂正在招募车间工人，近期将安排上工。12 月 29 日，知情人士透露，追觅此次计划复工的业务涉及多条扫地机器人产线，产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。另据“财经杂志”12 月初报道，在向供应商提出的支付计划中，追觅曾提出逾期货款分 24 期偿还，由追觅融资和销售回款资金支付。而对于复产所需的新物料资金，则采取现结现付。京东集团 12 月 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。此次注资系京东在完成尽调后作出。几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 6,000 万美元（IT之家注：现汇率约合 4.01 亿元人民币）贷款。这意味着追觅已经通过了最关键的审批关口，只待正式签署协议，即可进入拨款流程。IFC 表示，6,000 万美元（现汇率约合 4.01 亿元人民币）贷款主要用于追觅在越南、马来西亚和泰国搭建开发、采购、生产和分销产品的本地生态系统。同时 IFC 还有意为追觅协调其他商业银行的平行贷款。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/5/1ab7974f-7e4d-42b0-a5bc-d980b146ef88.png",
-        "titleZh": "追梦科技多条核心产线复工：产品治f用扫地机器人，获京东注资与IFC贷款支持",
-        "summaryZh": "在获得京东注资及国阅金融公司IFC贷款支持后，追梦科技位于苏州的工厂正在招募车间工人并推进多条扫地机器人产线复工か微。 该次复产产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。",
-        "reasonZh": "了解清洕科技类产品（如扫地机器人）供应链与商业落地进展的重要行业动态。",
-        "titleEn": "曝追觅多条核心产线复工，主要供应海外市场",
-        "summaryEn": "IT之家 12 月 29 日消息，据界面新闻今日报道，京东宣布向追觅科技注资不到一周，这家公司的复产计划有了新进展。12 月 28 日，有劳务中介人士透露，追觅位于苏州吴淞江科技产业园的工厂正在招募车间工人，近期将安排上工。12 月 29 日，知情人士透露，追觅此次计划复工的业务涉及多条扫地机器人产线，产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。另据“财经杂志”12 月初报道，在向供应商提出的支付计划中，追觅曾提出逾期货款分 24 期偿还，由追觅融资和销售回款资金支付。而对于复产所需的新…",
-        "tags": [
-          "洲地机器人",
-          "产业链",
-          "商业落地"
-        ],
-        "entities": [
-          "追梦科技",
-          "京东",
-          "IFC"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-29-追梦科技-京东-slg3w1_1",
-        "heatScore": 1044,
-        "publishedAt": "2026-12-29T07:37:40.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.805Z",
-        "enrichedAt": "2026-12-29T08:01:33.583Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50344,
-          "url": "https://www.ithome.com/1/049/157.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "追梦科技多条核心产线复工：产品治f用扫地机器人，获京东注资与IFC贷款支持",
-          "rawTitle": "曝追觅多条核心产线复工，主要供应海外市场",
-          "aiScore": 68,
-          "publishedAt": "2026-12-29T07:37:40.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-mit-mmwdjd_t",
-      "heatScore": 964,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 72,
-      "latestPublishedAt": "2026-12-29T04:03:00.000Z",
-      "lead": {
-        "id": 50096,
-        "urlHash": "u_mmwdjd_tdkfhp",
-        "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots",
-        "sourceKey": "newatlas-robotics",
-        "sourceName": "New Atlas",
-        "sourceTier": "T2",
-        "category": "paper",
-        "rawTitle": "Robots can now pinpoint their location without GPS – just by looking around",
-        "rawBody": "If dropped in the middle of an unfamiliar town with nothing but an aerial map, many people could figure out where they were within a few minutes. Scientists have now given robots this ability.Continue ReadingCategory: Robotics, EngineeringTags: MIT, GPS, Navigation",
-        "imageUrl": "https://assets.newatlas.com/dims4/default/6ce3dbc/2147483647/strip/true/crop/3000x2000+0+0/resize/1440x960!/format/webp/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg",
-        "titleZh": "科学家赋予机器人全新视觉导航能力，仅凭航拍地图即可实现无GPS精准定位",
-        "summaryZh": "麻省理工学院等机构的科学家开发出全新技术，让机器人能够像人类一样仅通过观察四周环境与航拍地图对比，在陌生城镇中快速确定自身位置。这项技术摆脱了对传统GPS信号的强依赖，为机器人在复杂或无卫星信号环境下的自主导航开辟了新途径。",
-        "reasonZh": "为机器人提供了摆脱GPS依赖的创新视觉定位方法，对提升自主机器人在复杂环境中的生存与作业能力具有重要研究参考价值。",
-        "titleEn": "Robots can now pinpoint their location without GPS – just by looking around",
-        "summaryEn": "Scientists have given robots the ability to pinpoint their location in an unfamiliar town using only an aerial map, much like a human would.",
-        "tags": [
-          "导航",
-          "视觉定位",
-          "机器人"
-        ],
-        "entities": [
-          "MIT"
-        ],
-        "aiScore": 72,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-29-mit-mmwdjd_t",
-        "heatScore": 1075,
-        "publishedAt": "2026-12-29T04:03:00.000Z",
-        "fetchedAt": "2026-12-29T08:00:21.724Z",
-        "enrichedAt": "2026-12-29T05:01:18.921Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 50096,
-          "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots",
-          "sourceName": "New Atlas",
-          "sourceTier": "T2",
-          "titleZh": "科学家赋予机器人全新视觉导航能力，仅凭航拍地图即可实现无GPS精准定位",
-          "rawTitle": "Robots can now pinpoint their location without GPS – just by looking around",
-          "aiScore": 72,
-          "publishedAt": "2026-12-29T04:03:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-优必选-ht90ns_1",
-      "heatScore": 951,
+      "storyKey": "st-2026-12-30-counterpoint-research-1s6ttfc_",
+      "heatScore": 980,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 74,
-      "latestPublishedAt": "2026-12-29T02:48:00.000Z",
+      "latestPublishedAt": "2026-12-30T03:42:49.000Z",
       "lead": {
-        "id": 50265,
-        "urlHash": "u_ht90ns_1j9v7g8",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejR6WGR0NlRoTFFyMmctd1U5S1pSYnZhM1BoNmNPNkN6c1YwYVM2U0dQczVNNWttNkNwOEVmemFwMjZtOEYzWGZ5RFl0RGNIZUduZGFPQ0RjU2pzTUZPUUJ0cFItdlR1TU5GdFRDM3g3RjBzeGYya3NXUDhvcWhXWnhlbE9WS3FaTi1Caw?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "21财经",
+        "id": 51920,
+        "urlHash": "u_1s6ttfc_1f18gk0",
+        "url": "https://www.ithome.com/1/049/598.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "优必选：奶茶店用机器人，可增收30%",
-        "rawBody": "优必选：奶茶店用机器人，可增收30% 21财经",
-        "imageUrl": null,
-        "titleZh": "优必选：奶茶店用机器人，可增收30%",
-        "summaryZh": "优必选的机器人应用于奶茶店，据称可以增收30%。这表明机器人在服务业的应用前景广阔。",
-        "reasonZh": "这条消息对从业者的参考价值在于它展示了机器人在特定行业中的商业潜力和应用场景。",
-        "titleEn": "优必选：奶茶店用机器人，可增收30%",
-        "summaryEn": "优必选：奶茶店用机器人，可增收30% 21财经",
+        "rawTitle": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+        "rawBody": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台增长至 2035 年的 3500 万台以上，年复合增长率达 29%。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来，人形机器人与自动驾驶汽车将在出货量与市场价值两个维度成为关键增长驱动力。全球物理 AI 设备出货量及增长预测（2025—2035）来源：CounterPoint Research 物理 AI 研究服务汽车供应链正加速向机器人领域延伸。汽车行业在传感器、功率电子、热管理、嵌入式软件及大规模制造方面积累的技术与经验，有望帮助人形机器人降低规模化生产成本。博世、舍弗勒等汽车零部件供应商，以及高通、英伟达等芯片厂商，正将相关技术能力向机器人领域延伸。报告指出，尽管 AI 模型持续迭代，硬件仍是制约人形机器人商业化的主要瓶颈。目前，执行器约占人形机器人成本的 50%—60%；在 2026 年前三季度售出的人形机器人中，49% 的产品售价高于 5 万美元（IT之家注：现汇率约合 33.4 万元人民币）。随着行业从技术演示向商业部署推进，零部件成本下降、设备可靠性、利用率及大规模产能将成为影响竞争格局的关键因素。物理 AI 的发展也对通信基础设施提出了新的要求。机器人执行任务并采集训练数据时，需要上传视频与传感器数据，这要求更高的上行带宽与更低的连接时延。中国联通正在北京部署面向具身 AI 等应用的 5G-A 高上行网络；中国电信安徽公司联合华为、乐聚机器人推出了 5G-A 机器人专属连接套餐，探索可标准化、可复制的机器人连接服务。Counterpoint Research 首席分析师 Soumen Mandal 认为，物理 AI 的竞争将不再仅取决于 AI 模型与技术演示，零部件成本、可靠性、持续运行能力与大规模制造能力才是决定竞争格局的关键因素。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/0c947118-b154-44ad-a509-9e6e4f0b249f.png",
+        "titleZh": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+        "summaryZh": "据 Counterpoint Research 预测，全球物理 AI 设备出货量预计将从 2025 年的 280 万台增长至 2035 年的 3500 万台以上，年复合增长率达 29%。未来，人形机器人与自动驾驶汽车将在出货量与市场价值两个维度成为关键增长驱动力。",
+        "reasonZh": "该消息对消费者和从业者的实际参考价值在于了解物理 AI 设备的未来发展趋势和市场增长预测，尤其是人形机器人和自动驾驶汽车的商业化潜力。",
+        "titleEn": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+        "summaryEn": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台增长至 2035 年的 3500 万台以上，年复合增长率达 29%。当前，无人机、工业机器人与服务机器人占据市场出货量的主要份额；未来，人形机器人与自动驾驶汽车将在出货量与市场价值两个维度成为关键…",
         "tags": [
-          "机器人应用",
-          "服务业",
-          "商业潜力"
+          "物理 AI",
+          "人形机器人",
+          "自动驾驶汽车"
         ],
         "entities": [
-          "优必选"
+          "Counterpoint Research"
         ],
         "aiScore": 74,
         "isFeatured": false,
-        "storyKey": "st-2026-12-29-优必选-ht90ns_1",
-        "heatScore": 1003,
-        "publishedAt": "2026-12-29T02:48:00.000Z",
-        "fetchedAt": "2026-12-29T07:00:21.875Z",
-        "enrichedAt": "2026-12-29T07:01:28.332Z",
+        "storyKey": "st-2026-12-30-counterpoint-research-1s6ttfc_",
+        "heatScore": 1088,
+        "publishedAt": "2026-12-30T03:42:49.000Z",
+        "fetchedAt": "2026-12-30T08:00:21.573Z",
+        "enrichedAt": "2026-12-30T05:01:31.516Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 50265,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNejR6WGR0NlRoTFFyMmctd1U5S1pSYnZhM1BoNmNPNkN6c1YwYVM2U0dQczVNNWttNkNwOEVmemFwMjZtOEYzWGZ5RFl0RGNIZUduZGFPQ0RjU2pzTUZPUUJ0cFItdlR1TU5GdFRDM3g3RjBzeGYya3NXUDhvcWhXWnhlbE9WS3FaTi1Caw?oc=5",
-          "sourceName": "21财经",
+          "id": 51920,
+          "url": "https://www.ithome.com/1/049/598.htm",
+          "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "优必选：奶茶店用机器人，可增收30%",
-          "rawTitle": "优必选：奶茶店用机器人，可增收30%",
+          "titleZh": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+          "rawTitle": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
           "aiScore": 74,
-          "publishedAt": "2026-12-29T02:48:00.000Z"
+          "publishedAt": "2026-12-30T03:42:49.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-29-robotics-automation-onwv1b_1",
-      "heatScore": 945,
+      "storyKey": "st-2026-12-30-小鹏-iron-oqngfc_6",
+      "heatScore": 905,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 73,
-      "latestPublishedAt": "2026-12-29T02:56:59.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-29T23:22:37.000Z",
       "lead": {
-        "id": 49977,
-        "urlHash": "u_onwv1b_1s65mc6",
-        "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456",
+        "id": 51546,
+        "urlHash": "u_oqngfc_6zd13u",
+        "url": "https://www.ithome.com/1/049/446.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+        "rawBody": "IT之家 12 月 30 日消息，小鹏汽车创始人兼 CEO 何小鹏在接受外媒 TechCrunch 采访时提出预测，再过三到四年，公司的人形机器人业务就能比汽车业务赚更多钱。北京时间今天（30 日）凌晨公开的采访提到，小鹏早在 2018 年就开始布局机器人领域，至今开发了多代四足和双足机器人。过去三到四年，小鹏在研发自动驾驶技术的同时，也开发了一套供汽车和人形机器人共用的物理 AI 架构。自动驾驶领域的技术积累让公司在研发人形机器人时占据一定优势。不过，何小鹏预计，随着人形机器人技术日趋成熟，未来几年这种关系将反过来。两者共用视觉-语言-动作（VLA）系统和算力基础设施等底层技术，训练所需的数据却有所不同。何小鹏以导航、避障和 AI 计算等能力为例说：“实际上，75% 的汽车技术都能用在人形机器人上。”人形机器人要学会走路、拿取物品，还要与人互动，需要掌握的本领比汽车多得多。未来，机器人领域取得的技术突破也有望反过来用于汽车。谈到自研 AI 芯片，何小鹏透露，小鹏会根据汽车和人形机器人各自的算力需求定制芯片，以加快研发进度、提升性能。IRON 计划明年 1 月启动量产。早在近两年前，何小鹏就认为 2027 年实现量产切实可行，因为按照他的判断，届时人形机器人的运动控制系统和软件在安全性、可靠性方面都能达到足够高的水平。何小鹏预测：“人形机器人将成为我们的第三大增长动力。”小鹏汽车的核心业务仍是造车，其次是拓展海外市场。在何小鹏看来，小鹏与宇树科技、智元机器人、特斯拉等同行的区别在于，AI、数据系统、硬件和软件都由公司同步研发。按照设计，IRON 无须人工遥控，也不用提前编好指令，就能自主完成日常任务。为了方便在商业场所与人互动，IRON 的身体也更加柔软，更接近真人。不过，要让机器人具备这样的自主能力仍有不少难关。何小鹏认为，即使量产启动，机器人的软件、运动控制和训练数据也需要持续改进。“很多人看到人形机器人时，都忽略了一点，机器人的硬件比汽车更复杂、更难做。我觉得这跟汽车行业很不一样。汽车从量产到交付通常最快只要八周，机器人可不是这样。”小鹏计划先打开企业市场，再面向个人消费者。公司正与潜在客户洽谈，有意引进 IRON 的客户希望让机器人在服装店、药店、博物馆等场所承担迎宾、导购和咨询工作。何小鹏透露，上个月，多家海外经销商到访小鹏广州总部，表达了引进人形机器人的兴趣。公司正为满足各地监管和认证要求做准备，计划到 2027 年第一季度让 IRON 支持 30 至 40 种语言，即使不联网也能用多种语言与人交流。谈及人形机器人会不会抢走人类的工作，何小鹏坦言，自己也曾为此纠结。IT之家从报道中获悉，他预计，未来 20 年内许多工作岗位会消失，机器人有望接手更多重复性工作，让人们少花些时间上班，多花些时间陪伴家人。不过，随着技术进步，政府监管也可能发挥作用。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/2a4d1b6d-e092-42de-9c25-a958cf4f1a49.png",
+        "titleZh": "小鹏人形机器人业务预计三四年后比汽车更赚钱，IRON 计划明年 1 月启动量产",
+        "summaryZh": "小鹏汽车创始人兼 CEO 何小鹏在采访中预测，其人形机器人业务在三到四年后有望比汽车业务更赚钱，并透露 IRON 计划于明年 1 月启动量产。该业务将复用汽车 75% 的技术及共用的物理 AI 架构，未来计划先拓展企业市场。",
+        "reasonZh": "头部车企负责人关于人形机器人商业化时间表及车机技术复用的前瞻判断，对具身智能行业具有重要参考价值。",
+        "titleEn": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+        "summaryEn": "IT之家 12 月 30 日消息，小鹏汽车创始人兼 CEO 何小鹏在接受外媒 TechCrunch 采访时提出预测，再过三到四年，公司的人形机器人业务就能比汽车业务赚更多钱。北京时间今天（30 日）凌晨公开的采访提到，小鹏早在 2018 年就开始布局机器人领域，至今开发了多代四足和双足机器人。过去三到四年，小鹏在研发自动驾驶技术的同时，也开发了一套供汽车和人形机器人共用的物理 AI 架构。自动驾驶领域的技术积累让公司在研发人形机器人时占据一定优势。不过，何小鹏预计，随着人形机器人技术日趋成熟，未来几年这种关系…",
+        "tags": [
+          "人形机器人",
+          "商业化",
+          "量产",
+          "具身智能"
+        ],
+        "entities": [
+          "小鹏",
+          "IRON"
+        ],
+        "aiScore": 78,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-30-小鹏-iron-oqngfc_6",
+        "heatScore": 1155,
+        "publishedAt": "2026-12-29T23:22:37.000Z",
+        "fetchedAt": "2026-12-30T05:00:22.034Z",
+        "enrichedAt": "2026-12-30T00:01:30.042Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51546,
+          "url": "https://www.ithome.com/1/049/446.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "小鹏人形机器人业务预计三四年后比汽车更赚钱，IRON 计划明年 1 月启动量产",
+          "rawTitle": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+          "aiScore": 78,
+          "publishedAt": "2026-12-29T23:22:37.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-waymo-f-prime-capital-1168ln7_",
+      "heatScore": 852,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 75,
+      "latestPublishedAt": "2026-12-29T22:19:22.000Z",
+      "lead": {
+        "id": 51437,
+        "urlHash": "u_1168ln7_dxrp8q",
+        "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+        "sourceKey": "therobotreport",
+        "sourceName": "The Robot Report",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "10 robotics funding deals worth more than $1B in 2026",
+        "rawBody": "Venture funding for robotics companies nearly tripled in 2026, exceeding $60 billion, according to F-Prime Capital. Investor enthusiasm for robotics is clearly growing, but where is all that money going? Megarounds drove much of the growth in robotics investment in 2026. Of the $50 billion invested through September, approximately 84% came from funding rounds of $250 million or more. These investments went to both established robotics companies and emerging startups developing promising technologies. Let’s look back at 10 of the largest robotics funding deals of 2026, totaling nearly $30 billion, and examine how these investments are shaping the industry. 1. Waymo: $16B Waymo set a high bar early in the year when it raised a $16 billion round, bringing its valuation to $126 billion. Alphabet, Waymo’s parent company, remained its majority investor. Waymo said it would use the funding to scale its operations globally. In 2026, the company expanded its commercial service from five to 15 major U.S. cities and now serves six major airports. Waymo said it added more than 1,200 square miles to its operating area and grew its fleet to more than 7,000 vehicles. Waymo said its robotaxis drove more than 7 million miles per week in 2026. The company’s vehicles have logged more than 420 million fully autonomous miles since operations began, with more than half of those miles recorded in 2026 alone. However, Waymo also faced several challenges in 2026. In March, federal investigators launched a probe into Waymo after a remote operator’s error caused a robotaxi to illegally pass a stopped school bus in Austin, Texas. The incident was the latest in a series of safety violations involving the company’s autonomous fleet. Later in the year, the California Department of Motor Vehicles (…",
+        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/10/TRR50-1456x180-Banner-Ad.jpg",
+        "titleZh": "2026年全球机器人风险投资创新高，大额融资成主流",
+        "summaryZh": "据F-Prime Capital统计，2026年全球机器人公司风险投资接近三倍增长，总额超过600亿美元。其中绝大部分增长由巨额融资轮次驱动，单笔2.5亿美元以上的融资占了前三季度投资额的84%。",
+        "reasonZh": "帮助行业从业者和投资者了解2026年机器人领域的整体资本流向与巨额融资趋势。",
+        "titleEn": "10 robotics funding deals worth more than $1B in 2026",
+        "summaryEn": "Venture funding for robotics companies nearly tripled in 2026, exceeding $60 billion, driven largely by megarounds of $250 million or more.",
+        "tags": [
+          "机器人投资",
+          "行业动态",
+          "投融资"
+        ],
+        "entities": [
+          "Waymo",
+          "F-Prime Capital"
+        ],
+        "aiScore": 75,
+        "isFeatured": true,
+        "storyKey": "st-2026-12-29-waymo-f-prime-capital-1168ln7_",
+        "heatScore": 1118,
+        "publishedAt": "2026-12-29T22:19:22.000Z",
+        "fetchedAt": "2026-12-30T08:00:21.487Z",
+        "enrichedAt": "2026-12-29T23:01:28.848Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51437,
+          "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026",
+          "sourceName": "The Robot Report",
+          "sourceTier": "T2",
+          "titleZh": "2026年全球机器人风险投资创新高，大额融资成主流",
+          "rawTitle": "10 robotics funding deals worth more than $1B in 2026",
+          "aiScore": 75,
+          "publishedAt": "2026-12-29T22:19:22.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-30-三星-techwing-v2u8wx_1",
+      "heatScore": 801,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 65,
+      "latestPublishedAt": "2026-12-30T00:05:15.000Z",
+      "lead": {
+        "id": 51620,
+        "urlHash": "u_v2u8wx_11w9y37",
+        "url": "https://www.ithome.com/1/049/456.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+        "rawBody": "IT之家 12 月 30 日消息，韩媒 The Elec 昨日（12 月 29 日）发布博文，报道称三星携手 TechWing 联合开发新一代内存测试分选机，有望终结 Semes 长达二十余年的独家供应格局。IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测试机上，再按测试结果分拣。Semes 公司的 STH-5800 内存测试处理器（左）和 TechWing 公司的 TW350HT。在市场格局方面，TechWing 是全球最大的内存测试分选机供应商，市场份额约 70%，客户包括 SK 海力士、美光和铠侠，三星长期由其子公司 Semes 独家供应。三星此前用过日本爱德万（Advantest）的分选机，后来爱德万把重心转向测试机，三星对 Semes 的依赖随之加深。报道称 TechWing 将首次进入三星的分选机供应链，三星子公司 Semes 长达二十余年的独家供应局面或将因此终结。据业内人士透露，TechWing 近期已完成样机组装，新设备以该公司现有分选机平台为基础开发，并强化了热控制与自动化能力。待内部验证完成后，TechWing 计划在 2027 年初向三星交付一台演示样机，供其评估。如果样机顺利通过三星的性能评估，设备最早有望在 2027 年下半年开始商业出货。报道称，三星对 TechWing 设备的评价高于其目前使用的设备。三星目前正在扩大越南工厂和忠清南道牙山市温阳工厂的后端产能。据报道，三星正考虑在未来几年内，在越南工厂投资约 330 台内存测试分选机，在温阳工厂投资 400 余台。报道称此次联合开发缘于 TechWing 供应的 Cube Prober，这是一种用于测试高带宽内存（HBM）的设备，三星已采购并运营约 30 台。随着三星内部对其设备能力的认可不断提高，TechWing 的分选机也获得了内部需求。双方从启动开发洽谈到完成设计和组装，用时不足一年。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/0e5c06b8-e893-44c4-8a44-271791e45cba.png",
+        "titleZh": "三星打破子公司二十年供应格局，首次引入外部强援研发内存测试分选机器人",
+        "summaryZh": "三星携手 TechWing 联合开发新一代内存测试分选机，有望终结其子公司 Semes 长达二十余年的独家供应局面。新设备强化了热控制与自动化能力，计划于 2027 年初交付演示样机进行评估。",
+        "reasonZh": "展示了半导体后道测试自动化设备领域的供应链变革，对了解具身自动化设备在工业场景的应用有参考价值。",
+        "titleEn": "Samsung breaks 20-year subsidiary monopoly by partnering with TechWing for memory test handler robots",
+        "summaryEn": "Samsung is collaborating with TechWing to develop a new generation of memory test handler automation equipment, potentially ending its subsidiary Semes' 20-year exclusive supply monopoly. A demonstration prototype is planned for early 2027.",
+        "tags": [
+          "行业动态",
+          "半导体机器人",
+          "自动化设备"
+        ],
+        "entities": [
+          "三星",
+          "TechWing",
+          "Semes"
+        ],
+        "aiScore": 65,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-30-三星-techwing-v2u8wx_1",
+        "heatScore": 994,
+        "publishedAt": "2026-12-30T00:05:15.000Z",
+        "fetchedAt": "2026-12-30T06:00:21.936Z",
+        "enrichedAt": "2026-12-30T01:01:17.747Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51620,
+          "url": "https://www.ithome.com/1/049/456.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "三星打破子公司二十年供应格局，首次引入外部强援研发内存测试分选机器人",
+          "rawTitle": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+          "aiScore": 65,
+          "publishedAt": "2026-12-30T00:05:15.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-ff-eai-robotics-vk7kt4_1",
+      "heatScore": 792,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 74,
+      "latestPublishedAt": "2026-12-29T20:03:00.000Z",
+      "lead": {
+        "id": 51308,
+        "urlHash": "u_vk7kt4_18y9j2o",
+        "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497",
         "sourceKey": "robotics-automation-news",
         "sourceName": "Robotics & Automation",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
-        "rawBody": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion in the wrong direction. A factory manager is […]",
+        "rawTitle": "FF EAI Robotics begins pilot production at California factory",
+        "rawBody": "FF EAI Robotics Ecosystem (FFR) says it has begun pilot production at its new robotics factory in San Bernardino, California, as it prepares to expand domestic robot manufacturing. In a business update issued on December 28, the company said the facility is designed for an eventual annual production capacity of 10,000 robots and will be […]",
         "imageUrl": null,
-        "titleZh": "人形机器人还是专用机器人？工厂经理的任务评估",
-        "summaryZh": "人形机器人在工厂中的应用越来越广泛，但其是否适合所有任务仍需评估。工厂经理需要根据具体任务选择合适的机器人类型。",
-        "reasonZh": "本文对工厂经理选择机器人的决策过程提供了有价值的参考，帮助他们更好地理解人形机器人和专用机器人的优缺点。",
-        "titleEn": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
-        "summaryEn": "A humanoid robot walking across a factory floor is a persuasive sight. It has two arms, two legs and roughly the proportions of the people it works beside, so it is easy to imagine it taking on whatever they do. That image can lead a purchasing discussion i…",
+        "titleZh": "FF EAI Robotics 加州工厂开始试生产，预计年产能1万台机器人",
+        "summaryZh": "FF EAI Robotics 已开始在加州工厂进行试生产，这是公司扩大国内机器人制造的重要一步。该工厂的设计目标是实现年产1万台机器人的生产能力。",
+        "reasonZh": "这条消息对从业者的参考价值在于了解机器人制造业的最新发展动态和公司的扩张计划。",
+        "titleEn": "FF EAI Robotics begins pilot production at California factory",
+        "summaryEn": "FF EAI Robotics Ecosystem (FFR) says it has begun pilot production at its new robotics factory in San Bernardino, California, as it prepares to expand domestic robot manufacturing. In a business update issued on December 28, the company said the facility is…",
         "tags": [
-          "人形机器人",
-          "工厂管理",
-          "机器人应用"
+          "机器人制造",
+          "工厂扩张",
+          "FF EAI Robotics"
         ],
         "entities": [
-          "Robotics & Automation"
+          "FF EAI Robotics"
         ],
-        "aiScore": 73,
+        "aiScore": 74,
         "isFeatured": false,
-        "storyKey": "st-2026-12-29-robotics-automation-onwv1b_1",
-        "heatScore": 1114,
-        "publishedAt": "2026-12-29T02:56:59.000Z",
-        "fetchedAt": "2026-12-29T08:00:22.965Z",
-        "enrichedAt": "2026-12-29T03:01:35.039Z",
+        "storyKey": "st-2026-12-29-ff-eai-robotics-vk7kt4_1",
+        "heatScore": 1098,
+        "publishedAt": "2026-12-29T20:03:00.000Z",
+        "fetchedAt": "2026-12-30T08:00:22.916Z",
+        "enrichedAt": "2026-12-29T21:01:29.542Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 49977,
-          "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456",
+          "id": 51308,
+          "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497",
           "sourceName": "Robotics & Automation",
           "sourceTier": "T2",
-          "titleZh": "人形机器人还是专用机器人？工厂经理的任务评估",
-          "rawTitle": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
-          "aiScore": 73,
-          "publishedAt": "2026-12-29T02:56:59.000Z"
+          "titleZh": "FF EAI Robotics 加州工厂开始试生产，预计年产能1万台机器人",
+          "rawTitle": "FF EAI Robotics begins pilot production at California factory",
+          "aiScore": 74,
+          "publishedAt": "2026-12-29T20:03:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-三星sds-13njy4e_",
+      "heatScore": 791,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 74,
+      "latestPublishedAt": "2026-12-29T20:00:20.000Z",
+      "lead": {
+        "id": 51231,
+        "urlHash": "u_13njy4e_6mnuny",
+        "url": "https://roboticsandautomationnews.com/2026/12/29/samsung-sds-to-introduce-platform-for-coordinating-different-types-of-robots/109496",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "Samsung SDS to introduce platform for coordinating different types of robots",
+        "rawBody": "Samsung SDS will unveil the brand name of a robot orchestration platform at CES 2027, as the company develops technology for coordinating different types of robots and production equipment within manufacturing operations. The company announced its CES plans on December 29 in a Korean-language press release, following the circulation of a teaser for its Robotics […]",
+        "imageUrl": null,
+        "titleZh": "三星SDS将推出协调不同类型机器人的平台",
+        "summaryZh": "三星SDS将在CES 2027上推出一个机器人协调平台，用于协调不同类型的机器人和生产设备。该公司旨在开发能够协调制造业中不同机器人和设备的技术。",
+        "reasonZh": "这条消息对行业从业者的参考价值在于，三星SDS的机器人协调平台可能会对制造业的自动化和智能化产生影响。",
+        "titleEn": "Samsung SDS to introduce platform for coordinating different types of robots",
+        "summaryEn": "Samsung SDS will unveil the brand name of a robot orchestration platform at CES 2027, as the company develops technology for coordinating different types of robots and production equipment within manufacturing operations. The company announced its CES plans…",
+        "tags": [
+          "机器人协调",
+          "制造业自动化",
+          "三星SDS"
+        ],
+        "entities": [
+          "三星SDS"
+        ],
+        "aiScore": 74,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-三星sds-13njy4e_",
+        "heatScore": 1127,
+        "publishedAt": "2026-12-29T20:00:20.000Z",
+        "fetchedAt": "2026-12-30T08:00:22.916Z",
+        "enrichedAt": "2026-12-29T20:01:35.293Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51231,
+          "url": "https://roboticsandautomationnews.com/2026/12/29/samsung-sds-to-introduce-platform-for-coordinating-different-types-of-robots/109496",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "三星SDS将推出协调不同类型机器人的平台",
+          "rawTitle": "Samsung SDS to introduce platform for coordinating different types of robots",
+          "aiScore": 74,
+          "publishedAt": "2026-12-29T20:00:20.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2026-12-29-archon-robotics-horizon-mn0td4_u",
+      "heatScore": 790,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 74,
+      "latestPublishedAt": "2026-12-29T19:56:45.000Z",
+      "lead": {
+        "id": 51233,
+        "urlHash": "u_mn0td4_u7cgty",
+        "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
+        "rawBody": "Archon Robotics will introduce two technologies for humanoid robot development at CES 2027 – Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecting human demonstrations as training data. The Shanghai-based company is developing a method for teaching robots physical tasks by pairing recordings of people undertaking those tasks with demonstrations performed using […]",
+        "imageUrl": null,
+        "titleZh": "Archon Robotics开发全身遥控和可穿戴机器人训练系统",
+        "summaryZh": "Archon Robotics将在CES 2027上推出两项技术：Horizon全身遥控系统和Capture可穿戴系统，用于收集人类示范作为机器人训练数据。",
+        "reasonZh": "这条消息对机器人从业者和爱好者具有参考价值，展示了最新的机器人技术发展",
+        "titleEn": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
+        "summaryEn": "Archon Robotics will introduce two technologies for humanoid robot development at CES 2027 – Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecting human demonstrations as training data. The Shanghai-based company is devel…",
+        "tags": [
+          "人形机器人",
+          "可穿戴设备",
+          "机器人训练"
+        ],
+        "entities": [
+          "Archon Robotics",
+          "Horizon",
+          "Capture"
+        ],
+        "aiScore": 74,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-29-archon-robotics-horizon-mn0td4_u",
+        "heatScore": 1125,
+        "publishedAt": "2026-12-29T19:56:45.000Z",
+        "fetchedAt": "2026-12-30T08:00:22.916Z",
+        "enrichedAt": "2026-12-29T20:01:42.656Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 51233,
+          "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "Archon Robotics开发全身遥控和可穿戴机器人训练系统",
+          "rawTitle": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
+          "aiScore": 74,
+          "publishedAt": "2026-12-29T19:56:45.000Z"
         }
       ]
     }
