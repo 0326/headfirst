@@ -3,6 +3,132 @@
   "count": 200,
   "papers": [
     {
+      "arxivId": "2612.48815",
+      "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
+      "abstract": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former's kinematic fidelity with the latter's visual realism. Specifically, Dual-Sim casts world prediction as a conditional transport from simulated kinematics to the target video and proprioceptive state. This transport is learned by a video-state Mixture-of-Transformers, whose video and state experts exchange features along a shared flow to predict both modalities jointly. We further propose kinematic seeding, which replaces the Gaussian flow source with a noisy inversion of the simulated kinematics, so that the generative simulator refines the robot and completes the scene rather than imagining the future from scratch. Dual-Sim surpasses existing methods in long-horizon action following, zero-shot cross-embodiment generalization, and proprioceptive state accuracy. Closed-loop experiments further demonstrate its utility for real-world policy evaluation and training data generation.",
+      "summaryTwoSentence": "Dual-Sim is an action-conditioned world simulator that interlocks a physics simulator with a generative video model to provide kinematic fidelity and visual realism for robotic manipulation. It addresses limitations of drift, embodiment generalization, and missing proprioceptive states by jointly predicting video and state modalities through a Mixture-of-Transformers.",
+      "embodiment": "multi",
+      "tasks": [
+        "robotic manipulation",
+        "action-conditioned video prediction",
+        "policy evaluation",
+        "training data generation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:30.322Z"
+    },
+    {
+      "arxivId": "2612.48327",
+      "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
+      "abstract": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted continuation under the same deadline, and credits only the margin over a second, fresh continuation. In closed loop it pairs whole episodes from the same start and adds a task lookup and held-out tasks as controls. For three policies on LIBERO-PRO, RoboCasa365 and RoboTwin 2.0, these controls change which interventions look useful. On LIBERO-PRO, repositioning the gripper gains 9.0 points at likely failures but costs 38.3 at likely successes. At stalls where the policy fails 74% of the time, it changes success by -2.4 points [-8.3, 4.2]. On RoboCasa365, a stall rule turns 180 failures into successes, yet in 109 of them it never acted. On 2,048 shared LIBERO-PRO starts, supervisors trained with the task succeed 6.4 points more often [2.6, 10.2] than those trained without it. No controller reliably beats a task lookup that judges no image but, on LIBERO-PRO, knows the perturbation type. A supervisor should be credited only with what it adds to letting the robot continue and to knowing the task.",
+      "summaryTwoSentence": "This paper introduces Interject, a protocol that measures the actual value added by interrupting and correcting a vision-language-action policy at run time. By comparing interruptions against uninterrupted continuations and control tasks across multiple benchmarks, the evaluation reveals that many supervisor interventions provide little or negative net benefit compared to letting the policy recover on its own.",
+      "embodiment": null,
+      "tasks": [
+        "gripper repositioning",
+        "policy correction",
+        "task lookup",
+        "handling stalls and perturbations"
+      ],
+      "benchmarks": [
+        "LIBERO",
+        "RoboCasa365",
+        "RoboTwin 2.0"
+      ],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:36.028Z"
+    },
+    {
+      "arxivId": "2612.48312",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "abstract": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose quality and feasibility judgments rest on explicit criteria, recorded check results, and traceable evidence. Its stage-aware generator extracts traceable requirements and reference visual cues into a Functional Scene Program, guiding decisions across eight construction hooks while layouts remain adjustable, from single rooms to multi-story buildings. Building on this generator, scene families vary layout, object, appearance, and difficulty factors under shared task invariants, rebinding and revalidating every variant. A generator-independent evaluator integrates geometric rules, multi-view visual-semantic assessment, and task-geometry checks for AVeG and external scenes, while a semi-automatic Miner converts recurring findings into human-reviewed Scene Skills. Across 28 ordinary and long-tail prompts, AVeG without Skills surpasses adapted SAGE and SceneSmith baselines on all three layers; on nine held-out prompts in three specialized domains, structured Skills exceed delayed textual guidance by 32.6 visual-semantic points. The evaluator detects 39/45 controlled defects and reaches 84.0% pairwise agreement with human majority preferences. Across 72 family members (6 bases, 66 variants), rebinding lifts valid bindings from 53/66 to 66/66 variants; on the 39 seat-approach scenes, simulated G1 navigation success declines monotonically with planned difficulty (73.8% to 38.5% under local navigation; 35.4% to 7.7% under walking and turning).",
+      "summaryTwoSentence": "We present AVeG, an agentic framework for verifiable and task-aware 3D simulation environment generation that uses explicit criteria and traceable evidence to ensure task feasibility. The system integrates a stage-aware generator, a generator-independent evaluator, and a skill miner to produce structured and adaptable simulation scenes across diverse domains.",
+      "embodiment": "humanoid",
+      "tasks": [
+        "navigation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:42.372Z"
+    },
+    {
+      "arxivId": "2612.48262",
+      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+      "abstract": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a two-stage compression adapter, consisting of Compression Prior Extraction (CPE) and Compression-Aware Modulation (CAM). CPE employs a pretrained compression-adaptive extractor to derive a compact compression prior from compressed inputs and aligns it with the scale of the vision tokens. CAM uses these priors to refine visual tokens. During training, an auxiliary head aligns intermediate VLM features with their clean counterparts, efficiently improves the model's perception and understanding under compression. To enhance manipulation robustness, the compression prior is further injected into the action expert to guide correct action generation. Extensive experiments in both simulation and real-world settings demonstrate that CR-VLA maintains robust performance across varying compression levels while requiring substantially fewer task-specific training iterations.",
+      "summaryTwoSentence": "This paper introduces CR-VLA, a Compression-Robust Vision-Language-Action model designed for remote deployment to maintain manipulation performance under varying visual compression levels. The method utilizes a two-stage compression adapter with Compression Prior Extraction and Compression-Aware Modulation to refine visual tokens and guide robust action generation.",
+      "embodiment": null,
+      "tasks": [
+        "manipulation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:44.856Z"
+    },
+    {
+      "arxivId": "2612.48206",
+      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
+      "abstract": "Multimodal large language models (MLLMs) are evaluated mainly on external abilities such as perception, reasoning, and task success, while internal capacities such as sense of agency remain little examined. Yet they matter for multi-arm robots, where each arm must represent its own state and tell its own control from the others' motion. We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a single arm is self. The frozen dataset contains 2,592 balanced simulated episodes (27,648 command-observation steps) across robot morphologies, viewpoints, and environments. Three scenes form a cue ladder that progressively removes the cues revealing the non-self arm. Across fourteen MLLMs, selecting the self succeeds only while cues and a reference arm remain, and even models that choose well accept most non-self arms when judging them alone, a pattern that persists on physical recordings. Strong external capability does not imply a matching internal self-model in our sample, making VisuoSelf a diagnostic and a direction for agents that must know their own bodies.",
+      "summaryTwoSentence": "This paper presents VisuoSelf, a controlled benchmark for evaluating embodied self-recognition in multimodal large language models through visuomotor contingencies. The study reveals that strong external capabilities do not guarantee a matching internal self-model across various robot morphologies and environments.",
+      "embodiment": "multi-arm robots",
+      "tasks": [
+        "embodied self-recognition",
+        "selecting the controlled arm",
+        "judging whether a single arm is self"
+      ],
+      "benchmarks": [
+        "VisuoSelf"
+      ],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:47.287Z"
+    },
+    {
+      "arxivId": "2612.48132",
+      "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+      "abstract": "Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logged scene is supervised primarily by a single executed ego trajectory, leaving spatial context, short-horizon traffic dynamics, and multi-objective behavioral constraints under-exploited. We formulate supervision efficiency--maximizing decision-relevant learning signals extracted per recorded frame under a fixed dataset, perception interface, and onboard budget--and instantiate it in ESD (Embodied Self-Driving), a compact BEV-to-trajectory planner built around a 64-token scene bottleneck. ESD couples three offline-concentrated mechanisms: (i) an asymmetric Global + Navigation Query bottleneck (32G+32N) separating route-agnostic global context from route-anchored corridor retrieval; (ii) a lightweight, training-only residual world model that trains global queries to predict short-horizon dynamic-foreground evolution atop detached current geometry at zero runtime cost; and (iii) DriveOptimizer, a post-training gradient coordinator that decomposes auxiliary kinematic, safety, and comfort objectives around the primary imitation anchor to prevent trajectory drift. Trained on 7.31M planning frames and evaluated on a clip-disjoint 7,510-frame benchmark, ESD reduces five-second displacement errors ($\\mathrm{ADE}_5$/$\\mathrm{FDE}_5$) by 21.85%/23.47% and raises the collision-free rate (NC) by 5.62 percentage points (to 96.74%) over a homogeneous 64-token baseline, within 10.21M active parameters and 18.23 ms FP32 latency on a single A100 GPU. Structured spatial, temporal, and gradient-level supervision thus markedly improves E2E planning accuracy and safety under a fixed corpus and nearly unchanged online footprint.",
+      "summaryTwoSentence": "This paper introduces Embodied Self-Driving (ESD), an end-to-end autonomous driving framework that maximizes supervision efficiency through spatial, temporal, and gradient-level mechanisms. Evaluated on a custom clip-disjoint benchmark, ESD significantly reduces displacement errors and improves collision-free rates compared to a baseline model.",
+      "embodiment": "car",
+      "tasks": [
+        "autonomous driving",
+        "trajectory planning",
+        "trajectory imitation"
+      ],
+      "benchmarks": [],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:50.879Z"
+    },
+    {
+      "arxivId": "2612.47921",
+      "title": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+      "abstract": "Vision-language models (VLMs) have recently shown strong promise for robot control, yet existing approaches rely on slow, coarse text-command generation. In this work, we demonstrate that the frozen VLM already encodes the intended arm trajectory in its hidden states prior to decoding. To read this trajectory hierarchically, we introduce PreMo-Tok, a prefix-executable, coarse-to-fine B-spline tokenization in which every prefix decodes into a complete trajectory. Probing through this representation reveals that deep hidden states capture both the destination and the global path of the intended motion. Executed directly, these trajectories achieve a success rate on LIBERO comparable to that of the VLM's own text commands. Building on these findings, we propose PreMo, which reads this coarse trajectory in a single prefill pass and lets a lightweight, geometry-conditioned policy supply the finer levels by continuing the same token sequence. On LIBERO, PreMo improves the success rate by 8.8 percentage points over the text-generating agent built on the same VLM and harness while reducing time to success by 54%. It also transfers zero-shot to unseen tasks and environments, including real-world manipulation, achieving a 93.3% success rate across four tasks on a physical robot.",
+      "summaryTwoSentence": "This work introduces PreMo, a method that decodes motion trajectories directly from the hidden states of frozen vision-language models for robot manipulation. Evaluated on LIBERO and real-world experiments, it improves success rates and significantly reduces inference time compared to standard text-generating agents.",
+      "embodiment": "multi",
+      "tasks": [
+        "robot manipulation"
+      ],
+      "benchmarks": [
+        "LIBERO"
+      ],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:53.172Z"
+    },
+    {
+      "arxivId": "2612.47916",
+      "title": "RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion",
+      "abstract": "Task insertion in household mobile manipulation requires robots to serve new requests while preserving unfinished tasks. Delayed switching prolongs user waiting, whereas premature switching may increase execution costs and compromise task completion. We propose Recovery-Aware Scheduling and Planning, a closed-loop framework that integrates partial-order task planning with spatial, temporal, and gripper-state reasoning. RASP evaluates switching and recovery costs to guide large language model subgoal selection. We construct an evaluation set of 233 task-insertion episodes in AI2-THOR. RASP achieves the highest joint success rate among five methods, reaching 92.27\\% with Qwen3.7-Plus and 94.85\\% with DeepSeek-V4.1-Flash. At matched joint success rates, RASP reduces response time relative to sequential execution and remaining makespan relative to immediate switching. We further demonstrate its feasibility on a wheeled dual-arm robot in a three-room household testbed.",
+      "summaryTwoSentence": "This paper proposes RASP, a recovery-aware scheduling and planning framework for mobile manipulation that handles task insertion by balancing switching and recovery costs. Evaluated on a 233-episode dataset in AI2-THOR and on a physical wheeled dual-arm robot, the framework improves success rates and response times.",
+      "embodiment": "wheeled dual-arm robot",
+      "tasks": [
+        "mobile manipulation",
+        "task insertion",
+        "household tasks"
+      ],
+      "benchmarks": [
+        "AI2-THOR"
+      ],
+      "publishedAt": "2026-12-30",
+      "classifiedAt": "2026-12-31T06:00:59.365Z"
+    },
+    {
       "arxivId": "2612.47170",
       "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
       "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Of 36 published evaluator-reality correlations over four or more policies, 25 cannot rule out zero. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory. We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret.",
@@ -2853,135 +2979,6 @@
       "benchmarks": [],
       "publishedAt": "2026-12-11",
       "classifiedAt": "2026-12-15T06:00:44.213Z"
-    },
-    {
-      "arxivId": "2612.18079",
-      "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
-      "abstract": "To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although vision-language-action (VLA) models have shown promising results toward generalist robot manipulation, they require large-scale action-labeled data, which remain expensive to collect. We introduce GLA, a VLA model pretrained on 14.1k hours of heterogeneous videos using latent action supervision. To this end, we develop MVP-LAM v2, an extension of MVP-LAM that extracts effective training signals from heterogeneous videos. MVP-LAM v2 learns task-relevant and view-consistent latent actions in an unsupervised manner, which are used to jointly train GLA on latent action prediction and robot action prediction. Extensive experiments demonstrate that GLA achieves strong task-specific performance and improved generalization under out-of-distribution conditions. Notably, GLA also outperforms previously proposed generalist models in zero-shot evaluations on tasks and scenes unseen during training, without task-specific finetuning. We find that effective latent action supervision from MVP-LAM v2 and large-scale pretraining beyond robot demonstrations are key to GLA's strong generalization performance.",
-      "summaryTwoSentence": "The paper introduces GLA, a vision-language-action model pretrained on 14.1k hours of heterogeneous videos using latent action supervision from MVP-LAM v2, which learns task-relevant and view-consistent latent actions unsupervised. Experiments show GLA achieves strong task-specific performance, improved out-of-distribution generalization, and zero-shot outperformance of prior generalist models on unseen tasks and scenes without task-specific finetuning.",
-      "embodiment": null,
-      "tasks": [
-        "robot manipulation"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-11",
-      "classifiedAt": "2026-12-15T06:00:46.874Z"
-    },
-    {
-      "arxivId": "2612.18062",
-      "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
-      "abstract": "Dynamic multi-fingered grasping is limited by scarce sequence data and costly planning in high-DoF hand-arm spaces. Synthesizing such data via forward-chaining reinforcement learning often exploits simulation loopholes, yielding unnatural and physically unexecutable hand configurations. To circumvent these limitations, we introduce the Reverse Trajectory Strategy (RTS), an efficient data synthesis framework that generates physically feasible sequences by planning backward from verified, high-quality static grasps. Utilizing RTS, we develop DexGS, a large-scale synthetic dataset of 5 million dynamic multi-fingered grasp-approaching trajectories. To bridge the sim-to-real gap, we propose a pre-training scheme utilizing DexGS. Experimental results demonstrate that pre-training on our synthesized dynamic priors reduces reliance on real-world data -- fine-tuning with 25% of human demonstrations outperforms baselines trained entirely from scratch on full real-world datasets. Furthermore, we develop a goal-free adaptation of MotionNet and deploy it on physical hardware after fine-tuning on the full RealDex set for both tabletop grasping and human-to-robot handover without an explicit target grasp. Code and data are available at https://github.com/wmtlab/DexGS .",
-      "summaryTwoSentence": "DexGS introduces the Reverse Trajectory Strategy (RTS), which synthesizes physically feasible dynamic multi-fingered grasp-approaching sequences by planning backward from verified static grasps, producing a 5-million-trajectory dataset. Pre-training on this data reduces real-world data reliance, with 25% of human demonstrations outperforming from-scratch baselines on full datasets, and a goal-free MotionNet adaptation is deployed on physical hardware for tabletop grasping and human-to-robot handover.",
-      "embodiment": "multi-fingered hand-arm",
-      "tasks": [
-        "dynamic multi-fingered grasping",
-        "tabletop grasping",
-        "human-to-robot handover"
-      ],
-      "benchmarks": [
-        "RealDex"
-      ],
-      "publishedAt": "2026-12-11",
-      "classifiedAt": "2026-12-15T06:00:49.014Z"
-    },
-    {
-      "arxivId": "2612.17346",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
-      "summaryTwoSentence": "The paper introduces Code as Pixels, a training-free framework that guides image diffusion with language model programs by decoding a one-step clean latent estimate at an intermediate step for a coding agent to inspect and edit pixels, then re-encoding and denoising only the modified region. It achieves state-of-the-art open-source text-to-image results on six of seven benchmarks and enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning.",
-      "embodiment": null,
-      "tasks": [
-        "text-to-image generation",
-        "image editing",
-        "multi-turn editing"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-10T18:59:58Z",
-      "classifiedAt": "2026-12-13T06:00:24.517Z"
-    },
-    {
-      "arxivId": "2612.17334",
-      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
-      "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
-      "summaryTwoSentence": "The paper proposes Generative Action Synthesis (GAS), which trains a conditional generative model on residuals between commanded joint targets and observed hand states from robot teleoperation data to synthesize action labels for kinematic-only demonstrations. Policies trained with these synthesized actions achieve high success rates on mug grasping, test tube insertion, cap twisting, and towel folding, outperforming naive state-as-action baselines and constant heuristic offsets.",
-      "embodiment": "dexterous hand",
-      "tasks": [
-        "mug grasping",
-        "towel folding",
-        "cap twisting",
-        "test tube insertion",
-        "USB unplugging",
-        "Rubik's-cube manipulation"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-10T18:59:32Z",
-      "classifiedAt": "2026-12-13T06:00:25.677Z"
-    },
-    {
-      "arxivId": "2612.17331",
-      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
-      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
-      "summaryTwoSentence": "DexReach is a GPU-accelerated, task-driven pipeline for whole-body grasp selection, contact-aware motion generation, and online safety filtering, using batched GPU signed-distance closure, arm IK, interior-point LP wrench certification, and a banded Gauss-Newton solver. Across 177 objects and four embodiments it improved transfer completion, constrained motion queries, and perturbed bimanual completion over baselines, and ran closed-loop on a physical 26-DoF bimanual robot with onboard depth and tactile feedback.",
-      "embodiment": "26-DoF bimanual robot",
-      "tasks": [
-        "whole-body grasp selection",
-        "contact-aware motion generation",
-        "task-wrench certification",
-        "waypoint transport",
-        "receptacle placement",
-        "release and withdrawal",
-        "online safety filtering",
-        "closed-loop relocation around moving obstacles"
-      ],
-      "benchmarks": [
-        "CAMP",
-        "HOPE",
-        "GraspGen-X",
-        "BODex",
-        "FRoGGeR"
-      ],
-      "publishedAt": "2026-12-10T18:59:12Z",
-      "classifiedAt": "2026-12-13T06:00:26.968Z"
-    },
-    {
-      "arxivId": "2612.17324",
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "abstract": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
-      "summaryTwoSentence": "PhysHow grounds written physical procedures into simulation environments by having a coding agent write scenes, subgoals with safety constraints, and interaction rules, then revise them until a physical fail-to-pass check verifies the environment without human inspection. It produces 500 verified environments (PhysHow-Studio) where frontier agentic policies reach at most 28.9% success, yet practice raises unseen-task success from 25.0% to 37.5% and expert demonstrations improve a π0.5 policy from 0% to 14.5%, with derived experience also improving real-world tube insertion over a human-guided baseline.",
-      "embodiment": null,
-      "tasks": [
-        "physical procedure grounding",
-        "tube insertion"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-10T18:58:45Z",
-      "classifiedAt": "2026-12-13T06:00:28.957Z"
-    },
-    {
-      "arxivId": "2612.17322",
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "abstract": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., the number of storage shelves). However, in practice, storage capacity also significantly affects the operating cost of the warehouse, because a smaller storage capacity requires the warehouse to occupy more land. Importantly, there are trade-offs between the storage capacity and throughput, because a larger storage capacity creates more obstacles for robots, complicating the multi-robot coordination and potentially reducing throughput. In this paper, we generalize the state-of-the-art single-objective layout optimization methods based on Quality Diversity (QD) algorithms to multiple objectives, where we optimize for a Pareto front (PF) of throughput and storage capacity. We show that our optimized PF significantly outperforms vanilla multi-objective optimization algorithms across various robot task distributions, robot coordination algorithms, and layout sizes. We additionally present a Mixed Integer Linear Programming Solver (MILP) that enforces the optimized layout to be biconnected, which helps the downstream coordination algorithm move the robots more effectively. Our code will be publicly available upon acceptance.",
-      "summaryTwoSentence": "The paper generalizes Quality Diversity-based layout optimization for automated warehouses to multiple objectives, optimizing a Pareto front of throughput and storage capacity. It shows the optimized Pareto front outperforms vanilla multi-objective algorithms across various robot task distributions, coordination algorithms, and layout sizes, and presents a MILP solver that enforces biconnectivity to aid downstream coordination.",
-      "embodiment": null,
-      "tasks": [
-        "multi-robot coordination",
-        "warehouse layout optimization",
-        "package transport"
-      ],
-      "benchmarks": [],
-      "publishedAt": "2026-12-10T18:58:23Z",
-      "classifiedAt": "2026-12-13T06:00:29.972Z"
-    },
-    {
-      "arxivId": "2612.17319",
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "abstract": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
-      "summaryTwoSentence": "The paper analyzes on-policy self-distillation (OPSD) in reasoning models, showing that when privileged context is a model-generated rollout, reasoning shortens so aggressively that 'thinking collapse' occurs and accuracy drops. It explains this as practice-driven automatisation, where reasoning becomes automatic and no longer scales with task difficulty, and also identifies a failure mode where students inherit the teacher's trust in context, increasing misalignment risk.",
-      "embodiment": null,
-      "tasks": [],
-      "benchmarks": [],
-      "publishedAt": "2026-12-10T18:57:36Z",
-      "classifiedAt": "2026-12-13T06:00:31.022Z"
     }
   ]
 }
