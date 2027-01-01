@@ -2,8 +2,290 @@
   "count": 10,
   "stories": [
     {
+      "storyKey": "st-2027-01-01-特斯拉-optimus-15i6o53_",
+      "heatScore": 1335,
+      "sourceCount": 2,
+      "t1Count": 0,
+      "maxScore": 92,
+      "latestPublishedAt": "2027-01-01T02:49:58.000Z",
+      "lead": {
+        "id": 55498,
+        "urlHash": "u_1dxjck5_14ahzht",
+        "url": "https://www.ithome.com/1/050/713.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "hardware",
+        "rawTitle": "马斯克的“赛博保姆”又进化：特斯拉第三代 Optimus 秀肌肉，能 1v1 踢足球、配合抬三人座大沙发",
+        "rawBody": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间昨日（2026 年 12 月 31 日）发布视频，首次公开演示了第三代人形机器人 Optimus 实际运行画面。在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全程无人工远程操控。在官方演示中，特斯拉展示了多项复杂动作：两台机器人在户外进行 1 对 1 足球对抗双机协同搬运三人座沙发在“Optimus Academy”训练场中，机器人还完成了货架分拣，并能对掉落物自主纠错拾取。外观方面，第三代产品采用香槟金与银色胸部背壳，四肢与灵巧手均由黑色材料全包裹，此前外露的机械线束已被隐藏。定位方面，马斯克称 Optimus 为“赛博保姆”，他多次说过，这款机器人要进入家庭，做家务、陪伴甚至带孩子。生产方面，特斯拉加州弗里蒙特工厂已于 2026 年 10 月启动早期生产。不过，该版本暂未开放销售，也未公布售价。马斯克预计，2027 年底才会开始向外部企业客户交付。IT之家发稿前，查询社交平台，网友 @niccruzpatane 制作分享了特斯拉前后 4 年三代 Optimus 机器人的动作对比，可以看到有明显的改进：",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/b48ebd91-4b81-4265-81e1-7bbbdf593139.jpg",
+        "titleZh": "特斯拉第三代 Optimus 机器人官宣：实现自主踢足球与协作抬沙发",
+        "summaryZh": "特斯拉首次公开演示了第三代人形机器人 Optimus 的实际运行画面，展示了机载视觉下自主完成 1v1 踢球、双机协作搬运大沙发及货架分拣等复杂动作。新一代产品外观全包裹且隐藏了机械线束，预计将于 2027 年底向外部企业客户交付。",
+        "reasonZh": "该发布展示了人形机器人在本体硬件集成与端侧自主端到端协作上的重要进展，对行业硬件演进具有极高的参考价值。",
+        "titleEn": "Tesla Third-Gen Optimus Robot Revealed: Showcasing Autonomous Soccer and Collaborative Sofa Moving",
+        "summaryEn": "Tesla has released the first operational footage of its third-generation Optimus humanoid robot, demonstrating autonomous capabilities such as 1v1 soccer, collaborative sofa moving, and rack sorting. The new version features an enclosed aesthetic with hidden wiring, with external enterprise deliveries expected by the end of 2027.",
+        "tags": [
+          "人形机器人",
+          "硬件升级",
+          "特斯拉",
+          "Optimus"
+        ],
+        "entities": [
+          "特斯拉",
+          "Optimus"
+        ],
+        "aiScore": 92,
+        "isFeatured": true,
+        "storyKey": "st-2027-01-01-特斯拉-optimus-15i6o53_",
+        "heatScore": 1532,
+        "publishedAt": "2027-01-01T02:49:58.000Z",
+        "fetchedAt": "2027-01-01T08:00:22.732Z",
+        "enrichedAt": "2027-01-01T04:01:35.795Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 55498,
+          "url": "https://www.ithome.com/1/050/713.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉第三代 Optimus 机器人官宣：实现自主踢足球与协作抬沙发",
+          "rawTitle": "马斯克的“赛博保姆”又进化：特斯拉第三代 Optimus 秀肌肉，能 1v1 踢足球、配合抬三人座大沙发",
+          "aiScore": 92,
+          "publishedAt": "2027-01-01T02:49:58.000Z"
+        },
+        {
+          "id": 55195,
+          "url": "https://www.ifanr.com/1706080",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉第三代擎天柱实测亮相：实现自主踢球与协作搬运",
+          "rawTitle": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "aiScore": 88,
+          "publishedAt": "2026-12-31T23:50:41.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-特斯拉-optimus-gen-3-1u3t40m_",
+      "heatScore": 1202,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 92,
+      "latestPublishedAt": "2027-01-01T04:57:46.000Z",
+      "lead": {
+        "id": 55653,
+        "urlHash": "u_1u3t40m_6uftzw",
+        "url": "https://www.ithome.com/1/050/738.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "firsthand",
+        "rawTitle": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+        "rawBody": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频，其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。在 2 月 39 秒的视频中，特斯拉演示了包括 1v1 踢足球、两台机器人协作抬三人座沙发、分拣杂货、入座 Cybercab 等动作，在视频末尾（约 2 分 26 秒）处，还演示了拧螺栓操作。IT之家附上相关演示如下：网友 Sawyer Merritt 随后发布推文，表示：“特斯拉新款 Optimus Gen 3 机器人手部的“肌腱式”动作令人惊叹，是目前看到的最像人手的人形机器人手。”相关阅读：《特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/bd2e6c05-6e10-4beb-8045-b0e26aec29a5.png",
+        "titleZh": "特斯拉发布第三代擎天柱机器人首段实机演示，展示拟人灵巧手拧螺栓",
+        "summaryZh": "特斯拉发布第三代擎天柱机器人（Optimus Gen 3）首段实机演示视频，展示了自主踢足球、协作抬沙发及分拣杂货等动作。视频末尾重点演示了其肌腱式灵巧手的高精度拧螺栓操作，引发广泛热议。",
+        "reasonZh": "头部人形机器人本体迎来重大版本真机演示，对于研究灵巧手及具身操作的工程师与行业从业者具有极高的技术参考价值。",
+        "titleEn": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+        "summaryEn": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频，其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。在 2 月 39 秒的视频中，特斯拉演示了包括 1v1 踢足球、两台机器人协作抬三人座沙发、分拣杂货、入座 Cybercab 等动作，在视频末尾（约 2 分 26 秒）处，还演示了拧螺栓操作。IT之家附上相关演示如下：网友 Saw…",
+        "tags": [
+          "人形机器人",
+          "硬件本体",
+          "灵巧手",
+          "实测"
+        ],
+        "entities": [
+          "特斯拉",
+          "Optimus Gen 3",
+          "擎天柱"
+        ],
+        "aiScore": 92,
+        "isFeatured": true,
+        "storyKey": "st-2027-01-01-特斯拉-optimus-gen-3-1u3t40m_",
+        "heatScore": 1305,
+        "publishedAt": "2027-01-01T04:57:46.000Z",
+        "fetchedAt": "2027-01-01T08:00:22.732Z",
+        "enrichedAt": "2027-01-01T06:01:06.912Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 55653,
+          "url": "https://www.ithome.com/1/050/738.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉发布第三代擎天柱机器人首段实机演示，展示拟人灵巧手拧螺栓",
+          "rawTitle": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
+          "aiScore": 92,
+          "publishedAt": "2027-01-01T04:57:46.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-爱奇艺-安徽卫视-1drlwvd_",
+      "heatScore": 843,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 55,
+      "latestPublishedAt": "2027-01-01T06:37:05.000Z",
+      "lead": {
+        "id": 55731,
+        "urlHash": "u_1drlwvd_12ivql3",
+        "url": "https://www.ithome.com/1/050/766.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+        "rawBody": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕、AI 演员表演节目，还有 AI 古人的形象亮相，甚至连观众都是 AI 生成的。一些画面当中，还出现了“撞脸”的情况。IT之家查询获悉，12 月 31 日 20:00，2026—2027 爱奇艺跨年晚会在爱奇艺及爱奇艺国际版免费直播。晚会以“抱抱你自己”为主题，采用“全民共创 +AI 生成”模式，面向全网创作者征集创意，依托 AI 技术将大众创意转化为舞台作品。晚会设置“拥抱 2026”“拥抱回忆”“拥抱梦想”“拥抱彼此”“新年加更篇”五大篇章。视觉方面，晚会依托 AI 生成技术搭建舞台，融合东方美学、赛博朋克、科技国潮等多元风格。内容以四大篇章为脉络，节目类型涵盖歌舞、语言节目、跨界创意作品、剧情短片：说唱节目《过来人》以李白、杜甫、刘邦、诸葛亮等古人视角，抒发当代人的情绪共鸣；舞蹈作品《千年一舞》让敦煌壁画在舞台上动态重现；脱口秀作品《爱，不死，机器人》以普通人的年度目标为切口，幽默回望一整年的生活细节；经典曲目《小苹果》《逍遥仙》以全新创意编排重新演绎。嘉宾阵容方面，爱奇艺称本场晚会所有虚拟形象均取得相应授权。芮佩怡、杨亘以 AI 形象担任现场主持，关公、花木兰、李清照、苏轼出任特约虚拟主持；单田芳、游本昌两位艺术家的经典形象经 AI 技术重现，带来跨时空对话；HOW、何浩楠、筷子兄弟、漆漆、王晨艺、王蓉、王祖蓝等以授权 AI 形象登台表演；A2O MAY、ARC-3、帝莲少女、haloNEXA、墨伍 MO:V、无限乐团等组合献上潮流舞台。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/63e2844c-8196-4944-8c16-10cc2307b2e6.jpg",
+        "titleZh": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+        "summaryZh": "2026 年 12 月 31 日晚，安徽卫视跨年晚会全程使用 AI，由爱奇艺制作，包括主持人、演员、观众都是 AI 生成的。晚会以“抱抱你自己”为主题，采用“全民共创 +AI 生成”模式，面向全网创作者征集创意，依托 AI 技术将大众创意转化为舞台作品。",
+        "reasonZh": "这条消息对消费者或从业者的实际参考价值在于展示了 AI 技术在跨年晚会中的应用和创意，体现了 AI 生成内容的潜力和可能性。",
+        "titleEn": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+        "summaryEn": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕、AI 演员表演节目，还有 AI 古人的形象亮相，甚至连观众都是 AI 生成的。一些画面当中，还出现了“撞脸”的情…",
+        "tags": [
+          "AI 跨年晚会",
+          "爱奇艺",
+          "安徽卫视"
+        ],
+        "entities": [
+          "爱奇艺",
+          "安徽卫视"
+        ],
+        "aiScore": 55,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-爱奇艺-安徽卫视-1drlwvd_",
+        "heatScore": 890,
+        "publishedAt": "2027-01-01T06:37:05.000Z",
+        "fetchedAt": "2027-01-01T08:00:22.732Z",
+        "enrichedAt": "2027-01-01T07:01:35.494Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 55731,
+          "url": "https://www.ithome.com/1/050/766.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+          "rawTitle": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
+          "aiScore": 55,
+          "publishedAt": "2027-01-01T06:37:05.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-all3-1m3ni9j_",
+      "heatScore": 795,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 65,
+      "latestPublishedAt": "2027-01-01T00:01:34.000Z",
+      "lead": {
+        "id": 55335,
+        "urlHash": "u_1m3ni9j_1wy81cy",
+        "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611",
+        "sourceKey": "robotics-automation-news",
+        "sourceName": "Robotics & Automation",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "All3 launches ambitious bid to industrialise construction through robotics",
+        "rawBody": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then again, perhaps it is precisely because of the downturn that construction robots will finally get […]",
+        "imageUrl": null,
+        "titleZh": "All3公司正式推出雄心勃勃的建筑机器人工业化计划",
+        "summaryZh": "All3宣布了一项旨在通过机器人技术实现建筑行业工业化的全新计划，试图在房地产低迷背景下推动行业变革。该计划聚焦于用自动化手段重塑传统建筑流程。",
+        "reasonZh": "该动态展示了机器人技术在建筑这一传统重工业领域的垂直落地尝试，对关注机器人商业化应用的从业者有一定参考价值。",
+        "titleEn": "All3 launches ambitious bid to industrialise construction through robotics",
+        "summaryEn": "All3 has launched an ambitious plan to industrialize the construction sector using robotics, aiming to drive transformation amidst a property downturn.",
+        "tags": [
+          "建筑机器人",
+          "产业落地",
+          "行业动态"
+        ],
+        "entities": [
+          "All3"
+        ],
+        "aiScore": 65,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-all3-1m3ni9j_",
+        "heatScore": 965,
+        "publishedAt": "2027-01-01T00:01:34.000Z",
+        "fetchedAt": "2027-01-01T08:00:23.672Z",
+        "enrichedAt": "2027-01-01T02:01:33.298Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 55335,
+          "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611",
+          "sourceName": "Robotics & Automation",
+          "sourceTier": "T2",
+          "titleZh": "All3公司正式推出雄心勃勃的建筑机器人工业化计划",
+          "rawTitle": "All3 launches ambitious bid to industrialise construction through robotics",
+          "aiScore": 65,
+          "publishedAt": "2027-01-01T00:01:34.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-吉利-evabot-a8vblh_1",
+      "heatScore": 760,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 60,
+      "latestPublishedAt": "2027-01-01T00:35:20.000Z",
+      "lead": {
+        "id": 55269,
+        "urlHash": "u_a8vblh_1x8t35",
+        "url": "https://www.ifanr.com/1706118",
+        "sourceKey": "ifanr",
+        "sourceName": "爱范儿",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+        "rawBody": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 Starcloud 获准发射最多 8.8 万颗卫星，在太空建数据中心 鲍勃·伊格退出迪士尼董事会，结束与公司长达 52 年的渊源 Google 两款 Gemini Flash 模型 API 优惠到期，输入输出价格翻倍 曝三星计划 2028 年用 High-NA EUV 光刻机量产 DRAM 最后一款 15 英寸 MacBook Pro 进入苹果停修名单 元戎启行合并两条研发线，由前 DeepSeek 研究员阮翀负责 星河动力「苍穹-20」发动机下线，智神星二号计划 2027 年首飞 吉利拟让具身机器人 EvaBot 进工厂和门店 Meta 首席 AI 官为私下言论道歉：「我不认为人类愚蠢或可以被取代」 华为 nova 17 超能版开启预订，电池容量达 12100mAh 消息称三星考虑给 Galaxy S27 系列涨价约一成，新增小尺寸 Pro 版 特斯拉晒出第三代 Optimus，两台机器人踢起了足球 4 人团队用约 60 天做出 2.66 万亿参数模型，River AI 开放权重 MAGI-2.5 一次能参考 70 份素材，APPSO 用它拍了部跨年动画 荣耀首款阔折叠手机将在 MWC 2027 亮相，搭载阿莱电影感影调 领克计划 2027 年推出首款换电车型 速腾聚创推出空间相机 SC1，最多 8 台同步捕捉全身动作 手机国补退出，华为、小米部分机型降价千元 国内航线燃油附加费 1 月 5 日起下调，长途每人少收 60 元 多家外航收紧充电宝规定，国际航协新规限带两个、单个不超过 100Wh 小岛秀夫公布新作进度，《OD》今年进入实机整合阶段 《我们生活在南京》上线优酷和 Netflix，一台电台连起相隔 21 年的两个人 张杰鸟巢演唱会搬进北京影院，每场 100 人戴 Vision Pro 观影 Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 当地时间 12 月 31 日，SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5，其他用户可在 Grok 官网申请试用。 SpaceX 称，Grok 5 采用循环 Transformer 架构，拥有 1.8 万亿个参数，用 22 万块英伟达 GPU 训练了 11 天。在 Grok Bot 的早期测试中，用户发出消息后，模型给出首次回复的速度提升了约 60%。 SpaceX 还开放了一座可以在浏览器里逛的曼哈顿。公司称，Grok 5 在一次会话中调动了 2.9 万个智能体，写下 450 万行代码，依据照片、激光雷达扫描结果和城市数据还原了超过 4.5 万栋建筑。玩家可以搭地铁，也可以开着黄色出租车穿过时代广场。 曝苹果接受三星手机内存涨价约 30% 据《首尔经济日报》12 月 30 日报道，市场研究机构群智咨询称，三星电子要求将供应给苹果的移动 DRAM 价格上调约 30%，苹果已接受这一条件。 群智咨询认为，主要存储厂商把更多产能分给了利润更高的高带宽内存（HBM）和服务器用 DDR5，留给手机内存的产能随之减少。该机构预计，2027 年第一季度，4GB LPDDR4X 和 12GB LPDDR5X 的合约价将分别环比上涨 21% 和 13%。 用来存照片、视频的闪存则走出了相反的行情。手机厂商正减少采购、消化库存，群智咨询预计，同期 256GB UFS 3.1 的合约价将环比下跌 8%。 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 据界面新闻独家报道，飞书 CEO 谢欣将转至字节跳动的宏观政策研究团队，关注 AI 相关议题。他将继续兼任飞书首席顾问，参与产品和客户服务工作。 飞书于 2016 年在字节跳动内部孵化。在谢欣带领下，飞书从字节员工使用的协作工具，逐步走向企业市场。 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 12 月 31 日，腾讯总办发出新年全员信，提出让所有核心业务站到 AI 革命的最前线，开启新一轮创业。信中提到，管理团队要率先减少不必要的层级…",
+        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2027/01/JpXesoAshXV6PrhkTUvQxc-scaled.jpg",
+        "titleZh": "吉利拟让具身机器人EvaBot进工厂和门店，推进场景落地",
+        "summaryZh": "吉利计划将具身机器人EvaBot引入工厂和门店等实际场景。行业动态显示出车企正加速推进机器人在真实工业与商业环境的落地应用。",
+        "reasonZh": "了解车企在具身智能领域的最新商业化布局与场景拓展动态。",
+        "titleEn": "Geely plans to deploy embodied robot EvaBot into factories and stores",
+        "summaryEn": "Geely plans to introduce the embodied robot EvaBot into factories and retail stores. This industry development highlights automakers' accelerating efforts to deploy robots in real industrial and commercial environments.",
+        "tags": [
+          "人形机器人",
+          "具身智能",
+          "商业落地"
+        ],
+        "entities": [
+          "吉利",
+          "EvaBot"
+        ],
+        "aiScore": 60,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-吉利-evabot-a8vblh_1",
+        "heatScore": 948,
+        "publishedAt": "2027-01-01T00:35:20.000Z",
+        "fetchedAt": "2027-01-01T08:00:23.519Z",
+        "enrichedAt": "2027-01-01T01:01:23.572Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 55269,
+          "url": "https://www.ifanr.com/1706118",
+          "sourceName": "爱范儿",
+          "sourceTier": "T2",
+          "titleZh": "吉利拟让具身机器人EvaBot进工厂和门店，推进场景落地",
+          "rawTitle": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "aiScore": 60,
+          "publishedAt": "2027-01-01T00:35:20.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
-      "heatScore": 1420,
+      "heatScore": 724,
       "sourceCount": 3,
       "t1Count": 0,
       "maxScore": 90,
@@ -38,7 +320,7 @@
         "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
         "heatScore": 1511,
         "publishedAt": "2026-12-30T07:52:09.000Z",
-        "fetchedAt": "2026-12-31T08:00:22.709Z",
+        "fetchedAt": "2027-01-01T04:00:22.945Z",
         "enrichedAt": "2026-12-30T09:01:33.412Z",
         "manualOverride": false
       },
@@ -86,519 +368,217 @@
       ]
     },
     {
-      "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
-      "heatScore": 1065,
-      "sourceCount": 2,
+      "storyKey": "st-2026-12-31-英特尔-the-robot-report-ibs154_1",
+      "heatScore": 710,
+      "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 90,
-      "latestPublishedAt": "2026-12-30T19:00:27.000Z",
+      "maxScore": 62,
+      "latestPublishedAt": "2026-12-31T21:14:21.000Z",
       "lead": {
-        "id": 50347,
-        "urlHash": "u_4kctsb_3z94tb",
-        "url": "https://www.ithome.com/1/049/102.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
+        "id": 55014,
+        "urlHash": "u_ibs154_1wjsob4",
+        "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots",
+        "sourceKey": "therobotreport",
+        "sourceName": "The Robot Report",
         "sourceTier": "T2",
-        "category": "firsthand",
-        "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-        "rawBody": "IT之家 12 月 29 日消息，智元超拟人高阶智能机器人 NORA 今日正式发布，概念版首次亮相，商用版预计 2027 年推出。智元合伙人、高级副总裁王闯介绍，NORA 拥有普通机器人两倍的关节数量和自由度，但身形和体重比普通机器人更轻盈、更拟人。NORA 身高 174cm，体重 49kg，可以穿上类似人穿的衣服，配备 21 自由度灵巧手；NORA 已经学会了 30 多个舞种，包括芭蕾、华尔兹、民族舞等。NORA 拥有 29 脸部自由度，搭配超 40 组超拟人面部肌群，可以做出超 30 种微表情，响应时间小于 200ms。语音交互方面，NORA 搭载分布式拾音架构，拥有 20 麦 720° 融合听觉，中文唤醒率可达 99.33%。NORA 还首发搭载 WITA-Omni 全模态端到端交互大模型，支持个性化记忆、多模态情感表达。为了实现纤细、优雅、矫健兼得，NORA 团队首创了超拟人关节系统，还首创双旋并联“芭蕾腰”，腰部拥有 5 自由度，可以实现下腰等舞蹈动作。NORA 的腿部拥有 6 自由度，可以实现舞蹈、武打动作等；缩小的腿围也方便穿上更拟人化的衣服。NORA 配备镁铝合金骨架 + 微米级晶格柔性肌肉 + 硅基柔性皮肤，支持全场景自主补能。IT之家从发布会获悉，NORA 已在广东珠海举行了首次见面会，还将于明年 2 月现身上海、四川成都。智元官方演示了 NORA 的几个应用场景，包括代言、主持、导购、导览等。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/9b99d7dc-4d57-45ed-9b22-0b42422541db.jpg",
-        "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
-        "summaryZh": "智元正式发布超拟人高阶曺能机器人 NORA 概念版，商用版预计 2027 年推出。该机器人拥有两倍于普通机器人的关节数与自由度，首发搭载 WITA-Omni 全模态端到端交互大模型。",
-        "reasonZh": "作为头部人形机器人厂商的重磅一手发布，NORA 在仿生花样、苞蓝腰与微表情交互上具有高度的行业参考价值。",
-        "titleEn": "智元首发超拟人高阶智能机器人 NORA",
-        "summaryEn": "Zhipu or Zhiyuan released NORA.",
+        "category": "industry",
+        "rawTitle": "Is your organization ready for robots?",
+        "rawBody": "The Robot Report Podcast · Is your organization ready for robots? The Robot Report Podcast · Is your organization ready for robots? In Episode 276 of The Robot Report Podcast, we talk with John Healy, VP and GM, Industrial Robotics and Automation, Intel John Healy, VP and GM, Industrial Robotics and Automation, Intel John V. Healy is vice president and general manager of Intel Corporation’s Industrial and Robotics Division, where he leads strategy and solutions for manufacturing, industrial automation, energy, and robotics, with a focus on edge AI and business outcomes. With more than 30 years of technology industry experience, Healy has held leadership roles spanning engineering, product management, software-defined infrastructure, and business strategy. Since joining Intel in 2001, he has led several global engineering and business organizations. He holds a bachelor’s degree in electronic engineering and telecommunications from the University of Limerick and is a chartered engineer in Ireland and Europe. In the interview, John shares details from Intel’s recent Robotics Readiness Gap Report. The report looks at the five pillars of readiness for robotics adoption: 1. Strategy2. Shape3. Scale4. Safety5. Skills You can download a copy of the report here: www.intel.com/content/www/us/en/…readiness-gap.html Show timeline 3:28 – John Healy, VP and GM, Industrial Robotics and Automation, Intel Sponsors The future of robotics isn’t just about building smarter machines. It’s about making them work in the real world. Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together. From intelligent automation to advanced Physical AI, Intel provides the compu…",
+        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/John-Healy-Headshot.jpg",
+        "titleZh": "英特尔发布机器人就绪差距报告，详解企业落地机器人的五大支柱",
+        "summaryZh": "The Robot Report播客最新期邀请了英特尔工业与机器人部门副总裁John Healy，探讨企业如何评估自身对机器人技术的准备情况。访谈重点围绕英特尔近期发布的机器人就绪差距报告，深入剖析了战略、形态、规模、安全和技能这五大核心支柱。",
+        "reasonZh": "为机器人研发企业及制造行业寻找商业落地切入点和评估自身准备度提供了有价值的行业洞察参考。",
+        "titleEn": "Is your organization ready for robots?",
+        "summaryEn": "In Episode 276 of The Robot Report Podcast, John Healy, VP and GM of Intel's Industrial Robotics and Automation Division, discusses Intel's Robotics Readiness Gap Report and the five pillars of robotics adoption: strategy, shape, scale, safety, and skills.",
         "tags": [
-          "人形机器人",
-          "一手发布",
-          "灵巧手",
-          "大模型"
+          "行业动态",
+          "具身智能",
+          "工业自动化"
         ],
         "entities": [
-          "智元",
-          "NORA"
+          "英特尔",
+          "The Robot Report",
+          "John Healy"
         ],
-        "aiScore": 90,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-29-智元-nora-4kctsb_3",
-        "heatScore": 1284,
-        "publishedAt": "2026-12-29T07:01:19.000Z",
-        "fetchedAt": "2026-12-29T10:00:21.878Z",
-        "enrichedAt": "2026-12-29T08:01:43.226Z",
+        "aiScore": 62,
+        "isFeatured": false,
+        "storyKey": "st-2026-12-31-英特尔-the-robot-report-ibs154_1",
+        "heatScore": 963,
+        "publishedAt": "2026-12-31T21:14:21.000Z",
+        "fetchedAt": "2027-01-01T08:00:22.198Z",
+        "enrichedAt": "2026-12-31T22:01:43.335Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 50347,
-          "url": "https://www.ithome.com/1/049/102.htm",
-          "sourceName": "IT之家",
+          "id": 55014,
+          "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots",
+          "sourceName": "The Robot Report",
           "sourceTier": "T2",
-          "titleZh": "智元首发超拟人高阶曺能机器人 NORA：拥有 5 自由度芭蕾腰与 30 位微表情",
-          "rawTitle": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
-          "aiScore": 90,
-          "publishedAt": "2026-12-29T07:01:19.000Z"
-        },
-        {
-          "id": 53018,
-          "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "智元发布超拟人人形机器人NORA，探索娱乐演艺新场景",
-          "rawTitle": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
-          "aiScore": 78,
-          "publishedAt": "2026-12-30T19:00:27.000Z"
+          "titleZh": "英特尔发布机器人就绪差距报告，详解企业落地机器人的五大支柱",
+          "rawTitle": "Is your organization ready for robots?",
+          "aiScore": 62,
+          "publishedAt": "2026-12-31T21:14:21.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-31-奇瑞-7fkbyv_9",
-      "heatScore": 988,
+      "storyKey": "st-2026-12-31-启元机器人-北京大学-4my293_h",
+      "heatScore": 623,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 68,
-      "latestPublishedAt": "2026-12-31T06:21:23.000Z",
+      "latestPublishedAt": "2026-12-31T13:59:11.000Z",
       "lead": {
-        "id": 53906,
-        "urlHash": "u_7fkbyv_9kpqmx",
-        "url": "https://www.ithome.com/1/050/243.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
+        "id": 54964,
+        "urlHash": "u_4my293_h1nrkn",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmaXlFb2tubHZQUGhtSU9PTFhWaWdwcmJUZndQdTdJU3MzVV9vZm83OXA4MkNvb1VCaW94ZmF0b2xKckxHb3VDaklWaWppNlJodlkyR3FlUlNLUjV1ZklacVY3cw?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "东方财富",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
-        "rawBody": "IT之家 12 月 31 日消息，据奇瑞集团公众号，奇瑞集团董事长尹同跃今日发布题为《三十而立与世界共创未来》的 2027 年新年献词。IT之家从献词获悉，尹同跃提到，奇瑞集团 2026 年全年销量突破 300 万辆，新能源汽车首次突破百万，出口量突破 200 万辆，销量市场份额跻身全球前九，新能源车市场份额全球第五、中国第三，出口量继续位居中国车企第一。尹同跃表示，新的一年，将围绕“6+8+1+1”核心技术，聚焦电池、PACK、BMS、电机、补能、回收六大电动化领域，突破电子电气架构、智舱、智驾、芯片、操作系统、算力、大模型、数据八大智能化核心技术，面向 Robotaxi、Robot 两大前沿方向，开展更多从 0 到 1 的原始创新。尹同跃提出，新的一年，奇瑞要推动 AI 加快进入物理智能时代，把具身智能产业定位成新的增长曲线，进而发展为与汽车并重的主业。集团将依托瑶光实验室、开阳实验室，打造“没有围墙的研究院”，让全球英才有机会领衔攻关，让更多颠覆性的技术和产品从这里诞生。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/6278448f-454c-4248-aa59-e2648eac0c73.jpg",
-        "titleZh": "奇瑞5年新年献词：将把具身智能产业发展为与汽车并重的主业",
-        "summaryZh": "奇瑞集团蓝图提出新一年将围绕预计方向开展原始创新，并将具身智能产业定位为新的增闵曲线。该排広年计划依托瑶光与开阳实验室推动AI进入物理智能时代。",
-        "reasonZh": "奇瑞官方宣布将具身智能抇为与汽车并重的核心主业，寷业内了解传统车企跨界布局器官与物理AI的战略势头有重要参考价值。",
-        "titleEn": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
-        "summaryEn": "IT之家 12 月 31 日消息，据奇瑞集团公众号，奇瑞集团董事长尹同跃今日发布题为《三十而立与世界共创未来》的 2027 年新年献词。IT之家从献词获悉，尹同跃提到，奇瑞集团 2026 年全年销量突破 300 万辆，新能源汽车首次突破百万，出口量突破 200 万辆，销量市场份额跻身全球前九，新能源车市场份额全球第五、中国第三，出口量继续位居中国车企第一。尹同跃表示，新的一年，将围绕“6+8+1+1”核心技术，聚焦电池、PACK、BMS、电机、补能、回收六大电动化领域，突破电子电气架构、智舱、智驾、芯片、操作…",
+        "rawTitle": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
+        "rawBody": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地 东方财富",
+        "imageUrl": null,
+        "titleZh": "启元机器人与北京大学共建联合实验室，推进具身智能产学研双平台落地",
+        "summaryZh": "启元机器人宣布与北京大学共同建设联合实验室，实现具身智能产学研双平台同步落地。该合作旨在推动具身智能领域的学术研究与产业化应用深度结合。",
+        "reasonZh": "反映了高校与具身智能企业在产学研合作和技术研发上的最新行业动态，对从业者了解技术生态有一定参考价值。",
+        "titleEn": "Qiyuan Robotics and Peking University co-build a joint laboratory for embodied AI",
+        "summaryEn": "Qiyuan Robotics and Peking University have established a joint laboratory, launching dual platforms for industry-academia-research collaboration in embodied AI.",
         "tags": [
           "具身智能",
-          "人形机器人",
-          "产个动态",
-          "资本与市场"
+          "产学研",
+          "行业动态"
         ],
         "entities": [
-          "奇瑞"
+          "启元机器人",
+          "北京大学"
         ],
         "aiScore": 68,
         "isFeatured": false,
-        "storyKey": "st-2026-12-31-奇瑞-7fkbyv_9",
-        "heatScore": 1036,
-        "publishedAt": "2026-12-31T06:21:23.000Z",
-        "fetchedAt": "2026-12-31T08:00:21.783Z",
-        "enrichedAt": "2026-12-31T07:01:39.493Z",
+        "storyKey": "st-2026-12-31-启元机器人-北京大学-4my293_h",
+        "heatScore": 868,
+        "publishedAt": "2026-12-31T13:59:11.000Z",
+        "fetchedAt": "2026-12-31T21:00:22.121Z",
+        "enrichedAt": "2026-12-31T21:01:26.154Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 53906,
-          "url": "https://www.ithome.com/1/050/243.htm",
-          "sourceName": "IT之家",
+          "id": 54964,
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmaXlFb2tubHZQUGhtSU9PTFhWaWdwcmJUZndQdTdJU3MzVV9vZm83OXA4MkNvb1VCaW94ZmF0b2xKckxHb3VDaklWaWppNlJodlkyR3FlUlNLUjV1ZklacVY3cw?oc=5",
+          "sourceName": "东方财富",
           "sourceTier": "T2",
-          "titleZh": "奇瑞5年新年献词：将把具身智能产业发展为与汽车并重的主业",
-          "rawTitle": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
+          "titleZh": "启元机器人与北京大学共建联合实验室，推进具身智能产学研双平台落地",
+          "rawTitle": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
           "aiScore": 68,
-          "publishedAt": "2026-12-31T06:21:23.000Z"
+          "publishedAt": "2026-12-31T13:59:11.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-31-小米-xiaomi-robotics-2-k4gy70_1",
-      "heatScore": 985,
+      "storyKey": "st-2026-12-31-成都-1xlkgsd_",
+      "heatScore": 556,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-31T02:22:25.000Z",
+      "maxScore": 70,
+      "latestPublishedAt": "2026-12-31T09:05:04.000Z",
       "lead": {
-        "id": 53589,
-        "urlHash": "u_k4gy70_1207cug",
-        "url": "https://www.ithome.com/1/050/145.htm",
+        "id": 54140,
+        "urlHash": "u_1xlkgsd_1f0nj0b",
+        "url": "https://www.ithome.com/1/050/465.htm",
         "sourceKey": "ithome",
         "sourceName": "IT之家",
         "sourceTier": "T2",
         "category": "industry",
-        "rawTitle": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
-        "rawBody": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内存价格走势、AI 应用进展与生态价值体验三个话题。在技术节点上，卢伟冰列举了几项进展：8 月玄戒 O3、O100、D100 三芯齐发，9 月 MiMo-V2.6-Pro 登上全球开源大模型榜首，11 月人形机器人完成产线 8 小时作业验证，12 月 30 日新一代具身智能模型 Xiaomi-Robotics-2 正式发布。IT之家注意到，关于内存，卢伟冰称行业已形成普遍共识，新一年内存价格还会持续上涨。他同时表示，手机业务扛住了内存暴涨的压力。卢伟冰用“史无前例”形容这一年面临的压力，并称今年第三季度是他从业以来最难的一季。对于 2027 年的三个关注话题，卢伟冰逐一给出判断：内存价格走势：行业普遍共识，新一年内存价格还会持续上涨；AI 应用进展：从模型层面走向应用，AI 将走进、理解并深刻影响物理世界；生态的价值与体验：智能在设备之间流动，小爱同学将带来更连贯、一致、便捷的体验。IT之家附原文如下：今天是 2026 年最后一个工作日，这一年，时间真的过得好快…… 早晨在科技园慢慢走了几圈，气温很低，但晨光很暖。昨晚和同事们开会，我问大家，怎么评价过去这一年？一位同事说：“波澜壮阔。”仔细想想，确实如此。无论对小米，还是对我个人，2026 年都过得极为充实。这一年，我们依然持续深耕硬核技术，8 月玄戒三芯齐发，9 月 MiMo-V2.6-Pro 登顶全球开源大模型榜首，11 月人形机器人完成产线 8 小时作业验证，就在昨天，新一代具身智能模型 Xiaomi-Robotics-2 正式发布…… 底层核心技术攻坚，稳扎稳打；手机业务扛住了内存暴涨的压力，工程师们也在持续努力，给大家提供更好的产品体验；汽车业务依靠强大的产品力，持续获得朋友们的青睐；AIoT 平台全球设备连接数已经超过 12 亿。过去几年，小米人车家全生态正在一步步收获成果。当然，这一路，走的并不容易。前段时间，我和媒体朋友聊到，今年第三季度，是我从业以来最难的一季。我相信很多同行也有一样的感受。今天，AI 的发展日新月异，内存需求暴涨，成本急剧上升，作为一家硬核科技公司，面临的压力，史无前例。但无论压力多大，我关心的问题始终是：怎么能通过我们的努力，给大家提供感动人心、价格厚道的好产品？这是所有用户对小米的期待，我也深知，这份信任有多珍贵。2026 年，出差去到了不少地方，全年一共出差 72 天，到 18 个国家、24 座城市实地调研。在海外，真正走到用户身边，听大家的意见和反馈，每到一个地方，都能感受到，小米在全球的影响力，远超我们自己的想象；新品上市后，也一直坚持请用户朋友座谈，仔细记下大家真实的声音，包括表扬和吐槽，回来后，都逐一转交给了我们的工程师，绝大部分已经做出了改进。正是大家宝贵的意见与建议，才让我们一步一步迈向坚实的成长。真心感谢大家对我们的鞭策与支持！作为一名科技行业从业者，2027 年，我会特别关心三个话题：第一，内存价格走势。行业普遍共识，新一年内存价格还会持续上涨；第二，AI 应用进展。从模型层面，走向应用，AI 才能真正发挥价值，我们依然坚信，AI 必将走进、理解并深刻影响物理世界；第三，生态的价值与体验。生态的价值会进一步彰显，我们有信心，当智能在设备之间流动起来，小爱同学一定会给大家带来更加连贯、一致、便捷的体验。我们已经身处在一个飞速变化的时代，生活中的惊喜，始终是稀缺品，但解决问题，脚踏实地，才是真实的日常。祝福大家在新的一年，都能按自己的节奏，从容向前。我坚信，2027 年，会更好。朋友们，新年快乐！卢伟冰2026 年 12 月 31 日",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/f2239776-ebd4-4972-825b-28300d4b27a2.png",
-        "titleZh": "小米集团总裁卢伟冰发文回顾：人形机器人已完成产线8小时作业验证",
-        "summaryZh": "小米集团总裁卢伟冰在2026年终总结中透露，其人形机器人已在11月完成产线8小时作业验证，并于12月正式发布新一代具身智能模型Xiaomi-Robotics-2。他指出面对行业压力，2027年将重点关注内存走势、AI应用与生态价值体验。",
-        "reasonZh": "该消息来自科技大厂高管的年度官方总结，披露了小米在人形机器人产线验证及具身智能模型上的关键进展，对了解头部企业商业落地进度有较高参考价值。",
-        "titleEn": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
-        "summaryEn": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内存价格走势、AI 应用进展与生态价值体验三个话题。在技术节点上，卢伟冰列举了几项进展：8 月玄戒 O3、O100、D100 三芯齐发，9 月 MiMo-V2.6-Pro 登上全球开源大模型榜首，11 月人形机器人完成产线 8 小时作业验证，12 月 30 日新一代具身智能模型 Xiaomi-Robotics-2 正式发布。IT之家注意到，关于内存，卢伟冰称行业已形成普遍共识，新一年内存价格还…",
+        "rawTitle": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+        "rawBody": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都，一批配送机器人开始接手社区配送的“最后一百米”，让末端配送更高效。在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗大量时间。外卖骑手朱正春：42 栋走到 17 栋，甚至 5 栋，来回差不多半小时，单子多，根本送不过来。为解决这一难题，今年 9 月开始，小区物业引入智能配送机器人。过去由骑手全程完成的配送，逐渐变成骑手与机器人分段接力。机器人可实现 24 小时运行，雨雪天气也能正常工作。目前，机器人在该小区的日均配送订单超过 500 单。IT之家查询发现，还有成都企业研发了全球首款智能垃圾上门清收机器人，用户可以通过手机 App、微信小程序、家里的智能中控屏，直接动动嘴“语音呼叫”它过来。收到“机器人已到门口”的通知后，用户打开门按照语音提示分类把垃圾扔进去就行，剩下的事全都交给它，可以说是点外卖、扔餐盒一条龙服务。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/735a5fa4-845f-4ed5-9c0d-cc9443c20fc2.jpg",
+        "titleZh": "成都超大型小区引入智能配送机器人，打通外卖上楼“最后一百米”",
+        "summaryZh": "四川成都某9000户超大型小区引入智能配送机器人，通过自主导航与电梯门禁联动，实现外卖与快递的自主上楼配送。目前该小区日均配送订单超过500单，有效缓解了外卖骑手在大型社区找楼栋和等待电梯耗时的问题。",
+        "reasonZh": "展示了配送机器人在超大型复杂社区的实际商业落地与常态化运营，对了解末端物流自动化有参考价值。",
+        "titleEn": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+        "summaryEn": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都，一批配送机器人开始接手社区配送的“最后一百米”，让末端配送更高效。在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗…",
         "tags": [
-          "人形机器人",
-          "具身智能",
-          "产业动态"
-        ],
-        "entities": [
-          "小米",
-          "Xiaomi-Robotics-2"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-小米-xiaomi-robotics-2-k4gy70_1",
-        "heatScore": 1155,
-        "publishedAt": "2026-12-31T02:22:25.000Z",
-        "fetchedAt": "2026-12-31T06:00:22.607Z",
-        "enrichedAt": "2026-12-31T03:01:11.027Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 53589,
-          "url": "https://www.ithome.com/1/050/145.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小米集团总裁卢伟冰发文回顾：人形机器人已完成产线8小时作业验证",
-          "rawTitle": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
-          "aiScore": 78,
-          "publishedAt": "2026-12-31T02:22:25.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-纬钛机器人-yparvk_1",
-      "heatScore": 976,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-31T02:03:06.000Z",
-      "lead": {
-        "id": 53590,
-        "urlHash": "u_yparvk_1y8lgje",
-        "url": "https://www.ithome.com/1/050/112.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "hardware",
-        "rawTitle": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
-        "rawBody": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为全球首款视触觉数采手套，指尖传感器超薄款平均厚度 2.8mm。▲ 纬钛视触觉数据采集手套：拧瓶盖倒水任务IT之家从官方介绍获悉，该手套将视触觉传感器与可穿戴结构结合，可同步采集指尖视触觉图像、全掌压力分布与手部空间姿态三类数据。力感知方面，手套支持法向力、切向力与旋拧过程中的扭矩变化，并能识别接触界面的滑移状态。其触觉信息点密度达到 10,000+/cm²，官方称演示中可分辨相邻盲文凸点轮廓与螺纹细节。▲ 纬钛视触觉数据采集手套：触摸盲文任务定位与采样方面，手套集成 EMF 与 IMU 惯性测量单元，通过多传感器融合降低复杂电磁环境下的定位干扰，指尖空间定位精度可达 1mm，采样率 120Hz。最小可识别力与力分辨率均低至 0.01N。除五指传感器外，手套另配全掌压阻阵列，用于记录载荷在各手指与掌心之间的转移。▲ 纬钛视触觉数据采集手套：触碰羽毛任务采集方式上，VT-TacGlove 支持无本体数据采集，可与纬钛头戴式第一人称视频数采设备 VT-Ego 配套使用。在工业装配、仓储物流现场，数采机构可为现有视频工位增配手套，由多名操作者并行采集。在 VT-TacGlove 之前，纬钛已推出 VT-TacUMI 系列手持式视触觉数采夹爪与 VT-TacFinger 双指数采设备，此次新品将采集范围由两指夹持扩展至五指协作与双手操作。截至发稿，官方尚未公布 VT-TacGlove 的价格、重量、续航与开售时间，仅称已与多家头部客户开展合作，具备批量交付能力。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/7b026aa6-5a5c-4974-b7f3-54a501d2ebe0.png",
-        "titleZh": "纬钛机器人发布全球首款视触觉数采手套 VT-TacGlove，指尖传感器厚度 2.8mm",
-        "summaryZh": "纬钛机器人推出 VT-TacGlove 视触觉数据采集手套，可同步采集指尖视触觉图像、全掌压力分布与空间姿态。其指尖传感器平均厚度达 2.8mm，力分辨率为 0.01N，支持多传感器融合与无本体数据采集。",
-        "reasonZh": "该设备为具身智能远程操控与数据采集提供了高精度、多模态的灵巧手解决方案，对机器人数据收集与遥操作研究具有重要参考价值。",
-        "titleEn": "Weitai Robotics released VT-TacGlove, the world's first vision-tactile data collection glove",
-        "summaryEn": "Weitai Robotics has launched the VT-TacGlove vision-tactile data collection glove, capable of simultaneously capturing fingertip vision-tactile images, palm pressure distribution, and spatial hand posture.",
-        "tags": [
-          "灵巧手",
-          "传感器",
-          "数据采集",
-          "硬件"
-        ],
-        "entities": [
-          "纬钛机器人"
-        ],
-        "aiScore": 78,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-纬钛机器人-yparvk_1",
-        "heatScore": 1145,
-        "publishedAt": "2026-12-31T02:03:06.000Z",
-        "fetchedAt": "2026-12-31T05:00:22.415Z",
-        "enrichedAt": "2026-12-31T03:01:14.603Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 53590,
-          "url": "https://www.ithome.com/1/050/112.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "纬钛机器人发布全球首款视触觉数采手套 VT-TacGlove，指尖传感器厚度 2.8mm",
-          "rawTitle": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
-          "aiScore": 78,
-          "publishedAt": "2026-12-31T02:03:06.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-吉利汽车-优必选-vc5dw0_1",
-      "heatScore": 960,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 78,
-      "latestPublishedAt": "2026-12-31T01:27:32.000Z",
-      "lead": {
-        "id": 53509,
-        "urlHash": "u_vc5dw0_10ew9m",
-        "url": "https://www.ithome.com/1/050/097.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
-        "rawBody": "IT之家 12 月 31 日消息，今天（31 日）上午，财联社独家获悉，吉利汽车集团 12 月 30 日召开内部战略解析会，披露围绕超级 Eva 在具身智能领域的三种智能形态。其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系；EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务。此外，会上还披露吉利计划成立能源、电子、智能体三大产业军团，均为事业群级别，以加速从智能制造型企业进一步向 AI 科技型企业转变。据IT之家此前报道，早在 2025 年 7 月，吉利汽车研究院院长李传海就披露，吉利有望转变为中国乃至全球最大的机器人公司。他表示，吉利在 AI 领域布局早、发展快、普及广、转变大。他们是在最快实现传统汽车向具身智能发展的企业，也将“全力引导 AI 成为人类进步的得力工具”。2024 年，优必选宣布和吉利、天奇股份达成战略合作，三方将结合各自资源优势，共同推进人形机器人在汽车及零部件智能制造领域的应用，联合打造创新示范应用。同年 7 月初，吉利控股集团旗下极氪 5G 智慧工厂迎来了第一位人形机器人“员工”—— 优必选工业版人形机器人 Walker S Lite。▲ 优必选 Walker S Lite",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2024/8/cedcff4e-beba-4869-bdbb-d19d7cfe1b1f.png",
-        "titleZh": "吉利汽车具身机器人EvaBot规划2027年实现特定场景使用",
-        "summaryZh": "吉利汽车集团在内部战略解析会上披露了围绕超级Eva的三种智能形态，其中具身机器人EvaBot计划于2027年在自有制造基地和门店跑通特定任务。此外，吉利还将成立能源、电子、智能体三大产业军团以加速向AI科技型企业转变。",
-        "reasonZh": "展示了大型传统车企在具身智能领域的具体落地规划与场景布局，对了解汽车制造巨头推进机器人商业化具有重要参考价值。",
-        "titleEn": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
-        "summaryEn": "IT之家 12 月 31 日消息，今天（31 日）上午，财联社独家获悉，吉利汽车集团 12 月 30 日召开内部战略解析会，披露围绕超级 Eva 在具身智能领域的三种智能形态。其中，EvaCar 面向个人用户，是自主智能移动空间；EvaCab 面向城市交通运营方，把定制车辆、运营平台、补能、维保和调度连成体系；EvaBot 则是具身机器人，2027 年将实现特定场景使用，在自有制造基地和门店跑通任务。此外，会上还披露吉利计划成立能源、电子、智能体三大产业军团，均为事业群级别，以加速从智能制造型企业进一步向 A…",
-        "tags": [
-          "人形机器人",
-          "具身智能",
+          "配送机器人",
           "商业落地",
-          "吉利汽车"
+          "末端物流"
         ],
         "entities": [
-          "吉利汽车",
-          "优必选"
+          "成都"
         ],
-        "aiScore": 78,
+        "aiScore": 70,
         "isFeatured": false,
-        "storyKey": "st-2026-12-31-吉利汽车-优必选-vc5dw0_1",
-        "heatScore": 1158,
-        "publishedAt": "2026-12-31T01:27:32.000Z",
-        "fetchedAt": "2026-12-31T05:00:22.415Z",
-        "enrichedAt": "2026-12-31T02:01:31.366Z",
+        "storyKey": "st-2026-12-31-成都-1xlkgsd_",
+        "heatScore": 1052,
+        "publishedAt": "2026-12-31T09:05:04.000Z",
+        "fetchedAt": "2026-12-31T15:00:21.807Z",
+        "enrichedAt": "2026-12-31T10:01:26.640Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 53509,
-          "url": "https://www.ithome.com/1/050/097.htm",
+          "id": 54140,
+          "url": "https://www.ithome.com/1/050/465.htm",
           "sourceName": "IT之家",
           "sourceTier": "T2",
-          "titleZh": "吉利汽车具身机器人EvaBot规划2027年实现特定场景使用",
-          "rawTitle": "要进厂打工还要进店当销售，消息称吉利汽车具身机器人 EvaBot 明年拟实现特定场景使用",
-          "aiScore": 78,
-          "publishedAt": "2026-12-31T01:27:32.000Z"
+          "titleZh": "成都超大型小区引入智能配送机器人，打通外卖上楼“最后一百米”",
+          "rawTitle": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+          "aiScore": 70,
+          "publishedAt": "2026-12-31T09:05:04.000Z"
         }
       ]
     },
     {
-      "storyKey": "st-2026-12-31-中央广播电视总台-北京大学-o5s423_1",
-      "heatScore": 881,
+      "storyKey": "st-2026-12-31-manifold-ai流形空间-p9ie2r_d",
+      "heatScore": 548,
       "sourceCount": 1,
       "t1Count": 0,
-      "maxScore": 65,
-      "latestPublishedAt": "2026-12-31T03:29:42.000Z",
+      "maxScore": 78,
+      "latestPublishedAt": "2026-12-31T05:28:39.000Z",
       "lead": {
-        "id": 53670,
-        "urlHash": "u_o5s423_1odvbl1",
-        "url": "https://www.ithome.com/1/050/180.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
-        "rawBody": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势。IT之家附 2027 年人工智能十大趋势主要内容如下：算力结构分化：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显高质量数据建设持续推进：数据体系从静态语料走向动态闭环，促进有效利用多模态分层演进：理解层趋于成熟，生成式交互限定于特定领域，通用世界模型仍需更长周期软件工程中心议题转移：从 AI 写代码到治理 AI 生成的软件智能体融入业务流程：模型、工具与专业软件协同，多智能体协作承接复杂任务具身智能加快从研发走向应用：通用智能与机器人控制加速融合，数据和仿真驱动场景落地AI for Science 单点突破密集涌现：从干湿闭环走向自主实验室，人在过程中修正与决策评测与标准绑定准入：国内体系先深后广，国际互认范围有限人工智能安全治理贯穿研发与应用全过程，前沿能力治理成为安全主战场主权 AI 阵营化与中国开源底座化：全球 AI 格局的结构性重组",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/fff1b6a2-956d-4415-9c8b-2aa0493761b7.png",
-        "titleZh": "央视联合多方发布2027人工智能十大趋势：具身智能加速从研发走向应用",
-        "summaryZh": "中央广播电视总台联合多家高校与研究院共同发布了2027年人工智能十大趋势，指出具身智能正加快从研发走向应用，通用智能与机器人控制加速融合。这一趋势报告涵盖算力、数据、多模态演进及安全治理等多个维度的前瞻预测。",
-        "reasonZh": "该趋势预测明确提出具身智能正从研发走向应用阶段，为行业从业者把握未来技术演进和商业化节奏提供了权威参考。",
-        "titleEn": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
-        "summaryEn": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势。IT之家附 2027 年人工智能十大趋势主要内容如下：算力结构分化：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显高质量数据建设持续推进：数据体系…",
-        "tags": [
-          "具身智能",
-          "行业动态",
-          "人形机器人"
-        ],
-        "entities": [
-          "中央广播电视总台",
-          "北京大学",
-          "浙江大学"
-        ],
-        "aiScore": 65,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-中央广播电视总台-北京大学-o5s423_1",
-        "heatScore": 1005,
-        "publishedAt": "2026-12-31T03:29:42.000Z",
-        "fetchedAt": "2026-12-31T06:00:22.607Z",
-        "enrichedAt": "2026-12-31T04:01:33.610Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 53670,
-          "url": "https://www.ithome.com/1/050/180.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "央视联合多方发布2027人工智能十大趋势：具身智能加速从研发走向应用",
-          "rawTitle": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
-          "aiScore": 65,
-          "publishedAt": "2026-12-31T03:29:42.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-印度服务员佩戴5-1fxdmwa_",
-      "heatScore": 847,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 55,
-      "latestPublishedAt": "2026-12-31T06:33:52.000Z",
-      "lead": {
-        "id": 53905,
-        "urlHash": "u_1fxdmwa_1op5qjy",
-        "url": "https://www.ithome.com/1/050/288.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
-        "rawBody": "IT之家 12 月 31 日消息，据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据。随着 AI 在餐饮酒店业的应用越来越广泛，有关影像在社交媒体上传开后，人们也开始争论这项技术会给就业带来怎样的影响。X 用户西丹特 · 蒙德拉发布的视频显示，餐厅服务员身上佩戴着一套摄像设备，一边接待顾客，一边为顾客点餐。他发文感叹：“我在班加罗尔吃饭，给我点餐的服务员身上戴着 5 个摄像头，训练的却是将来要抢他饭碗的机器人，餐厅还能按小时收钱。我们这下彻底完了。”不少网友担心，AI 机器人将来会抢走服务业从业者的饭碗。一名 X 用户呼吁抵制这家餐厅，认为既然餐厅打算用机器人和 AI 取代人与人之间有温度的服务，就别指望顾客给好评。也有网友想到，将来或许可以用类似的技术训练机器人打扫卫生、做家务，这样的前景让自己既害怕又兴奋。还有人提出疑问，服务员身上的摄像头究竟只记录本人的动作，还是连顾客也一起拍了进去。不过，对于机器人短期内就能在印度取代人工的说法，部分网友并不认同。有人认为，至少在未来 10 至 15 年里，印度的餐饮酒店业仍然离不开人。还有网友发表大胆观点认为，预言未来餐厅不再需要人类员工的人，根本不了解印度餐饮业。倘若服务行业连人与人之间的交流都没有了，那简直就是一幅反乌托邦景象。IT之家从报道中获悉，服务员的工作条件以及佩戴摄像头是否出于自愿，同样引发了关注。一名网友对这种做法感到不安，直言如果公司强制要求自己戴着这样的摄像头上班，自己就会辞职。另一名网友则批评道，照这样的安排，真正受益的，恐怕是想靠 AI 人形机器人赚钱的科技公司和投资者，至于工作时一举一动都被拍下来的员工本身，反倒未必能从中受益。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/b8de4df4-3890-4e99-a430-5848925eb712.png",
-        "titleZh": "印度服务员佩戴5台摄像头上班引发“AI取代人类”疑虑",
-        "summaryZh": "印度一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据。该事件引发了人们对AI在餐饮酒店业应用的影响和对就业的潜在威胁的讨论。",
-        "reasonZh": "这条消息对消费者和从业者的参考价值在于，它反映了AI技术在服务业中的应用和对就业的潜在影响，引发了人们对未来工作模式的思考和讨论。",
-        "titleEn": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
-        "summaryEn": "IT之家 12 月 31 日消息，据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据。随着 AI 在餐饮酒店业的应用越来越广泛，有关影像在社交媒体上传开后，人们也开始争论这项技术会给就业带来怎样的影响。X 用户西丹特 · 蒙德拉发布的视频显示，餐厅服务员身上佩戴着一套摄像设备，一边接待顾客，一边为顾客点餐。他发文感叹：“我在班加罗尔吃饭，给我点餐的服务员身上戴着 5 个摄像头，训练的却是将来要抢他饭碗的机器人，餐厅还能按小时收钱。我们这下彻底…",
-        "tags": [
-          "AI",
-          "机器人",
-          "就业"
-        ],
-        "entities": [],
-        "aiScore": 55,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-印度服务员佩戴5-1fxdmwa_",
-        "heatScore": 889,
-        "publishedAt": "2026-12-31T06:33:52.000Z",
-        "fetchedAt": "2026-12-31T08:00:21.783Z",
-        "enrichedAt": "2026-12-31T07:01:34.790Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 53905,
-          "url": "https://www.ithome.com/1/050/288.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "印度服务员佩戴5台摄像头上班引发“AI取代人类”疑虑",
-          "rawTitle": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
-          "aiScore": 55,
-          "publishedAt": "2026-12-31T06:33:52.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-29-元点机器人-zeroth-86wf99_1",
-      "heatScore": 834,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 90,
-      "latestPublishedAt": "2026-12-30T10:13:28.000Z",
-      "lead": {
-        "id": 52417,
-        "urlHash": "u_197s4t4_qht9kj",
-        "url": "https://www.qbitai.com/2026/12/520116.html",
+        "id": 54792,
+        "urlHash": "u_p9ie2r_dqyiv0",
+        "url": "https://www.qbitai.com/2026/12/520317.html",
         "sourceKey": "qbitai",
         "sourceName": "量子位",
         "sourceTier": "T2",
-        "category": "consumer",
-        "rawTitle": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-        "rawBody": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-        "imageUrl": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-        "titleZh": "元点机器人完成全球首个5000台消费级人形机器人量产交付并开放工厂",
-        "summaryZh": "乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式，并全球首度开放消费级人形机器人量产工厂。这标志着消费级人形机器人正式迈入大规模量产与实际交付的新阶段。",
-        "reasonZh": "该事件标志着消费级人形机器人从概念走向大规模量产交付的重要里程碑，对行业供应链与商业化落地具有极高的参考价值。",
-        "titleEn": "Yuandian Robotics achieves the world's first mass production and delivery of 5,000 consumer humanoid robots",
-        "summaryEn": "Yuandian Robotics, under Lexiang Technology, held a delivery ceremony for 5,000 M1 humanoid robots in Suzhou and opened its consumer humanoid robot mass production factory to the globe for the first time.",
+        "category": "industry",
+        "rawTitle": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+        "rawBody": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+        "imageUrl": null,
+        "titleZh": "Manifold AI流形空间获超3亿元A1轮融资，构建国产具身Astra",
+        "summaryZh": "Manifold AI流形空间近日宣布完成超3亿元的A1轮融资，资金将用于持续构建国产「具身 Astra」。该融资事件标志着资本对国内具身智能赛道及核心企业的高度认可与持续投入。",
+        "reasonZh": "该融资新闻展示了国内具身智能领域头部企业的资金实力与发展动向，为行业从业者观察市场资本流向提供了重要参考。",
+        "titleEn": "Manifold AI Secures Over 300 Million RMB in A1 Round Funding to Build Domestic Embodied Astra",
+        "summaryEn": "Manifold AI announced the completion of an A1 round of financing exceeding 300 million RMB to build its domestic embodied Astra platform.",
         "tags": [
-          "消费级机器人",
-          "人形机器人",
-          "量产交付"
+          "具身智能",
+          "行业动态",
+          "融资"
         ],
         "entities": [
-          "元点机器人",
-          "乐享科技"
+          "Manifold AI流形空间"
         ],
-        "aiScore": 90,
+        "aiScore": 78,
         "isFeatured": true,
-        "storyKey": "st-2026-12-29-元点机器人-zeroth-86wf99_1",
-        "heatScore": 1484,
-        "publishedAt": "2026-12-30T10:13:28.000Z",
-        "fetchedAt": "2026-12-31T08:00:22.709Z",
-        "enrichedAt": "2026-12-30T12:01:22.043Z",
+        "storyKey": "st-2026-12-31-manifold-ai流形空间-p9ie2r_d",
+        "heatScore": 807,
+        "publishedAt": "2026-12-31T05:28:39.000Z",
+        "fetchedAt": "2027-01-01T08:00:26.162Z",
+        "enrichedAt": "2026-12-31T19:01:15.334Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 52417,
-          "url": "https://www.qbitai.com/2026/12/520116.html",
+          "id": 54792,
+          "url": "https://www.qbitai.com/2026/12/520317.html",
           "sourceName": "量子位",
           "sourceTier": "T2",
-          "titleZh": "元点机器人完成全球首个5000台消费级人形机器人量产交付并开放工厂",
-          "rawTitle": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-          "aiScore": 90,
-          "publishedAt": "2026-12-30T10:13:28.000Z"
-        },
-        {
-          "id": 50866,
-          "url": "https://www.ithome.com/1/049/430.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
-          "rawTitle": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
-          "aiScore": 85,
-          "publishedAt": "2026-12-29T14:56:05.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-30-面壁智能-minicpm-o-5-5-sql2z5_k",
-      "heatScore": 809,
-      "sourceCount": 2,
-      "t1Count": 0,
-      "maxScore": 88,
-      "latestPublishedAt": "2026-12-30T09:41:53.000Z",
-      "lead": {
-        "id": 52284,
-        "urlHash": "u_10m09cm_1s2w8p6",
-        "url": "https://www.ifanr.com/1705424",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
-        "sourceTier": "T2",
-        "category": "opensource",
-        "rawTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-        "rawBody": "如果把 OpenAI 最新发布的 Skydive 和 GPT-Live-1.2 合在一起，再装进一部手机里，会是什么体验？ 我们可以像给朋友打视频电话一样，随时和 AI 分享眼前看到的东西。聊到感兴趣的话题，顺口让它查查资料，做个网页，甚至安排几个不同的 Agent 分头干活。 面壁智能刚刚开源发布的 MiniCPM-o 5.5，就朝着这个方向迈出了一大步。 图｜视频来自 SGLang-Omni 在面壁智能的技术博客里提到，这是全球首个原生全双工全模态智能体模型，在上一代「边看、边听、边说」的基础上，又学会了「边想、边干」。 更有意思的是，这样一个总参数规模为 35B、激活参数仅为 3B 的模型，已经可以在一台 iPad 上实现本地全双工全模态实时交互了。 最近这段时间，AI 厂商几乎都在卷「实时交互」，为了做到像真人一样打实时视频电话，光是最近这一个季度全球就发布了二十多个实时语音模型，包括最新的 GPT-Live-1.2。 从戴在头上的眼镜、放在桌面上的陪伴设备，到汽车里的智能助手，以及能够与人进行自然交流的机器人，现在都有机会本地部署这款模型。 而一个能边看、边听、边说，还能边想、边干的端侧模型，究竟能给我们带来哪些新的玩法？ 交给 AI 一个任务，让它自己盯着 全双工交互的一项重要能力，就是 AI 在生成语音的过程中，依然能够感知最新的声音和画面，随时调整自己的回答。 到了 MiniCPM-o 5.5，面壁进一步将思考和工具调用融入了这个持续不断的交互过程。我们甚至可以提前给 AI 交代一项任务，让它自己观察环境中的变化，判断什么时候需要介入。 比如，让 AI 当我们的健身教练。我们打开摄像头，让 MiniCPM-o 5.5 看着我们做俯卧撑，帮忙纠正动作，并记录完成的次数。 从识别身体姿态，到判断一个动作是否完整，再到纠错和计数，AI 需要理解连续画面之间的关系，并在运动过程中持续维护任务状态。 而对于很多智能硬件来说，我们有时候甚至不希望 AI 开口，只需要它持续关注某些特定的变化。 为此，我们搭建了一个 3D 行李转盘，传送带上不断经过各种颜色、贴着不同图案的行李箱。我们告诉 MiniCPM-o 5.5：「帮我盯着这个行李转盘，当你看到贴着橘猫的黑色行李箱时，就喊一声。」 而如果要把这套功能装进我们的随身设备，眼镜就可以负责取景，端侧的 MiniCPM-o 5.5 边看边执行，并同步把这些信息到我们的其他智能设备，像是手表只管在腕上轻轻震一下，我们就知道行李来了。 我们还可以进一步将这种对静态物体特征的判断，扩展到更加复杂的动态行为识别。 找来卓别林 1914 年出演的默片《威尼斯儿童赛车》，这次我们让 AI 帮忙盯着卓别林，等他站起来、手里还拿着拐杖的时候，再叫我们一声。 这需要模型在连续的视频流中，理解人物的身份、姿态、动作，以及人物和物品之间的关系，还要将这些信息与我们之前交代的语音指令对应起来。 面壁智能这次推出的 DuFlex 交互定制机制，也为开发者提供了高度灵活的感知、表达和行动逻辑。 比如智能门铃需要关注的可能是快递员放下包裹的瞬间，AI 眼镜需要关注的可能是路上某个我们感兴趣的事物，桌面陪伴设备则可以在察觉到我们需要帮助的时候再开口。 MiniCPM-o 5.5 原生的工具调用能力，也让开发者可以将这些被 AI 识别到的事件，直接与具体的操作关联起来。我们可以提前告诉 AI 想要记录什么，剩下的观察、判断和拍摄工作，由设备自己完成。 图｜MiniCPM-o 5.5 能实现动态视觉和快速工具调用，在切水果比赛中通过语音就能实时控制 AI 和 AI 聊着天，顺手给它派几个活 除了对特定事件的感知和响应，MiniCPM-o 5.5 更值得关注的一项能力，是将思考和工具调用原生融入了全双工交互。这就意味着，即使 AI 正在搜索资料、执行任务，我们也可以继续和它交流，提出新的要求。 为了体验这种能力，我们搭建了一个模拟机场，让 MiniCPM-o 5.5 担任我们的出行助手。 我们可以告诉 AI 自己乘坐的航班，让它持续关注机场信息屏上的变化，并结合登机口的位置，帮我们规划接下来的行程。等待登机的时候，我们还可以顺口让 AI 查一下目的地的天气，或者看看附近有没有咖啡店。 但在 AI 查询这些信息的过程中，…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2026/12/mianbi.jpg",
-        "titleZh": "面壁智能发布MiniCPM-o 5.5并开源：全球首个原生全双工全模态智能体模型",
-        "summaryZh": "面壁智能正式开源MiniCPM-o 5.5，总参数规模为35B、激活参数仅为3B，可在iPad等端侧设备上实现本地全双工全模态实时交互。该模型在“边看、边听、边说”的基础上新增“边想、边干”能力，支持动态视觉和快速工具调用。",
-        "reasonZh": "该开源模型实现了端侧全双工全模态及主动智能体能力，为机器人及智能硬件的本地实时多模态交互提供了重要开源方案。",
-        "titleEn": "Model Zhipu/ModelBest MiniCPM-o 5.5 Open Sourced",
-        "summaryEn": "ModelBest has open-sourced MiniCPM-o 5.5, the world's first native full-duplex, full-modality agent model.",
-        "tags": [
-          "开源",
-          "全模态",
-          "智能体",
-          "端侧AI"
-        ],
-        "entities": [
-          "面壁智能",
-          "MiniCPM-o 5.5"
-        ],
-        "aiScore": 88,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-30-面壁智能-minicpm-o-5-5-sql2z5_k",
-        "heatScore": 1522,
-        "publishedAt": "2026-12-30T09:41:53.000Z",
-        "fetchedAt": "2026-12-31T08:00:22.642Z",
-        "enrichedAt": "2026-12-30T10:01:12.650Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 52284,
-          "url": "https://www.ifanr.com/1705424",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "面壁智能发布MiniCPM-o 5.5并开源：全球首个原生全双工全模态智能体模型",
-          "rawTitle": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-          "aiScore": 88,
-          "publishedAt": "2026-12-30T09:41:53.000Z"
-        },
-        {
-          "id": 52215,
-          "url": "https://www.ithome.com/1/049/823.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "面壁智能 MiniCPM-o 5.5 正式开源，成全球首个原生全双工全模态智能体模型",
-          "rawTitle": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源",
-          "aiScore": 88,
-          "publishedAt": "2026-12-30T08:19:22.000Z"
+          "titleZh": "Manifold AI流形空间获超3亿元A1轮融资，构建国产具身Astra",
+          "rawTitle": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+          "aiScore": 78,
+          "publishedAt": "2026-12-31T05:28:39.000Z"
         }
       ]
     }
