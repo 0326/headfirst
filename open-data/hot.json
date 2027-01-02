@@ -3,11 +3,11 @@
   "stories": [
     {
       "storyKey": "st-2027-01-01-特斯拉-optimus-15i6o53_",
-      "heatScore": 1335,
-      "sourceCount": 2,
+      "heatScore": 1634,
+      "sourceCount": 4,
       "t1Count": 0,
       "maxScore": 92,
-      "latestPublishedAt": "2027-01-01T02:49:58.000Z",
+      "latestPublishedAt": "2027-01-02T00:15:10.000Z",
       "lead": {
         "id": 55498,
         "urlHash": "u_1dxjck5_14ahzht",
@@ -39,7 +39,7 @@
         "storyKey": "st-2027-01-01-特斯拉-optimus-15i6o53_",
         "heatScore": 1532,
         "publishedAt": "2027-01-01T02:49:58.000Z",
-        "fetchedAt": "2027-01-01T08:00:22.732Z",
+        "fetchedAt": "2027-01-01T09:00:22.342Z",
         "enrichedAt": "2027-01-01T04:01:35.795Z",
         "manualOverride": false
       },
@@ -55,6 +55,26 @@
           "publishedAt": "2027-01-01T02:49:58.000Z"
         },
         {
+          "id": 56586,
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cmQySjZfekprUWd6R2RmWkdRaC1ucGNHUi1xdnA3QUpDY3l1Qmo5NkJ1TWJIRjhOc1dITW5KR29HVlJUMGlnVDVvcUtPREhiTmhRbV9QbWl3U1Rtak1IQUhFRThOMURNX2sxUEw1aWZ4VkJXUmZ2NmprWlNXdw?oc=5",
+          "sourceName": "TechEBlog -",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉第三代Optimus机器人发布，自主踢足球与抬沙发",
+          "rawTitle": "Tesla Optimus Gen 3 Humanoid Plays Soccer and Moves Furniture in Autonomous Demo",
+          "aiScore": 90,
+          "publishedAt": "2026-12-31T19:03:52.000Z"
+        },
+        {
+          "id": 57202,
+          "url": "http://www.geekpark.net/news/376246",
+          "sourceName": "极客公园",
+          "sourceTier": "T2",
+          "titleZh": "特斯拉发布第三代Optimus演示：实现自主踢球与协作搬运",
+          "rawTitle": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+          "aiScore": 88,
+          "publishedAt": "2027-01-02T00:15:10.000Z"
+        },
+        {
           "id": 55195,
           "url": "https://www.ifanr.com/1706080",
           "sourceName": "爱范儿",
@@ -67,8 +87,220 @@
       ]
     },
     {
+      "storyKey": "st-2027-01-02-特斯拉-optimus-16j6w78_",
+      "heatScore": 943,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 65,
+      "latestPublishedAt": "2027-01-02T05:49:30.000Z",
+      "lead": {
+        "id": 57445,
+        "urlHash": "u_16j6w78_f8aos0",
+        "url": "https://www.ithome.com/1/050/945.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+        "rawBody": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识：没有任何 AI 大模型能实时控制机器人。马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。马斯克还给出了 Optimus 的具体性能数据，平均约每 55 毫秒执行一次动作，视觉处理延迟约为 110 毫秒。杨立昆一直认为，拿驱动聊天机器人的大语言模型来开发机器人，从技术路线的选择上就错了。据IT之家了解，这场讨论的起因，是 X 用户 brivael 于 1 月 1 日分享了特斯拉第三代 Optimus 的演示视频，顺带嘲讽了一番杨立昆，还畅想起到了 2030 年，一支 Optimus 机器人大军能建造出些什么。杨立昆回应称，如果到了 2030 年，机器人的核心依然是处理离散 Token 的语言模型，那他就认错。反过来，如果届时机器人采用的是世界模型，那就说明他是对的。世界模型能够学习物理世界的运行规律，并据此预测接下来会发生什么。杨立昆还问道：“纯粹好奇，你知道这次 Optimus 演示用的是什么 AI 架构吗？”马斯克认为，杨立昆说对了一部分，随即谈起了自己眼中更难解决的问题。机器人既要大幅压缩海量视频，又不能丢失其中的语义信息，而且大约每 50 毫秒就得处理一次，也就是每秒 20 次。处理后的信息还得足够丰富，才能驱动拥有众多自由度的通用人形机器人。杨立昆接话道：“没错。”他还试着猜了猜特斯拉的技术方案，认为特斯拉很可能在神经网络底层采用卷积模块、高层采用 Transformer 模块，以最大限度提高效率。马斯克回复道：“确实如此，该是谁的功劳就是谁的功劳。”在视频压缩的最初几个环节，卷积模块的效率极高。接下来的工作则需要交给一系列智能密度极高的小型 Transformer 模型。ChatGPT 等聊天机器人采用的正是 Transformer 神经网络架构。至于这些模型如何分工，马斯克透露，绝大部分智能都集中在编码器一侧，解码工作只需要一个极小的 Transformer 模型就能完成。帖文末尾，马斯克还提议让“大语言模型”这个叫法退出历史舞台，理由是所有大模型早就不只会处理文字了。相关阅读：《公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战》《马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼》《“AI 教父”杨立昆吐槽特斯拉 Roadster“完全不实用”，马斯克回怼“放屁”》《“AI 教父”杨立昆锐评马斯克：xAI“失败”、SpaceX 出色、特斯拉 FSD 有用》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/1d7cf6af-8974-4279-b7e9-b4534bb7f6db.png",
+        "titleZh": "马斯克与杨立昆达成共识：大模型无法实时控制机器人，需小型化架构",
+        "summaryZh": "马斯克与杨立昆在X平台探讨特斯拉Optimus技术架构，一致认为大语言模型因功耗与延迟问题无法直接控制机器人。特斯拉采用卷积模块与小型Transformer组合，实现约55毫秒的动作执行延迟。",
+        "reasonZh": "该讨论揭示了具身智能领域在实时控制与模型架构选择上的核心技术瓶颈，对机器人研发路径具有重要的参考价值。",
+        "titleEn": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+        "summaryEn": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识：没有任何 AI 大模型能实时控制机器人。马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。马斯克还给出了 Optimus 的具体性能数据，平均约每 55…",
+        "tags": [
+          "人形机器人",
+          "具身智能",
+          "技术架构",
+          "特斯拉"
+        ],
+        "entities": [
+          "特斯拉",
+          "Optimus",
+          "马斯克",
+          "杨立昆"
+        ],
+        "aiScore": 65,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-02-特斯拉-optimus-16j6w78_",
+        "heatScore": 1014,
+        "publishedAt": "2027-01-02T05:49:30.000Z",
+        "fetchedAt": "2027-01-02T08:00:22.564Z",
+        "enrichedAt": "2027-01-02T06:01:17.644Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 57445,
+          "url": "https://www.ithome.com/1/050/945.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "马斯克与杨立昆达成共识：大模型无法实时控制机器人，需小型化架构",
+          "rawTitle": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+          "aiScore": 65,
+          "publishedAt": "2027-01-02T05:49:30.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-02-灵巧手行业观察：-1vninmp_",
+      "heatScore": 862,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 60,
+      "latestPublishedAt": "2027-01-02T04:47:54.000Z",
+      "lead": {
+        "id": 57582,
+        "urlHash": "u_1vninmp_zgsuh",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MSG56elk1NnhjZHpBTDd1cDIzYVA2NkVxSUdxNktVMDVyZE9xZENFTk4zNVFmeEpJZUFkQ3RIV3Vvc2F4UWhyRmp4ODJDdjRNMmJDRGlfRmgtR2JtTFZtdw?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "ThePaper.cn",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "灵巧手的2026：融资，交付与真实订单",
+        "rawBody": "灵巧手的2026：融资，交付与真实订单 ThePaper.cn",
+        "imageUrl": null,
+        "titleZh": "灵巧手行业观察：2026年融资、交付与真实订单进展",
+        "summaryZh": "本文梳理了2026年灵巧手领域的行业动态，重点关注了该核心零部件在融资环境、量产交付及商业订单方面的最新进展。作为机器人实现精细化操作的关键，灵巧手正逐步从实验室走向规模化应用。",
+        "reasonZh": "该报道总结了灵巧手作为具身智能核心硬件的商业化现状，为从业者评估供应链成熟度提供了行业视角。",
+        "titleEn": "灵巧手的2026：融资，交付与真实订单",
+        "summaryEn": "灵巧手的2026：融资，交付与真实订单 ThePaper.cn",
+        "tags": [
+          "灵巧手",
+          "具身智能",
+          "行业动态"
+        ],
+        "entities": [],
+        "aiScore": 60,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-02-灵巧手行业观察：-1vninmp_",
+        "heatScore": 878,
+        "publishedAt": "2027-01-02T04:47:54.000Z",
+        "fetchedAt": "2027-01-02T08:00:22.011Z",
+        "enrichedAt": "2027-01-02T08:01:23.449Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 57582,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MSG56elk1NnhjZHpBTDd1cDIzYVA2NkVxSUdxNktVMDVyZE9xZENFTk4zNVFmeEpJZUFkQ3RIV3Vvc2F4UWhyRmp4ODJDdjRNMmJDRGlfRmgtR2JtTFZtdw?oc=5",
+          "sourceName": "ThePaper.cn",
+          "sourceTier": "T2",
+          "titleZh": "灵巧手行业观察：2026年融资、交付与真实订单进展",
+          "rawTitle": "灵巧手的2026：融资，交付与真实订单",
+          "aiScore": 60,
+          "publishedAt": "2027-01-02T04:47:54.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-2027年具身智-116bebj_",
+      "heatScore": 680,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 60,
+      "latestPublishedAt": "2027-01-01T20:13:51.000Z",
+      "lead": {
+        "id": 56779,
+        "urlHash": "u_116bebj_nqivel",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLWlVOeVUxVWQyM3J5TkZ6R2RWdy1LUzlHWTRXUTVxa1RQTFp5NW1qWGo0bDNmdmpucjV3U3VGNFl4YW1ucDdnZ0JrQ2pfZDJYbmdHbHdaM1dQSFo1eVVlQQ?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "东方财富",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出",
+        "rawBody": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出 东方财富",
+        "imageUrl": null,
+        "titleZh": "2027年具身智能产业竞争重心转移：从技术研发转向投入产出比",
+        "summaryZh": "行业分析指出，2027年具身智能产业的竞争焦点已发生变化，企业重心正从单纯的技术突破转向追求实际的投入产出效率。这一趋势标志着具身智能正逐步从实验室走向商业化落地阶段。",
+        "reasonZh": "该观点为行业从业者提供了宏观战略视角，强调了商业化落地与经济效益在当前阶段的重要性。",
+        "titleEn": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出",
+        "summaryEn": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出 东方财富",
+        "tags": [
+          "行业动态",
+          "商业落地",
+          "具身智能"
+        ],
+        "entities": [],
+        "aiScore": 60,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-2027年具身智-116bebj_",
+        "heatScore": 939,
+        "publishedAt": "2027-01-01T20:13:51.000Z",
+        "fetchedAt": "2027-01-01T21:00:21.862Z",
+        "enrichedAt": "2027-01-01T21:01:31.974Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 56779,
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLWlVOeVUxVWQyM3J5TkZ6R2RWdy1LUzlHWTRXUTVxa1RQTFp5NW1qWGo0bDNmdmpucjV3U3VGNFl4YW1ucDdnZ0JrQ2pfZDJYbmdHbHdaM1dQSFo1eVVlQQ?oc=5",
+          "sourceName": "东方财富",
+          "sourceTier": "T2",
+          "titleZh": "2027年具身智能产业竞争重心转移：从技术研发转向投入产出比",
+          "rawTitle": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出",
+          "aiScore": 60,
+          "publishedAt": "2027-01-01T20:13:51.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-techcrunch-1labs2v_",
+      "heatScore": 660,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 65,
+      "latestPublishedAt": "2027-01-01T17:00:00.000Z",
+      "lead": {
+        "id": 56451,
+        "urlHash": "u_1labs2v_1ue4tgw",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+        "sourceKey": "techcrunch-robotics",
+        "sourceName": "TechCrunch Robotics",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "SPACs are back, and robot makers are lining up to use them",
+        "rawBody": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+        "imageUrl": null,
+        "titleZh": "SPAC特殊目的收购公司再度回潮，机器人制造商排队寻求上市融资",
+        "summaryZh": "特殊目的收购公司（SPAC）合并正成为机器人制造商走向公开市场的一条热门途径。多方消息显示，相关机器人企业正积极利用该通道推进上市进程。",
+        "reasonZh": "反映了当前资本市场对具身智能与机器人产业的融资动向，为行业从业者观察投融资与商业化路径提供参考。",
+        "titleEn": "SPACs are back, and robot makers are lining up to use them",
+        "summaryEn": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026, with robot makers lining up to use them.",
+        "tags": [
+          "行业动态",
+          "商业落地",
+          "投融资"
+        ],
+        "entities": [
+          "TechCrunch"
+        ],
+        "aiScore": 65,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-techcrunch-1labs2v_",
+        "heatScore": 1019,
+        "publishedAt": "2027-01-01T17:00:00.000Z",
+        "fetchedAt": "2027-01-02T08:00:21.532Z",
+        "enrichedAt": "2027-01-01T17:01:38.471Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 56451,
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+          "sourceName": "TechCrunch Robotics",
+          "sourceTier": "T2",
+          "titleZh": "SPAC特殊目的收购公司再度回潮，机器人制造商排队寻求上市融资",
+          "rawTitle": "SPACs are back, and robot makers are lining up to use them",
+          "aiScore": 65,
+          "publishedAt": "2027-01-01T17:00:00.000Z"
+        }
+      ]
+    },
+    {
       "storyKey": "st-2027-01-01-特斯拉-optimus-gen-3-1u3t40m_",
-      "heatScore": 1202,
+      "heatScore": 623,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 92,
@@ -105,7 +337,7 @@
         "storyKey": "st-2027-01-01-特斯拉-optimus-gen-3-1u3t40m_",
         "heatScore": 1305,
         "publishedAt": "2027-01-01T04:57:46.000Z",
-        "fetchedAt": "2027-01-01T08:00:22.732Z",
+        "fetchedAt": "2027-01-01T13:00:22.238Z",
         "enrichedAt": "2027-01-01T06:01:06.912Z",
         "manualOverride": false
       },
@@ -123,462 +355,213 @@
       ]
     },
     {
-      "storyKey": "st-2027-01-01-爱奇艺-安徽卫视-1drlwvd_",
-      "heatScore": 843,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 55,
-      "latestPublishedAt": "2027-01-01T06:37:05.000Z",
-      "lead": {
-        "id": 55731,
-        "urlHash": "u_1drlwvd_12ivql3",
-        "url": "https://www.ithome.com/1/050/766.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-        "rawBody": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕、AI 演员表演节目，还有 AI 古人的形象亮相，甚至连观众都是 AI 生成的。一些画面当中，还出现了“撞脸”的情况。IT之家查询获悉，12 月 31 日 20:00，2026—2027 爱奇艺跨年晚会在爱奇艺及爱奇艺国际版免费直播。晚会以“抱抱你自己”为主题，采用“全民共创 +AI 生成”模式，面向全网创作者征集创意，依托 AI 技术将大众创意转化为舞台作品。晚会设置“拥抱 2026”“拥抱回忆”“拥抱梦想”“拥抱彼此”“新年加更篇”五大篇章。视觉方面，晚会依托 AI 生成技术搭建舞台，融合东方美学、赛博朋克、科技国潮等多元风格。内容以四大篇章为脉络，节目类型涵盖歌舞、语言节目、跨界创意作品、剧情短片：说唱节目《过来人》以李白、杜甫、刘邦、诸葛亮等古人视角，抒发当代人的情绪共鸣；舞蹈作品《千年一舞》让敦煌壁画在舞台上动态重现；脱口秀作品《爱，不死，机器人》以普通人的年度目标为切口，幽默回望一整年的生活细节；经典曲目《小苹果》《逍遥仙》以全新创意编排重新演绎。嘉宾阵容方面，爱奇艺称本场晚会所有虚拟形象均取得相应授权。芮佩怡、杨亘以 AI 形象担任现场主持，关公、花木兰、李清照、苏轼出任特约虚拟主持；单田芳、游本昌两位艺术家的经典形象经 AI 技术重现，带来跨时空对话；HOW、何浩楠、筷子兄弟、漆漆、王晨艺、王蓉、王祖蓝等以授权 AI 形象登台表演；A2O MAY、ARC-3、帝莲少女、haloNEXA、墨伍 MO:V、无限乐团等组合献上潮流舞台。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/63e2844c-8196-4944-8c16-10cc2307b2e6.jpg",
-        "titleZh": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-        "summaryZh": "2026 年 12 月 31 日晚，安徽卫视跨年晚会全程使用 AI，由爱奇艺制作，包括主持人、演员、观众都是 AI 生成的。晚会以“抱抱你自己”为主题，采用“全民共创 +AI 生成”模式，面向全网创作者征集创意，依托 AI 技术将大众创意转化为舞台作品。",
-        "reasonZh": "这条消息对消费者或从业者的实际参考价值在于展示了 AI 技术在跨年晚会中的应用和创意，体现了 AI 生成内容的潜力和可能性。",
-        "titleEn": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-        "summaryEn": "IT之家 1 月 1 日消息，2026 年 12 月 31 日晚，各大平台的跨年晚会受到广泛关注。据极目新闻今日报道，安徽卫视跨年晚会全程使用 AI。在晚会开始前，就已经注明“本节目由 AI 生成制作，画面为节目艺术呈现”，而这场 AI 跨年晚会实际上也是由爱奇艺制作，名为《纳逗 Pro 2026-2027 爱奇艺跨年晚会》，晚会同步在爱奇艺播出。社交平台上，不少网友发布晚会片段：AI 主持人报幕、AI 演员表演节目，还有 AI 古人的形象亮相，甚至连观众都是 AI 生成的。一些画面当中，还出现了“撞脸”的情…",
-        "tags": [
-          "AI 跨年晚会",
-          "爱奇艺",
-          "安徽卫视"
-        ],
-        "entities": [
-          "爱奇艺",
-          "安徽卫视"
-        ],
-        "aiScore": 55,
-        "isFeatured": false,
-        "storyKey": "st-2027-01-01-爱奇艺-安徽卫视-1drlwvd_",
-        "heatScore": 890,
-        "publishedAt": "2027-01-01T06:37:05.000Z",
-        "fetchedAt": "2027-01-01T08:00:22.732Z",
-        "enrichedAt": "2027-01-01T07:01:35.494Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 55731,
-          "url": "https://www.ithome.com/1/050/766.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-          "rawTitle": "国内首个全 AI 跨年晚会：安徽卫视主持人、演员、观众都是 AI，由爱奇艺打造",
-          "aiScore": 55,
-          "publishedAt": "2027-01-01T06:37:05.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2027-01-01-all3-1m3ni9j_",
-      "heatScore": 795,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 65,
-      "latestPublishedAt": "2027-01-01T00:01:34.000Z",
-      "lead": {
-        "id": 55335,
-        "urlHash": "u_1m3ni9j_1wy81cy",
-        "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611",
-        "sourceKey": "robotics-automation-news",
-        "sourceName": "Robotics & Automation",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "All3 launches ambitious bid to industrialise construction through robotics",
-        "rawBody": "If it were not for the downturn in property development in several major economies over the past couple of years, I would be tempted to suggest that 2027 could be the year of the robot in the construction industry. Then again, perhaps it is precisely because of the downturn that construction robots will finally get […]",
-        "imageUrl": null,
-        "titleZh": "All3公司正式推出雄心勃勃的建筑机器人工业化计划",
-        "summaryZh": "All3宣布了一项旨在通过机器人技术实现建筑行业工业化的全新计划，试图在房地产低迷背景下推动行业变革。该计划聚焦于用自动化手段重塑传统建筑流程。",
-        "reasonZh": "该动态展示了机器人技术在建筑这一传统重工业领域的垂直落地尝试，对关注机器人商业化应用的从业者有一定参考价值。",
-        "titleEn": "All3 launches ambitious bid to industrialise construction through robotics",
-        "summaryEn": "All3 has launched an ambitious plan to industrialize the construction sector using robotics, aiming to drive transformation amidst a property downturn.",
-        "tags": [
-          "建筑机器人",
-          "产业落地",
-          "行业动态"
-        ],
-        "entities": [
-          "All3"
-        ],
-        "aiScore": 65,
-        "isFeatured": false,
-        "storyKey": "st-2027-01-01-all3-1m3ni9j_",
-        "heatScore": 965,
-        "publishedAt": "2027-01-01T00:01:34.000Z",
-        "fetchedAt": "2027-01-01T08:00:23.672Z",
-        "enrichedAt": "2027-01-01T02:01:33.298Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 55335,
-          "url": "https://roboticsandautomationnews.com/2027/01/01/all3-launches-with-a-plan-that-could-make-2027-the-year-robots-take-over-the-construction-industry/109611",
-          "sourceName": "Robotics & Automation",
-          "sourceTier": "T2",
-          "titleZh": "All3公司正式推出雄心勃勃的建筑机器人工业化计划",
-          "rawTitle": "All3 launches ambitious bid to industrialise construction through robotics",
-          "aiScore": 65,
-          "publishedAt": "2027-01-01T00:01:34.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2027-01-01-吉利-evabot-a8vblh_1",
-      "heatScore": 760,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 60,
-      "latestPublishedAt": "2027-01-01T00:35:20.000Z",
-      "lead": {
-        "id": 55269,
-        "urlHash": "u_a8vblh_1x8t35",
-        "url": "https://www.ifanr.com/1706118",
-        "sourceKey": "ifanr",
-        "sourceName": "爱范儿",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-        "rawBody": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 Starcloud 获准发射最多 8.8 万颗卫星，在太空建数据中心 鲍勃·伊格退出迪士尼董事会，结束与公司长达 52 年的渊源 Google 两款 Gemini Flash 模型 API 优惠到期，输入输出价格翻倍 曝三星计划 2028 年用 High-NA EUV 光刻机量产 DRAM 最后一款 15 英寸 MacBook Pro 进入苹果停修名单 元戎启行合并两条研发线，由前 DeepSeek 研究员阮翀负责 星河动力「苍穹-20」发动机下线，智神星二号计划 2027 年首飞 吉利拟让具身机器人 EvaBot 进工厂和门店 Meta 首席 AI 官为私下言论道歉：「我不认为人类愚蠢或可以被取代」 华为 nova 17 超能版开启预订，电池容量达 12100mAh 消息称三星考虑给 Galaxy S27 系列涨价约一成，新增小尺寸 Pro 版 特斯拉晒出第三代 Optimus，两台机器人踢起了足球 4 人团队用约 60 天做出 2.66 万亿参数模型，River AI 开放权重 MAGI-2.5 一次能参考 70 份素材，APPSO 用它拍了部跨年动画 荣耀首款阔折叠手机将在 MWC 2027 亮相，搭载阿莱电影感影调 领克计划 2027 年推出首款换电车型 速腾聚创推出空间相机 SC1，最多 8 台同步捕捉全身动作 手机国补退出，华为、小米部分机型降价千元 国内航线燃油附加费 1 月 5 日起下调，长途每人少收 60 元 多家外航收紧充电宝规定，国际航协新规限带两个、单个不超过 100Wh 小岛秀夫公布新作进度，《OD》今年进入实机整合阶段 《我们生活在南京》上线优酷和 Netflix，一台电台连起相隔 21 年的两个人 张杰鸟巢演唱会搬进北京影院，每场 100 人戴 Vision Pro 观影 Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 当地时间 12 月 31 日，SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5，其他用户可在 Grok 官网申请试用。 SpaceX 称，Grok 5 采用循环 Transformer 架构，拥有 1.8 万亿个参数，用 22 万块英伟达 GPU 训练了 11 天。在 Grok Bot 的早期测试中，用户发出消息后，模型给出首次回复的速度提升了约 60%。 SpaceX 还开放了一座可以在浏览器里逛的曼哈顿。公司称，Grok 5 在一次会话中调动了 2.9 万个智能体，写下 450 万行代码，依据照片、激光雷达扫描结果和城市数据还原了超过 4.5 万栋建筑。玩家可以搭地铁，也可以开着黄色出租车穿过时代广场。 曝苹果接受三星手机内存涨价约 30% 据《首尔经济日报》12 月 30 日报道，市场研究机构群智咨询称，三星电子要求将供应给苹果的移动 DRAM 价格上调约 30%，苹果已接受这一条件。 群智咨询认为，主要存储厂商把更多产能分给了利润更高的高带宽内存（HBM）和服务器用 DDR5，留给手机内存的产能随之减少。该机构预计，2027 年第一季度，4GB LPDDR4X 和 12GB LPDDR5X 的合约价将分别环比上涨 21% 和 13%。 用来存照片、视频的闪存则走出了相反的行情。手机厂商正减少采购、消化库存，群智咨询预计，同期 256GB UFS 3.1 的合约价将环比下跌 8%。 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 据界面新闻独家报道，飞书 CEO 谢欣将转至字节跳动的宏观政策研究团队，关注 AI 相关议题。他将继续兼任飞书首席顾问，参与产品和客户服务工作。 飞书于 2016 年在字节跳动内部孵化。在谢欣带领下，飞书从字节员工使用的协作工具，逐步走向企业市场。 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 12 月 31 日，腾讯总办发出新年全员信，提出让所有核心业务站到 AI 革命的最前线，开启新一轮创业。信中提到，管理团队要率先减少不必要的层级…",
-        "imageUrl": "https://s3.ifanr.com/wp-content/uploads/2027/01/JpXesoAshXV6PrhkTUvQxc-scaled.jpg",
-        "titleZh": "吉利拟让具身机器人EvaBot进工厂和门店，推进场景落地",
-        "summaryZh": "吉利计划将具身机器人EvaBot引入工厂和门店等实际场景。行业动态显示出车企正加速推进机器人在真实工业与商业环境的落地应用。",
-        "reasonZh": "了解车企在具身智能领域的最新商业化布局与场景拓展动态。",
-        "titleEn": "Geely plans to deploy embodied robot EvaBot into factories and stores",
-        "summaryEn": "Geely plans to introduce the embodied robot EvaBot into factories and retail stores. This industry development highlights automakers' accelerating efforts to deploy robots in real industrial and commercial environments.",
-        "tags": [
-          "人形机器人",
-          "具身智能",
-          "商业落地"
-        ],
-        "entities": [
-          "吉利",
-          "EvaBot"
-        ],
-        "aiScore": 60,
-        "isFeatured": false,
-        "storyKey": "st-2027-01-01-吉利-evabot-a8vblh_1",
-        "heatScore": 948,
-        "publishedAt": "2027-01-01T00:35:20.000Z",
-        "fetchedAt": "2027-01-01T08:00:23.519Z",
-        "enrichedAt": "2027-01-01T01:01:23.572Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 55269,
-          "url": "https://www.ifanr.com/1706118",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "吉利拟让具身机器人EvaBot进工厂和门店，推进场景落地",
-          "rawTitle": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
-          "aiScore": 60,
-          "publishedAt": "2027-01-01T00:35:20.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
-      "heatScore": 724,
-      "sourceCount": 3,
-      "t1Count": 0,
-      "maxScore": 90,
-      "latestPublishedAt": "2026-12-31T00:13:44.000Z",
-      "lead": {
-        "id": 52187,
-        "urlHash": "u_jxy9my_1a9ftnt",
-        "url": "https://www.qbitai.com/2026/12/520099.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
-        "sourceTier": "T2",
-        "category": "model",
-        "rawTitle": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-        "rawBody": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-        "imageUrl": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
-        "titleZh": "小米发布Xiaomi-Robotics-2，打造真实世界通用机器人基座模型",
-        "summaryZh": "小米正式发布国内首个宣称“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。该模型旨在推动机器人策略走向真实世界的复杂环境，实现更具泛化能力的通用控制。",
-        "reasonZh": "作为头部科技大厂发布的核心机器人基座模型，对推动具身智能算法落地及行业研究具有重要参考价值。",
-        "titleEn": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-        "summaryEn": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-        "tags": [
-          "通用机器人",
-          "基座模型",
-          "具身智能"
-        ],
-        "entities": [
-          "小米",
-          "Xiaomi-Robotics-2"
-        ],
-        "aiScore": 90,
-        "isFeatured": true,
-        "storyKey": "st-2026-12-30-小米-xiaomi-robotics-2-18ak26j_",
-        "heatScore": 1511,
-        "publishedAt": "2026-12-30T07:52:09.000Z",
-        "fetchedAt": "2027-01-01T04:00:22.945Z",
-        "enrichedAt": "2026-12-30T09:01:33.412Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 52187,
-          "url": "https://www.qbitai.com/2026/12/520099.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "小米发布Xiaomi-Robotics-2，打造真实世界通用机器人基座模型",
-          "rawTitle": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-          "aiScore": 90,
-          "publishedAt": "2026-12-30T07:52:09.000Z"
-        },
-        {
-          "id": 52366,
-          "url": "https://www.ithome.com/1/049/986.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小米宣布计划近期全面开源Xiaomi-Robotics-2模型，实现真实场景开箱即用",
-          "rawTitle": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
-          "aiScore": 85,
-          "publishedAt": "2026-12-30T10:52:56.000Z"
-        },
-        {
-          "id": 52067,
-          "url": "https://www.ithome.com/1/049/685.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "小米发布国内首个“真实场景开箱即用”的具身模型Xiaomi-Robotics-2",
-          "rawTitle": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服",
-          "aiScore": 85,
-          "publishedAt": "2026-12-30T06:18:54.000Z"
-        },
-        {
-          "id": 53425,
-          "url": "https://www.ifanr.com/1705509",
-          "sourceName": "爱范儿",
-          "sourceTier": "T2",
-          "titleZh": "小米发布 Xiaomi-Robotics-2，两台机器人连续工作20小时折好3294个料箱",
-          "rawTitle": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-          "aiScore": 82,
-          "publishedAt": "2026-12-31T00:13:44.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-英特尔-the-robot-report-ibs154_1",
-      "heatScore": 710,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 62,
-      "latestPublishedAt": "2026-12-31T21:14:21.000Z",
-      "lead": {
-        "id": 55014,
-        "urlHash": "u_ibs154_1wjsob4",
-        "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots",
-        "sourceKey": "therobotreport",
-        "sourceName": "The Robot Report",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Is your organization ready for robots?",
-        "rawBody": "The Robot Report Podcast · Is your organization ready for robots? The Robot Report Podcast · Is your organization ready for robots? In Episode 276 of The Robot Report Podcast, we talk with John Healy, VP and GM, Industrial Robotics and Automation, Intel John Healy, VP and GM, Industrial Robotics and Automation, Intel John V. Healy is vice president and general manager of Intel Corporation’s Industrial and Robotics Division, where he leads strategy and solutions for manufacturing, industrial automation, energy, and robotics, with a focus on edge AI and business outcomes. With more than 30 years of technology industry experience, Healy has held leadership roles spanning engineering, product management, software-defined infrastructure, and business strategy. Since joining Intel in 2001, he has led several global engineering and business organizations. He holds a bachelor’s degree in electronic engineering and telecommunications from the University of Limerick and is a chartered engineer in Ireland and Europe. In the interview, John shares details from Intel’s recent Robotics Readiness Gap Report. The report looks at the five pillars of readiness for robotics adoption: 1. Strategy2. Shape3. Scale4. Safety5. Skills You can download a copy of the report here: www.intel.com/content/www/us/en/…readiness-gap.html Show timeline 3:28 – John Healy, VP and GM, Industrial Robotics and Automation, Intel Sponsors The future of robotics isn’t just about building smarter machines. It’s about making them work in the real world. Intel is helping developers and businesses move from prototype to production with an open, scalable robotics platform that brings AI inference, sensing, and real-time control together. From intelligent automation to advanced Physical AI, Intel provides the compu…",
-        "imageUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/John-Healy-Headshot.jpg",
-        "titleZh": "英特尔发布机器人就绪差距报告，详解企业落地机器人的五大支柱",
-        "summaryZh": "The Robot Report播客最新期邀请了英特尔工业与机器人部门副总裁John Healy，探讨企业如何评估自身对机器人技术的准备情况。访谈重点围绕英特尔近期发布的机器人就绪差距报告，深入剖析了战略、形态、规模、安全和技能这五大核心支柱。",
-        "reasonZh": "为机器人研发企业及制造行业寻找商业落地切入点和评估自身准备度提供了有价值的行业洞察参考。",
-        "titleEn": "Is your organization ready for robots?",
-        "summaryEn": "In Episode 276 of The Robot Report Podcast, John Healy, VP and GM of Intel's Industrial Robotics and Automation Division, discusses Intel's Robotics Readiness Gap Report and the five pillars of robotics adoption: strategy, shape, scale, safety, and skills.",
-        "tags": [
-          "行业动态",
-          "具身智能",
-          "工业自动化"
-        ],
-        "entities": [
-          "英特尔",
-          "The Robot Report",
-          "John Healy"
-        ],
-        "aiScore": 62,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-英特尔-the-robot-report-ibs154_1",
-        "heatScore": 963,
-        "publishedAt": "2026-12-31T21:14:21.000Z",
-        "fetchedAt": "2027-01-01T08:00:22.198Z",
-        "enrichedAt": "2026-12-31T22:01:43.335Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 55014,
-          "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots",
-          "sourceName": "The Robot Report",
-          "sourceTier": "T2",
-          "titleZh": "英特尔发布机器人就绪差距报告，详解企业落地机器人的五大支柱",
-          "rawTitle": "Is your organization ready for robots?",
-          "aiScore": 62,
-          "publishedAt": "2026-12-31T21:14:21.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-启元机器人-北京大学-4my293_h",
-      "heatScore": 623,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 68,
-      "latestPublishedAt": "2026-12-31T13:59:11.000Z",
-      "lead": {
-        "id": 54964,
-        "urlHash": "u_4my293_h1nrkn",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmaXlFb2tubHZQUGhtSU9PTFhWaWdwcmJUZndQdTdJU3MzVV9vZm83OXA4MkNvb1VCaW94ZmF0b2xKckxHb3VDaklWaWppNlJodlkyR3FlUlNLUjV1ZklacVY3cw?oc=5",
-        "sourceKey": "gnews-zh-embodied",
-        "sourceName": "东方财富",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
-        "rawBody": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地 东方财富",
-        "imageUrl": null,
-        "titleZh": "启元机器人与北京大学共建联合实验室，推进具身智能产学研双平台落地",
-        "summaryZh": "启元机器人宣布与北京大学共同建设联合实验室，实现具身智能产学研双平台同步落地。该合作旨在推动具身智能领域的学术研究与产业化应用深度结合。",
-        "reasonZh": "反映了高校与具身智能企业在产学研合作和技术研发上的最新行业动态，对从业者了解技术生态有一定参考价值。",
-        "titleEn": "Qiyuan Robotics and Peking University co-build a joint laboratory for embodied AI",
-        "summaryEn": "Qiyuan Robotics and Peking University have established a joint laboratory, launching dual platforms for industry-academia-research collaboration in embodied AI.",
-        "tags": [
-          "具身智能",
-          "产学研",
-          "行业动态"
-        ],
-        "entities": [
-          "启元机器人",
-          "北京大学"
-        ],
-        "aiScore": 68,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-启元机器人-北京大学-4my293_h",
-        "heatScore": 868,
-        "publishedAt": "2026-12-31T13:59:11.000Z",
-        "fetchedAt": "2026-12-31T21:00:22.121Z",
-        "enrichedAt": "2026-12-31T21:01:26.154Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 54964,
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmaXlFb2tubHZQUGhtSU9PTFhWaWdwcmJUZndQdTdJU3MzVV9vZm83OXA4MkNvb1VCaW94ZmF0b2xKckxHb3VDaklWaWppNlJodlkyR3FlUlNLUjV1ZklacVY3cw?oc=5",
-          "sourceName": "东方财富",
-          "sourceTier": "T2",
-          "titleZh": "启元机器人与北京大学共建联合实验室，推进具身智能产学研双平台落地",
-          "rawTitle": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地",
-          "aiScore": 68,
-          "publishedAt": "2026-12-31T13:59:11.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-成都-1xlkgsd_",
-      "heatScore": 556,
-      "sourceCount": 1,
-      "t1Count": 0,
-      "maxScore": 70,
-      "latestPublishedAt": "2026-12-31T09:05:04.000Z",
-      "lead": {
-        "id": 54140,
-        "urlHash": "u_1xlkgsd_1f0nj0b",
-        "url": "https://www.ithome.com/1/050/465.htm",
-        "sourceKey": "ithome",
-        "sourceName": "IT之家",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-        "rawBody": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都，一批配送机器人开始接手社区配送的“最后一百米”，让末端配送更高效。在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗大量时间。外卖骑手朱正春：42 栋走到 17 栋，甚至 5 栋，来回差不多半小时，单子多，根本送不过来。为解决这一难题，今年 9 月开始，小区物业引入智能配送机器人。过去由骑手全程完成的配送，逐渐变成骑手与机器人分段接力。机器人可实现 24 小时运行，雨雪天气也能正常工作。目前，机器人在该小区的日均配送订单超过 500 单。IT之家查询发现，还有成都企业研发了全球首款智能垃圾上门清收机器人，用户可以通过手机 App、微信小程序、家里的智能中控屏，直接动动嘴“语音呼叫”它过来。收到“机器人已到门口”的通知后，用户打开门按照语音提示分类把垃圾扔进去就行，剩下的事全都交给它，可以说是点外卖、扔餐盒一条龙服务。",
-        "imageUrl": "https://img.ithome.com/newsuploadfiles/2026/12/735a5fa4-845f-4ed5-9c0d-cc9443c20fc2.jpg",
-        "titleZh": "成都超大型小区引入智能配送机器人，打通外卖上楼“最后一百米”",
-        "summaryZh": "四川成都某9000户超大型小区引入智能配送机器人，通过自主导航与电梯门禁联动，实现外卖与快递的自主上楼配送。目前该小区日均配送订单超过500单，有效缓解了外卖骑手在大型社区找楼栋和等待电梯耗时的问题。",
-        "reasonZh": "展示了配送机器人在超大型复杂社区的实际商业落地与常态化运营，对了解末端物流自动化有参考价值。",
-        "titleEn": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-        "summaryEn": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都，一批配送机器人开始接手社区配送的“最后一百米”，让末端配送更高效。在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗…",
-        "tags": [
-          "配送机器人",
-          "商业落地",
-          "末端物流"
-        ],
-        "entities": [
-          "成都"
-        ],
-        "aiScore": 70,
-        "isFeatured": false,
-        "storyKey": "st-2026-12-31-成都-1xlkgsd_",
-        "heatScore": 1052,
-        "publishedAt": "2026-12-31T09:05:04.000Z",
-        "fetchedAt": "2026-12-31T15:00:21.807Z",
-        "enrichedAt": "2026-12-31T10:01:26.640Z",
-        "manualOverride": false
-      },
-      "coverage": [
-        {
-          "id": 54140,
-          "url": "https://www.ithome.com/1/050/465.htm",
-          "sourceName": "IT之家",
-          "sourceTier": "T2",
-          "titleZh": "成都超大型小区引入智能配送机器人，打通外卖上楼“最后一百米”",
-          "rawTitle": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
-          "aiScore": 70,
-          "publishedAt": "2026-12-31T09:05:04.000Z"
-        }
-      ]
-    },
-    {
-      "storyKey": "st-2026-12-31-manifold-ai流形空间-p9ie2r_d",
-      "heatScore": 548,
+      "storyKey": "st-2027-01-01-genesis-1jcyfo2_",
+      "heatScore": 615,
       "sourceCount": 1,
       "t1Count": 0,
       "maxScore": 78,
-      "latestPublishedAt": "2026-12-31T05:28:39.000Z",
+      "latestPublishedAt": "2027-01-01T09:18:00.000Z",
       "lead": {
-        "id": 54792,
-        "urlHash": "u_p9ie2r_dqyiv0",
-        "url": "https://www.qbitai.com/2026/12/520317.html",
-        "sourceKey": "qbitai",
-        "sourceName": "量子位",
-        "sourceTier": "T2",
-        "category": "industry",
-        "rawTitle": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-        "rawBody": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-        "imageUrl": null,
-        "titleZh": "Manifold AI流形空间获超3亿元A1轮融资，构建国产具身Astra",
-        "summaryZh": "Manifold AI流形空间近日宣布完成超3亿元的A1轮融资，资金将用于持续构建国产「具身 Astra」。该融资事件标志着资本对国内具身智能赛道及核心企业的高度认可与持续投入。",
-        "reasonZh": "该融资新闻展示了国内具身智能领域头部企业的资金实力与发展动向，为行业从业者观察市场资本流向提供了重要参考。",
-        "titleEn": "Manifold AI Secures Over 300 Million RMB in A1 Round Funding to Build Domestic Embodied Astra",
-        "summaryEn": "Manifold AI announced the completion of an A1 round of financing exceeding 300 million RMB to build its domestic embodied Astra platform.",
+        "id": 55908,
+        "urlHash": "u_1jcyfo2_qiazg8",
+        "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0",
+        "sourceKey": "gh-genesis",
+        "sourceName": "GitHub · Genesis",
+        "sourceTier": "T1_5",
+        "category": "opensource",
+        "rawTitle": "Genesis v1.8.0",
+        "rawBody": "This release opens up Genesis to third-party solvers, couplers, renderers, and viewer plugins. SPH liquid simulation and surface reconstruction have been overhauled for contained pours, detached droplets, and smooth GPU-accelerated rendering, while long articulated chains, cable manipulation, legged robots, and differentiable rigid rollouts are substantially faster on CPU and GPU. Built-in assets are now downloaded on demand from Hugging Face with explicit user consent. SPH liquid pouring & smooth surface rendering Individual particle tracking Rigid cable routing Pulley & cable contact Multi-cable pile contact Batched lights in physical units Dynamic lights & link-attached spotlights Breaking / Changing [FEATURE] Support batched lights in physical units, replacing per-camera and 'VisOptions' lights with 'scene.add_light'. (@Milotrince) (#4193) [BUG FIX] Fix joints accelerating too slowly at their actuator force limit. (@duburcqa) (#4231) [BUG FIX] Fix ball joints sharing a link with other joints, and their springs and position control. (@duburcqa) (#4224, #4229) [BUG FIX] Fix SPH liquids leaking and floating bodies turning unstable during pours, and default SPH sampling to 'regular-min-volume'. (@duburcqa) (#4174, #4225) [BUG FIX] Fix MPM elasto-plastic materials yielding above their declared 'von_mises_yield_stress'. (@duburcqa) (#4261) [MISC] Return per-environment images from batched rasterizer cameras instead of a single side-by-side image. (@duburcqa) (#4262) [MISC] Distribute built-in assets on demand from Hugging Face with explicit user consent instead of bundling them in the package. (@duburcqa) (#4213) New Features Support custom solvers, couplers, renderers, and viewer plugins. (@duburcqa) (#4262) Support setting friction per material pair via 'Scene.set_ma…",
+        "imageUrl": "https://private-user-images.githubusercontent.com/17752950/768241927-aa519197-16fb-43a0-a139-580fc94f1199.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg3OTc5MjIsIm5iZiI6MTc5ODc5NzYyMiwicGF0aCI6Ii8xNzc1Mjk1MC83NjgyNDE5MjctYWE1MTkxOTctMTZmYi00M2EwLWExMzktNTgwZmM5NGYxMTk5LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNzAxMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjcwMTAxVDEwMDAyMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWM1ODE5NWE2YjdmMzg5OWIwMzZkYjNlZTYwM2RiZmJmY2IyYTFlYTkzZDg2YTVmMGFkMjM3NzhjN2U5MzBjMWQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.IrTkKNoEgGt4Q-f59pFtrE_PwW6CYo0do1u5FHxl7Bw",
+        "titleZh": "具身仿真平台 Genesis 发布 v1.8.0 版本，全面支持第三方插件与流体渲染升级",
+        "summaryZh": "具身智能仿真工具 Genesis 发布 v1.8.0 版本，正式开放对第三方求解器、渲染器及查看器插件的支持。新版本大幅提升了 SPH 流体仿真、表面重建以及长链关节和电缆操作的计算性能，并优化了内置资产的管理方式。",
+        "reasonZh": "为具身智能研究者和机器人工程师提供了性能更强、扩展性更高的开源仿真工具链支持。",
+        "titleEn": "Genesis v1.8.0",
+        "summaryEn": "Genesis v1.8.0 opens up the platform to third-party solvers and renderers, while significantly improving SPH fluid simulation, cable manipulation, and computation performance.",
         "tags": [
+          "开源",
+          "仿真平台",
           "具身智能",
-          "行业动态",
-          "融资"
+          "流体仿真"
         ],
         "entities": [
-          "Manifold AI流形空间"
+          "Genesis"
         ],
         "aiScore": 78,
         "isFeatured": true,
-        "storyKey": "st-2026-12-31-manifold-ai流形空间-p9ie2r_d",
-        "heatScore": 807,
-        "publishedAt": "2026-12-31T05:28:39.000Z",
-        "fetchedAt": "2027-01-01T08:00:26.162Z",
-        "enrichedAt": "2026-12-31T19:01:15.334Z",
+        "storyKey": "st-2027-01-01-genesis-1jcyfo2_",
+        "heatScore": 1152,
+        "publishedAt": "2027-01-01T09:18:00.000Z",
+        "fetchedAt": "2027-01-02T08:00:22.626Z",
+        "enrichedAt": "2027-01-01T10:01:47.936Z",
         "manualOverride": false
       },
       "coverage": [
         {
-          "id": 54792,
-          "url": "https://www.qbitai.com/2026/12/520317.html",
-          "sourceName": "量子位",
-          "sourceTier": "T2",
-          "titleZh": "Manifold AI流形空间获超3亿元A1轮融资，构建国产具身Astra",
-          "rawTitle": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+          "id": 55908,
+          "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0",
+          "sourceName": "GitHub · Genesis",
+          "sourceTier": "T1_5",
+          "titleZh": "具身仿真平台 Genesis 发布 v1.8.0 版本，全面支持第三方插件与流体渲染升级",
+          "rawTitle": "Genesis v1.8.0",
           "aiScore": 78,
-          "publishedAt": "2026-12-31T05:28:39.000Z"
+          "publishedAt": "2027-01-01T09:18:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-科沃斯-1v0akdu_",
+      "heatScore": 565,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 65,
+      "latestPublishedAt": "2027-01-01T11:24:59.000Z",
+      "lead": {
+        "id": 56102,
+        "urlHash": "u_1v0akdu_1o5nbqo",
+        "url": "https://www.ithome.com/1/050/811.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+        "rawBody": "IT之家 1 月 1 日消息，今天（1 月 1 日），有多位网友在社交平台发文称，科沃斯扫地机器人长时间离线，无法正常工作。根据用户分享的截图，科沃斯官方回应称：“我们正在处理机器人配网不成功、离线的情况 (配网键、AUTO 键无响应)，请您稍晚重新尝试。给您带来的不便，敬请谅解。”不过也有网友表示，自家的扫地机器人当天可以正常打扫，故障并未覆盖全部设备。从公开反馈看，出现问题的设备多表现为 App 端无法配网、显示离线，机身配网键与 AUTO 键无响应。截至IT之家发稿，科沃斯尚未就此次故障发布正式公告，也未说明具体原因、受影响的机型范围以及预计恢复时间。",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/a1552998-d943-4dbb-8911-61e47886afd2.jpg",
+        "titleZh": "新年首日科沃斯扫地机器人部分出现离线故障，官方正处理",
+        "summaryZh": "多位网友在元旦当天反馈科沃斯扫地机器人出现长时间离线、无法配网及按键无响应的情况。科沃斯官方回应称正在处理相关故障，部分设备仍可正常使用。",
+        "reasonZh": "提醒家庭消费用户关注智能家居设备的云端依赖与突发离线风险，有助于评估消费级产品的稳定性。",
+        "titleEn": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+        "summaryEn": "IT之家 1 月 1 日消息，今天（1 月 1 日），有多位网友在社交平台发文称，科沃斯扫地机器人长时间离线，无法正常工作。根据用户分享的截图，科沃斯官方回应称：“我们正在处理机器人配网不成功、离线的情况 (配网键、AUTO 键无响应)，请您稍晚重新尝试。给您带来的不便，敬请谅解。”不过也有网友表示，自家的扫地机器人当天可以正常打扫，故障并未覆盖全部设备。从公开反馈看，出现问题的设备多表现为 App 端无法配网、显示离线，机身配网键与 AUTO 键无响应。截至IT之家发稿，科沃斯尚未就此次故障发布正式公告，也…",
+        "tags": [
+          "消费级机器人",
+          "扫地机器人",
+          "智能家居"
+        ],
+        "entities": [
+          "科沃斯"
+        ],
+        "aiScore": 65,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-科沃斯-1v0akdu_",
+        "heatScore": 1003,
+        "publishedAt": "2027-01-01T11:24:59.000Z",
+        "fetchedAt": "2027-01-02T03:00:21.671Z",
+        "enrichedAt": "2027-01-01T12:01:23.669Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 56102,
+          "url": "https://www.ithome.com/1/050/811.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "新年首日科沃斯扫地机器人部分出现离线故障，官方正处理",
+          "rawTitle": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+          "aiScore": 65,
+          "publishedAt": "2027-01-01T11:24:59.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-科沃斯-1jf8rlc_",
+      "heatScore": 519,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 55,
+      "latestPublishedAt": "2027-01-01T12:48:57.000Z",
+      "lead": {
+        "id": 56253,
+        "urlHash": "u_1jf8rlc_1qni1nu",
+        "url": "https://www.ithome.com/1/050/817.htm",
+        "sourceKey": "ithome",
+        "sourceName": "IT之家",
+        "sourceTier": "T2",
+        "category": "consumer",
+        "rawTitle": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+        "rawBody": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机，等待 2 分钟后再进行使用。”据IT之家今日早些时候报道，有多位网友在社交平台反映，科沃斯扫地机器人出现长时间离线、无法正常工作的情况。从公开反馈看，出现问题的设备多表现为 App 端无法配网、显示离线，机身配网键与 AUTO 键无响应。相关阅读：《（更新：已陆续恢复使用）新年第一天扫地机器人批量“罢工”，科沃斯回应称正在处理》",
+        "imageUrl": "https://img.ithome.com/newsuploadfiles/2027/1/7a255ae0-8918-4360-b793-b4e451ced299.jpg",
+        "titleZh": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+        "summaryZh": "科沃斯扫地机器人在新年第一天出现批量“罢工”后，官方已经给出解决方案，产品已陆续恢复使用。官方公告显示，将地宝放置于网络信号良好区域，并重启设备即可解决问题。",
+        "reasonZh": "这条消息对消费者具有参考价值，特别是使用科沃斯扫地机器人的用户，可以通过官方给出的解决方案解决设备离线的问题。",
+        "titleEn": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+        "summaryEn": "IT之家 1 月 1 日消息，科沃斯扫地机器人在经历新年第一天批量“罢工”后，IT之家网友今晚反馈官方已经给出解决方案，产品已陆续恢复使用。官方公告显示：“App 离线相关问题处理：将地宝放置于网络信号良好区域，将地宝关机后再次开机，等待 2 分钟后再进行使用。”据IT之家今日早些时候报道，有多位网友在社交平台反映，科沃斯扫地机器人出现长时间离线、无法正常工作的情况。从公开反馈看，出现问题的设备多表现为 App 端无法配网、显示离线，机身配网键与 AUTO 键无响应。相关阅读：《（更新：已陆续恢复使用）新年第…",
+        "tags": [
+          "消费级机器人",
+          "扫地机器人",
+          "家用设备"
+        ],
+        "entities": [
+          "科沃斯"
+        ],
+        "aiScore": 55,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-科沃斯-1jf8rlc_",
+        "heatScore": 870,
+        "publishedAt": "2027-01-01T12:48:57.000Z",
+        "fetchedAt": "2027-01-02T03:00:21.671Z",
+        "enrichedAt": "2027-01-01T14:01:40.280Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 56253,
+          "url": "https://www.ithome.com/1/050/817.htm",
+          "sourceName": "IT之家",
+          "sourceTier": "T2",
+          "titleZh": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+          "rawTitle": "科沃斯扫地机器人新年批量“罢工”后陆续恢复，官方给出处理方案",
+          "aiScore": 55,
+          "publishedAt": "2027-01-01T12:48:57.000Z"
+        }
+      ]
+    },
+    {
+      "storyKey": "st-2027-01-01-具身智能产教融合-nvahau_s",
+      "heatScore": 488,
+      "sourceCount": 1,
+      "t1Count": 0,
+      "maxScore": 58,
+      "latestPublishedAt": "2027-01-01T09:11:04.000Z",
+      "lead": {
+        "id": 56624,
+        "urlHash": "u_nvahau_s0m84n",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvajgyQ0Nyekg4TVJYeE42dTlsRTd4MkkwR1FKY3hlVTM5U2stemtsOGkyQ0VqM2xnLWRZNnF1eHdXdnBHdWc0ck9naDN5OER0MHAyVHFWYlNlc2V0X2pfbThTU1BRLXpH?oc=5",
+        "sourceKey": "gnews-zh-embodied",
+        "sourceName": "中国新闻网",
+        "sourceTier": "T2",
+        "category": "industry",
+        "rawTitle": "“具身智能产教融合文博创新联合体”在沪发布",
+        "rawBody": "“具身智能产教融合文博创新联合体”在沪发布 中国新闻网",
+        "imageUrl": null,
+        "titleZh": "具身智能产教融合文博创新联合体在沪发布",
+        "summaryZh": "“具身智能产教融合文博创新联合体”近日在上海正式发布。该联合体旨在推动具身智能技术与文博领域的创新融合与人才培养。",
+        "reasonZh": "该消息属于行业层面的产教融合与文博应用动态，对了解具身智能在垂直场景的生态建设有一定参考价值。",
+        "titleEn": "Embodied AI Industry-Education Integration Cultural and Museum Innovation Consortium Released in Shanghai",
+        "summaryEn": "The Embodied AI Industry-Education Integration Cultural and Museum Innovation Consortium was officially released in Shanghai. It aims to promote the integration and talent cultivation of embodied AI technology in the cultural and museum sector.",
+        "tags": [
+          "行业动态",
+          "具身智能",
+          "产教融合"
+        ],
+        "entities": [],
+        "aiScore": 58,
+        "isFeatured": false,
+        "storyKey": "st-2027-01-01-具身智能产教融合-nvahau_s",
+        "heatScore": 712,
+        "publishedAt": "2027-01-01T09:11:04.000Z",
+        "fetchedAt": "2027-01-01T19:00:22.189Z",
+        "enrichedAt": "2027-01-01T19:01:18.059Z",
+        "manualOverride": false
+      },
+      "coverage": [
+        {
+          "id": 56624,
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvajgyQ0Nyekg4TVJYeE42dTlsRTd4MkkwR1FKY3hlVTM5U2stemtsOGkyQ0VqM2xnLWRZNnF1eHdXdnBHdWc0ck9naDN5OER0MHAyVHFWYlNlc2V0X2pfbThTU1BRLXpH?oc=5",
+          "sourceName": "中国新闻网",
+          "sourceTier": "T2",
+          "titleZh": "具身智能产教融合文博创新联合体在沪发布",
+          "rawTitle": "“具身智能产教融合文博创新联合体”在沪发布",
+          "aiScore": 58,
+          "publishedAt": "2027-01-01T09:11:04.000Z"
         }
       ]
     }

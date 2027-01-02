@@ -6,99 +6,101 @@
       "arxivId": "2612.51071",
       "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
       "abstract": "General-purpose multimodal large language models (MLLMs) offer spatial reasoning for manipulation beyond task demonstrations, unlocking new opportunities to generalize the fine-grained control capabilities of learned tactile policies. However, combining these capabilities requires resolving two challenges: direct MLLM corrections can introduce configurations unfamiliar to the execution policy, and high-level spatial guidance leaves contact-dependent actions unspecified. We introduce TANDEM, an MLLM-guided policy that aligns high-level guidance with learned manipulation skills and refines its execution through tactile feedback. Our goal-conditioned coordination mechanism enables the execution model to adapt MLLM-generated end-effector goals according to their confidence and its learned manipulation skills. To ground this guidance in physical contact, we jointly predict actions and future contact changes, using tactile feedback to refine actions as contact evolves. Across five tactile-dependent real-world tasks involving fragile objects, liquids, and tools, TANDEM achieves 58% average success under out-of-distribution conditions, compared with 32% for direct MLLM control and 2% for the strongest non-MLLM baseline. It also achieves the highest average in-distribution success of 80%, ranking first or jointly first on four of five tasks. Ablation studies on fine-grained tool manipulation show that TANDEM achieves 60% task success compared with 30% for a propose-and-select strategy and 20% for either model alone. In fragile-object manipulation, online tactile feedback doubles task success from 40% to 80%.",
-      "summaryTwoSentence": "TANDEM is an MLLM-guided manipulation policy that combines high-level spatial reasoning with tactile feedback to adapt end-effector goals and refine contact-dependent actions. The approach improves generalization across various fine-grained real-world tasks involving fragile objects, liquids, and tools.",
-      "embodiment": "franka",
+      "summaryTwoSentence": "TANDEM is an MLLM-guided policy that integrates high-level spatial reasoning with tactile feedback to improve manipulation performance in out-of-distribution scenarios. By coordinating MLLM-generated goals with learned skills and refining actions through contact prediction, the framework achieves superior success rates in tasks involving fragile objects and tools.",
+      "embodiment": null,
       "tasks": [
-        "fragile-object manipulation",
-        "tool manipulation",
-        "liquid pouring"
+        "fragile object manipulation",
+        "liquid manipulation",
+        "tool manipulation"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:27.234Z"
+      "classifiedAt": "2027-01-02T06:00:29.824Z"
     },
     {
       "arxivId": "2612.51062",
       "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
       "abstract": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a path planner. The NMPC achieves a success rate of 75% over 20 random obstacle layouts in simulation, compared with 10% for a one-step CBF-based quadratic program, with an 89% reduction in average RMS payload position error. Simulation ablation studies show the role of the main CBF types and demonstrate robustness to unmodeled payloads of up to 8 kg and command delays of up to 200 ms. The formulation also extends to three humanoids in simulation.",
-      "summaryTwoSentence": "This paper presents CarryMPC, a nonlinear model predictive control framework utilizing control barrier functions for cooperative loco-manipulation by humanoid robots carrying a shared payload. Experiments with two Unitree G1 humanoids demonstrate robust payload tracking and obstacle avoidance without requiring a path planner.",
+      "summaryTwoSentence": "CarryMPC is a nonlinear model predictive control framework that enables two humanoid robots to cooperatively transport a shared payload while navigating obstacles. The system utilizes control barrier functions for safety and reinforcement learning-based whole-body controllers to achieve precise payload tracking.",
       "embodiment": "humanoid",
       "tasks": [
-        "cooperative loco-manipulation",
+        "loco-manipulation",
         "payload transportation",
         "obstacle avoidance"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:30.487Z"
+      "classifiedAt": "2027-01-02T06:00:32.406Z"
     },
     {
       "arxivId": "2612.50692",
       "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
       "abstract": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack of merit in geometry-based methods or a lack of engineering effort, an effort whose cost coding agents now change. We treat heuristic code as the search space and a coding agent as the optimizer. The agent wrote a grasp program, GraspProg, that fits superquadric parts to an object point cloud and ranks antipodal grasps on them. GraspProg has no neural network, has about 140 tuned parameters, and can be read and edited by a person. GraspProg matches or exceeds GraspGen, the learned state of the art. On GraspGen's own validation objects, it is ahead on complete object point clouds and level on single-view point clouds. On ACRONYM, which neither method was trained or tuned on, GraspProg is ahead on both. In simulated fetching from clutter (FetchBench), it succeeds in 58.0% of tasks against 53.4%. On a real robot (25 placements), GraspProg and GraspGen-X are level. Probing GraspGen shows two behaviours that its average score hides: its feasible grasps stop about 0.35 m from the object's centre, and its best grasps on symmetric objects lean to a side set by the input's orientation. We test the same question on a second task, superquadric decomposition of objects, against SuperFlex, the learned state of the art: the agent-written program, SuperQProg, decomposes more accurately (IoU 0.843 against 0.718). Our results show that agent-written programs are now a strong baseline that learned methods must beat.",
-      "summaryTwoSentence": "This paper investigates using a coding agent to optimize geometry-based heuristic code for robotic grasping and object decomposition. The resulting agent-written programs, GraspProg and SuperQProg, match or exceed the performance of learned state-of-the-art models on various benchmarks and real-world tests.",
-      "embodiment": "real robot",
+      "summaryTwoSentence": "This paper demonstrates that agent-written heuristic programs can outperform state-of-the-art learned models in grasp candidate generation and superquadric object decomposition. By utilizing a coding agent to optimize geometric grasp programs, the authors achieve superior performance on both simulated and real-world robotic grasping tasks.",
+      "embodiment": "franka",
       "tasks": [
         "grasping",
-        "superquadric decomposition"
+        "superquadric decomposition",
+        "fetching from clutter"
       ],
       "benchmarks": [
         "FetchBench",
         "ACRONYM"
       ],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:33.464Z"
+      "classifiedAt": "2027-01-02T06:00:34.652Z"
     },
     {
       "arxivId": "2612.50682",
       "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
       "abstract": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation. During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations. Extensive benchmark tests and real-world robotic manipulation demonstrate improved accuracy and robustness during action generation. Project Page: https://cnjianliu.github.io/PoseAdapt/.",
-      "summaryTwoSentence": "This paper introduces PoseAdapt, a pose-conditioned visuomotor policy with test-time adaptation for robust robotic manipulation. The framework estimates 6DoF object poses to provide geometric guidance and optimizes the policy online during deployment to handle distribution shifts.",
+      "summaryTwoSentence": "PoseAdapt improves robotic manipulation by using object-centric 6DoF poses as geometric conditions for visuomotor policies. The framework further enhances robustness to distribution shifts by employing test-time optimization during deployment.",
       "embodiment": null,
       "tasks": [
         "robotic manipulation"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:39.638Z"
+      "classifiedAt": "2027-01-02T06:00:38.400Z"
     },
     {
       "arxivId": "2612.50662",
       "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
       "abstract": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusion visual keys and values by image grid cell in a spatial state table, updates entries online under occlusion, cover motion, and reappearance, and records arm motion in a separate change-triggered event log read through the standard modulator. Base-camera patches attend to their spatially indexed table entries through zero-initialized rank-16 adapters trained end-to-end on action loss alone. At 512 active slots on RoboMME, StateKV solved 455 of 800 test episodes (56.9%) versus 364 (45.5%) for the locally evaluated FrameSamp+Modul checkpoint (+11.4 points, 95% CI [7.9, 14.9]), and reached 55.4% with 128 slots compared with 44.5% published for 512-slot FrameSamp+Modul. Improvements are largest on object permanence (+59.0 points, 83.5% vs. 24.5%) and visual reference (+9.0 points), while across seven test tasks with a 300-step static wait, StateKV maintained 65.7% accuracy versus 22.6% for FrameSamp+Modul.",
-      "summaryTwoSentence": "StateKV is a visibility-aware key-value cache management method for history-dependent Vision-Language-Action policies that bounds active memory payload using a spatial state table and event log. Evaluated in simulation, it significantly improves manipulation performance on object permanence and visual reference tasks under occlusions and static waits.",
+      "summaryTwoSentence": "StateKV is a visibility-aware KV cache management system designed to improve history-dependent vision-language-action policies by maintaining spatial state tables for object permanence. The method significantly outperforms uniform frame-sampling baselines in manipulation tasks by effectively managing visual memory under occlusion and static wait conditions.",
       "embodiment": null,
       "tasks": [
         "manipulation",
-        "object permanence",
-        "visual reference"
+        "object selection"
       ],
       "benchmarks": [
         "RoboMME"
       ],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:41.691Z"
+      "classifiedAt": "2027-01-02T06:00:40.938Z"
     },
     {
       "arxivId": "2612.50583",
       "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
       "abstract": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared with 35.1% when the vision-language model is not fine-tuned and 2.9% for the best of four existing vision-language navigation models. SnakeVLA is trained entirely in simulation and is successfully transferred zero-shot to a real snake robot.",
-      "summaryTwoSentence": "This paper introduces SnakeVLA, the first Vision-Language-Action model designed specifically for snake robots to navigate narrow spaces based on natural language instructions. The approach utilizes a vision-language model to locate targets from the snake's low viewpoint and a whole-body policy to coordinate all joints toward the goal.",
+      "summaryTwoSentence": "SnakeVLA is a vision-language-action model designed to enable snake robots to navigate complex environments by compensating for camera swing during locomotion. The model is trained on the new RubbleRoom dataset and demonstrates successful zero-shot transfer from simulation to a real snake robot.",
       "embodiment": "snake robot",
       "tasks": [
-        "vision-language navigation",
+        "navigation",
         "target reaching"
       ],
-      "benchmarks": [],
+      "benchmarks": [
+        "RubbleRoom"
+      ],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:49.119Z"
+      "classifiedAt": "2027-01-02T06:00:44.825Z"
     },
     {
       "arxivId": "2612.50536",
       "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
       "abstract": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or native multi-step sampler. Within each recorded decision, FlowTether matches student and teacher velocities at continuous times sampled uniformly across every Euler interval and complements this with shared-noise full-chain action alignment. Across rounds, cosine-decayed teacher intervention stabilizes early long-horizon rollouts, while causal timeout-tail truncation removes repetitive failed segments. Evaluated autonomously without teacher intervention, FlowTether raises SmolVLA-0.45B from 81.15% to 97.30% on LIBERO, matching the 3.35B $\\pi_{0.5}$ teacher, from 2.534 to 4.514 on unseen CALVIN-D, recovering 95.6% of teacher performance, and from 61.7% to 80.0% across three real-world AgileX Piper tasks. It also scales to SmolVLA-0.24B and reduces peak inference memory by $7.7\\times$ to $19.2\\times$ with zero deployment overhead.",
-      "summaryTwoSentence": "FlowTether is an online policy distillation framework designed for flow-matching vision-language-action models to mitigate nested drift during interactive execution. By utilizing dual-scale continuous supervision, regulated rollout collection, and causal timeout-tail truncation, it significantly improves compact student model performance across multiple manipulation benchmarks without modifying the architecture.",
-      "embodiment": "multi",
+      "summaryTwoSentence": "FlowTether is an online policy distillation framework designed to mitigate nested drift in flow-matching vision-language-action models by aligning student and teacher velocities across continuous time. The method improves the performance of compact student models on complex manipulation tasks while significantly reducing inference memory requirements.",
+      "embodiment": "AgileX Piper",
       "tasks": [
         "manipulation"
       ],
@@ -107,21 +109,20 @@
         "CALVIN"
       ],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:00:53.233Z"
+      "classifiedAt": "2027-01-02T06:00:48.927Z"
     },
     {
       "arxivId": "2612.50477",
       "title": "Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most",
       "abstract": "Small parts on a shelf are often only partly visible, because the shelf board above hides their back from the robot's head camera. Yet the section that the robot can grasp may be in the hidden part. We ask whether a robot can locate this graspable section just by lightly touching the part from above with one finger. Each touch tells only whether there is a tall section of the part around that point. In simulation with two part types, this simple touch was enough to grasp the part with a high success rate, without knowing its whole shape. But where to touch matters. Touching where the result is already known tells nothing new. Even an unpredictable result does not help if it says nothing about where the graspable section is. Our rule chooses points where the result is unpredictable and narrows down where that section is. To do so, it keeps many candidate shapes that fit the camera image and touches where the expected grasp success after the touch is highest, as predicted by a small neural network trained on 8,000 simulated grasps. We tested it in MuJoCo with a Unitree G1 humanoid and a three-finger hand, on 240 layouts for each of two part types. For a part with a low flange in front of a graspable body, success after one touch was 91.7%. Touching where the shape is most uncertain gave only 75.8%, because the finger hit the body almost every time. Touching where the result is hardest to predict gave 90.8%, because on this part such points lie only near the edges of the body, so the result narrows down where the body is. We then added a box behind the body that is too wide to grasp. Our rule kept 92.5%, but touching where the result is hardest to predict fell to 76.7%, as it often touched around the box instead of the body. The code, trained model, and raw results are public.",
-      "summaryTwoSentence": "This paper presents a touch-based active perception method that enables a robot to locate graspable sections of partially occluded parts using single-finger touches. Evaluated in MuJoCo using a humanoid robot, the proposed policy significantly outperforms uncertainty-based baselines in achieving high grasp success rates.",
+      "summaryTwoSentence": "This paper introduces a touch-based strategy for locating graspable sections of partially occluded objects by selecting points that maximize expected grasp success. The method uses a neural network to evaluate candidate shapes and was validated in MuJoCo simulations using a humanoid robot.",
       "embodiment": "humanoid",
       "tasks": [
-        "grasping partially occluded parts",
-        "touch-based active perception"
+        "grasping"
       ],
       "benchmarks": [],
       "publishedAt": "2026-12-31",
-      "classifiedAt": "2027-01-01T06:01:00.275Z"
+      "classifiedAt": "2027-01-02T06:00:54.416Z"
     },
     {
       "arxivId": "2612.48815",
